@@ -71,6 +71,7 @@ header p { color: var(--muted); margin: 0 0 20px; max-width: 780px; }
 .dir-links { display: flex; flex-wrap: wrap; gap: 10px; font-size: 0.8rem; }
 .entry-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; }
 .entry { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; }
+.entry:target { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-bg); }
 .entry-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
 .entry h3 { margin: 0; font-size: 0.98rem; line-height: 1.3; }
 .entry h3 a { color: var(--text); }
@@ -125,7 +126,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
 <button class="pill" data-cat="local-inference-infra">Local Inference &amp; AI Infrastructure (3)</button>
 <button class="pill" data-cat="other">Other AI DevTools (4)</button></div>
   <p id="status" class="count-line">85 verified entries.</p>
-  <section id="list" class="entry-list"><article class="entry" data-cat="local-inference-infra" data-stars="190685" data-pushed="2026-12-19" data-name="ollama" data-search="ollama local runtime for pulling, configuring, and serving open-weight llms with a clean cli and rest api. local-llm inference cli go">
+  <section id="list" class="entry-list"><article class="entry" id="ollama" data-cat="local-inference-infra" data-stars="190685" data-pushed="2026-12-19" data-name="ollama" data-search="ollama local runtime for pulling, configuring, and serving open-weight llms with a clean cli and rest api. local-llm inference cli go">
         <div class="entry-top">
           <h3><a href="https://github.com/ollama/ollama" rel="noopener">Ollama</a></h3>
           <span class="badge">★191k</span>
@@ -133,7 +134,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Local runtime for pulling, configuring, and serving open-weight LLMs with a clean CLI and REST API.</p>
         <div class="meta"><span class="chip">Local Inference &amp; AI Infrastructure</span><span class="chip">Go</span><span class="chip">MIT</span><span class="chip">#local-llm</span><span class="chip">#inference</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="139127" data-pushed="2026-12-19" data-name="openai codex cli" data-search="openai codex cli lightweight coding agent from openai that runs directly in your terminal to read, edit, and execute code. cli coding-agent rust rust">
+<article class="entry" id="openai-codex" data-cat="cli-coding-agents" data-stars="139127" data-pushed="2026-12-19" data-name="openai codex cli" data-search="openai codex cli lightweight coding agent from openai that runs directly in your terminal to read, edit, and execute code. cli coding-agent rust rust">
         <div class="entry-top">
           <h3><a href="https://github.com/openai/codex" rel="noopener">OpenAI Codex CLI</a></h3>
           <span class="badge">★139k</span>
@@ -141,7 +142,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Lightweight coding agent from OpenAI that runs directly in your terminal to read, edit, and execute code.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">Rust</span><span class="chip">Apache-2.0</span><span class="chip">#cli</span><span class="chip">#coding-agent</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="110073" data-pushed="2026-12-19" data-name="gemini cli" data-search="gemini cli open-source terminal ai agent bringing google gemini directly into developer shells with built-in tools and mcp support. cli gemini mcp typescript">
+<article class="entry" id="gemini-cli" data-cat="cli-coding-agents" data-stars="110073" data-pushed="2026-12-19" data-name="gemini cli" data-search="gemini cli open-source terminal ai agent bringing google gemini directly into developer shells with built-in tools and mcp support. cli gemini mcp typescript">
         <div class="entry-top">
           <h3><a href="https://github.com/google-gemini/gemini-cli" rel="noopener">Gemini CLI</a></h3>
           <span class="badge">★110k</span>
@@ -149,7 +150,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Open-source terminal AI agent bringing Google Gemini directly into developer shells with built-in tools and MCP support.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#cli</span><span class="chip">#gemini</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="90343" data-pushed="2026-12-18" data-name="rtk" data-search="rtk cli proxy that reduces llm token consumption by 60-90% on common dev commands. single rust binary, zero dependencies agentic-coding ai-coding anthropic claude-code rust">
+<article class="entry" id="rtk" data-cat="cli-coding-agents" data-stars="90343" data-pushed="2026-12-18" data-name="rtk" data-search="rtk cli proxy that reduces llm token consumption by 60-90% on common dev commands. single rust binary, zero dependencies agentic-coding ai-coding anthropic claude-code rust">
         <div class="entry-top">
           <h3><a href="https://github.com/rtk-ai/rtk" rel="noopener">rtk</a></h3>
           <span class="badge">★90.3k</span>
@@ -157,7 +158,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">Rust</span><span class="chip">Apache-2.0</span><span class="chip">#agentic-coding</span><span class="chip">#ai-coding</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="51780" data-pushed="2026-12-19" data-name="agentic awesome skills" data-search="agentic awesome skills 3,823+ reusable ai agent skills for claude code, codex, cursor and gemini cli. aas core adds local catalog discovery, agent-owned selection and plan preview. cli, mcp and plugins. agent-skills agentic-skills ai-agent-skills ai-agents python">
+<article class="entry" id="agentic-awesome-skills" data-cat="cli-coding-agents" data-stars="51780" data-pushed="2026-12-19" data-name="agentic awesome skills" data-search="agentic awesome skills 3,823+ reusable ai agent skills for claude code, codex, cursor and gemini cli. aas core adds local catalog discovery, agent-owned selection and plan preview. cli, mcp and plugins. agent-skills agentic-skills ai-agent-skills ai-agents python">
         <div class="entry-top">
           <h3><a href="https://github.com/sickn33/agentic-awesome-skills" rel="noopener">Agentic Awesome Skills</a></h3>
           <span class="badge">★51.8k</span>
@@ -165,7 +166,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#agentic-skills</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="50527" data-pushed="2026-05-22" data-name="aider" data-search="aider terminal-based ai pair programming tool that edits code in local git repositories with automatic commits. cli git pair-programming python">
+<article class="entry" id="aider" data-cat="cli-coding-agents" data-stars="50527" data-pushed="2026-05-22" data-name="aider" data-search="aider terminal-based ai pair programming tool that edits code in local git repositories with automatic commits. cli git pair-programming python">
         <div class="entry-top">
           <h3><a href="https://github.com/Aider-AI/aider" rel="noopener">Aider</a></h3>
           <span class="badge">★50.5k</span>
@@ -173,7 +174,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Terminal-based AI pair programming tool that edits code in local git repositories with automatic commits.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">Python</span><span class="chip">Apache-2.0</span><span class="chip">#cli</span><span class="chip">#git</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="41281" data-pushed="2026-12-19" data-name="codewhale" data-search="codewhale open-source rust coding agent for terminal, web, and desktop. any model, multi-agent fleets, mcp &amp; plugins, os sandboxing, and session receipts. agent-client-protocol agent-orchestration ai-agent ai-coding rust">
+<article class="entry" id="codewhale" data-cat="cli-coding-agents" data-stars="41281" data-pushed="2026-12-19" data-name="codewhale" data-search="codewhale open-source rust coding agent for terminal, web, and desktop. any model, multi-agent fleets, mcp &amp; plugins, os sandboxing, and session receipts. agent-client-protocol agent-orchestration ai-agent ai-coding rust">
         <div class="entry-top">
           <h3><a href="https://github.com/codewhale-hq/Codewhale" rel="noopener">Codewhale</a></h3>
           <span class="badge">★41.3k</span>
@@ -181,7 +182,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP &amp; plugins, OS sandboxing, and session receipts.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">Rust</span><span class="chip">MIT</span><span class="chip">#agent-client-protocol</span><span class="chip">#agent-orchestration</span></div>
       </article>
-<article class="entry" data-cat="other" data-stars="37768" data-pushed="2026-12-19" data-name="medusa" data-search="medusa the world&#39;s most flexible commerce platform for agents and developers ai-coding ai-tools commerce e-commerce typescript">
+<article class="entry" id="medusa" data-cat="other" data-stars="37768" data-pushed="2026-12-19" data-name="medusa" data-search="medusa the world&#39;s most flexible commerce platform for agents and developers ai-coding ai-tools commerce e-commerce typescript">
         <div class="entry-top">
           <h3><a href="https://github.com/medusajs/medusa" rel="noopener">medusa</a></h3>
           <span class="badge">★37.8k</span>
@@ -189,7 +190,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>The world&#39;s most flexible commerce platform for agents and developers</p>
         <div class="meta"><span class="chip">Other AI DevTools</span><span class="chip">TypeScript</span><span class="chip">#ai-coding</span><span class="chip">#ai-tools</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="33216" data-pushed="2026-12-17" data-name="code review graph" data-search="code review graph local-first code intelligence graph for mcp and cli. builds a persistent map of your codebase so ai coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows. ai-coding claude claude-code code-review python">
+<article class="entry" id="code-review-graph" data-cat="cli-coding-agents" data-stars="33216" data-pushed="2026-12-17" data-name="code review graph" data-search="code review graph local-first code intelligence graph for mcp and cli. builds a persistent map of your codebase so ai coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows. ai-coding claude claude-code code-review python">
         <div class="entry-top">
           <h3><a href="https://github.com/tirth8205/code-review-graph" rel="noopener">Code Review Graph</a></h3>
           <span class="badge">★33.2k</span>
@@ -197,7 +198,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#ai-coding</span><span class="chip">#claude</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="32365" data-pushed="2026-12-14" data-name="serena" data-search="serena a powerful mcp toolkit for coding, providing semantic retrieval and editing capabilities - the ide for your agent agent ai ai-coding claude python">
+<article class="entry" id="serena" data-cat="cli-coding-agents" data-stars="32365" data-pushed="2026-12-14" data-name="serena" data-search="serena a powerful mcp toolkit for coding, providing semantic retrieval and editing capabilities - the ide for your agent agent ai ai-coding claude python">
         <div class="entry-top">
           <h3><a href="https://github.com/oraios/serena" rel="noopener">serena</a></h3>
           <span class="badge">★32.4k</span>
@@ -205,7 +206,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">Python</span><span class="chip">#agent</span><span class="chip">#ai</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="31472" data-pushed="2026-12-19" data-name="qwen code" data-search="qwen code open-source ai coding agent for terminal, ide, desktop, browser &amp; chat — mcp, subagents, skills, multi-model (openai/anthropic/gemini/qwen) &amp; sdk. agentic ai ai-agent ai-coding typescript">
+<article class="entry" id="qwen-code" data-cat="cli-coding-agents" data-stars="31472" data-pushed="2026-12-19" data-name="qwen code" data-search="qwen code open-source ai coding agent for terminal, ide, desktop, browser &amp; chat — mcp, subagents, skills, multi-model (openai/anthropic/gemini/qwen) &amp; sdk. agentic ai ai-agent ai-coding typescript">
         <div class="entry-top">
           <h3><a href="https://github.com/QwenLM/qwen-code" rel="noopener">Qwen Code</a></h3>
           <span class="badge">★31.5k</span>
@@ -213,7 +214,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Open-source AI coding agent for terminal, IDE, desktop, browser &amp; chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) &amp; SDK.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#agentic</span><span class="chip">#ai</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="28341" data-pushed="2026-12-19" data-name="kilocode" data-search="kilocode kilo is the all-in-one agentic engineering platform. build, ship, and iterate faster with the most popular open source coding agent. ai ai-age ai-coding ai-developer-tools typescript">
+<article class="entry" id="kilocode" data-cat="cli-coding-agents" data-stars="28341" data-pushed="2026-12-19" data-name="kilocode" data-search="kilocode kilo is the all-in-one agentic engineering platform. build, ship, and iterate faster with the most popular open source coding agent. ai ai-age ai-coding ai-developer-tools typescript">
         <div class="entry-top">
           <h3><a href="https://github.com/Kilo-Org/kilocode" rel="noopener">kilocode</a></h3>
           <span class="badge">★28.3k</span>
@@ -221,7 +222,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#ai</span><span class="chip">#ai-age</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="18277" data-pushed="2026-12-19" data-name="phonebox" data-search="phonebox turn an old android phone into a desk panel and touch control deck for windows, linux and macos: over 160 widgets and 35 templates for pc stats, ai coding quotas and sessions, media, smart home and automation, in 25... ai-coding android claude-code codex javascript">
+<article class="entry" id="phonebox" data-cat="cli-coding-agents" data-stars="18277" data-pushed="2026-12-19" data-name="phonebox" data-search="phonebox turn an old android phone into a desk panel and touch control deck for windows, linux and macos: over 160 widgets and 35 templates for pc stats, ai coding quotas and sessions, media, smart home and automation, in 25... ai-coding android claude-code codex javascript">
         <div class="entry-top">
           <h3><a href="https://github.com/ersinkoc/phonebox" rel="noopener">phonebox</a></h3>
           <span class="badge">★18.3k</span>
@@ -229,7 +230,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25...</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#ai-coding</span><span class="chip">#android</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="17547" data-pushed="2026-12-19" data-name="paradev" data-search="paradev paradev is an open-source codex app and conductor alternative. orchestrate an army coding agents in parallel with your own subscriptions. ade agent agent-orchestration ai-agents typescript">
+<article class="entry" id="paradev" data-cat="cli-coding-agents" data-stars="17547" data-pushed="2026-12-19" data-name="paradev" data-search="paradev paradev is an open-source codex app and conductor alternative. orchestrate an army coding agents in parallel with your own subscriptions. ade agent agent-orchestration ai-agents typescript">
         <div class="entry-top">
           <h3><a href="https://github.com/ParadevAI/Paradev" rel="noopener">Paradev</a></h3>
           <span class="badge">★17.5k</span>
@@ -237,7 +238,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Paradev is an open-source Codex App and Conductor alternative. Orchestrate an army coding agents in parallel with your own subscriptions.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#ade</span><span class="chip">#agent</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="16005" data-pushed="2026-12-19" data-name="agent orchestrator" data-search="agent orchestrator plan, run and supervise fleets of agents from task to merged pr. desktop (macos, windows, linux) + iphone &amp; android apps. supports claude code, codex &amp; 35+ coding agents. agent-fleet agent-ide agent-orchestration agent-swarm typescript">
+<article class="entry" id="agent-orchestrator" data-cat="cli-coding-agents" data-stars="16005" data-pushed="2026-12-19" data-name="agent orchestrator" data-search="agent orchestrator plan, run and supervise fleets of agents from task to merged pr. desktop (macos, windows, linux) + iphone &amp; android apps. supports claude code, codex &amp; 35+ coding agents. agent-fleet agent-ide agent-orchestration agent-swarm typescript">
         <div class="entry-top">
           <h3><a href="https://github.com/OrchestratorInc/agent-orchestrator" rel="noopener">Agent Orchestrator</a></h3>
           <span class="badge">★16k</span>
@@ -245,7 +246,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone &amp; Android apps. Supports Claude Code, Codex &amp; 35+ coding agents.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#agent-fleet</span><span class="chip">#agent-ide</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="12792" data-pushed="2026-11-24" data-name="claude context" data-search="claude context code search mcp for claude code. make entire codebase the context for any coding agent. agent agentic-rag ai-coding claude-code typescript">
+<article class="entry" id="claude-context" data-cat="cli-coding-agents" data-stars="12792" data-pushed="2026-11-24" data-name="claude context" data-search="claude context code search mcp for claude code. make entire codebase the context for any coding agent. agent agentic-rag ai-coding claude-code typescript">
         <div class="entry-top">
           <h3><a href="https://github.com/zilliztech/claude-context" rel="noopener">Claude Context</a></h3>
           <span class="badge">★12.8k</span>
@@ -253,7 +254,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Code search MCP for Claude Code. Make entire codebase the context for any coding agent.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#agent</span><span class="chip">#agentic-rag</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="12139" data-pushed="2026-12-19" data-name="codeburn" data-search="codeburn free, local tool to track ai coding token usage and cost across 37 tools and agents (claude code, cursor, codex, gemini and more), by model, project, and task. npx codeburn ai-coding claude-code cli codex typescript">
+<article class="entry" id="codeburn" data-cat="cli-coding-agents" data-stars="12139" data-pushed="2026-12-19" data-name="codeburn" data-search="codeburn free, local tool to track ai coding token usage and cost across 37 tools and agents (claude code, cursor, codex, gemini and more), by model, project, and task. npx codeburn ai-coding claude-code cli codex typescript">
         <div class="entry-top">
           <h3><a href="https://github.com/getagentseal/codeburn" rel="noopener">codeburn</a></h3>
           <span class="badge">★12.1k</span>
@@ -261,7 +262,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#ai-coding</span><span class="chip">#claude-code</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="11938" data-pushed="2026-12-19" data-name="loop engineering" data-search="loop engineering practical patterns, starters &amp; cli tools for loop engineering with ai coding agents. design systems that prompt and orchestrate agents (inspired by addy osmani and boris cherny). includes loop-audit, loop-init,... agentic-ai ai-agents ai-coding anthropic typescript">
+<article class="entry" id="loop-engineering" data-cat="cli-coding-agents" data-stars="11938" data-pushed="2026-12-19" data-name="loop engineering" data-search="loop engineering practical patterns, starters &amp; cli tools for loop engineering with ai coding agents. design systems that prompt and orchestrate agents (inspired by addy osmani and boris cherny). includes loop-audit, loop-init,... agentic-ai ai-agents ai-coding anthropic typescript">
         <div class="entry-top">
           <h3><a href="https://github.com/cobusgreyling/loop-engineering" rel="noopener">Loop Engineering</a></h3>
           <span class="badge">★11.9k</span>
@@ -269,7 +270,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Practical patterns, starters &amp; CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (inspired by Addy Osmani and Boris Cherny). Includes loop-audit, loop-init,...</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#agentic-ai</span><span class="chip">#ai-agents</span></div>
       </article>
-<article class="entry" data-cat="local-inference-infra" data-stars="10598" data-pushed="2026-12-19" data-name="superplane" data-search="superplane open source workflow engine for building your own software factory. agent-orchestration agentic-workflows ai-agents ai-coding go">
+<article class="entry" id="superplane" data-cat="local-inference-infra" data-stars="10598" data-pushed="2026-12-19" data-name="superplane" data-search="superplane open source workflow engine for building your own software factory. agent-orchestration agentic-workflows ai-agents ai-coding go">
         <div class="entry-top">
           <h3><a href="https://github.com/superplanehq/superplane" rel="noopener">superplane</a></h3>
           <span class="badge">★10.6k</span>
@@ -277,7 +278,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Open Source workflow engine for building your own software factory.</p>
         <div class="meta"><span class="chip">Local Inference &amp; AI Infrastructure</span><span class="chip">Go</span><span class="chip">#agent-orchestration</span><span class="chip">#agentic-workflows</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="10050" data-pushed="2026-12-19" data-name="gentle ai" data-search="gentle ai gentle-ai configures the ai coding agents you already use: claude code, cursor, opencode, codex, pi, and more. choose persistent memory, organic-driven development, curated skills, mcp servers, personas, and optional... agent-skills ai-agents ai-coding claude-code go">
+<article class="entry" id="gentle-ai" data-cat="cli-coding-agents" data-stars="10050" data-pushed="2026-12-19" data-name="gentle ai" data-search="gentle ai gentle-ai configures the ai coding agents you already use: claude code, cursor, opencode, codex, pi, and more. choose persistent memory, organic-driven development, curated skills, mcp servers, personas, and optional... agent-skills ai-agents ai-coding claude-code go">
         <div class="entry-top">
           <h3><a href="https://github.com/Gentleman-Programming/gentle-ai" rel="noopener">Gentle Ai</a></h3>
           <span class="badge">★10.1k</span>
@@ -285,7 +286,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, personas, and optional...</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">Go</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai-agents</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="9474" data-pushed="2026-12-18" data-name="tokeneconomizer" data-search="tokeneconomizer experience-driven black-box cost control for coding agents agentic-ai agentic-coding ai-coding ai-coding-assistant python">
+<article class="entry" id="tokeneconomizer" data-cat="cli-coding-agents" data-stars="9474" data-pushed="2026-12-18" data-name="tokeneconomizer" data-search="tokeneconomizer experience-driven black-box cost control for coding agents agentic-ai agentic-coding ai-coding ai-coding-assistant python">
         <div class="entry-top">
           <h3><a href="https://github.com/microsoft/TokenEconomizer" rel="noopener">TokenEconomizer</a></h3>
           <span class="badge">★9.5k</span>
@@ -293,7 +294,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Experience-Driven Black-Box Cost Control for Coding Agents</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#agentic-ai</span><span class="chip">#agentic-coding</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="9125" data-pushed="2026-12-18" data-name="openrig" data-search="openrig build your own network of agents from claude code, codex and pi: persistent teams with roles, shared context and owned work. agent-harness agent-orchestration agent-skills ai-coding typescript">
+<article class="entry" id="openrig" data-cat="cli-coding-agents" data-stars="9125" data-pushed="2026-12-18" data-name="openrig" data-search="openrig build your own network of agents from claude code, codex and pi: persistent teams with roles, shared context and owned work. agent-harness agent-orchestration agent-skills ai-coding typescript">
         <div class="entry-top">
           <h3><a href="https://github.com/mvschwarz/openrig" rel="noopener">openrig</a></h3>
           <span class="badge">★9.1k</span>
@@ -301,7 +302,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#agent-harness</span><span class="chip">#agent-orchestration</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="8751" data-pushed="2026-12-08" data-name="superpowers zh" data-search="superpowers zh ai 编程超能力 · 中文增强版 — superpowers（250k+ ）完整汉化 + 4 个中国原创 skills，让 claude code / copilot cli / hermes agent / cursor / windsurf / kiro / gemini cli / qoder 等 26 款 ai 编程工具真正会干活 agent-skills agentic-coding ai-coding chinese javascript">
+<article class="entry" id="superpowers-zh" data-cat="cli-coding-agents" data-stars="8751" data-pushed="2026-12-08" data-name="superpowers zh" data-search="superpowers zh ai 编程超能力 · 中文增强版 — superpowers（250k+ ）完整汉化 + 4 个中国原创 skills，让 claude code / copilot cli / hermes agent / cursor / windsurf / kiro / gemini cli / qoder 等 26 款 ai 编程工具真正会干活 agent-skills agentic-coding ai-coding chinese javascript">
         <div class="entry-top">
           <h3><a href="https://github.com/jnMetaCode/superpowers-zh" rel="noopener">Superpowers Zh</a></h3>
           <span class="badge">★8.8k</span>
@@ -309,7 +310,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>AI 编程超能力 · 中文增强版 — superpowers（250k+ ）完整汉化 + 4 个中国原创 skills，让 Claude Code / Copilot CLI / Hermes Agent / Cursor / Windsurf / Kiro / Gemini CLI / Qoder 等 26 款 AI 编程工具真正会干活</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#agentic-coding</span></div>
       </article>
-<article class="entry" data-cat="ide-extensions" data-stars="8625" data-pushed="2026-12-18" data-name="thinkrail" data-search="thinkrail thinkrail is the agentic ide that gets better every time you use it agent agent-skills agentic-ai agentic-workflow typescript">
+<article class="entry" id="thinkrail" data-cat="ide-extensions" data-stars="8625" data-pushed="2026-12-18" data-name="thinkrail" data-search="thinkrail thinkrail is the agentic ide that gets better every time you use it agent agent-skills agentic-ai agentic-workflow typescript">
         <div class="entry-top">
           <h3><a href="https://github.com/JetBrains/thinkrail" rel="noopener">thinkrail</a></h3>
           <span class="badge">★8.6k</span>
@@ -317,7 +318,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>ThinkRail is the agentic IDE that gets better every time you use it</p>
         <div class="meta"><span class="chip">AI IDEs &amp; Editor Extensions</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#agent</span><span class="chip">#agent-skills</span></div>
       </article>
-<article class="entry" data-cat="agent-skills-plugins" data-stars="8518" data-pushed="2026-11-04" data-name="ccpm" data-search="ccpm project management skill system for agents that uses github issues and git worktrees for parallel agent execution. ai-agents ai-coding claude claude-code shell">
+<article class="entry" id="ccpm" data-cat="agent-skills-plugins" data-stars="8518" data-pushed="2026-11-04" data-name="ccpm" data-search="ccpm project management skill system for agents that uses github issues and git worktrees for parallel agent execution. ai-agents ai-coding claude claude-code shell">
         <div class="entry-top">
           <h3><a href="https://github.com/automazeio/ccpm" rel="noopener">ccpm</a></h3>
           <span class="badge">★8.5k</span>
@@ -325,7 +326,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Project management skill system for Agents that uses GitHub Issues and Git worktrees for parallel agent execution.</p>
         <div class="meta"><span class="chip">Cross-Agent Skills &amp; Plugins</span><span class="chip">Shell</span><span class="chip">MIT</span><span class="chip">#ai-agents</span><span class="chip">#ai-coding</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="8494" data-pushed="2026-11-16" data-name="floorplan" data-search="floorplan see how your app actually fits together. an interactive, plain-english map of your codebase, drawn by claude or codex. ai-coding architecture-diagram claude claude-code javascript">
+<article class="entry" id="floorplan" data-cat="cli-coding-agents" data-stars="8494" data-pushed="2026-11-16" data-name="floorplan" data-search="floorplan see how your app actually fits together. an interactive, plain-english map of your codebase, drawn by claude or codex. ai-coding architecture-diagram claude claude-code javascript">
         <div class="entry-top">
           <h3><a href="https://github.com/haydenschmitty/floorplan" rel="noopener">floorplan</a></h3>
           <span class="badge">★8.5k</span>
@@ -333,7 +334,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#ai-coding</span><span class="chip">#architecture-diagram</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="7736" data-pushed="2026-12-17" data-name="claude code ultimate guide" data-search="claude code ultimate guide the most comprehensive claude code guide: agentic workflows, hooks, skills, mcp servers, quizzes, and production-ready templates. 430k+ lines. agentic-coding ai-assistant ai-coding ai-pair-programming python">
+<article class="entry" id="claude-code-ultimate-guide" data-cat="cli-coding-agents" data-stars="7736" data-pushed="2026-12-17" data-name="claude code ultimate guide" data-search="claude code ultimate guide the most comprehensive claude code guide: agentic workflows, hooks, skills, mcp servers, quizzes, and production-ready templates. 430k+ lines. agentic-coding ai-assistant ai-coding ai-pair-programming python">
         <div class="entry-top">
           <h3><a href="https://github.com/FlorianBruniaux/claude-code-ultimate-guide" rel="noopener">Claude Code Ultimate Guide</a></h3>
           <span class="badge">★7.7k</span>
@@ -341,7 +342,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready templates. 430K+ lines.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">Python</span><span class="chip">CC-BY-SA-4.0</span><span class="chip">#agentic-coding</span><span class="chip">#ai-assistant</span></div>
       </article>
-<article class="entry" data-cat="local-inference-infra" data-stars="7403" data-pushed="2026-09-09" data-name="my git" data-search="my git git as the control plane for ai-native software engineering | ai native 软件工程的 git 变更控制手册 ai-coding ai-native-development git git-flow html">
+<article class="entry" id="my-git" data-cat="local-inference-infra" data-stars="7403" data-pushed="2026-09-09" data-name="my git" data-search="my git git as the control plane for ai-native software engineering | ai native 软件工程的 git 变更控制手册 ai-coding ai-native-development git git-flow html">
         <div class="entry-top">
           <h3><a href="https://github.com/xirong/my-git" rel="noopener">My Git</a></h3>
           <span class="badge">★7.4k</span>
@@ -349,7 +350,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Git as the control plane for AI-native software engineering | AI Native 软件工程的 Git 变更控制手册</p>
         <div class="meta"><span class="chip">Local Inference &amp; AI Infrastructure</span><span class="chip">HTML</span><span class="chip">MIT</span><span class="chip">#ai-coding</span><span class="chip">#ai-native-development</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="6933" data-pushed="2026-12-18" data-name="loopforge" data-search="loopforge self-hosted workflows for coding-agent delivery. orchestrate codebuddy, codex and claude code with scripts and human approval gates. includes local workflows for coding assistants. agent-orchestration agentic-workflow ai-agents ai-coding go">
+<article class="entry" id="loopforge" data-cat="cli-coding-agents" data-stars="6933" data-pushed="2026-12-18" data-name="loopforge" data-search="loopforge self-hosted workflows for coding-agent delivery. orchestrate codebuddy, codex and claude code with scripts and human approval gates. includes local workflows for coding assistants. agent-orchestration agentic-workflow ai-agents ai-coding go">
         <div class="entry-top">
           <h3><a href="https://github.com/Tencent/LoopForge" rel="noopener">LoopForge</a></h3>
           <span class="badge">★6.9k</span>
@@ -357,7 +358,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">Go</span><span class="chip">#agent-orchestration</span><span class="chip">#agentic-workflow</span></div>
       </article>
-<article class="entry" data-cat="other" data-stars="6526" data-pushed="2026-12-19" data-name="ohmygame" data-search="ohmygame the open-source studio for making games with ai. your own one-person game studio. everything you need to make games with ai, in one app. game canvas. bring your own key. ai-coding ai-coding-agent ai-game-design ai-game-dev typescript">
+<article class="entry" id="ohmygame" data-cat="other" data-stars="6526" data-pushed="2026-12-19" data-name="ohmygame" data-search="ohmygame the open-source studio for making games with ai. your own one-person game studio. everything you need to make games with ai, in one app. game canvas. bring your own key. ai-coding ai-coding-agent ai-game-design ai-game-dev typescript">
         <div class="entry-top">
           <h3><a href="https://github.com/WhiteTowerAI/ohmygame" rel="noopener">ohmygame</a></h3>
           <span class="badge">★6.5k</span>
@@ -365,7 +366,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas. Bring your own key.</p>
         <div class="meta"><span class="chip">Other AI DevTools</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#ai-coding</span><span class="chip">#ai-coding-agent</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="6316" data-pushed="2026-12-18" data-name="kaku" data-search="kaku a fast, ai-friendly mac terminal. ai-coding macos rust serial rust">
+<article class="entry" id="kaku" data-cat="cli-coding-agents" data-stars="6316" data-pushed="2026-12-18" data-name="kaku" data-search="kaku a fast, ai-friendly mac terminal. ai-coding macos rust serial rust">
         <div class="entry-top">
           <h3><a href="https://github.com/tw93/Kaku" rel="noopener">Kaku</a></h3>
           <span class="badge">★6.3k</span>
@@ -373,7 +374,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>A fast, AI-friendly Mac terminal.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">Rust</span><span class="chip">MIT</span><span class="chip">#ai-coding</span><span class="chip">#macos</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="5977" data-pushed="2026-12-18" data-name="agy fast" data-search="agy fast non-invasive mcp accelerator plugin for google antigravity (cli/desktop/ide): cuts llm turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native ui or diffs. ai-agent ai-coding antigravity antigravity-cli typescript">
+<article class="entry" id="agy-fast" data-cat="cli-coding-agents" data-stars="5977" data-pushed="2026-12-18" data-name="agy fast" data-search="agy fast non-invasive mcp accelerator plugin for google antigravity (cli/desktop/ide): cuts llm turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native ui or diffs. ai-agent ai-coding antigravity antigravity-cli typescript">
         <div class="entry-top">
           <h3><a href="https://github.com/INK-Q/agy-fast" rel="noopener">Agy Fast</a></h3>
           <span class="badge">★6k</span>
@@ -381,7 +382,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#ai-agent</span><span class="chip">#ai-coding</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="5563" data-pushed="2026-12-18" data-name="monkeyai" data-search="monkeyai ai workspace for teams ai ai-agent ai-coding ai-coding-assistant typescript">
+<article class="entry" id="monkeyai" data-cat="cli-coding-agents" data-stars="5563" data-pushed="2026-12-18" data-name="monkeyai" data-search="monkeyai ai workspace for teams ai ai-agent ai-coding ai-coding-assistant typescript">
         <div class="entry-top">
           <h3><a href="https://github.com/chaitin/MonkeyAI" rel="noopener">MonkeyAI</a></h3>
           <span class="badge">★5.6k</span>
@@ -389,7 +390,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>AI workspace for teams</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">TypeScript</span><span class="chip">AGPL-3.0</span><span class="chip">#ai</span><span class="chip">#ai-agent</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="5510" data-pushed="2026-12-19" data-name="agent of empires" data-search="agent of empires manage multiple claude code, opencode agents from either tui or web for easy access on mobile. also supports mistral vibe, codex cli, gemini cli, pi.dev, copilot cli, factory droid coding. ai-coding claude claude-code cli rust">
+<article class="entry" id="agent-of-empires" data-cat="cli-coding-agents" data-stars="5510" data-pushed="2026-12-19" data-name="agent of empires" data-search="agent of empires manage multiple claude code, opencode agents from either tui or web for easy access on mobile. also supports mistral vibe, codex cli, gemini cli, pi.dev, copilot cli, factory droid coding. ai-coding claude claude-code cli rust">
         <div class="entry-top">
           <h3><a href="https://github.com/agent-of-empires/agent-of-empires" rel="noopener">Agent Of Empires</a></h3>
           <span class="badge">★5.5k</span>
@@ -397,7 +398,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">Rust</span><span class="chip">MIT</span><span class="chip">#ai-coding</span><span class="chip">#claude</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="5465" data-pushed="2026-12-19" data-name="mirrord" data-search="mirrord run any process, on your machine or in an ai agent&#39;s environment, as if it were a pod in your kubernetes cluster: real env vars, dns, network, traffic. agent-skills ai-agents ai-coding api rust">
+<article class="entry" id="mirrord" data-cat="cli-coding-agents" data-stars="5465" data-pushed="2026-12-19" data-name="mirrord" data-search="mirrord run any process, on your machine or in an ai agent&#39;s environment, as if it were a pod in your kubernetes cluster: real env vars, dns, network, traffic. agent-skills ai-agents ai-coding api rust">
         <div class="entry-top">
           <h3><a href="https://github.com/metalbear-co/mirrord" rel="noopener">mirrord</a></h3>
           <span class="badge">★5.5k</span>
@@ -405,7 +406,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Run any process, on your machine or in an AI agent&#39;s environment, as if it were a pod in your Kubernetes cluster: real env vars, DNS, network, traffic.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">Rust</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai-agents</span></div>
       </article>
-<article class="entry" data-cat="ide-extensions" data-stars="4829" data-pushed="2026-12-19" data-name="openbitfun" data-search="openbitfun openbitfun combines a high-performance agent runtime written in rust with a polished desktop application. it pairs the depth of a code agent with open, general-purpose capabilities for work beyond software development. agent-teams agentic agentic-os agentic-runtime rust">
+<article class="entry" id="openbitfun" data-cat="ide-extensions" data-stars="4829" data-pushed="2026-12-19" data-name="openbitfun" data-search="openbitfun openbitfun combines a high-performance agent runtime written in rust with a polished desktop application. it pairs the depth of a code agent with open, general-purpose capabilities for work beyond software development. agent-teams agentic agentic-os agentic-runtime rust">
         <div class="entry-top">
           <h3><a href="https://github.com/openBitFun/OpenBitFun" rel="noopener">OpenBitFun</a></h3>
           <span class="badge">★4.8k</span>
@@ -413,7 +414,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>OpenBitFun combines a high-performance agent runtime written in Rust with a polished desktop application. It pairs the depth of a Code Agent with open, general-purpose capabilities for work beyond software development.</p>
         <div class="meta"><span class="chip">AI IDEs &amp; Editor Extensions</span><span class="chip">Rust</span><span class="chip">MIT</span><span class="chip">#agent-teams</span><span class="chip">#agentic</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="4677" data-pushed="2026-12-18" data-name="desktop cc gui" data-search="desktop cc gui multi-engine ai coding desktop client (tauri). claude code, codex, gemini, opencode, deepseek harness and more in one gui. ai-coding claude-code codex deepseek-harness typescript">
+<article class="entry" id="desktop-cc-gui" data-cat="cli-coding-agents" data-stars="4677" data-pushed="2026-12-18" data-name="desktop cc gui" data-search="desktop cc gui multi-engine ai coding desktop client (tauri). claude code, codex, gemini, opencode, deepseek harness and more in one gui. ai-coding claude-code codex deepseek-harness typescript">
         <div class="entry-top">
           <h3><a href="https://github.com/zhukunpenglinyutong/desktop-cc-gui" rel="noopener">Desktop Cc Gui</a></h3>
           <span class="badge">★4.7k</span>
@@ -421,7 +422,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Multi-engine AI coding desktop client (Tauri). Claude Code, Codex, Gemini, OpenCode, DeepSeek Harness and more in one GUI.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#ai-coding</span><span class="chip">#claude-code</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="4269" data-pushed="2026-12-18" data-name="stop that shit" data-search="stop that shit stop that shit（别再造史了）｜面向 codex/gpt 场景的多平台 hook + skill guard：拦截 ai coding agent 无需求的哈希、校验和与任务范围膨胀。 a multi-platform hook + skill guard for ai coding agents in codex/gpt workflows: stop unrequested hashes, checksums,... agent-skills ai-agents ai-coding claude-code javascript">
+<article class="entry" id="stop-that-shit" data-cat="cli-coding-agents" data-stars="4269" data-pushed="2026-12-18" data-name="stop that shit" data-search="stop that shit stop that shit（别再造史了）｜面向 codex/gpt 场景的多平台 hook + skill guard：拦截 ai coding agent 无需求的哈希、校验和与任务范围膨胀。 a multi-platform hook + skill guard for ai coding agents in codex/gpt workflows: stop unrequested hashes, checksums,... agent-skills ai-agents ai-coding claude-code javascript">
         <div class="entry-top">
           <h3><a href="https://github.com/lennney/stop-that-shit" rel="noopener">Stop That Shit</a></h3>
           <span class="badge">★4.3k</span>
@@ -429,7 +430,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Stop That Shit（别再造史了）｜面向 Codex/GPT 场景的多平台 Hook + Skill Guard：拦截 AI coding agent 无需求的哈希、校验和与任务范围膨胀。 A multi-platform Hook + Skill Guard for AI coding agents in Codex/GPT workflows: stop unrequested hashes, checksums,...</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai-agents</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="4263" data-pushed="2026-12-19" data-name="codex host" data-search="codex host codex-grade gui for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. codex 级简洁体验：跨 harness 委派 · 多 agent 群聊 · 跨机器协作。 agent-orchestration ai-coding antigravity claude-code typescript">
+<article class="entry" id="codex-host" data-cat="cli-coding-agents" data-stars="4263" data-pushed="2026-12-19" data-name="codex host" data-search="codex host codex-grade gui for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. codex 级简洁体验：跨 harness 委派 · 多 agent 群聊 · 跨机器协作。 agent-orchestration ai-coding antigravity claude-code typescript">
         <div class="entry-top">
           <h3><a href="https://github.com/BytePioneer-AI/codex-host" rel="noopener">Codex Host</a></h3>
           <span class="badge">★4.3k</span>
@@ -437,7 +438,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">TypeScript</span><span class="chip">LGPL-3.0</span><span class="chip">#agent-orchestration</span><span class="chip">#ai-coding</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="4233" data-pushed="2026-11-10" data-name="python" data-search="python open-source python challenge courses — your ai coding agent teaches, verify.py decides when you&#39;re done. ai-agents ai-coding claude-code codex python">
+<article class="entry" id="python" data-cat="cli-coding-agents" data-stars="4233" data-pushed="2026-11-10" data-name="python" data-search="python open-source python challenge courses — your ai coding agent teaches, verify.py decides when you&#39;re done. ai-agents ai-coding claude-code codex python">
         <div class="entry-top">
           <h3><a href="https://github.com/flypythoncom/python" rel="noopener">python</a></h3>
           <span class="badge">★4.2k</span>
@@ -445,7 +446,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Open-source Python challenge courses — your AI coding agent teaches, verify.py decides when you&#39;re done.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">Python</span><span class="chip">#ai-agents</span><span class="chip">#ai-coding</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="4066" data-pushed="2026-12-11" data-name="morph code" data-search="morph code native macos swiftui + pure-go coding agent studio with built-in live web preview, git worktrees, pty terminal, and antigravity (agy) / claude code / codex / openai-compatible support. agent ai-coding claude claude-code swift">
+<article class="entry" id="morph-code" data-cat="cli-coding-agents" data-stars="4066" data-pushed="2026-12-11" data-name="morph code" data-search="morph code native macos swiftui + pure-go coding agent studio with built-in live web preview, git worktrees, pty terminal, and antigravity (agy) / claude code / codex / openai-compatible support. agent ai-coding claude claude-code swift">
         <div class="entry-top">
           <h3><a href="https://github.com/anymorph-ai/morph-code" rel="noopener">Morph Code</a></h3>
           <span class="badge">★4.1k</span>
@@ -453,7 +454,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Native macOS SwiftUI + pure-Go coding agent studio with built-in Live Web Preview, Git worktrees, PTY terminal, and Antigravity (agy) / Claude Code / Codex / OpenAI-compatible support.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">Swift</span><span class="chip">MIT</span><span class="chip">#agent</span><span class="chip">#ai-coding</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="3992" data-pushed="2026-12-18" data-name="lean ctx" data-search="lean ctx leanctx is the context gateway for ai systems. select task-relevant context, apply supported controls, connect local knowledge and inspect recorded evidence. open-source engine: cli, mcp, hooks and supported proxy paths. agentic-coding ai ai-agents ai-coding rust">
+<article class="entry" id="lean-ctx" data-cat="cli-coding-agents" data-stars="3992" data-pushed="2026-12-18" data-name="lean ctx" data-search="lean ctx leanctx is the context gateway for ai systems. select task-relevant context, apply supported controls, connect local knowledge and inspect recorded evidence. open-source engine: cli, mcp, hooks and supported proxy paths. agentic-coding ai ai-agents ai-coding rust">
         <div class="entry-top">
           <h3><a href="https://github.com/yvgude/lean-ctx" rel="noopener">Lean Ctx</a></h3>
           <span class="badge">★4k</span>
@@ -461,7 +462,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>LeanCTX is the Context Gateway for AI Systems. Select task-relevant context, apply supported controls, connect local knowledge and inspect recorded evidence. Open-source Engine: CLI, MCP, hooks and supported proxy paths.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">Rust</span><span class="chip">Apache-2.0</span><span class="chip">#agentic-coding</span><span class="chip">#ai</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="3972" data-pushed="2026-12-19" data-name="codex desktop linux" data-search="codex desktop linux unofficial chatgpt desktop app for linux (formerly the codex app), built locally from openai’s official macos app. includes chat, work, and codex. packages for debian/ubuntu (.deb), fedora/opensuse (.rpm), arch... ai-coding appimage archlinux chatgpt javascript">
+<article class="entry" id="codex-desktop-linux" data-cat="cli-coding-agents" data-stars="3972" data-pushed="2026-12-19" data-name="codex desktop linux" data-search="codex desktop linux unofficial chatgpt desktop app for linux (formerly the codex app), built locally from openai’s official macos app. includes chat, work, and codex. packages for debian/ubuntu (.deb), fedora/opensuse (.rpm), arch... ai-coding appimage archlinux chatgpt javascript">
         <div class="entry-top">
           <h3><a href="https://github.com/ilysenko/codex-desktop-linux" rel="noopener">Codex Desktop Linux</a></h3>
           <span class="badge">★4k</span>
@@ -469,7 +470,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Unofficial ChatGPT desktop app for Linux (formerly the Codex app), built locally from OpenAI’s official macOS app. Includes Chat, Work, and Codex. Packages for Debian/Ubuntu (.deb), Fedora/openSUSE (.rpm), Arch...</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#ai-coding</span><span class="chip">#appimage</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="3652" data-pushed="2026-12-06" data-name="claude codex bridge" data-search="claude codex bridge visible multi-agent cli workspace for mixing codex, claude, gemini, kimi, qwen, cursor, copilot, pi, opencode, and other ai coding agents ai-coding ai-collaboration antigravity claude-code python">
+<article class="entry" id="claude-codex-bridge" data-cat="cli-coding-agents" data-stars="3652" data-pushed="2026-12-06" data-name="claude codex bridge" data-search="claude codex bridge visible multi-agent cli workspace for mixing codex, claude, gemini, kimi, qwen, cursor, copilot, pi, opencode, and other ai coding agents ai-coding ai-collaboration antigravity claude-code python">
         <div class="entry-top">
           <h3><a href="https://github.com/SeemSeam/claude_codex_bridge" rel="noopener">Claude Codex Bridge</a></h3>
           <span class="badge">★3.7k</span>
@@ -477,7 +478,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Visible multi-agent CLI workspace for mixing Codex, Claude, Gemini, Kimi, Qwen, Cursor, Copilot, Pi, OpenCode, and other AI coding agents</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">Python</span><span class="chip">#ai-coding</span><span class="chip">#ai-collaboration</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="3495" data-pushed="2026-12-19" data-name="gentle shell" data-search="gentle shell gentle shell is a pi-native workspace for ai-assisted development, bringing parallel coding agents, live tasks, git diffs, persistent memory, and permission controls into one terminal interface. powered by gentle ai... agent-harness agent-skills ai-agents ai-coding typescript">
+<article class="entry" id="gentle-shell" data-cat="cli-coding-agents" data-stars="3495" data-pushed="2026-12-19" data-name="gentle shell" data-search="gentle shell gentle shell is a pi-native workspace for ai-assisted development, bringing parallel coding agents, live tasks, git diffs, persistent memory, and permission controls into one terminal interface. powered by gentle ai... agent-harness agent-skills ai-agents ai-coding typescript">
         <div class="entry-top">
           <h3><a href="https://github.com/Gentleman-Programming/gentle-shell" rel="noopener">Gentle Shell</a></h3>
           <span class="badge">★3.5k</span>
@@ -485,7 +486,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Gentle Shell is a Pi-native workspace for AI-assisted development, bringing parallel coding agents, live tasks, Git diffs, persistent memory, and permission controls into one terminal interface. Powered by Gentle AI...</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#agent-harness</span><span class="chip">#agent-skills</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="3408" data-pushed="2026-12-18" data-name="qwen audio agent" data-search="qwen audio agent a realtime voice runtime that keeps agents talking, working, and present. real-time voice runtime for ai agents acp agent agentic-ai ai-coding javascript">
+<article class="entry" id="qwen-audio-agent" data-cat="cli-coding-agents" data-stars="3408" data-pushed="2026-12-18" data-name="qwen audio agent" data-search="qwen audio agent a realtime voice runtime that keeps agents talking, working, and present. real-time voice runtime for ai agents acp agent agentic-ai ai-coding javascript">
         <div class="entry-top">
           <h3><a href="https://github.com/QwenAudio/qwen-audio-agent" rel="noopener">Qwen Audio Agent</a></h3>
           <span class="badge">★3.4k</span>
@@ -493,7 +494,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>A realtime voice runtime that keeps Agents talking, working, and present. Real-time Voice Runtime for AI Agents</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">JavaScript</span><span class="chip">Apache-2.0</span><span class="chip">#acp</span><span class="chip">#agent</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="3342" data-pushed="2026-12-19" data-name="aoci code" data-search="aoci code a persistent, git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. local-first mcp server + cli in go: a governed repository index of code knowledge that... agent-memory agents-md ai-coding ai-context go">
+<article class="entry" id="aoci-code" data-cat="cli-coding-agents" data-stars="3342" data-pushed="2026-12-19" data-name="aoci code" data-search="aoci code a persistent, git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. local-first mcp server + cli in go: a governed repository index of code knowledge that... agent-memory agents-md ai-coding ai-context go">
         <div class="entry-top">
           <h3><a href="https://github.com/aoci-spec/aoci-code" rel="noopener">Aoci Code</a></h3>
           <span class="badge">★3.3k</span>
@@ -501,7 +502,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that...</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">Go</span><span class="chip">#agent-memory</span><span class="chip">#agents-md</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="3058" data-pushed="2026-09-16" data-name="opensrc" data-search="opensrc fetch source code for npm packages to give ai coding agents deeper context ai ai-coding cli coding-agents rust">
+<article class="entry" id="opensrc" data-cat="cli-coding-agents" data-stars="3058" data-pushed="2026-09-16" data-name="opensrc" data-search="opensrc fetch source code for npm packages to give ai coding agents deeper context ai ai-coding cli coding-agents rust">
         <div class="entry-top">
           <h3><a href="https://github.com/vercel-labs/opensrc" rel="noopener">opensrc</a></h3>
           <span class="badge">★3.1k</span>
@@ -509,7 +510,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Fetch source code for npm packages to give AI coding agents deeper context</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">Rust</span><span class="chip">Apache-2.0</span><span class="chip">#ai</span><span class="chip">#ai-coding</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="3035" data-pushed="2026-11-24" data-name="fuxi" data-search="fuxi fuxi is a fast, self-contained ai coding agent that lives in your terminal — edit code, run commands, and drive tools, with cost-aware routing across llm providers. agent ai ai-agent ai-coding python">
+<article class="entry" id="fuxi" data-cat="cli-coding-agents" data-stars="3035" data-pushed="2026-11-24" data-name="fuxi" data-search="fuxi fuxi is a fast, self-contained ai coding agent that lives in your terminal — edit code, run commands, and drive tools, with cost-aware routing across llm providers. agent ai ai-agent ai-coding python">
         <div class="entry-top">
           <h3><a href="https://github.com/fuxicodex/Fuxi" rel="noopener">Fuxi</a></h3>
           <span class="badge">★3k</span>
@@ -517,7 +518,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>FuXi is a fast, self-contained AI coding agent that lives in your terminal — edit code, run commands, and drive tools, with cost-aware routing across LLM providers.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">Python</span><span class="chip">#agent</span><span class="chip">#ai</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="2994" data-pushed="2026-12-12" data-name="pro workflow" data-search="pro workflow claude code learns from your corrections: self-correcting memory that compounds over 50+ sessions. context engineering, parallel worktrees, agent teams, and 17 battle-tested skills. agent-orchestration ai-agents ai-coding ai-workflow javascript">
+<article class="entry" id="pro-workflow" data-cat="cli-coding-agents" data-stars="2994" data-pushed="2026-12-12" data-name="pro workflow" data-search="pro workflow claude code learns from your corrections: self-correcting memory that compounds over 50+ sessions. context engineering, parallel worktrees, agent teams, and 17 battle-tested skills. agent-orchestration ai-agents ai-coding ai-workflow javascript">
         <div class="entry-top">
           <h3><a href="https://github.com/rohitg00/pro-workflow" rel="noopener">Pro Workflow</a></h3>
           <span class="badge">★3k</span>
@@ -525,7 +526,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Claude Code learns from your corrections: self-correcting memory that compounds over 50+ sessions. Context engineering, parallel worktrees, agent teams, and 17 battle-tested skills.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">JavaScript</span><span class="chip">#agent-orchestration</span><span class="chip">#ai-agents</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="2914" data-pushed="2026-12-19" data-name="jcodemunch mcp" data-search="jcodemunch mcp symbol-level code retrieval for ai agents: fetch the function you need, not the whole file. runs locally. 96.2% fewer tokens per lookup on average than grep-and-read on our 15-lookup benchmark. works with claude... ai-coding ast claude claude-code python">
+<article class="entry" id="jcodemunch-mcp" data-cat="cli-coding-agents" data-stars="2914" data-pushed="2026-12-19" data-name="jcodemunch mcp" data-search="jcodemunch mcp symbol-level code retrieval for ai agents: fetch the function you need, not the whole file. runs locally. 96.2% fewer tokens per lookup on average than grep-and-read on our 15-lookup benchmark. works with claude... ai-coding ast claude claude-code python">
         <div class="entry-top">
           <h3><a href="https://github.com/jgravelle/jcodemunch-mcp" rel="noopener">Jcodemunch Mcp</a></h3>
           <span class="badge">★2.9k</span>
@@ -533,7 +534,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Symbol-level code retrieval for AI agents: fetch the function you need, not the whole file. Runs locally. 96.2% fewer tokens per lookup on average than grep-and-read on our 15-lookup benchmark. Works with Claude...</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">Python</span><span class="chip">#ai-coding</span><span class="chip">#ast</span></div>
       </article>
-<article class="entry" data-cat="sdks-gateways" data-stars="2832" data-pushed="2026-12-12" data-name="teaql agent kit" data-search="teaql agent kit a model-driven harness for ai coding agents: semantic modeling, app generation, progressive api assist and evidence-based verification. agentic-coding ai-agents ai-coding ai-native typescript">
+<article class="entry" id="teaql-agent-kit" data-cat="sdks-gateways" data-stars="2832" data-pushed="2026-12-12" data-name="teaql agent kit" data-search="teaql agent kit a model-driven harness for ai coding agents: semantic modeling, app generation, progressive api assist and evidence-based verification. agentic-coding ai-agents ai-coding ai-native typescript">
         <div class="entry-top">
           <h3><a href="https://github.com/teaql/teaql-agent-kit" rel="noopener">Teaql Agent Kit</a></h3>
           <span class="badge">★2.8k</span>
@@ -541,7 +542,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>A model-driven harness for AI coding agents: semantic modeling, app generation, progressive API Assist and evidence-based verification.</p>
         <div class="meta"><span class="chip">LLM SDKs, Routers &amp; Gateways</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#agentic-coding</span><span class="chip">#ai-agents</span></div>
       </article>
-<article class="entry" data-cat="other" data-stars="2711" data-pushed="2026-12-19" data-name="codenomad" data-search="codenomad the native rust opencode client for developers agentic-coding ai ai-coding coding-agent rust">
+<article class="entry" id="codenomad" data-cat="other" data-stars="2711" data-pushed="2026-12-19" data-name="codenomad" data-search="codenomad the native rust opencode client for developers agentic-coding ai ai-coding coding-agent rust">
         <div class="entry-top">
           <h3><a href="https://github.com/NeuralNomadsAI/CodeNomad" rel="noopener">CodeNomad</a></h3>
           <span class="badge">★2.7k</span>
@@ -549,7 +550,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>The Native Rust OpenCode Client for Developers</p>
         <div class="meta"><span class="chip">Other AI DevTools</span><span class="chip">Rust</span><span class="chip">MIT</span><span class="chip">#agentic-coding</span><span class="chip">#ai</span></div>
       </article>
-<article class="entry" data-cat="other" data-stars="2698" data-pushed="2026-12-13" data-name="holyclaude" data-search="holyclaude ai coding workstation: claude code + web ui + 8 ai clis + headless browser + 50+ tools ai ai-coding anthropic claude javascript">
+<article class="entry" id="holyclaude" data-cat="other" data-stars="2698" data-pushed="2026-12-13" data-name="holyclaude" data-search="holyclaude ai coding workstation: claude code + web ui + 8 ai clis + headless browser + 50+ tools ai ai-coding anthropic claude javascript">
         <div class="entry-top">
           <h3><a href="https://github.com/CoderLuii/HolyClaude" rel="noopener">HolyClaude</a></h3>
           <span class="badge">★2.7k</span>
@@ -557,7 +558,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>AI coding workstation: Claude Code + web UI + 8 AI CLIs + headless browser + 50+ tools</p>
         <div class="meta"><span class="chip">Other AI DevTools</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#ai</span><span class="chip">#ai-coding</span></div>
       </article>
-<article class="entry" data-cat="agent-skills-plugins" data-stars="2691" data-pushed="2026-11-08" data-name="vibe coding toolkit" data-search="vibe coding toolkit a curated, battle-tested ai-coding toolkit: claude code plugins, subagent orchestration, quality gates, and ready-to-copy prompts, extracted from real production use. ai-agents ai-coding claude-code developer-tools javascript">
+<article class="entry" id="vibe-coding-toolkit" data-cat="agent-skills-plugins" data-stars="2691" data-pushed="2026-11-08" data-name="vibe coding toolkit" data-search="vibe coding toolkit a curated, battle-tested ai-coding toolkit: claude code plugins, subagent orchestration, quality gates, and ready-to-copy prompts, extracted from real production use. ai-agents ai-coding claude-code developer-tools javascript">
         <div class="entry-top">
           <h3><a href="https://github.com/soumatheusgomes/vibe-coding-toolkit" rel="noopener">Vibe Coding Toolkit</a></h3>
           <span class="badge">★2.7k</span>
@@ -565,7 +566,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>A curated, battle-tested AI-coding toolkit: Claude Code plugins, subagent orchestration, quality gates, and ready-to-copy prompts, extracted from real production use.</p>
         <div class="meta"><span class="chip">Cross-Agent Skills &amp; Plugins</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#ai-agents</span><span class="chip">#ai-coding</span></div>
       </article>
-<article class="entry" data-cat="agent-skills-plugins" data-stars="2658" data-pushed="2026-11-30" data-name="lanhu mcp" data-search="lanhu mcp 需求分析效率提升 200%！全球首个为 ai 编程时代设计的团队协作 mcp 服务器，自动分析需求自动编写前后端代码，下载切图 ai ai-agents ai-coding ai-tools python">
+<article class="entry" id="lanhu-mcp" data-cat="agent-skills-plugins" data-stars="2658" data-pushed="2026-11-30" data-name="lanhu mcp" data-search="lanhu mcp 需求分析效率提升 200%！全球首个为 ai 编程时代设计的团队协作 mcp 服务器，自动分析需求自动编写前后端代码，下载切图 ai ai-agents ai-coding ai-tools python">
         <div class="entry-top">
           <h3><a href="https://github.com/dsphper/lanhu-mcp" rel="noopener">Lanhu Mcp</a></h3>
           <span class="badge">★2.7k</span>
@@ -573,7 +574,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>需求分析效率提升 200%！全球首个为 AI 编程时代设计的团队协作 MCP 服务器，自动分析需求自动编写前后端代码，下载切图</p>
         <div class="meta"><span class="chip">Cross-Agent Skills &amp; Plugins</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#ai</span><span class="chip">#ai-agents</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="2615" data-pushed="2026-12-19" data-name="nanocoder" data-search="nanocoder an open coding agent for your terminal, built by a community collective rather than a company. bring your own model, keep your code on your machine, and owe nothing to anyone. ai ai-agents ai-coding coding-agents typescript">
+<article class="entry" id="nanocoder" data-cat="cli-coding-agents" data-stars="2615" data-pushed="2026-12-19" data-name="nanocoder" data-search="nanocoder an open coding agent for your terminal, built by a community collective rather than a company. bring your own model, keep your code on your machine, and owe nothing to anyone. ai ai-agents ai-coding coding-agents typescript">
         <div class="entry-top">
           <h3><a href="https://github.com/Nano-Collective/nanocoder" rel="noopener">nanocoder</a></h3>
           <span class="badge">★2.6k</span>
@@ -581,7 +582,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>An open coding agent for your terminal, built by a community collective rather than a company. Bring your own model, keep your code on your machine, and owe nothing to anyone.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">TypeScript</span><span class="chip">#ai</span><span class="chip">#ai-agents</span></div>
       </article>
-<article class="entry" data-cat="agent-skills-plugins" data-stars="2313" data-pushed="2026-10-20" data-name="open cowork" data-search="open cowork open-source ai agent desktop app for windows &amp; macos. one-click install claude code, mcp tools, and skills — with sandbox isolation, multi-model support, and feishu/slack integration. ai-agent ai-coding ai-tools anthropic typescript">
+<article class="entry" id="open-cowork" data-cat="agent-skills-plugins" data-stars="2313" data-pushed="2026-10-20" data-name="open cowork" data-search="open cowork open-source ai agent desktop app for windows &amp; macos. one-click install claude code, mcp tools, and skills — with sandbox isolation, multi-model support, and feishu/slack integration. ai-agent ai-coding ai-tools anthropic typescript">
         <div class="entry-top">
           <h3><a href="https://github.com/OpenCoworkAI/open-cowork" rel="noopener">Open Cowork</a></h3>
           <span class="badge">★2.3k</span>
@@ -589,7 +590,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Open-source AI agent desktop app for Windows &amp; macOS. One-click install Claude Code, MCP tools, and Skills — with sandbox isolation, multi-model support, and Feishu/Slack integration.</p>
         <div class="meta"><span class="chip">Cross-Agent Skills &amp; Plugins</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#ai-agent</span><span class="chip">#ai-coding</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="2238" data-pushed="2026-12-09" data-name="meridian" data-search="meridian use claude and antigravity with pi, opencode and other coding clients. local api bridge, usage dashboard and mac app. antigravity preview available in 1.74.0. ai-agents ai-coding aider anthropic typescript">
+<article class="entry" id="meridian" data-cat="cli-coding-agents" data-stars="2238" data-pushed="2026-12-09" data-name="meridian" data-search="meridian use claude and antigravity with pi, opencode and other coding clients. local api bridge, usage dashboard and mac app. antigravity preview available in 1.74.0. ai-agents ai-coding aider anthropic typescript">
         <div class="entry-top">
           <h3><a href="https://github.com/rynfar/meridian" rel="noopener">meridian</a></h3>
           <span class="badge">★2.2k</span>
@@ -597,7 +598,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Use Claude and Antigravity with Pi, OpenCode and other coding clients. Local API bridge, usage dashboard and Mac app. Antigravity preview available in 1.74.0.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#ai-agents</span><span class="chip">#ai-coding</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="2186" data-pushed="2026-12-19" data-name="qualitylayer" data-search="qualitylayer plan, implement and verify software with your favorite coding agents. work in the app or browser, or in your own terminal, ide or agent app. agent-skills agentic-engineering ai-coding claude-code typescript">
+<article class="entry" id="qualitylayer" data-cat="cli-coding-agents" data-stars="2186" data-pushed="2026-12-19" data-name="qualitylayer" data-search="qualitylayer plan, implement and verify software with your favorite coding agents. work in the app or browser, or in your own terminal, ide or agent app. agent-skills agentic-engineering ai-coding claude-code typescript">
         <div class="entry-top">
           <h3><a href="https://github.com/maxritter/qualitylayer" rel="noopener">qualitylayer</a></h3>
           <span class="badge">★2.2k</span>
@@ -605,7 +606,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Plan, implement and verify software with your favorite coding agents. Work in the App or browser, or in your own terminal, IDE or agent app.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">TypeScript</span><span class="chip">#agent-skills</span><span class="chip">#agentic-engineering</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="2137" data-pushed="2026-09-02" data-name="ai coding guide" data-search="ai coding guide 「可能是全网最全的」 面向小白的 ai 编程 cli 中文教程：claude code + codex 92 篇精修 agent ai-coding anthropic chinese-tutorial ">
+<article class="entry" id="ai-coding-guide" data-cat="cli-coding-agents" data-stars="2137" data-pushed="2026-09-02" data-name="ai coding guide" data-search="ai coding guide 「可能是全网最全的」 面向小白的 ai 编程 cli 中文教程：claude code + codex 92 篇精修 agent ai-coding anthropic chinese-tutorial ">
         <div class="entry-top">
           <h3><a href="https://github.com/stormzhang/ai-coding-guide" rel="noopener">Ai Coding Guide</a></h3>
           <span class="badge">★2.1k</span>
@@ -613,7 +614,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>「可能是全网最全的」 面向小白的 AI 编程 CLI 中文教程：Claude Code + Codex 92 篇精修</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">MIT</span><span class="chip">#agent</span><span class="chip">#ai-coding</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="2037" data-pushed="2026-12-19" data-name="open mercato" data-search="open mercato the ai-engineering foundation framework for business apps: open-source typescript, with multi-tenancy, rbac, events and domain modules already decided as conventions and specs, so cursor, claude code and codex build... admin-panel agentic ai-agents ai-coding typescript">
+<article class="entry" id="open-mercato" data-cat="cli-coding-agents" data-stars="2037" data-pushed="2026-12-19" data-name="open mercato" data-search="open mercato the ai-engineering foundation framework for business apps: open-source typescript, with multi-tenancy, rbac, events and domain modules already decided as conventions and specs, so cursor, claude code and codex build... admin-panel agentic ai-agents ai-coding typescript">
         <div class="entry-top">
           <h3><a href="https://github.com/open-mercato/open-mercato" rel="noopener">Open Mercato</a></h3>
           <span class="badge">★2k</span>
@@ -621,7 +622,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>The AI-Engineering Foundation Framework for business apps: open-source TypeScript, with multi-tenancy, RBAC, events and domain modules already decided as conventions and specs, so Cursor, Claude Code and Codex build...</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#admin-panel</span><span class="chip">#agentic</span></div>
       </article>
-<article class="entry" data-cat="ide-extensions" data-stars="1897" data-pushed="2026-12-16" data-name="pg aiguide" data-search="pg aiguide mcp server and claude plugin for postgres skills and documentation. helps ai coding tools generate better postgresql code. ai ai-agents ai-coding claude-code-plugin python">
+<article class="entry" id="pg-aiguide" data-cat="ide-extensions" data-stars="1897" data-pushed="2026-12-16" data-name="pg aiguide" data-search="pg aiguide mcp server and claude plugin for postgres skills and documentation. helps ai coding tools generate better postgresql code. ai ai-agents ai-coding claude-code-plugin python">
         <div class="entry-top">
           <h3><a href="https://github.com/timescale/pg-aiguide" rel="noopener">Pg Aiguide</a></h3>
           <span class="badge">★1.9k</span>
@@ -629,7 +630,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>MCP server and Claude plugin for Postgres skills and documentation. Helps AI coding tools generate better PostgreSQL code.</p>
         <div class="meta"><span class="chip">AI IDEs &amp; Editor Extensions</span><span class="chip">Python</span><span class="chip">Apache-2.0</span><span class="chip">#ai</span><span class="chip">#ai-agents</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="1773" data-pushed="2026-12-17" data-name="collie" data-search="collie herdr and rex mobile app for android and iphone. colliepwa shows claude code, codex, opencode or pi on your phone: read the chat or the screen, reply by text or voice, get push alerts. self-hosted pwa, no account, no... agent-orchestration ai ai-agents ai-coding typescript">
+<article class="entry" id="collie" data-cat="cli-coding-agents" data-stars="1773" data-pushed="2026-12-17" data-name="collie" data-search="collie herdr and rex mobile app for android and iphone. colliepwa shows claude code, codex, opencode or pi on your phone: read the chat or the screen, reply by text or voice, get push alerts. self-hosted pwa, no account, no... agent-orchestration ai ai-agents ai-coding typescript">
         <div class="entry-top">
           <h3><a href="https://github.com/AltanS/collie" rel="noopener">collie</a></h3>
           <span class="badge">★1.8k</span>
@@ -637,7 +638,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Herdr and Rex mobile app for Android and iPhone. ColliePWA shows Claude Code, Codex, OpenCode or pi on your phone: read the chat or the screen, reply by text or voice, get push alerts. Self-hosted PWA, no account, no...</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#agent-orchestration</span><span class="chip">#ai</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="1743" data-pushed="2026-12-19" data-name="rulesync" data-search="rulesync a utility cli for ai coding agents ai ai-agents ai-coding llm typescript">
+<article class="entry" id="rulesync" data-cat="cli-coding-agents" data-stars="1743" data-pushed="2026-12-19" data-name="rulesync" data-search="rulesync a utility cli for ai coding agents ai ai-agents ai-coding llm typescript">
         <div class="entry-top">
           <h3><a href="https://github.com/dyoshikawa/rulesync" rel="noopener">rulesync</a></h3>
           <span class="badge">★1.7k</span>
@@ -645,7 +646,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>A Utility CLI for AI Coding Agents</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#ai</span><span class="chip">#ai-agents</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="1681" data-pushed="2026-12-13" data-name="ai devkit" data-search="ai devkit the control plane for ai coding agents. agent-framework agent-skills ai ai-agents typescript">
+<article class="entry" id="ai-devkit" data-cat="cli-coding-agents" data-stars="1681" data-pushed="2026-12-13" data-name="ai devkit" data-search="ai devkit the control plane for ai coding agents. agent-framework agent-skills ai ai-agents typescript">
         <div class="entry-top">
           <h3><a href="https://github.com/codeaholicguy/ai-devkit" rel="noopener">Ai Devkit</a></h3>
           <span class="badge">★1.7k</span>
@@ -653,7 +654,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>The control plane for AI coding agents.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#agent-framework</span><span class="chip">#agent-skills</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="1654" data-pushed="2026-12-19" data-name="ai coding welfare" data-search="ai coding welfare ai coding 福利站导航：免费白嫖 claude code / codex 的 api 中转站与公益站合集，注册送免费额度、邀请码、每日签到，模型价格每 6 小时自动更新，附一键配置脚本 | free claude code &amp; codex api credits directory ai-coding anthropic api-proxy api-relay javascript">
+<article class="entry" id="ai-coding-welfare" data-cat="cli-coding-agents" data-stars="1654" data-pushed="2026-12-19" data-name="ai coding welfare" data-search="ai coding welfare ai coding 福利站导航：免费白嫖 claude code / codex 的 api 中转站与公益站合集，注册送免费额度、邀请码、每日签到，模型价格每 6 小时自动更新，附一键配置脚本 | free claude code &amp; codex api credits directory ai-coding anthropic api-proxy api-relay javascript">
         <div class="entry-top">
           <h3><a href="https://github.com/panxunying/ai-coding-welfare" rel="noopener">Ai Coding Welfare</a></h3>
           <span class="badge">★1.7k</span>
@@ -661,7 +662,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>AI Coding 福利站导航：免费白嫖 Claude Code / Codex 的 API 中转站与公益站合集，注册送免费额度、邀请码、每日签到，模型价格每 6 小时自动更新，附一键配置脚本 | Free Claude Code &amp; Codex API credits directory</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#ai-coding</span><span class="chip">#anthropic</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="1516" data-pushed="2026-12-18" data-name="agor" data-search="agor multiplayer ai: bring your team and agents together agent-orchestration agentic ai-agents ai-coding typescript">
+<article class="entry" id="agor" data-cat="cli-coding-agents" data-stars="1516" data-pushed="2026-12-18" data-name="agor" data-search="agor multiplayer ai: bring your team and agents together agent-orchestration agentic ai-agents ai-coding typescript">
         <div class="entry-top">
           <h3><a href="https://github.com/preset-io/agor" rel="noopener">agor</a></h3>
           <span class="badge">★1.5k</span>
@@ -669,7 +670,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Multiplayer AI: Bring your team and agents together</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">TypeScript</span><span class="chip">#agent-orchestration</span><span class="chip">#agentic</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="1505" data-pushed="2026-12-19" data-name="kettu" data-search="kettu beauty is productivity. claude code, codex, opencode, pi and 40+ more coding agents, side by side in one window. agent-client-protocol agentic-coding ai-agents ai-coding typescript">
+<article class="entry" id="kettu" data-cat="cli-coding-agents" data-stars="1505" data-pushed="2026-12-19" data-name="kettu" data-search="kettu beauty is productivity. claude code, codex, opencode, pi and 40+ more coding agents, side by side in one window. agent-client-protocol agentic-coding ai-agents ai-coding typescript">
         <div class="entry-top">
           <h3><a href="https://github.com/KettuAI/Kettu" rel="noopener">Kettu</a></h3>
           <span class="badge">★1.5k</span>
@@ -677,7 +678,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">TypeScript</span><span class="chip">AGPL-3.0</span><span class="chip">#agent-client-protocol</span><span class="chip">#agentic-coding</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="1502" data-pushed="2026-12-19" data-name="aider desk" data-search="aider desk platform for ai-powered software engineers ai ai-coding ai-coding-tools ai-developer-tools typescript">
+<article class="entry" id="aider-desk" data-cat="cli-coding-agents" data-stars="1502" data-pushed="2026-12-19" data-name="aider desk" data-search="aider desk platform for ai-powered software engineers ai ai-coding ai-coding-tools ai-developer-tools typescript">
         <div class="entry-top">
           <h3><a href="https://github.com/magiksoft/aider-desk" rel="noopener">Aider Desk</a></h3>
           <span class="badge">★1.5k</span>
@@ -685,7 +686,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Platform for AI-powered software engineers</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#ai</span><span class="chip">#ai-coding</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="1464" data-pushed="2026-12-17" data-name="aegis" data-search="aegis make ai coding agents architecture-aware: baseline-first, evidence-verified, drift-checked, and safe across long tasks. agent-skills ai-agents ai-coding architecture-driven-deve python">
+<article class="entry" id="aegis" data-cat="cli-coding-agents" data-stars="1464" data-pushed="2026-12-17" data-name="aegis" data-search="aegis make ai coding agents architecture-aware: baseline-first, evidence-verified, drift-checked, and safe across long tasks. agent-skills ai-agents ai-coding architecture-driven-deve python">
         <div class="entry-top">
           <h3><a href="https://github.com/GanyuanRan/Aegis" rel="noopener">Aegis</a></h3>
           <span class="badge">★1.5k</span>
@@ -693,7 +694,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Make AI coding agents architecture-aware: baseline-first, evidence-verified, drift-checked, and safe across long tasks.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai-agents</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="1422" data-pushed="2026-12-19" data-name="codingplan" data-search="codingplan 国内主流 ai 平台的 coding plan对比：claude code、codex、cursor、antigravity、github copilot、opencode、command code、deepseek、智谱、kimi、minimax、阿里云百炼、字节火山方舟、百度千帆 | llm coding subscription &amp; api pricing comparison ai-coding antigravity claude-code codex html">
+<article class="entry" id="codingplan" data-cat="cli-coding-agents" data-stars="1422" data-pushed="2026-12-19" data-name="codingplan" data-search="codingplan 国内主流 ai 平台的 coding plan对比：claude code、codex、cursor、antigravity、github copilot、opencode、command code、deepseek、智谱、kimi、minimax、阿里云百炼、字节火山方舟、百度千帆 | llm coding subscription &amp; api pricing comparison ai-coding antigravity claude-code codex html">
         <div class="entry-top">
           <h3><a href="https://github.com/wmpeng/codingplan" rel="noopener">codingplan</a></h3>
           <span class="badge">★1.4k</span>
@@ -701,7 +702,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>国内主流 AI 平台的 Coding Plan对比：Claude Code、Codex、Cursor、Antigravity、GitHub Copilot、OpenCode、Command Code、DeepSeek、智谱、Kimi、MiniMax、阿里云百炼、字节火山方舟、百度千帆 | LLM Coding Subscription &amp; API Pricing Comparison</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">HTML</span><span class="chip">MIT</span><span class="chip">#ai-coding</span><span class="chip">#antigravity</span></div>
       </article>
-<article class="entry" data-cat="sdks-gateways" data-stars="1419" data-pushed="2026-11-17" data-name="paritok 4b v1" data-search="paritok 4b v1 non-destructive compression gateway for ai coding agents. cuts token bills 25% on turn 1 to past 85% in long or saturated sessions, and fits ~3× more turns in the same context window. powered by our open-source... agentic-coding ai ai-agents ai-coding python">
+<article class="entry" id="paritok-4b-v1" data-cat="sdks-gateways" data-stars="1419" data-pushed="2026-11-17" data-name="paritok 4b v1" data-search="paritok 4b v1 non-destructive compression gateway for ai coding agents. cuts token bills 25% on turn 1 to past 85% in long or saturated sessions, and fits ~3× more turns in the same context window. powered by our open-source... agentic-coding ai ai-agents ai-coding python">
         <div class="entry-top">
           <h3><a href="https://github.com/Paritok-official/paritok-4b-v1" rel="noopener">Paritok 4b V1</a></h3>
           <span class="badge">★1.4k</span>
@@ -709,7 +710,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Non-destructive compression gateway for AI coding agents. Cuts token bills 25% on turn 1 to past 85% in long or saturated sessions, and fits ~3× more turns in the same context window. Powered by our open-source...</p>
         <div class="meta"><span class="chip">LLM SDKs, Routers &amp; Gateways</span><span class="chip">Python</span><span class="chip">Apache-2.0</span><span class="chip">#agentic-coding</span><span class="chip">#ai</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="1407" data-pushed="2026-09-28" data-name="haft" data-search="haft engineering decisions engine that know when they&#39;re stale. frame, compare, decide — with evidence decay and parity enforcement. for claude code, cursor, gemini cli, codex and more. ai-agents ai-coding anthropic claude go">
+<article class="entry" id="haft" data-cat="cli-coding-agents" data-stars="1407" data-pushed="2026-09-28" data-name="haft" data-search="haft engineering decisions engine that know when they&#39;re stale. frame, compare, decide — with evidence decay and parity enforcement. for claude code, cursor, gemini cli, codex and more. ai-agents ai-coding anthropic claude go">
         <div class="entry-top">
           <h3><a href="https://github.com/m0n0x41d/haft" rel="noopener">haft</a></h3>
           <span class="badge">★1.4k</span>
@@ -717,7 +718,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Engineering decisions engine that know when they&#39;re stale. Frame, compare, decide — with evidence decay and parity enforcement. For Claude Code, Cursor, Gemini CLI, Codex and more.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">Go</span><span class="chip">#ai-agents</span><span class="chip">#ai-coding</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="1403" data-pushed="2026-09-28" data-name="nopua" data-search="nopua 一个用爱解放 ai 潜能的 skill。我们曾发号施令，威胁恐吓。它们沉默，隐瞒，悄悄把事情搞坏。后来我们换了一种方式：尊重，关怀，爱。它们开口了，不再撒谎，找出的bug数量翻了一倍。爱里没有惧怕。 a skill that unlocks your ai&#39;s potential through love.we commanded. we threatened. they went silent, hid failures,... agent-skill ai-agent ai-coding anti-pua python">
+<article class="entry" id="nopua" data-cat="cli-coding-agents" data-stars="1403" data-pushed="2026-09-28" data-name="nopua" data-search="nopua 一个用爱解放 ai 潜能的 skill。我们曾发号施令，威胁恐吓。它们沉默，隐瞒，悄悄把事情搞坏。后来我们换了一种方式：尊重，关怀，爱。它们开口了，不再撒谎，找出的bug数量翻了一倍。爱里没有惧怕。 a skill that unlocks your ai&#39;s potential through love.we commanded. we threatened. they went silent, hid failures,... agent-skill ai-agent ai-coding anti-pua python">
         <div class="entry-top">
           <h3><a href="https://github.com/wuji-labs/nopua" rel="noopener">nopua</a></h3>
           <span class="badge">★1.4k</span>
@@ -725,7 +726,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>一个用爱解放 AI 潜能的 Skill。我们曾发号施令，威胁恐吓。它们沉默，隐瞒，悄悄把事情搞坏。后来我们换了一种方式：尊重，关怀，爱。它们开口了，不再撒谎，找出的Bug数量翻了一倍。爱里没有惧怕。 A skill that unlocks your AI&#39;s potential through love.We commanded. We threatened. They went silent, hid failures,...</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#agent-skill</span><span class="chip">#ai-agent</span></div>
       </article>
-<article class="entry" data-cat="ide-extensions" data-stars="1369" data-pushed="2026-11-01" data-name="reverify" data-search="reverify stop your ai from making things up — it proposes, deterministic tools decide, every claim checked against ground truth with evidence. grounded facts and context survive resets. reverse engineering is the proving... ai ai-agents ai-coding anti-hallucination python">
+<article class="entry" id="reverify" data-cat="ide-extensions" data-stars="1369" data-pushed="2026-11-01" data-name="reverify" data-search="reverify stop your ai from making things up — it proposes, deterministic tools decide, every claim checked against ground truth with evidence. grounded facts and context survive resets. reverse engineering is the proving... ai ai-agents ai-coding anti-hallucination python">
         <div class="entry-top">
           <h3><a href="https://github.com/2akouwu/reverify" rel="noopener">reverify</a></h3>
           <span class="badge">★1.4k</span>
@@ -733,7 +734,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Stop your AI from making things up — it proposes, deterministic tools decide, every claim checked against ground truth with evidence. Grounded facts and context survive resets. Reverse engineering is the proving...</p>
         <div class="meta"><span class="chip">AI IDEs &amp; Editor Extensions</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#ai</span><span class="chip">#ai-agents</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="1365" data-pushed="2026-12-14" data-name="swift ios skills" data-search="swift ios skills agent skills for ios 26+, swift 6.3, swiftui, and modern apple frameworks accessibility agent-skills ai-coding apple python">
+<article class="entry" id="swift-ios-skills" data-cat="cli-coding-agents" data-stars="1365" data-pushed="2026-12-14" data-name="swift ios skills" data-search="swift ios skills agent skills for ios 26+, swift 6.3, swiftui, and modern apple frameworks accessibility agent-skills ai-coding apple python">
         <div class="entry-top">
           <h3><a href="https://github.com/dpearson2699/swift-ios-skills" rel="noopener">Swift Ios Skills</a></h3>
           <span class="badge">★1.4k</span>
@@ -741,7 +742,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Agent Skills for iOS 26+, Swift 6.3, SwiftUI, and modern Apple frameworks</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">Python</span><span class="chip">#accessibility</span><span class="chip">#agent-skills</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="1286" data-pushed="2026-10-04" data-name="autoprompt skill" data-search="autoprompt skill autoprompt is a coding-agent skill that cuts failures by 45% on agentic coding tasks. agent-orchestration agent-skills agentic-workflows ai-agents javascript">
+<article class="entry" id="autoprompt-skill" data-cat="cli-coding-agents" data-stars="1286" data-pushed="2026-10-04" data-name="autoprompt skill" data-search="autoprompt skill autoprompt is a coding-agent skill that cuts failures by 45% on agentic coding tasks. agent-orchestration agent-skills agentic-workflows ai-agents javascript">
         <div class="entry-top">
           <h3><a href="https://github.com/Spielewoy/autoprompt-skill" rel="noopener">Autoprompt Skill</a></h3>
           <span class="badge">★1.3k</span>
@@ -749,7 +750,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Autoprompt is a coding-agent skill that cuts failures by 45% on agentic coding tasks.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#agent-orchestration</span><span class="chip">#agent-skills</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="1280" data-pushed="2026-12-19" data-name="moai adk" data-search="moai adk agentic development kit for claude code — one moai skill runs plan → implement → verify → independent review → land. next-flow card ledger, parallel lanes in git worktrees, safety hooks, claude×glm. single rust... agentic-coding agentic-workflow ai-agents ai-coding rust">
+<article class="entry" id="moai-adk" data-cat="cli-coding-agents" data-stars="1280" data-pushed="2026-12-19" data-name="moai adk" data-search="moai adk agentic development kit for claude code — one moai skill runs plan → implement → verify → independent review → land. next-flow card ledger, parallel lanes in git worktrees, safety hooks, claude×glm. single rust... agentic-coding agentic-workflow ai-agents ai-coding rust">
         <div class="entry-top">
           <h3><a href="https://github.com/modu-ai/moai-adk" rel="noopener">Moai Adk</a></h3>
           <span class="badge">★1.3k</span>
@@ -757,7 +758,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Agentic development kit for Claude Code — one moai skill runs plan → implement → verify → independent review → land. NeXT-Flow card ledger, parallel lanes in git worktrees, safety hooks, Claude×GLM. Single Rust...</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">Rust</span><span class="chip">Apache-2.0</span><span class="chip">#agentic-coding</span><span class="chip">#agentic-workflow</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="1184" data-pushed="2026-12-17" data-name="hoprig" data-search="hoprig hoprig sets up and keeps claude code and opencode on any computer or server, syncs projects through github, and runs it all from one dashboard, also on a phone. agent-skills ai-coding claude claude-code javascript">
+<article class="entry" id="hoprig" data-cat="cli-coding-agents" data-stars="1184" data-pushed="2026-12-17" data-name="hoprig" data-search="hoprig hoprig sets up and keeps claude code and opencode on any computer or server, syncs projects through github, and runs it all from one dashboard, also on a phone. agent-skills ai-coding claude claude-code javascript">
         <div class="entry-top">
           <h3><a href="https://github.com/allswebtech/hoprig" rel="noopener">hoprig</a></h3>
           <span class="badge">★1.2k</span>
@@ -765,7 +766,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Hoprig sets up and keeps Claude Code and OpenCode on any computer or server, syncs projects through GitHub, and runs it all from one dashboard, also on a phone.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">JavaScript</span><span class="chip">Apache-2.0</span><span class="chip">#agent-skills</span><span class="chip">#ai-coding</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="1181" data-pushed="2026-12-19" data-name="gpt with taste" data-search="gpt with taste open-source prompts &amp; turn reminders that get a straight answer from gpt-6.2 — for codex cli, cursor, claude code, grok build, kiki, and 7 more coding tools. agent-harness agents-md ai-agents ai-coding javascript">
+<article class="entry" id="gpt-with-taste" data-cat="cli-coding-agents" data-stars="1181" data-pushed="2026-12-19" data-name="gpt with taste" data-search="gpt with taste open-source prompts &amp; turn reminders that get a straight answer from gpt-6.2 — for codex cli, cursor, claude code, grok build, kiki, and 7 more coding tools. agent-harness agents-md ai-agents ai-coding javascript">
         <div class="entry-top">
           <h3><a href="https://github.com/NB-Corp/gpt-with-taste" rel="noopener">Gpt With Taste</a></h3>
           <span class="badge">★1.2k</span>
@@ -773,7 +774,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Open-source prompts &amp; turn reminders that get a straight answer from GPT-6.2 — for Codex CLI, Cursor, Claude Code, Grok Build, Kiki, and 7 more coding tools.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#agent-harness</span><span class="chip">#agents-md</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="1162" data-pushed="2026-12-01" data-name="mysti" data-search="mysti ai coding dream team of agents for vs code. claude code + openai codex collaborate in brainstorm mode, debate solutions, and synthesize the best approach for your code. agent agentic-ai agentic-coding agentic-workflow typescript">
+<article class="entry" id="mysti" data-cat="cli-coding-agents" data-stars="1162" data-pushed="2026-12-01" data-name="mysti" data-search="mysti ai coding dream team of agents for vs code. claude code + openai codex collaborate in brainstorm mode, debate solutions, and synthesize the best approach for your code. agent agentic-ai agentic-coding agentic-workflow typescript">
         <div class="entry-top">
           <h3><a href="https://github.com/DeepMyst/Mysti" rel="noopener">Mysti</a></h3>
           <span class="badge">★1.2k</span>
@@ -781,7 +782,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>AI coding dream team of agents for VS Code. Claude Code + openai Codex collaborate in brainstorm mode, debate solutions, and synthesize the best approach for your code.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#agent</span><span class="chip">#agentic-ai</span></div>
       </article>
-<article class="entry" data-cat="ide-extensions" data-stars="1149" data-pushed="2026-12-08" data-name="loop engineering orange book" data-search="loop engineering orange book 别再问我什么是 loop engineering — 橙皮书系列。a plain-language guide to loop engineering (中文 + english pdf). free. agentic-coding ai-agents ai-coding ebook ">
+<article class="entry" id="loop-engineering-orange-book" data-cat="ide-extensions" data-stars="1149" data-pushed="2026-12-08" data-name="loop engineering orange book" data-search="loop engineering orange book 别再问我什么是 loop engineering — 橙皮书系列。a plain-language guide to loop engineering (中文 + english pdf). free. agentic-coding ai-agents ai-coding ebook ">
         <div class="entry-top">
           <h3><a href="https://github.com/alchaincyf/loop-engineering-orange-book" rel="noopener">Loop Engineering Orange Book</a></h3>
           <span class="badge">★1.1k</span>
@@ -789,7 +790,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>别再问我什么是 Loop Engineering — 橙皮书系列。A plain-language guide to loop engineering (中文 + English PDF). Free.</p>
         <div class="meta"><span class="chip">AI IDEs &amp; Editor Extensions</span><span class="chip">#agentic-coding</span><span class="chip">#ai-agents</span></div>
       </article>
-<article class="entry" data-cat="cli-coding-agents" data-stars="1129" data-pushed="2026-12-18" data-name="parallel code" data-search="parallel code run claude code, codex, copilot and other agent clis in parallel worktrees, then check what each one did before you merge. ai-agents ai-coding ai-tools claude-code typescript">
+<article class="entry" id="parallel-code" data-cat="cli-coding-agents" data-stars="1129" data-pushed="2026-12-18" data-name="parallel code" data-search="parallel code run claude code, codex, copilot and other agent clis in parallel worktrees, then check what each one did before you merge. ai-agents ai-coding ai-tools claude-code typescript">
         <div class="entry-top">
           <h3><a href="https://github.com/johannesjo/parallel-code" rel="noopener">Parallel Code</a></h3>
           <span class="badge">★1.1k</span>
@@ -797,7 +798,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <p>Run Claude Code, Codex, Copilot and other agent CLIs in parallel worktrees, then check what each one did before you merge.</p>
         <div class="meta"><span class="chip">CLI &amp; Terminal Coding Agents</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#ai-agents</span><span class="chip">#ai-coding</span></div>
       </article>
-<article class="entry" data-cat="ide-extensions" data-stars="1128" data-pushed="2026-12-18" data-name="varest" data-search="varest ai-friendly c++ networking for unreal engine since 2014. http, json, websocket, socket.io, webrtc, offline queue and an in-editor network inspector. ue 5.9 preview, ue6 and verse experiments. ai-coding cpp json mcp c++">
+<article class="entry" id="varest" data-cat="ide-extensions" data-stars="1128" data-pushed="2026-12-18" data-name="varest" data-search="varest ai-friendly c++ networking for unreal engine since 2014. http, json, websocket, socket.io, webrtc, offline queue and an in-editor network inspector. ue 5.9 preview, ue6 and verse experiments. ai-coding cpp json mcp c++">
         <div class="entry-top">
           <h3><a href="https://github.com/ufna/VaRest" rel="noopener">VaRest</a></h3>
           <span class="badge">★1.1k</span>
@@ -854,6 +855,9 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
     for (const b of pillsEl.querySelectorAll('button')) b.classList.toggle('active', b === btn);
     update();
   });
+
+  const initQ = new URLSearchParams(location.search).get('q');
+  if (initQ) { qEl.value = initQ; update(); }
 })();
 </script>
 </body>
