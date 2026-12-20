@@ -3,9 +3,9 @@
   "hub_url": "https://buttercannfly.github.io/awesome/",
   "mcp_server": "https://github.com/buttercannfly/awesome-directory-mcp",
   "submitter_skill": "https://github.com/buttercannfly/awesome-submitter-skill",
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "directory_count": 11,
-  "total_entries": 1124,
+  "total_entries": 1125,
   "directories": [
     {
       "repo": "awesome-mcp-servers",
@@ -271,7 +271,7 @@
       "tagline": "Curated directory of browser/HTML5, indie, AI-built, and open-source games with automated CI link and repository health checks.",
       "max_inactive_days": null,
       "require_mcp_signal": false,
-      "entry_count": 145,
+      "entry_count": 146,
       "github_url": "https://github.com/buttercannfly/awesome-games",
       "web_url": "https://buttercannfly.github.io/awesome/games/",
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-games/main/index.json",
@@ -23340,6 +23340,28 @@
         "reviews",
         "comparison",
         "b2b"
+      ],
+      "github": null,
+      "license": null,
+      "stars": null,
+      "language": null,
+      "pushed_at": null
+    },
+    {
+      "directory": "awesome-games",
+      "short_slug": "games",
+      "directory_title": "Awesome Games",
+      "slug": "daily-caffeine-quiz",
+      "name": "Daily Caffeine Higher or Lower",
+      "url": "https://www.prefecturestea.com/daily-caffeine-quiz",
+      "description": "Free daily 5-round browser trivia game comparing caffeine in matcha, gyokuro, hojicha, Japanese bottled teas, and coffee using MAFF and USDA data.",
+      "category": "indie-puzzle-daily",
+      "tags": [
+        "daily-game",
+        "trivia",
+        "higher-or-lower",
+        "browser-game",
+        "food"
       ],
       "github": null,
       "license": null,

@@ -1,0 +1,97 @@
+name: Sync Awesome Directory & Deploy Pages
+
+on:
+  push:
+    branches:
+      - main
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      force_rebuild:
+        description: 'Force rebuild even if catalog content is unchanged'
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  sync_and_build:
+    runs-on: ubuntu-latest
+    outputs:
+      should_deploy: ${{ steps.decide.outputs.should_deploy }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Sync 11 awesome directories
+        id: sync
+        env:
+          FORCE_REBUILD: ${{ inputs.force_rebuild || 'false' }}
+        run: node scripts/sync-awesome.mjs
+
+      - name: Commit & push updated catalog
+        if: steps.sync.outputs.changed == 'true'
+        run: |
+          git add -- awesome sitemap.xml robots.txt
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "chore(awesome): sync catalog (${{ steps.sync.outputs.total_entries }} entries)"
+            git push origin HEAD:main
+          fi
+
+      - name: Decide whether to deploy Pages
+        id: decide
+        run: |
+          if [[ "${{ github.event_name }}" == "push" || "${{ github.event_name }}" == "workflow_dispatch" || "${{ steps.sync.outputs.changed }}" == "true" ]]; then
+            echo "should_deploy=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "should_deploy=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Stage static site artifact
+        if: steps.decide.outputs.should_deploy == 'true'
+        run: |
+          rm -rf _site
+          mkdir -p _site
+          cp index.html robots.txt sitemap.xml _site/
+          for f in google*.html; do
+            [ -f "$f" ] && cp "$f" _site/
+          done
+          cp -R awesome _site/awesome
+
+      - name: Configure GitHub Pages
+        if: steps.decide.outputs.should_deploy == 'true'
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        if: steps.decide.outputs.should_deploy == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: sync_and_build
+    if: needs.sync_and_build.outputs.should_deploy == 'true'
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
