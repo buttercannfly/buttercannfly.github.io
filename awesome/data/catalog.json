@@ -5,7 +5,7 @@
   "submitter_skill": "https://github.com/buttercannfly/awesome-submitter-skill",
   "updated_at": "2026-12-20",
   "directory_count": 11,
-  "total_entries": 1126,
+  "total_entries": 1127,
   "directories": [
     {
       "repo": "awesome-mcp-servers",
@@ -171,7 +171,7 @@
       "tagline": "AI-first curated directory of AI tools, open-source LLM apps, workflow automation, and indie products — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
       "max_inactive_days": 180,
       "require_mcp_signal": false,
-      "entry_count": 86,
+      "entry_count": 87,
       "github_url": "https://github.com/buttercannfly/awesome-ai-tools",
       "web_url": "https://buttercannfly.github.io/awesome/ai-tools/",
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json",
@@ -23664,6 +23664,28 @@
         "alternatives",
         "saas",
         "directory"
+      ],
+      "github": null,
+      "license": null,
+      "stars": null,
+      "language": null,
+      "pushed_at": null
+    },
+    {
+      "directory": "awesome-ai-tools",
+      "short_slug": "ai-tools",
+      "directory_title": "Awesome AI Tools",
+      "slug": "sealedin",
+      "name": "SealedIn",
+      "url": "https://sealedin.ai/",
+      "description": "Privacy-focused AI router with no account or registration, uncensored models and abliterated routes. Free public MCP discovery provides models, prices and API docs; inference is prepaid.",
+      "category": "other",
+      "tags": [
+        "privacy",
+        "ai-router",
+        "mcp",
+        "uncensored",
+        "abliterated"
       ],
       "github": null,
       "license": null,
