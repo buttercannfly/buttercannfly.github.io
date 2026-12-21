@@ -5,7 +5,7 @@
   "submitter_skill": "https://github.com/buttercannfly/awesome-submitter-skill",
   "updated_at": "2026-12-21",
   "directory_count": 11,
-  "total_entries": 1137,
+  "total_entries": 1140,
   "directories": [
     {
       "repo": "awesome-mcp-servers",
@@ -17,7 +17,7 @@
       "tagline": "AI-first curated directory of Model Context Protocol (MCP) servers, clients, gateways, and SDKs — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
       "max_inactive_days": 180,
       "require_mcp_signal": true,
-      "entry_count": 151,
+      "entry_count": 152,
       "github_url": "https://github.com/buttercannfly/awesome-mcp-servers",
       "web_url": "https://buttercannfly.github.io/awesome/mcp-servers/",
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/index.json",
@@ -171,7 +171,7 @@
       "tagline": "AI-first curated directory of AI tools, open-source LLM apps, workflow automation, and indie products — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
       "max_inactive_days": 180,
       "require_mcp_signal": false,
-      "entry_count": 89,
+      "entry_count": 90,
       "github_url": "https://github.com/buttercannfly/awesome-ai-tools",
       "web_url": "https://buttercannfly.github.io/awesome/ai-tools/",
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json",
@@ -271,7 +271,7 @@
       "tagline": "AI-first curated directory of browser/HTML5, indie, AI-built, and open-source games — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
       "max_inactive_days": null,
       "require_mcp_signal": false,
-      "entry_count": 146,
+      "entry_count": 147,
       "github_url": "https://github.com/buttercannfly/awesome-games",
       "web_url": "https://buttercannfly.github.io/awesome/games/",
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-games/main/index.json",
@@ -22894,6 +22894,27 @@
       "pushed_at": "2024-04-17"
     },
     {
+      "directory": "awesome-ai-tools",
+      "short_slug": "ai-tools",
+      "directory_title": "Awesome AI Tools",
+      "slug": "ai-panel",
+      "name": "ai-panel",
+      "url": "https://github.com/ai-dashboad/ai-panel",
+      "description": "MIT-licensed self-hosted AI API gateway and token relay in Go and React, with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing.",
+      "category": "open-source-apps",
+      "tags": [
+        "ai-gateway",
+        "self-hosted",
+        "openai",
+        "go"
+      ],
+      "github": "https://github.com/ai-dashboad/ai-panel",
+      "license": "MIT",
+      "stars": 56,
+      "language": "Go",
+      "pushed_at": "2026-12-19"
+    },
+    {
       "directory": "awesome-games",
       "short_slug": "games",
       "directory_title": "Awesome Games",
@@ -23249,6 +23270,27 @@
       "stars": 6,
       "language": "TypeScript",
       "pushed_at": "2026-12-09"
+    },
+    {
+      "directory": "awesome-mcp-servers",
+      "short_slug": "mcp-servers",
+      "directory_title": "Awesome MCP Servers",
+      "slug": "lamsa-agent",
+      "name": "Lamsa Agent",
+      "url": "https://github.com/atr7a/Lamsa",
+      "description": "Native Android MCP client and open-source AI assistant (Kotlin/Jetpack Compose, Android 11+) supporting external MCP servers with explicit tool discovery, Arabic RTL/English UI, BYOK models, and optional no-root Accessibility/Shizuku automation.",
+      "category": "clients-sdks",
+      "tags": [
+        "mcp",
+        "mcp-client",
+        "android",
+        "kotlin"
+      ],
+      "github": "https://github.com/atr7a/Lamsa",
+      "license": "MIT",
+      "stars": 1,
+      "language": "Kotlin",
+      "pushed_at": "2026-12-20"
     },
     {
       "directory": "awesome-ai-agents",
@@ -23795,6 +23837,28 @@
         "launch",
         "startups",
         "community"
+      ],
+      "github": null,
+      "license": null,
+      "stars": null,
+      "language": null,
+      "pushed_at": null
+    },
+    {
+      "directory": "awesome-games",
+      "short_slug": "games",
+      "directory_title": "Awesome Games",
+      "slug": "puzzle-fern",
+      "name": "Puzzle Fern",
+      "url": "https://puzzlefern.com",
+      "description": "24 free deterministic browser logic, number, and word puzzles including Nonogram, Hashi, Suguru, Nurikabe, and Slitherlink, plus a line-logic solver.",
+      "category": "indie-puzzle-daily",
+      "tags": [
+        "puzzle",
+        "logic-games",
+        "nonogram",
+        "browser-game",
+        "free"
       ],
       "github": null,
       "license": null,
