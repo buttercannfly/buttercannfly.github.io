@@ -5,7 +5,7 @@
   "submitter_skill": "https://github.com/buttercannfly/awesome-submitter-skill",
   "updated_at": "2026-12-21",
   "directory_count": 11,
-  "total_entries": 1155,
+  "total_entries": 1156,
   "directories": [
     {
       "repo": "awesome-mcp-servers",
@@ -17,7 +17,7 @@
       "tagline": "AI-first curated directory of Model Context Protocol (MCP) servers, clients, gateways, and SDKs — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
       "max_inactive_days": 180,
       "require_mcp_signal": true,
-      "entry_count": 157,
+      "entry_count": 158,
       "github_url": "https://github.com/buttercannfly/awesome-mcp-servers",
       "web_url": "https://buttercannfly.github.io/awesome/mcp-servers/",
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/index.json",
@@ -27096,6 +27096,31 @@
       "pushed_at": null,
       "added_at": "2026-12-19",
       "submitted_by": "buttercannfly",
+      "verified_badge": false
+    },
+    {
+      "directory": "awesome-mcp-servers",
+      "short_slug": "mcp-servers",
+      "directory_title": "Awesome MCP Servers",
+      "slug": "b2b-influencers-mcp",
+      "name": "B2B Influencers MCP",
+      "url": "https://b2binfluencer.marketing/for-agents/",
+      "description": "Search B2B creators, newsletters and podcasts by topic and check which brands they mention through a read-only remote MCP server. No API key is required.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "creators",
+        "newsletters",
+        "podcasts",
+        "sponsorships"
+      ],
+      "github": null,
+      "license": null,
+      "stars": null,
+      "language": null,
+      "pushed_at": null,
+      "added_at": "2026-12-21",
+      "submitted_by": "timkeeeeeen",
       "verified_badge": false
     },
     {
