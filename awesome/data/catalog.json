@@ -3,9 +3,9 @@
   "hub_url": "https://buttercannfly.github.io/awesome/",
   "mcp_server": "https://github.com/buttercannfly/awesome-directory-mcp",
   "submitter_skill": "https://github.com/buttercannfly/awesome-submitter-skill",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "directory_count": 11,
-  "total_entries": 1127,
+  "total_entries": 1130,
   "directories": [
     {
       "repo": "awesome-mcp-servers",
@@ -17,7 +17,7 @@
       "tagline": "AI-first curated directory of Model Context Protocol (MCP) servers, clients, gateways, and SDKs — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
       "max_inactive_days": 180,
       "require_mcp_signal": true,
-      "entry_count": 147,
+      "entry_count": 149,
       "github_url": "https://github.com/buttercannfly/awesome-mcp-servers",
       "web_url": "https://buttercannfly.github.io/awesome/mcp-servers/",
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/index.json",
@@ -171,7 +171,7 @@
       "tagline": "AI-first curated directory of AI tools, open-source LLM apps, workflow automation, and indie products — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
       "max_inactive_days": 180,
       "require_mcp_signal": false,
-      "entry_count": 87,
+      "entry_count": 88,
       "github_url": "https://github.com/buttercannfly/awesome-ai-tools",
       "web_url": "https://buttercannfly.github.io/awesome/ai-tools/",
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json",
@@ -23167,6 +23167,50 @@
       "pushed_at": "2026-11-14"
     },
     {
+      "directory": "awesome-mcp-servers",
+      "short_slug": "mcp-servers",
+      "directory_title": "Awesome MCP Servers",
+      "slug": "ai-k-stock-data",
+      "name": "AI K-Stock Data",
+      "url": "https://github.com/na77tech-creator/aikstockdata",
+      "description": "Free keyless remote MCP server for Korean equities: KOSPI/KOSDAQ/KONEX closes, DART filings, earnings and filing-impact stats.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "finance",
+        "korean-stocks",
+        "dart",
+        "remote"
+      ],
+      "github": "https://github.com/na77tech-creator/aikstockdata",
+      "license": "MIT",
+      "stars": 6,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-20"
+    },
+    {
+      "directory": "awesome-ai-tools",
+      "short_slug": "ai-tools",
+      "directory_title": "Awesome AI Tools",
+      "slug": "ai-k-stock-data",
+      "name": "AI K-Stock Data",
+      "url": "https://aikstockdata.com",
+      "description": "Free Korean stock and DART disclosure data for AI agents, with a keyless remote MCP server and daily confirmed closes.",
+      "category": "research-data",
+      "tags": [
+        "mcp",
+        "finance",
+        "korean-stocks",
+        "dart",
+        "remote"
+      ],
+      "github": "https://github.com/na77tech-creator/aikstockdata",
+      "license": "MIT",
+      "stars": 6,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-20"
+    },
+    {
       "directory": "awesome-claude-code",
       "short_slug": "claude-code",
       "directory_title": "Awesome Claude Code",
@@ -23624,6 +23668,27 @@
         "community",
         "launch",
         "builders"
+      ],
+      "github": null,
+      "license": null,
+      "stars": null,
+      "language": null,
+      "pushed_at": null
+    },
+    {
+      "directory": "awesome-mcp-servers",
+      "short_slug": "mcp-servers",
+      "directory_title": "Awesome MCP Servers",
+      "slug": "peeve",
+      "name": "Peeve",
+      "url": "https://docs.peeve.ai/mcp/overview",
+      "description": "Remote MCP server for Peeve, an AI customer support agent that replaces your help desk or syncs with Zendesk, Freshdesk or Intercom, letting an assistant work in Peeve as the signed-in user.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote",
+        "customer-support",
+        "oauth"
       ],
       "github": null,
       "license": null,
