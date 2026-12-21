@@ -1,20 +1,20 @@
 # CI-Curated Open-Source Awesome Directories (buttercannfly)
 
-> 1149 live-verified open-source entries across 11 GitHub awesome directories with automated HTTP reachability, non-archived/non-fork repository health checks, weekly metadata refreshes, and machine-readable JSON indexes.
+> 1155 live-verified open-source entries across 11 GitHub awesome directories with automated HTTP reachability, non-archived/non-fork repository health checks, weekly metadata refreshes, and machine-readable JSON indexes.
 
 ## Unified Endpoints
 - Searchable Web Hub: https://buttercannfly.github.io/awesome/
-- Full JSON Catalog (1149 entries): https://buttercannfly.github.io/awesome/data/catalog.json
+- Full JSON Catalog (1155 entries): https://buttercannfly.github.io/awesome/data/catalog.json
 - MCP Server (search & pre-flight check): https://github.com/buttercannfly/awesome-directory-mcp
 - Submitter Agent Skill (audit backlog before submitting): https://github.com/buttercannfly/awesome-submitter-skill
 - Sitemap: https://buttercannfly.github.io/sitemap.xml
 
 ## Directories
-- [Awesome MCP Servers](https://buttercannfly.github.io/awesome/mcp-servers/) (155 entries) — GitHub: https://github.com/buttercannfly/awesome-mcp-servers | Index: https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/index.json | MCP Servers, Clients, Gateways & SDKs
+- [Awesome MCP Servers](https://buttercannfly.github.io/awesome/mcp-servers/) (157 entries) — GitHub: https://github.com/buttercannfly/awesome-mcp-servers | Index: https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/index.json | MCP Servers, Clients, Gateways & SDKs
 - [Awesome Claude Code](https://buttercannfly.github.io/awesome/claude-code/) (88 entries) — GitHub: https://github.com/buttercannfly/awesome-claude-code | Index: https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json | Claude Code Skills, Subagents, Hooks & Plugins
-- [Awesome AI Agents](https://buttercannfly.github.io/awesome/ai-agents/) (86 entries) — GitHub: https://github.com/buttercannfly/awesome-ai-agents | Index: https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json | Autonomous Agents, Browser Agents & Multi-Agent Frameworks
-- [Awesome AI Tools](https://buttercannfly.github.io/awesome/ai-tools/) (92 entries) — GitHub: https://github.com/buttercannfly/awesome-ai-tools | Index: https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json | AI SaaS, Indie Apps, Media, Automation & Growth Tools
-- [Awesome AI DevTools](https://buttercannfly.github.io/awesome/ai-devtools/) (86 entries) — GitHub: https://github.com/buttercannfly/awesome-ai-devtools | Index: https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json | CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra
+- [Awesome AI Agents](https://buttercannfly.github.io/awesome/ai-agents/) (87 entries) — GitHub: https://github.com/buttercannfly/awesome-ai-agents | Index: https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json | Autonomous Agents, Browser Agents & Multi-Agent Frameworks
+- [Awesome AI Tools](https://buttercannfly.github.io/awesome/ai-tools/) (94 entries) — GitHub: https://github.com/buttercannfly/awesome-ai-tools | Index: https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json | AI SaaS, Indie Apps, Media, Automation & Growth Tools
+- [Awesome AI DevTools](https://buttercannfly.github.io/awesome/ai-devtools/) (87 entries) — GitHub: https://github.com/buttercannfly/awesome-ai-devtools | Index: https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json | CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra
 - [Awesome Games](https://buttercannfly.github.io/awesome/games/) (148 entries) — GitHub: https://github.com/buttercannfly/awesome-games | Index: https://raw.githubusercontent.com/buttercannfly/awesome-games/main/index.json | Browser/HTML5 Games, AI/Vibe-Coded Games, Indie & Open-Source Games
 - [Awesome SEO Tools](https://buttercannfly.github.io/awesome/seo-tools/) (130 entries) — GitHub: https://github.com/buttercannfly/awesome-seo-tools | Index: https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json | Technical SEO, GEO/AI Search, Rank Trackers & Growth Tools
 - [Awesome AI Skills](https://buttercannfly.github.io/awesome/ai-skills/) (133 entries) — GitHub: https://github.com/buttercannfly/awesome-ai-skills | Index: https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json | Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw & Antigravity
