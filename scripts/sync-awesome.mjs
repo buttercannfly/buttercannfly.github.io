@@ -121,6 +121,11 @@ header p { color: var(--muted); margin: 0 0 20px; max-width: 780px; }
 .btn-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 26px; }
 .btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 0.88rem; font-weight: 500; }
 .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn-star { border-color: #f59e0b; background: rgba(245, 158, 11, 0.1); color: #b45309; font-weight: 600; }
+@media (prefers-color-scheme: dark) {
+  .btn-star { color: #fbbf24; background: rgba(245, 158, 11, 0.14); }
+}
+.btn-star:hover { background: rgba(245, 158, 11, 0.18); border-color: #d97706; }
 .btn:hover { text-decoration: none; border-color: var(--accent); }
 .controls { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 14px; }
 .controls input, .controls select {
@@ -140,10 +145,15 @@ header p { color: var(--muted); margin: 0 0 20px; max-width: 780px; }
 .dir-head h2 { margin: 0; font-size: 1.02rem; }
 .dir-head h2 a { color: var(--text); }
 .badge { font-size: 0.74rem; font-weight: 600; color: var(--accent); background: var(--accent-bg); padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+.badge-verified { font-size: 0.72rem; font-weight: 600; color: #047857; background: rgba(16, 185, 129, 0.14); padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+@media (prefers-color-scheme: dark) {
+  .badge-verified { color: #34d399; background: rgba(16, 185, 129, 0.18); }
+}
 .dir-card p { color: var(--muted); font-size: 0.87rem; margin: 8px 0 12px; }
 .dir-links { display: flex; flex-wrap: wrap; gap: 10px; font-size: 0.8rem; }
 .entry-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; }
 .entry { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; }
+.entry.verified { border-color: rgba(16, 185, 129, 0.55); box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.16); }
 .entry:target { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-bg); }
 .entry-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
 .entry h3 { margin: 0; font-size: 0.98rem; line-height: 1.3; }
@@ -219,11 +229,17 @@ async function main() {
         stars: Number.isInteger(e.stars) ? e.stars : null,
         language: e.language || null,
         pushed_at: e.pushed_at || null,
+        added_at: e.added_at || null,
+        submitted_by: e.submitted_by || null,
+        verified_badge: Boolean(e.verified_badge),
       });
     }
   }
 
   allEntries.sort((a, b) => {
+    const av = a.verified_badge ? 1 : 0;
+    const bv = b.verified_badge ? 1 : 0;
+    if (bv !== av) return bv - av;
     const sa = Number.isInteger(a.stars) ? a.stars : -1;
     const sb = Number.isInteger(b.stars) ? b.stars : -1;
     if (sb !== sa) return sb - sa;
@@ -299,6 +315,7 @@ ${directories
       <p>${esc(d.short_focus)}</p>
       <div class="dir-links">
         <a href="./${d.short_slug}/">Browse &amp; Search</a>
+        <a href="${safeHref(d.github_url)}">⭐ Star</a>
         <a href="${safeHref(d.github_url)}">GitHub</a>
         <a href="${safeHref(d.index_url)}">index.json</a>
       </div>
@@ -306,29 +323,53 @@ ${directories
     )
     .join('\n');
 
-  const hubTopEntries = allEntries.slice(0, 60);
-  const hubEntriesHtml = hubTopEntries
-    .map((e) => {
-      const starTxt = fmtStars(e.stars);
-      const chips = [
-        e.directory_title,
-        e.language,
-        e.license,
-        ...(e.tags || []).slice(0, 2).map((t) => `#${t}`),
-      ]
-        .filter(Boolean)
-        .map((c) => `<span class="chip">${esc(c)}</span>`)
-        .join('');
-      return `<article class="entry">
+  const renderHubCard = (e, extraChip = '') => {
+    const starTxt = fmtStars(e.stars);
+    const chips = [
+      e.verified_badge ? '✨ Verified' : '',
+      extraChip,
+      e.directory_title,
+      e.language,
+      e.license,
+      ...(e.tags || []).slice(0, 2).map((t) => `#${t}`),
+    ]
+      .filter(Boolean)
+      .map((c) => `<span class="${c === '✨ Verified' ? 'badge-verified' : 'chip'}">${esc(c)}</span>`)
+      .join('');
+    const targetUrl = `./${e.short_slug}/#${encodeURIComponent(e.slug)}`;
+    return `<article class="entry${e.verified_badge ? ' verified' : ''}">
       <div class="entry-top">
         <h3><a href="${safeHref(e.url)}" rel="noopener">${esc(e.name)}</a></h3>
         ${starTxt ? `<span class="badge">${esc(starTxt)}</span>` : ''}
       </div>
       <p>${esc(e.description)}</p>
-      <div class="meta">${chips}</div>
+      <div class="meta">${chips} <a class="chip" href="${esc(targetUrl)}">Details</a></div>
     </article>`;
+  };
+
+  const featuredEntries = allEntries.filter((e) => e.verified_badge);
+  const hubFeaturedHtml = featuredEntries.length
+    ? `<h2 class="section-title">⭐ Featured &amp; Verified Partners</h2>
+  <p class="count-line">Open-source maintainers displaying a verified <code>Listed in</code> badge. Add our badge and comment <code>/verify-badge</code> on your merged Issue/PR to get featured here.</p>
+  <section class="entry-list">${featuredEntries.map((e) => renderHubCard(e)).join('\n')}</section>`
+    : '';
+
+  const recentCommunity = allEntries
+    .filter((e) => e.submitted_by && String(e.submitted_by).toLowerCase() !== OWNER.toLowerCase())
+    .sort((a, b) => {
+      const ad = String(b.added_at || '').localeCompare(String(a.added_at || ''));
+      if (ad !== 0) return ad;
+      return (Number.isInteger(b.stars) ? b.stars : -1) - (Number.isInteger(a.stars) ? a.stars : -1);
     })
-    .join('\n');
+    .slice(0, 12);
+  const hubRecentHtml = recentCommunity.length
+    ? `<h2 class="section-title">🆕 Recently Added</h2>
+  <p class="count-line">Fresh community &amp; AI-agent submissions auto-verified by CI (live URL, active repo health, zero spam).</p>
+  <section class="entry-list">${recentCommunity.map((e) => renderHubCard(e, e.added_at || '')).join('\n')}</section>`
+    : '';
+
+  const hubTopEntries = allEntries.slice(0, 60);
+  const hubEntriesHtml = hubTopEntries.map((e) => renderHubCard(e)).join('\n');
 
   const allLangs = Array.from(new Set(allEntries.map((e) => e.language).filter(Boolean))).sort();
   const hubJsonLd = [
@@ -380,6 +421,7 @@ ${directories
     <h1>Search ${catalog.total_entries} Live-Verified Open-Source Projects</h1>
     <p>${catalog.directory_count} CI-curated GitHub awesome directories checked for live HTTPS reachability, non-archived/non-fork repository health, active maintenance windows, and weekly metadata refreshes — built for both humans and AI agents.</p>
     <div class="btn-row">
+      <a class="btn btn-star" href="https://github.com/${OWNER}/awesome-mcp-servers">⭐ Star on GitHub</a>
       <a class="btn btn-primary" href="./mcp-servers/">Browse MCP Servers</a>
       <a class="btn" href="./seo-tools/">SEO &amp; GEO Tools</a>
       <a class="btn" href="./ai-skills/">Agent Skills</a>
@@ -387,6 +429,9 @@ ${directories
       <a class="btn" href="https://github.com/${OWNER}/awesome-directory-mcp">Connect via MCP</a>
     </div>
   </header>
+
+  ${hubFeaturedHtml}
+  ${hubRecentHtml}
 
   <h2 class="section-title">Instant Search Across All ${catalog.directory_count} Directories</h2>
   <div class="controls">
@@ -401,6 +446,7 @@ ${directories
     </select>
     <select id="sortBy">
       <option value="stars">Sort: Stars</option>
+      <option value="added">Sort: Recently added</option>
       <option value="pushed">Sort: Recently updated</option>
       <option value="name">Sort: Name</option>
     </select>
@@ -414,6 +460,7 @@ ${directories
   <section class="tools-box">
     <h2>Use This Catalog Directly From AI Agents</h2>
     <p>Install <a href="https://github.com/${OWNER}/awesome-directory-mcp"><strong>awesome-directory-mcp</strong></a> to search all ${catalog.total_entries} entries and pre-flight check submissions from Claude Code, Codex, or Cursor. Use <a href="https://github.com/${OWNER}/awesome-submitter-skill"><strong>awesome-submitter-skill</strong></a> to audit real PR merge velocity across GitHub awesome lists before submitting.</p>
+    <p><strong>Listed maintainer?</strong> Add our optional <code>Listed in</code> badge to your README or homepage and comment <code>/verify-badge</code> on your merged Issue/PR to get promoted to <strong>⭐ Featured &amp; Verified</strong> above.</p>
     <pre>git clone https://github.com/${OWNER}/awesome-directory-mcp.git &amp;&amp; cd awesome-directory-mcp &amp;&amp; npm install</pre>
   </section>
 
@@ -466,8 +513,16 @@ ${directories
     });
 
     list.sort((a,b) => {
+      if (sort === 'added') {
+        const ad = String(b.added_at||'').localeCompare(String(a.added_at||''));
+        if (ad !== 0) return ad;
+        return (Number.isInteger(b.stars)?b.stars:-1) - (Number.isInteger(a.stars)?a.stars:-1);
+      }
       if (sort === 'pushed') return String(b.pushed_at||'').localeCompare(String(a.pushed_at||''));
       if (sort === 'name') return a.name.localeCompare(b.name,'en',{sensitivity:'base'});
+      const bv = b.verified_badge ? 1 : 0;
+      const av = a.verified_badge ? 1 : 0;
+      if (bv !== av) return bv - av;
       return (Number.isInteger(b.stars)?b.stars:-1) - (Number.isInteger(a.stars)?a.stars:-1);
     });
 
@@ -475,8 +530,8 @@ ${directories
     statusEl.textContent = 'Showing ' + shown.length + ' of ' + list.length + ' matching entries.';
     resultsEl.innerHTML = shown.map(e => {
       const s = fmtStars(e.stars);
-      const chips = [e.directory_title, e.language, e.license, ...(e.tags||[]).slice(0,2).map(t=>'#'+t)].filter(Boolean).map(c=>'<span class="chip">'+esc(c)+'</span>').join('');
-      return '<article class="entry"><div class="entry-top"><h3><a href="'+esc(e.url)+'" rel="noopener">'+esc(e.name)+'</a></h3>'+(s?'<span class="badge">'+esc(s)+'</span>':'')+'</div><p>'+esc(e.description)+'</p><div class="meta">'+chips+'</div></article>';
+      const chips = [e.verified_badge?'✨ Verified':'', e.directory_title, e.language, e.license, ...(e.tags||[]).slice(0,2).map(t=>'#'+t)].filter(Boolean).map(c=>'<span class="'+(c==='✨ Verified'?'badge-verified':'chip')+'">'+esc(c)+'</span>').join('');
+      return '<article class="entry'+(e.verified_badge?' verified':'')+'"><div class="entry-top"><h3><a href="'+esc(e.url)+'" rel="noopener">'+esc(e.name)+'</a></h3>'+(s?'<span class="badge">'+esc(s)+'</span>':'')+'</div><p>'+esc(e.description)+'</p><div class="meta">'+chips+'</div></article>';
     }).join('');
   }
 
@@ -515,19 +570,19 @@ ${directories
         ),
     ].join('\n');
 
-    const cardsHtml = dirEntries
-      .map((e) => {
-        const starTxt = fmtStars(e.stars);
-        const chips = [
-          catTitleById.get(e.category) || e.category,
-          e.language,
-          e.license,
-          ...(e.tags || []).slice(0, 2).map((t) => `#${t}`),
-        ]
-          .filter(Boolean)
-          .map((c) => `<span class="chip">${esc(c)}</span>`)
-          .join('');
-        return `<article class="entry" id="${esc(e.slug)}" data-cat="${esc(e.category)}" data-stars="${Number.isInteger(e.stars) ? e.stars : -1}" data-pushed="${esc(e.pushed_at || '')}" data-name="${esc(e.name.toLowerCase())}" data-search="${esc((e.name + ' ' + e.description + ' ' + (e.tags || []).join(' ') + ' ' + (e.language || '')).toLowerCase())}">
+    const renderSubCard = (e) => {
+      const starTxt = fmtStars(e.stars);
+      const chips = [
+        e.verified_badge ? '✨ Verified' : '',
+        catTitleById.get(e.category) || e.category,
+        e.language,
+        e.license,
+        ...(e.tags || []).slice(0, 2).map((t) => `#${t}`),
+      ]
+        .filter(Boolean)
+        .map((c) => `<span class="${c === '✨ Verified' ? 'badge-verified' : 'chip'}">${esc(c)}</span>`)
+        .join('');
+      return `<article class="entry${e.verified_badge ? ' verified' : ''}" id="${esc(e.slug)}" data-cat="${esc(e.category)}" data-stars="${Number.isInteger(e.stars) ? e.stars : -1}" data-verified="${e.verified_badge ? 1 : 0}" data-added="${esc(e.added_at || '')}" data-pushed="${esc(e.pushed_at || '')}" data-name="${esc(e.name.toLowerCase())}" data-search="${esc((e.name + ' ' + e.description + ' ' + (e.tags || []).join(' ') + ' ' + (e.language || '')).toLowerCase())}">
         <div class="entry-top">
           <h3><a href="${safeHref(e.url)}" rel="noopener">${esc(e.name)}</a></h3>
           ${starTxt ? `<span class="badge">${esc(starTxt)}</span>` : ''}
@@ -535,8 +590,19 @@ ${directories
         <p>${esc(e.description)}</p>
         <div class="meta">${chips}</div>
       </article>`;
-      })
-      .join('\n');
+    };
+
+    const dirFeatured = dirEntries.filter((e) => e.verified_badge);
+    const dirFeaturedHtml = dirFeatured.length
+      ? `<h2 class="section-title">⭐ Featured &amp; Verified</h2>
+  <p class="count-line">Projects displaying a verified <code>Listed in</code> badge back to this directory.</p>
+  <section class="entry-list">${dirFeatured.map((e) => {
+    const starTxt = fmtStars(e.stars);
+    return `<article class="entry verified"><div class="entry-top"><h3><a href="${safeHref(e.url)}" rel="noopener">${esc(e.name)}</a></h3>${starTxt ? `<span class="badge">${esc(starTxt)}</span>` : ''}</div><p>${esc(e.description)}</p><div class="meta"><span class="badge-verified">✨ Verified</span><span class="chip">${esc(catTitleById.get(e.category) || e.category)}</span></div></article>`;
+  }).join('\n')}</section>`
+      : '';
+
+    const cardsHtml = dirEntries.map((e) => renderSubCard(e)).join('\n');
 
     const pageJsonLd = {
       '@context': 'https://schema.org',
@@ -577,6 +643,7 @@ ${directories
   <nav class="nav">
     <div><a href="../">← All ${catalog.directory_count} Directories</a> / <strong>${esc(d.repo)}</strong></div>
     <div class="nav-links">
+      <a href="${safeHref(d.github_url)}">⭐ Star</a>
       <a href="${safeHref(d.github_url)}">GitHub Repo</a>
       <a href="${safeHref(d.index_url)}">index.json</a>
       <a href="${safeHref(d.llms_url)}">llms.txt</a>
@@ -587,6 +654,7 @@ ${directories
     <h1>${esc(d.emoji)} ${esc(d.title)}</h1>
     <p>${esc(d.tagline)}</p>
     <div class="btn-row">
+      <a class="btn btn-star" href="${safeHref(d.github_url)}">⭐ Star on GitHub</a>
       <a class="btn btn-primary" href="https://github.com/${esc(d.full_name)}/issues/new?template=submit.yml">Submit via Issue (CI Checks)</a>
       <a class="btn" href="${safeHref(d.github_url)}">View on GitHub</a>
       <a class="btn" href="${safeHref(d.index_url)}">Machine index.json</a>
@@ -595,10 +663,13 @@ ${directories
     </div>
   </header>
 
+  ${dirFeaturedHtml}
+
   <div class="controls">
     <input id="q" type="search" placeholder="Filter ${esc(d.title)} by name, keyword, language, or tag..." />
     <select id="sortBy">
       <option value="stars">Sort: Stars</option>
+      <option value="added">Sort: Recently added</option>
       <option value="pushed">Sort: Recently updated</option>
       <option value="name">Sort: Name</option>
     </select>
@@ -630,8 +701,16 @@ ${directories
     let shown = 0;
 
     const sorted = items.slice().sort((a,b) => {
+      if (sort === 'added') {
+        const ad = String(b.dataset.added||'').localeCompare(String(a.dataset.added||''));
+        if (ad !== 0) return ad;
+        return Number(b.dataset.stars||-1) - Number(a.dataset.stars||-1);
+      }
       if (sort === 'pushed') return String(b.dataset.pushed||'').localeCompare(String(a.dataset.pushed||''));
       if (sort === 'name') return String(a.dataset.name||'').localeCompare(String(b.dataset.name||''));
+      const bv = Number(b.dataset.verified||0);
+      const av = Number(a.dataset.verified||0);
+      if (bv !== av) return bv - av;
       return Number(b.dataset.stars||-1) - Number(a.dataset.stars||-1);
     });
     for (const el of sorted) {

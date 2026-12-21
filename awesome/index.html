@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Awesome Open-Source Directories — Search 1140 Verified AI, MCP, SEO &amp; Game Tools</title>
-  <meta name="description" content="Search 1140 live-verified open-source entries across 11 CI-curated awesome directories: MCP servers, SEO/GEO tools, Agent Skills, Claude Code, DevTools, Chrome extensions, and browser games." />
+  <title>Awesome Open-Source Directories — Search 1149 Verified AI, MCP, SEO &amp; Game Tools</title>
+  <meta name="description" content="Search 1149 live-verified open-source entries across 11 CI-curated awesome directories: MCP servers, SEO/GEO tools, Agent Skills, Claude Code, DevTools, Chrome extensions, and browser games." />
   <link rel="canonical" href="https://buttercannfly.github.io/awesome/" />
-  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"CI-Curated Awesome Directories","url":"https://buttercannfly.github.io/awesome/","description":"1140 live-verified open-source entries across 11 GitHub awesome directories."},{"@context":"https://schema.org","@type":"ItemList","name":"Open-Source Awesome Directories by buttercannfly","numberOfItems":11,"itemListElement":[{"@type":"ListItem","position":1,"name":"Awesome MCP Servers","url":"https://buttercannfly.github.io/awesome/mcp-servers/"},{"@type":"ListItem","position":2,"name":"Awesome Claude Code","url":"https://buttercannfly.github.io/awesome/claude-code/"},{"@type":"ListItem","position":3,"name":"Awesome AI Agents","url":"https://buttercannfly.github.io/awesome/ai-agents/"},{"@type":"ListItem","position":4,"name":"Awesome AI Tools","url":"https://buttercannfly.github.io/awesome/ai-tools/"},{"@type":"ListItem","position":5,"name":"Awesome AI DevTools","url":"https://buttercannfly.github.io/awesome/ai-devtools/"},{"@type":"ListItem","position":6,"name":"Awesome Games","url":"https://buttercannfly.github.io/awesome/games/"},{"@type":"ListItem","position":7,"name":"Awesome SEO Tools","url":"https://buttercannfly.github.io/awesome/seo-tools/"},{"@type":"ListItem","position":8,"name":"Awesome AI Skills","url":"https://buttercannfly.github.io/awesome/ai-skills/"},{"@type":"ListItem","position":9,"name":"Awesome Vibe Coding","url":"https://buttercannfly.github.io/awesome/vibe-coding/"},{"@type":"ListItem","position":10,"name":"Awesome SaaS Directories","url":"https://buttercannfly.github.io/awesome/saas-directories/"},{"@type":"ListItem","position":11,"name":"Awesome Chrome Extensions","url":"https://buttercannfly.github.io/awesome/chrome-extensions/"}]}]</script>
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"CI-Curated Awesome Directories","url":"https://buttercannfly.github.io/awesome/","description":"1149 live-verified open-source entries across 11 GitHub awesome directories."},{"@context":"https://schema.org","@type":"ItemList","name":"Open-Source Awesome Directories by buttercannfly","numberOfItems":11,"itemListElement":[{"@type":"ListItem","position":1,"name":"Awesome MCP Servers","url":"https://buttercannfly.github.io/awesome/mcp-servers/"},{"@type":"ListItem","position":2,"name":"Awesome Claude Code","url":"https://buttercannfly.github.io/awesome/claude-code/"},{"@type":"ListItem","position":3,"name":"Awesome AI Agents","url":"https://buttercannfly.github.io/awesome/ai-agents/"},{"@type":"ListItem","position":4,"name":"Awesome AI Tools","url":"https://buttercannfly.github.io/awesome/ai-tools/"},{"@type":"ListItem","position":5,"name":"Awesome AI DevTools","url":"https://buttercannfly.github.io/awesome/ai-devtools/"},{"@type":"ListItem","position":6,"name":"Awesome Games","url":"https://buttercannfly.github.io/awesome/games/"},{"@type":"ListItem","position":7,"name":"Awesome SEO Tools","url":"https://buttercannfly.github.io/awesome/seo-tools/"},{"@type":"ListItem","position":8,"name":"Awesome AI Skills","url":"https://buttercannfly.github.io/awesome/ai-skills/"},{"@type":"ListItem","position":9,"name":"Awesome Vibe Coding","url":"https://buttercannfly.github.io/awesome/vibe-coding/"},{"@type":"ListItem","position":10,"name":"Awesome SaaS Directories","url":"https://buttercannfly.github.io/awesome/saas-directories/"},{"@type":"ListItem","position":11,"name":"Awesome Chrome Extensions","url":"https://buttercannfly.github.io/awesome/chrome-extensions/"}]}]</script>
   <style>
 :root {
   --bg: #f8fafc;
@@ -48,6 +48,11 @@ header p { color: var(--muted); margin: 0 0 20px; max-width: 780px; }
 .btn-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 26px; }
 .btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 0.88rem; font-weight: 500; }
 .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn-star { border-color: #f59e0b; background: rgba(245, 158, 11, 0.1); color: #b45309; font-weight: 600; }
+@media (prefers-color-scheme: dark) {
+  .btn-star { color: #fbbf24; background: rgba(245, 158, 11, 0.14); }
+}
+.btn-star:hover { background: rgba(245, 158, 11, 0.18); border-color: #d97706; }
 .btn:hover { text-decoration: none; border-color: var(--accent); }
 .controls { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 14px; }
 .controls input, .controls select {
@@ -67,10 +72,15 @@ header p { color: var(--muted); margin: 0 0 20px; max-width: 780px; }
 .dir-head h2 { margin: 0; font-size: 1.02rem; }
 .dir-head h2 a { color: var(--text); }
 .badge { font-size: 0.74rem; font-weight: 600; color: var(--accent); background: var(--accent-bg); padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+.badge-verified { font-size: 0.72rem; font-weight: 600; color: #047857; background: rgba(16, 185, 129, 0.14); padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+@media (prefers-color-scheme: dark) {
+  .badge-verified { color: #34d399; background: rgba(16, 185, 129, 0.18); }
+}
 .dir-card p { color: var(--muted); font-size: 0.87rem; margin: 8px 0 12px; }
 .dir-links { display: flex; flex-wrap: wrap; gap: 10px; font-size: 0.8rem; }
 .entry-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; }
 .entry { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; }
+.entry.verified { border-color: rgba(16, 185, 129, 0.55); box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.16); }
 .entry:target { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-bg); }
 .entry-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
 .entry h3 { margin: 0; font-size: 0.98rem; line-height: 1.3; }
@@ -100,9 +110,10 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
     </div>
   </nav>
   <header>
-    <h1>Search 1140 Live-Verified Open-Source Projects</h1>
+    <h1>Search 1149 Live-Verified Open-Source Projects</h1>
     <p>11 CI-curated GitHub awesome directories checked for live HTTPS reachability, non-archived/non-fork repository health, active maintenance windows, and weekly metadata refreshes — built for both humans and AI agents.</p>
     <div class="btn-row">
+      <a class="btn btn-star" href="https://github.com/buttercannfly/awesome-mcp-servers">⭐ Star on GitHub</a>
       <a class="btn btn-primary" href="./mcp-servers/">Browse MCP Servers</a>
       <a class="btn" href="./seo-tools/">SEO &amp; GEO Tools</a>
       <a class="btn" href="./ai-skills/">Agent Skills</a>
@@ -111,12 +122,112 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
     </div>
   </header>
 
+  
+  <h2 class="section-title">🆕 Recently Added</h2>
+  <p class="count-line">Fresh community &amp; AI-agent submissions auto-verified by CI (live URL, active repo health, zero spam).</p>
+  <section class="entry-list"><article class="entry">
+      <div class="entry-top">
+        <h3><a href="https://github.com/ai-dashboad/ai-panel" rel="noopener">ai-panel</a></h3>
+        <span class="badge">★56</span>
+      </div>
+      <p>MIT-licensed self-hosted AI API gateway and token relay in Go and React, with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome AI Tools</span><span class="chip">Go</span><span class="chip">MIT</span><span class="chip">#ai-gateway</span><span class="chip">#self-hosted</span> <a class="chip" href="./ai-tools/#ai-panel">Details</a></div>
+    </article>
+<article class="entry">
+      <div class="entry-top">
+        <h3><a href="https://github.com/na77tech-creator/aikstockdata" rel="noopener">AI K-Stock Data</a></h3>
+        <span class="badge">★6</span>
+      </div>
+      <p>Free keyless remote MCP server for Korean equities: KOSPI/KOSDAQ/KONEX closes, DART filings, earnings and filing-impact stats.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome MCP Servers</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#mcp</span><span class="chip">#finance</span> <a class="chip" href="./mcp-servers/#ai-k-stock-data">Details</a></div>
+    </article>
+<article class="entry">
+      <div class="entry-top">
+        <h3><a href="https://aikstockdata.com/" rel="noopener">AI K-Stock Data</a></h3>
+        <span class="badge">★6</span>
+      </div>
+      <p>Free Korean stock and DART disclosure data for AI agents, with a keyless remote MCP server and daily confirmed closes.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome AI Tools</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#mcp</span><span class="chip">#finance</span> <a class="chip" href="./ai-tools/#ai-k-stock-data">Details</a></div>
+    </article>
+<article class="entry">
+      <div class="entry-top">
+        <h3><a href="https://github.com/healthvietnam/healthvietnam.com" rel="noopener">Health Vietnam</a></h3>
+        <span class="badge">★6</span>
+      </div>
+      <p>Zero-auth Streamable HTTP Remote MCP (https://healthvietnam.com/mcp) exposing 12 read-only WHO Asia-Pacific clinical calculator and 15-language health directory tools, plus 5 installable SKILL.md skills.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome MCP Servers</span><span class="chip">CC-BY-4.0</span><span class="chip">#mcp</span><span class="chip">#remote-mcp</span> <a class="chip" href="./mcp-servers/#health-vietnam">Details</a></div>
+    </article>
+<article class="entry">
+      <div class="entry-top">
+        <h3><a href="https://github.com/healthvietnam/healthvietnam.com" rel="noopener">Health Vietnam</a></h3>
+        <span class="badge">★6</span>
+      </div>
+      <p>Claude Code plugin marketplace (.claude-plugin/marketplace.json), 5 SKILL.md skills (clinical/nutrition/lab Q&amp;A), and zero-auth Remote MCP (https://healthvietnam.com/mcp).</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome Claude Code</span><span class="chip">CC-BY-4.0</span><span class="chip">#claude-code</span><span class="chip">#skill-md</span> <a class="chip" href="./claude-code/#health-vietnam">Details</a></div>
+    </article>
+<article class="entry">
+      <div class="entry-top">
+        <h3><a href="https://github.com/healthvietnam/healthvietnam.com" rel="noopener">Health Vietnam</a></h3>
+        <span class="badge">★6</span>
+      </div>
+      <p>16 free client-side clinical and WHO Asia-Pacific nutrition calculators plus a 15-language health directory, OpenAPI 3.1 spec, /llms.txt, and zero-auth Remote MCP (https://healthvietnam.com/mcp).</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome AI Tools</span><span class="chip">CC-BY-4.0</span><span class="chip">#health</span><span class="chip">#calculators</span> <a class="chip" href="./ai-tools/#health-vietnam">Details</a></div>
+    </article>
+<article class="entry">
+      <div class="entry-top">
+        <h3><a href="https://github.com/healthvietnam/healthvietnam.com" rel="noopener">Health Vietnam</a></h3>
+        <span class="badge">★6</span>
+      </div>
+      <p>Five installable SKILL.md skills and .claude-plugin marketplace for multilingual medical Q&amp;A, lab reference units, WHO Asia-Pacific nutrition, and zero-auth Remote MCP (https://healthvietnam.com/mcp).</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome AI Skills</span><span class="chip">CC-BY-4.0</span><span class="chip">#agent-skills</span><span class="chip">#claude-skills</span> <a class="chip" href="./ai-skills/#health-vietnam">Details</a></div>
+    </article>
+<article class="entry">
+      <div class="entry-top">
+        <h3><a href="https://github.com/atr7a/Lamsa" rel="noopener">Lamsa Agent</a></h3>
+        <span class="badge">★1</span>
+      </div>
+      <p>Native Android MCP client and open-source AI assistant (Kotlin/Jetpack Compose, Android 11+) supporting external MCP servers with explicit tool discovery, Arabic RTL/English UI, BYOK models, and optional no-root Accessibility/Shizuku automation.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome MCP Servers</span><span class="chip">Kotlin</span><span class="chip">MIT</span><span class="chip">#mcp</span><span class="chip">#mcp-client</span> <a class="chip" href="./mcp-servers/#lamsa-agent">Details</a></div>
+    </article>
+<article class="entry">
+      <div class="entry-top">
+        <h3><a href="https://github.com/atr7a/Lamsa" rel="noopener">Lamsa Agent</a></h3>
+        <span class="badge">★1</span>
+      </div>
+      <p>Open-source Kotlin and Jetpack Compose AI phone assistant and coding workspace for Android 11+ with Arabic RTL/English UI, BYOK multi-model support, optional Accessibility and Shizuku automation without root, Plan/Build modes, and MCP connectors.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome AI Agents</span><span class="chip">Kotlin</span><span class="chip">MIT</span><span class="chip">#android</span><span class="chip">#ai-agent</span> <a class="chip" href="./ai-agents/#lamsa-agent">Details</a></div>
+    </article>
+<article class="entry">
+      <div class="entry-top">
+        <h3><a href="https://github.com/atr7a/Lamsa" rel="noopener">Lamsa Agent</a></h3>
+        <span class="badge">★1</span>
+      </div>
+      <p>Open-source Android mobile coding workspace and AI assistant with Plan (read-only analysis) and Build (local workspace edits with checkpoints) modes, BYOK multi-model support, MCP connectors, and Arabic RTL/English UI.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome AI DevTools</span><span class="chip">Kotlin</span><span class="chip">MIT</span><span class="chip">#android</span><span class="chip">#coding-agent</span> <a class="chip" href="./ai-devtools/#lamsa-agent">Details</a></div>
+    </article>
+<article class="entry">
+      <div class="entry-top">
+        <h3><a href="https://github.com/alebgl77/ai-factory" rel="noopener">Virtual AI Factory</a></h3>
+        <span class="badge">★1</span>
+      </div>
+      <p>Test an AI agent’s recovery after an ERP timeout. With Python 3.11+, run pip install ./api then python examples/adaptive_workbench.py from the repo root. The simulated ERP held one draft after restart. Live writes require an ERP adapter.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome AI Tools</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#ai-agents</span><span class="chip">#python</span> <a class="chip" href="./ai-tools/#virtual-ai-factory">Details</a></div>
+    </article>
+<article class="entry">
+      <div class="entry-top">
+        <h3><a href="https://github.com/neomundi-io/neomundi-measurement-mcp" rel="noopener">NeoMundi Measurement MCP</a></h3>
+        <span class="badge">★0</span>
+      </div>
+      <p>Measure AI responses and retrieve NeoMundi observations through a local stdio server using a NeoMundi API key.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome MCP Servers</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#mcp</span><span class="chip">#observability</span> <a class="chip" href="./mcp-servers/#neomundi-measurement-mcp">Details</a></div>
+    </article></section>
+
   <h2 class="section-title">Instant Search Across All 11 Directories</h2>
   <div class="controls">
     <input id="q" type="search" placeholder="Search tools, MCP servers, SEO, skills, games..." />
     <select id="dirFilter">
       <option value="">All directories (11)</option>
-      <option value="awesome-mcp-servers">Awesome MCP Servers (152)</option><option value="awesome-claude-code">Awesome Claude Code (87)</option><option value="awesome-ai-agents">Awesome AI Agents (86)</option><option value="awesome-ai-tools">Awesome AI Tools (90)</option><option value="awesome-ai-devtools">Awesome AI DevTools (86)</option><option value="awesome-games">Awesome Games (147)</option><option value="awesome-seo-tools">Awesome SEO Tools (130)</option><option value="awesome-ai-skills">Awesome AI Skills (132)</option><option value="awesome-vibe-coding">Awesome Vibe Coding (75)</option><option value="awesome-saas-directories">Awesome SaaS Directories (75)</option><option value="awesome-chrome-extensions">Awesome Chrome Extensions (80)</option>
+      <option value="awesome-mcp-servers">Awesome MCP Servers (155)</option><option value="awesome-claude-code">Awesome Claude Code (88)</option><option value="awesome-ai-agents">Awesome AI Agents (86)</option><option value="awesome-ai-tools">Awesome AI Tools (92)</option><option value="awesome-ai-devtools">Awesome AI DevTools (86)</option><option value="awesome-games">Awesome Games (148)</option><option value="awesome-seo-tools">Awesome SEO Tools (130)</option><option value="awesome-ai-skills">Awesome AI Skills (133)</option><option value="awesome-vibe-coding">Awesome Vibe Coding (75)</option><option value="awesome-saas-directories">Awesome SaaS Directories (76)</option><option value="awesome-chrome-extensions">Awesome Chrome Extensions (80)</option>
     </select>
     <select id="langFilter">
       <option value="">All languages</option>
@@ -124,18 +235,19 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
     </select>
     <select id="sortBy">
       <option value="stars">Sort: Stars</option>
+      <option value="added">Sort: Recently added</option>
       <option value="pushed">Sort: Recently updated</option>
       <option value="name">Sort: Name</option>
     </select>
   </div>
-  <p id="status" class="count-line">Showing top 60 of 1140 verified entries (sorted by stars).</p>
+  <p id="status" class="count-line">Showing top 60 of 1149 verified entries (sorted by stars).</p>
   <section id="results" class="entry-list"><article class="entry">
       <div class="entry-top">
         <h3><a href="https://github.com/morluto/rea" rel="noopener">rea</a></h3>
         <span class="badge">★504k</span>
       </div>
       <p>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools</p>
-      <div class="meta"><span class="chip">Awesome AI Skills</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai</span></div>
+      <div class="meta"><span class="chip">Awesome AI Skills</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai</span> <a class="chip" href="./ai-skills/#rea">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -143,7 +255,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★504k</span>
       </div>
       <p>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools</p>
-      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai</span></div>
+      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai</span> <a class="chip" href="./claude-code/#rea">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -151,7 +263,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★341k</span>
       </div>
       <p>Agentic skills framework and disciplined software development workflow methodology for AI coding assistants.</p>
-      <div class="meta"><span class="chip">Awesome AI Skills</span><span class="chip">Shell</span><span class="chip">MIT</span><span class="chip">#skill-md</span><span class="chip">#workflow</span></div>
+      <div class="meta"><span class="chip">Awesome AI Skills</span><span class="chip">Shell</span><span class="chip">MIT</span><span class="chip">#skill-md</span><span class="chip">#workflow</span> <a class="chip" href="./ai-skills/#obra-superpowers">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -159,7 +271,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★325k</span>
       </div>
       <p>The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.</p>
-      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#ai-agents</span><span class="chip">#anthropic</span></div>
+      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#ai-agents</span><span class="chip">#anthropic</span> <a class="chip" href="./claude-code/#ecc">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -167,7 +279,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★274k</span>
       </div>
       <p>The agent that grows with you</p>
-      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">Python</span><span class="chip">#ai</span><span class="chip">#ai-agent</span></div>
+      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">Python</span><span class="chip">#ai</span><span class="chip">#ai-agent</span> <a class="chip" href="./claude-code/#hermes-agent">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -175,7 +287,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★274k</span>
       </div>
       <p>The agent that grows with you</p>
-      <div class="meta"><span class="chip">Awesome AI Agents</span><span class="chip">Python</span><span class="chip">#ai</span><span class="chip">#ai-agent</span></div>
+      <div class="meta"><span class="chip">Awesome AI Agents</span><span class="chip">Python</span><span class="chip">#ai</span><span class="chip">#ai-agent</span> <a class="chip" href="./ai-agents/#hermes-agent">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -183,7 +295,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★234k</span>
       </div>
       <p>Open-source terminal-native AI coding agent with LSP support, multi-provider models, and fast interactive editing.</p>
-      <div class="meta"><span class="chip">Awesome Vibe Coding</span><span class="chip">Rust</span><span class="chip">MIT</span><span class="chip">#terminal</span><span class="chip">#coding-agent</span></div>
+      <div class="meta"><span class="chip">Awesome Vibe Coding</span><span class="chip">Rust</span><span class="chip">MIT</span><span class="chip">#terminal</span><span class="chip">#coding-agent</span> <a class="chip" href="./vibe-coding/#opencode">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -191,7 +303,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★222k</span>
       </div>
       <p>Web data API that crawls and converts entire websites into clean, LLM-ready Markdown and structured JSON.</p>
-      <div class="meta"><span class="chip">Awesome AI Tools</span><span class="chip">TypeScript</span><span class="chip">AGPL-3.0</span><span class="chip">#scraping</span><span class="chip">#markdown</span></div>
+      <div class="meta"><span class="chip">Awesome AI Tools</span><span class="chip">TypeScript</span><span class="chip">AGPL-3.0</span><span class="chip">#scraping</span><span class="chip">#markdown</span> <a class="chip" href="./ai-tools/#firecrawl">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -199,7 +311,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★216k</span>
       </div>
       <p>Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.</p>
-      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai-agents</span></div>
+      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai-agents</span> <a class="chip" href="./claude-code/#ponytail">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -207,7 +319,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★216k</span>
       </div>
       <p>Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.</p>
-      <div class="meta"><span class="chip">Awesome AI Skills</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai-agents</span></div>
+      <div class="meta"><span class="chip">Awesome AI Skills</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai-agents</span> <a class="chip" href="./ai-skills/#ponytail">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -215,7 +327,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★215k</span>
       </div>
       <p>Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.</p>
-      <div class="meta"><span class="chip">Awesome MCP Servers</span><span class="chip">TypeScript</span><span class="chip">#ai</span><span class="chip">#apis</span></div>
+      <div class="meta"><span class="chip">Awesome MCP Servers</span><span class="chip">TypeScript</span><span class="chip">#ai</span><span class="chip">#apis</span> <a class="chip" href="./mcp-servers/#n8n">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -223,7 +335,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★215k</span>
       </div>
       <p>Fair-code workflow automation platform with native AI agent nodes, webhooks, and hundreds of app integrations.</p>
-      <div class="meta"><span class="chip">Awesome AI Tools</span><span class="chip">TypeScript</span><span class="chip">#automation</span><span class="chip">#no-code</span></div>
+      <div class="meta"><span class="chip">Awesome AI Tools</span><span class="chip">TypeScript</span><span class="chip">#automation</span><span class="chip">#no-code</span> <a class="chip" href="./ai-tools/#n8n">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -231,7 +343,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★210k</span>
       </div>
       <p>Official repository of reusable Agent Skills (SKILL.md) demonstrating how to extend Claude with specialized capabilities.</p>
-      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">Python</span><span class="chip">#official</span><span class="chip">#skill-md</span></div>
+      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">Python</span><span class="chip">#official</span><span class="chip">#skill-md</span> <a class="chip" href="./claude-code/#anthropics-skills">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -239,7 +351,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★210k</span>
       </div>
       <p>Official public repository of reusable Agent Skills (SKILL.md) showing how to package workflows for AI coding agents.</p>
-      <div class="meta"><span class="chip">Awesome AI Skills</span><span class="chip">Python</span><span class="chip">#official</span><span class="chip">#skill-md</span></div>
+      <div class="meta"><span class="chip">Awesome AI Skills</span><span class="chip">Python</span><span class="chip">#official</span><span class="chip">#skill-md</span> <a class="chip" href="./ai-skills/#anthropics-skills">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -247,7 +359,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★195k</span>
       </div>
       <p>Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</p>
-      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#ade</span><span class="chip">#agent-ide</span></div>
+      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#ade</span><span class="chip">#agent-ide</span> <a class="chip" href="./claude-code/#orca">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -255,7 +367,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★191k</span>
       </div>
       <p>Local runtime for pulling, configuring, and serving open-weight LLMs with a clean CLI and REST API.</p>
-      <div class="meta"><span class="chip">Awesome AI DevTools</span><span class="chip">Go</span><span class="chip">MIT</span><span class="chip">#local-llm</span><span class="chip">#inference</span></div>
+      <div class="meta"><span class="chip">Awesome AI DevTools</span><span class="chip">Go</span><span class="chip">MIT</span><span class="chip">#local-llm</span><span class="chip">#inference</span> <a class="chip" href="./ai-devtools/#ollama">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -263,7 +375,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★165k</span>
       </div>
       <p>An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</p>
-      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#ai-skills</span><span class="chip">#antigravity</span></div>
+      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#ai-skills</span><span class="chip">#antigravity</span> <a class="chip" href="./claude-code/#ui-ux-pro-max-skill">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -271,7 +383,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★163k</span>
       </div>
       <p>Open-source LLM app development platform combining agentic AI workflows, RAG pipelines, and observability.</p>
-      <div class="meta"><span class="chip">Awesome AI Tools</span><span class="chip">Python</span><span class="chip">Apache-2.0</span><span class="chip">#llm</span><span class="chip">#workflow</span></div>
+      <div class="meta"><span class="chip">Awesome AI Tools</span><span class="chip">Python</span><span class="chip">Apache-2.0</span><span class="chip">#llm</span><span class="chip">#workflow</span> <a class="chip" href="./ai-tools/#dify">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -279,7 +391,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★163k</span>
       </div>
       <p>Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge...</p>
-      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">Python</span><span class="chip">Apache-2.0</span><span class="chip">#ai-agents</span><span class="chip">#antigravity</span></div>
+      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">Python</span><span class="chip">Apache-2.0</span><span class="chip">#ai-agents</span><span class="chip">#antigravity</span> <a class="chip" href="./claude-code/#graphify">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -287,7 +399,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★162k</span>
       </div>
       <p>A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io</p>
-      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">Rust</span><span class="chip">MIT</span><span class="chip">#ai-tools</span><span class="chip">#claude-code</span></div>
+      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">Rust</span><span class="chip">MIT</span><span class="chip">#ai-tools</span><span class="chip">#claude-code</span> <a class="chip" href="./claude-code/#cc-switch">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -295,7 +407,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★161k</span>
       </div>
       <p>User-friendly, self-hosted AI web interface supporting Ollama, OpenAI-compatible APIs, tools, and RAG.</p>
-      <div class="meta"><span class="chip">Awesome AI Tools</span><span class="chip">Svelte</span><span class="chip">MIT</span><span class="chip">#self-hosted</span><span class="chip">#chat-ui</span></div>
+      <div class="meta"><span class="chip">Awesome AI Tools</span><span class="chip">Svelte</span><span class="chip">MIT</span><span class="chip">#self-hosted</span><span class="chip">#chat-ui</span> <a class="chip" href="./ai-tools/#open-webui">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -303,7 +415,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★160k</span>
       </div>
       <p>Official Anthropic agentic coding tool that lives in your terminal, understands your codebase, and executes dev workflows.</p>
-      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">#official</span><span class="chip">#cli</span></div>
+      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">#official</span><span class="chip">#cli</span> <a class="chip" href="./claude-code/#anthropics-claude-code">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -311,7 +423,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★157k</span>
       </div>
       <p>Langflow is a powerful tool for building and deploying AI-powered agents and workflows.</p>
-      <div class="meta"><span class="chip">Awesome AI Tools</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#agents</span><span class="chip">#chatgpt</span></div>
+      <div class="meta"><span class="chip">Awesome AI Tools</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#agents</span><span class="chip">#chatgpt</span> <a class="chip" href="./ai-tools/#langflow">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -319,7 +431,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★151k</span>
       </div>
       <p>The agent engineering platform.</p>
-      <div class="meta"><span class="chip">Awesome AI Tools</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#agents</span><span class="chip">#ai</span></div>
+      <div class="meta"><span class="chip">Awesome AI Tools</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#agents</span><span class="chip">#ai</span> <a class="chip" href="./ai-tools/#langchain">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -327,7 +439,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★145k</span>
       </div>
       <p>Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.</p>
-      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai-agents</span></div>
+      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai-agents</span> <a class="chip" href="./claude-code/#gstack">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -335,7 +447,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★145k</span>
       </div>
       <p>Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.</p>
-      <div class="meta"><span class="chip">Awesome AI Skills</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai-agents</span></div>
+      <div class="meta"><span class="chip">Awesome AI Skills</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai-agents</span> <a class="chip" href="./ai-skills/#gstack">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -343,7 +455,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★139k</span>
       </div>
       <p>Lightweight coding agent from OpenAI that runs directly in your terminal to read, edit, and execute code.</p>
-      <div class="meta"><span class="chip">Awesome AI DevTools</span><span class="chip">Rust</span><span class="chip">Apache-2.0</span><span class="chip">#cli</span><span class="chip">#coding-agent</span></div>
+      <div class="meta"><span class="chip">Awesome AI DevTools</span><span class="chip">Rust</span><span class="chip">Apache-2.0</span><span class="chip">#cli</span><span class="chip">#coding-agent</span> <a class="chip" href="./ai-devtools/#openai-codex">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -351,7 +463,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★131k</span>
       </div>
       <p>Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages</p>
-      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai-agents</span></div>
+      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai-agents</span> <a class="chip" href="./claude-code/#taste-skill">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -359,7 +471,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★131k</span>
       </div>
       <p>Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages</p>
-      <div class="meta"><span class="chip">Awesome AI Skills</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai-agents</span></div>
+      <div class="meta"><span class="chip">Awesome AI Skills</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai-agents</span> <a class="chip" href="./ai-skills/#taste-skill">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -367,7 +479,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★131k</span>
       </div>
       <p>Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.</p>
-      <div class="meta"><span class="chip">Awesome AI Tools</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#ai</span><span class="chip">#base-ui</span></div>
+      <div class="meta"><span class="chip">Awesome AI Tools</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#ai</span><span class="chip">#base-ui</span> <a class="chip" href="./ai-tools/#ui">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -375,7 +487,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★128k</span>
       </div>
       <p>The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.</p>
-      <div class="meta"><span class="chip">Awesome AI Skills</span><span class="chip">Rust</span><span class="chip">Apache-2.0</span><span class="chip">#agent-skills</span><span class="chip">#ai</span></div>
+      <div class="meta"><span class="chip">Awesome AI Skills</span><span class="chip">Rust</span><span class="chip">Apache-2.0</span><span class="chip">#agent-skills</span><span class="chip">#ai</span> <a class="chip" href="./ai-skills/#impeccable">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -383,7 +495,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★128k</span>
       </div>
       <p>why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.</p>
-      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">Go</span><span class="chip">Apache-2.0</span><span class="chip">#ai</span><span class="chip">#anthropic</span></div>
+      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">Go</span><span class="chip">Apache-2.0</span><span class="chip">#ai</span><span class="chip">#anthropic</span> <a class="chip" href="./claude-code/#caveman">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -391,7 +503,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★126k</span>
       </div>
       <p>Production-grade engineering skills for AI coding agents.</p>
-      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#antigravity</span></div>
+      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#antigravity</span> <a class="chip" href="./claude-code/#agent-skills">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -399,7 +511,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★126k</span>
       </div>
       <p>Production-grade engineering skills for AI coding agents.</p>
-      <div class="meta"><span class="chip">Awesome AI Skills</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#antigravity</span></div>
+      <div class="meta"><span class="chip">Awesome AI Skills</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#antigravity</span> <a class="chip" href="./ai-skills/#agent-skills">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -407,7 +519,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★126k</span>
       </div>
       <p>21 Lessons, Get Started Building with Generative AI</p>
-      <div class="meta"><span class="chip">Awesome AI Tools</span><span class="chip">Jupyter Notebook</span><span class="chip">MIT</span><span class="chip">#ai</span><span class="chip">#azure</span></div>
+      <div class="meta"><span class="chip">Awesome AI Tools</span><span class="chip">Jupyter Notebook</span><span class="chip">MIT</span><span class="chip">#ai</span><span class="chip">#azure</span> <a class="chip" href="./ai-tools/#generative-ai-for-beginners">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -415,7 +527,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★124k</span>
       </div>
       <p>Open-source framework that makes websites accessible to AI agents for reliable automated browser control.</p>
-      <div class="meta"><span class="chip">Awesome AI Agents</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#browser-agent</span><span class="chip">#python</span></div>
+      <div class="meta"><span class="chip">Awesome AI Agents</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#browser-agent</span><span class="chip">#python</span> <a class="chip" href="./ai-agents/#browser-use">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -423,7 +535,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★123k</span>
       </div>
       <p>Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code,...</p>
-      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#ai</span><span class="chip">#ai-agents</span></div>
+      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#ai</span><span class="chip">#ai-agents</span> <a class="chip" href="./claude-code/#claude-mem">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -431,7 +543,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★123k</span>
       </div>
       <p>The open-source app everyone uses to manage agents at work</p>
-      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#acpx</span><span class="chip">#agent-orchestration</span></div>
+      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#acpx</span><span class="chip">#agent-orchestration</span> <a class="chip" href="./claude-code/#paperclip">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -439,7 +551,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★123k</span>
       </div>
       <p>The open-source app everyone uses to manage agents at work</p>
-      <div class="meta"><span class="chip">Awesome AI Skills</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#acpx</span><span class="chip">#agent-orchestration</span></div>
+      <div class="meta"><span class="chip">Awesome AI Skills</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#acpx</span><span class="chip">#agent-orchestration</span> <a class="chip" href="./ai-skills/#paperclip">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -447,7 +559,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★122k</span>
       </div>
       <p>Feature-packed, cross-platform, MIT-licensed 2D and 3D open-source game engine supporting Web/HTML5 export.</p>
-      <div class="meta"><span class="chip">Awesome Games</span><span class="chip">C++</span><span class="chip">MIT</span><span class="chip">#engine</span><span class="chip">#gamedev</span></div>
+      <div class="meta"><span class="chip">Awesome Games</span><span class="chip">C++</span><span class="chip">MIT</span><span class="chip">#engine</span><span class="chip">#gamedev</span> <a class="chip" href="./games/#godot">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -455,7 +567,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★122k</span>
       </div>
       <p>Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</p>
-      <div class="meta"><span class="chip">Awesome AI Agents</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#agent-infrastructure</span><span class="chip">#ai-agent</span></div>
+      <div class="meta"><span class="chip">Awesome AI Agents</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#agent-infrastructure</span><span class="chip">#ai-agent</span> <a class="chip" href="./ai-agents/#agent-reach">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -463,7 +575,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★122k</span>
       </div>
       <p>Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</p>
-      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#agent-infrastructure</span><span class="chip">#ai-agent</span></div>
+      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#agent-infrastructure</span><span class="chip">#ai-agent</span> <a class="chip" href="./claude-code/#agent-reach">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -471,7 +583,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★113k</span>
       </div>
       <p>The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work,...</p>
-      <div class="meta"><span class="chip">Awesome AI Skills</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#agent-skills</span><span class="chip">#ai-design</span></div>
+      <div class="meta"><span class="chip">Awesome AI Skills</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#agent-skills</span><span class="chip">#ai-design</span> <a class="chip" href="./ai-skills/#open-design">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -479,7 +591,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★113k</span>
       </div>
       <p>The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work,...</p>
-      <div class="meta"><span class="chip">Awesome Vibe Coding</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#agent-skills</span><span class="chip">#ai-design</span></div>
+      <div class="meta"><span class="chip">Awesome Vibe Coding</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#agent-skills</span><span class="chip">#ai-design</span> <a class="chip" href="./vibe-coding/#open-design">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -487,7 +599,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★112k</span>
       </div>
       <p>Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.</p>
-      <div class="meta"><span class="chip">Awesome AI Skills</span><span class="chip">JavaScript</span><span class="chip">Apache-2.0</span><span class="chip">#agent-skills</span><span class="chip">#ai-agents</span></div>
+      <div class="meta"><span class="chip">Awesome AI Skills</span><span class="chip">JavaScript</span><span class="chip">Apache-2.0</span><span class="chip">#agent-skills</span><span class="chip">#ai-agents</span> <a class="chip" href="./ai-skills/#archify">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -495,7 +607,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★112k</span>
       </div>
       <p>Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.</p>
-      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">JavaScript</span><span class="chip">Apache-2.0</span><span class="chip">#agent-skills</span><span class="chip">#ai-agents</span></div>
+      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">JavaScript</span><span class="chip">Apache-2.0</span><span class="chip">#agent-skills</span><span class="chip">#ai-agents</span> <a class="chip" href="./claude-code/#archify">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -503,7 +615,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★110k</span>
       </div>
       <p>Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.</p>
-      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#agent-skills</span><span class="chip">#ai</span></div>
+      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#agent-skills</span><span class="chip">#ai</span> <a class="chip" href="./claude-code/#hyperframes">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -511,7 +623,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★110k</span>
       </div>
       <p>Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.</p>
-      <div class="meta"><span class="chip">Awesome AI Skills</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#agent-skills</span><span class="chip">#ai</span></div>
+      <div class="meta"><span class="chip">Awesome AI Skills</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#agent-skills</span><span class="chip">#ai</span> <a class="chip" href="./ai-skills/#hyperframes">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -519,7 +631,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★110k</span>
       </div>
       <p>Implement a ChatGPT-like LLM in PyTorch from scratch, step by step</p>
-      <div class="meta"><span class="chip">Awesome AI Tools</span><span class="chip">Jupyter Notebook</span><span class="chip">#ai</span><span class="chip">#artificial-intelligence</span></div>
+      <div class="meta"><span class="chip">Awesome AI Tools</span><span class="chip">Jupyter Notebook</span><span class="chip">#ai</span><span class="chip">#artificial-intelligence</span> <a class="chip" href="./ai-tools/#llms-from-scratch">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -527,7 +639,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★110k</span>
       </div>
       <p>An open-source AI agent that brings the power of Gemini directly into your terminal.</p>
-      <div class="meta"><span class="chip">Awesome MCP Servers</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#ai</span><span class="chip">#ai-agents</span></div>
+      <div class="meta"><span class="chip">Awesome MCP Servers</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#ai</span><span class="chip">#ai-agents</span> <a class="chip" href="./mcp-servers/#gemini-cli">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -535,7 +647,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★110k</span>
       </div>
       <p>Open-source terminal AI agent bringing Google Gemini directly into developer shells with built-in tools and MCP support.</p>
-      <div class="meta"><span class="chip">Awesome AI DevTools</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#cli</span><span class="chip">#gemini</span></div>
+      <div class="meta"><span class="chip">Awesome AI DevTools</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#cli</span><span class="chip">#gemini</span> <a class="chip" href="./ai-devtools/#gemini-cli">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -543,7 +655,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★110k</span>
       </div>
       <p>️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don&#39;t be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks:...</p>
-      <div class="meta"><span class="chip">Awesome MCP Servers</span><span class="chip">Python</span><span class="chip">BSD-3-Clause</span><span class="chip">#ai</span><span class="chip">#ai-scraping</span></div>
+      <div class="meta"><span class="chip">Awesome MCP Servers</span><span class="chip">Python</span><span class="chip">BSD-3-Clause</span><span class="chip">#ai</span><span class="chip">#ai-scraping</span> <a class="chip" href="./mcp-servers/#scrapling">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -551,7 +663,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★108k</span>
       </div>
       <p>π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.</p>
-      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">Rust</span><span class="chip">MIT</span><span class="chip">#claude</span><span class="chip">#claude-code</span></div>
+      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">Rust</span><span class="chip">MIT</span><span class="chip">#claude</span><span class="chip">#claude-code</span> <a class="chip" href="./claude-code/#ruview">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -559,7 +671,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★105k</span>
       </div>
       <p>The best way to control Claude Code, Codex and more from any computer or phone</p>
-      <div class="meta"><span class="chip">Awesome Vibe Coding</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#agent-orchestration</span><span class="chip">#agents</span></div>
+      <div class="meta"><span class="chip">Awesome Vibe Coding</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#agent-orchestration</span><span class="chip">#agents</span> <a class="chip" href="./vibe-coding/#t3code">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -567,7 +679,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★105k</span>
       </div>
       <p>The best way to control Claude Code, Codex and more from any computer or phone</p>
-      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#agent-orchestration</span><span class="chip">#agents</span></div>
+      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#agent-orchestration</span><span class="chip">#agents</span> <a class="chip" href="./claude-code/#t3code">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -575,7 +687,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★97k</span>
       </div>
       <p>Graphs that teach &gt; graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.</p>
-      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#antigravity-skills</span><span class="chip">#business-knowledge</span></div>
+      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#antigravity-skills</span><span class="chip">#business-knowledge</span> <a class="chip" href="./claude-code/#understand-anything">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -583,7 +695,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★97k</span>
       </div>
       <p>Graphs that teach &gt; graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.</p>
-      <div class="meta"><span class="chip">Awesome Vibe Coding</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#antigravity-skills</span><span class="chip">#business-knowledge</span></div>
+      <div class="meta"><span class="chip">Awesome Vibe Coding</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#antigravity-skills</span><span class="chip">#business-knowledge</span> <a class="chip" href="./vibe-coding/#understand-anything">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -591,7 +703,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★95.9k</span>
       </div>
       <p>Open-source platform for AI software development agents capable of writing code, running commands, and browsing the web.</p>
-      <div class="meta"><span class="chip">Awesome AI Agents</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#coding-agent</span><span class="chip">#sandbox</span></div>
+      <div class="meta"><span class="chip">Awesome AI Agents</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#coding-agent</span><span class="chip">#sandbox</span> <a class="chip" href="./ai-agents/#openhands">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -599,7 +711,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★95.6k</span>
       </div>
       <p>Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.</p>
-      <div class="meta"><span class="chip">Awesome MCP Servers</span><span class="chip">TypeScript</span><span class="chip">AGPL-3.0</span><span class="chip">#agent</span><span class="chip">#ai</span></div>
+      <div class="meta"><span class="chip">Awesome MCP Servers</span><span class="chip">TypeScript</span><span class="chip">AGPL-3.0</span><span class="chip">#agent</span><span class="chip">#ai</span> <a class="chip" href="./mcp-servers/#worldmonitor">Details</a></div>
     </article>
 <article class="entry">
       <div class="entry-top">
@@ -607,18 +719,19 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
         <span class="badge">★94.9k</span>
       </div>
       <p>~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source...</p>
-      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#a2a</span><span class="chip">#ai-agents</span></div>
+      <div class="meta"><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#a2a</span><span class="chip">#ai-agents</span> <a class="chip" href="./claude-code/#omniroute">Details</a></div>
     </article></section>
 
   <h2 class="section-title">All 11 CI-Curated Directories</h2>
   <section class="grid-dir"><article class="dir-card">
       <div class="dir-head">
         <h2><a href="./mcp-servers/">🔌 Awesome MCP Servers</a></h2>
-        <span class="badge">152</span>
+        <span class="badge">155</span>
       </div>
       <p>MCP Servers, Clients, Gateways &amp; SDKs</p>
       <div class="dir-links">
         <a href="./mcp-servers/">Browse &amp; Search</a>
+        <a href="https://github.com/buttercannfly/awesome-mcp-servers">⭐ Star</a>
         <a href="https://github.com/buttercannfly/awesome-mcp-servers">GitHub</a>
         <a href="https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/index.json">index.json</a>
       </div>
@@ -626,11 +739,12 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
 <article class="dir-card">
       <div class="dir-head">
         <h2><a href="./claude-code/">🧠 Awesome Claude Code</a></h2>
-        <span class="badge">87</span>
+        <span class="badge">88</span>
       </div>
       <p>Claude Code Skills, Subagents, Hooks &amp; Plugins</p>
       <div class="dir-links">
         <a href="./claude-code/">Browse &amp; Search</a>
+        <a href="https://github.com/buttercannfly/awesome-claude-code">⭐ Star</a>
         <a href="https://github.com/buttercannfly/awesome-claude-code">GitHub</a>
         <a href="https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json">index.json</a>
       </div>
@@ -643,6 +757,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
       <p>Autonomous Agents, Browser Agents &amp; Multi-Agent Frameworks</p>
       <div class="dir-links">
         <a href="./ai-agents/">Browse &amp; Search</a>
+        <a href="https://github.com/buttercannfly/awesome-ai-agents">⭐ Star</a>
         <a href="https://github.com/buttercannfly/awesome-ai-agents">GitHub</a>
         <a href="https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json">index.json</a>
       </div>
@@ -650,11 +765,12 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
 <article class="dir-card">
       <div class="dir-head">
         <h2><a href="./ai-tools/">🚀 Awesome AI Tools</a></h2>
-        <span class="badge">90</span>
+        <span class="badge">92</span>
       </div>
       <p>AI SaaS, Indie Apps, Media, Automation &amp; Growth Tools</p>
       <div class="dir-links">
         <a href="./ai-tools/">Browse &amp; Search</a>
+        <a href="https://github.com/buttercannfly/awesome-ai-tools">⭐ Star</a>
         <a href="https://github.com/buttercannfly/awesome-ai-tools">GitHub</a>
         <a href="https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json">index.json</a>
       </div>
@@ -667,6 +783,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
       <p>CLI Coding Agents, Cross-IDE Skills, SDKs &amp; Local Infra</p>
       <div class="dir-links">
         <a href="./ai-devtools/">Browse &amp; Search</a>
+        <a href="https://github.com/buttercannfly/awesome-ai-devtools">⭐ Star</a>
         <a href="https://github.com/buttercannfly/awesome-ai-devtools">GitHub</a>
         <a href="https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json">index.json</a>
       </div>
@@ -674,11 +791,12 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
 <article class="dir-card">
       <div class="dir-head">
         <h2><a href="./games/">🎮 Awesome Games</a></h2>
-        <span class="badge">147</span>
+        <span class="badge">148</span>
       </div>
       <p>Browser/HTML5 Games, AI/Vibe-Coded Games, Indie &amp; Open-Source Games</p>
       <div class="dir-links">
         <a href="./games/">Browse &amp; Search</a>
+        <a href="https://github.com/buttercannfly/awesome-games">⭐ Star</a>
         <a href="https://github.com/buttercannfly/awesome-games">GitHub</a>
         <a href="https://raw.githubusercontent.com/buttercannfly/awesome-games/main/index.json">index.json</a>
       </div>
@@ -691,6 +809,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
       <p>Technical SEO, GEO/AI Search, Rank Trackers &amp; Growth Tools</p>
       <div class="dir-links">
         <a href="./seo-tools/">Browse &amp; Search</a>
+        <a href="https://github.com/buttercannfly/awesome-seo-tools">⭐ Star</a>
         <a href="https://github.com/buttercannfly/awesome-seo-tools">GitHub</a>
         <a href="https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json">index.json</a>
       </div>
@@ -698,11 +817,12 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
 <article class="dir-card">
       <div class="dir-head">
         <h2><a href="./ai-skills/">⚡ Awesome AI Skills</a></h2>
-        <span class="badge">132</span>
+        <span class="badge">133</span>
       </div>
       <p>Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw &amp; Antigravity</p>
       <div class="dir-links">
         <a href="./ai-skills/">Browse &amp; Search</a>
+        <a href="https://github.com/buttercannfly/awesome-ai-skills">⭐ Star</a>
         <a href="https://github.com/buttercannfly/awesome-ai-skills">GitHub</a>
         <a href="https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json">index.json</a>
       </div>
@@ -715,6 +835,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
       <p>AI App Builders, Coding Harnesses, Boilerplates &amp; Vibe-Coded Apps</p>
       <div class="dir-links">
         <a href="./vibe-coding/">Browse &amp; Search</a>
+        <a href="https://github.com/buttercannfly/awesome-vibe-coding">⭐ Star</a>
         <a href="https://github.com/buttercannfly/awesome-vibe-coding">GitHub</a>
         <a href="https://raw.githubusercontent.com/buttercannfly/awesome-vibe-coding/main/index.json">index.json</a>
       </div>
@@ -722,11 +843,12 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
 <article class="dir-card">
       <div class="dir-head">
         <h2><a href="./saas-directories/">📣 Awesome SaaS Directories</a></h2>
-        <span class="badge">75</span>
+        <span class="badge">76</span>
       </div>
       <p>SaaS Launch Platforms, AI Directories &amp; Indie Distribution Sites</p>
       <div class="dir-links">
         <a href="./saas-directories/">Browse &amp; Search</a>
+        <a href="https://github.com/buttercannfly/awesome-saas-directories">⭐ Star</a>
         <a href="https://github.com/buttercannfly/awesome-saas-directories">GitHub</a>
         <a href="https://raw.githubusercontent.com/buttercannfly/awesome-saas-directories/main/index.json">index.json</a>
       </div>
@@ -739,6 +861,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
       <p>AI Browser Copilots, DevTools, Productivity &amp; Privacy Chrome Extensions</p>
       <div class="dir-links">
         <a href="./chrome-extensions/">Browse &amp; Search</a>
+        <a href="https://github.com/buttercannfly/awesome-chrome-extensions">⭐ Star</a>
         <a href="https://github.com/buttercannfly/awesome-chrome-extensions">GitHub</a>
         <a href="https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/index.json">index.json</a>
       </div>
@@ -746,7 +869,8 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
 
   <section class="tools-box">
     <h2>Use This Catalog Directly From AI Agents</h2>
-    <p>Install <a href="https://github.com/buttercannfly/awesome-directory-mcp"><strong>awesome-directory-mcp</strong></a> to search all 1140 entries and pre-flight check submissions from Claude Code, Codex, or Cursor. Use <a href="https://github.com/buttercannfly/awesome-submitter-skill"><strong>awesome-submitter-skill</strong></a> to audit real PR merge velocity across GitHub awesome lists before submitting.</p>
+    <p>Install <a href="https://github.com/buttercannfly/awesome-directory-mcp"><strong>awesome-directory-mcp</strong></a> to search all 1149 entries and pre-flight check submissions from Claude Code, Codex, or Cursor. Use <a href="https://github.com/buttercannfly/awesome-submitter-skill"><strong>awesome-submitter-skill</strong></a> to audit real PR merge velocity across GitHub awesome lists before submitting.</p>
+    <p><strong>Listed maintainer?</strong> Add our optional <code>Listed in</code> badge to your README or homepage and comment <code>/verify-badge</code> on your merged Issue/PR to get promoted to <strong>⭐ Featured &amp; Verified</strong> above.</p>
     <pre>git clone https://github.com/buttercannfly/awesome-directory-mcp.git &amp;&amp; cd awesome-directory-mcp &amp;&amp; npm install</pre>
   </section>
 
@@ -799,8 +923,16 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
     });
 
     list.sort((a,b) => {
+      if (sort === 'added') {
+        const ad = String(b.added_at||'').localeCompare(String(a.added_at||''));
+        if (ad !== 0) return ad;
+        return (Number.isInteger(b.stars)?b.stars:-1) - (Number.isInteger(a.stars)?a.stars:-1);
+      }
       if (sort === 'pushed') return String(b.pushed_at||'').localeCompare(String(a.pushed_at||''));
       if (sort === 'name') return a.name.localeCompare(b.name,'en',{sensitivity:'base'});
+      const bv = b.verified_badge ? 1 : 0;
+      const av = a.verified_badge ? 1 : 0;
+      if (bv !== av) return bv - av;
       return (Number.isInteger(b.stars)?b.stars:-1) - (Number.isInteger(a.stars)?a.stars:-1);
     });
 
@@ -808,8 +940,8 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border
     statusEl.textContent = 'Showing ' + shown.length + ' of ' + list.length + ' matching entries.';
     resultsEl.innerHTML = shown.map(e => {
       const s = fmtStars(e.stars);
-      const chips = [e.directory_title, e.language, e.license, ...(e.tags||[]).slice(0,2).map(t=>'#'+t)].filter(Boolean).map(c=>'<span class="chip">'+esc(c)+'</span>').join('');
-      return '<article class="entry"><div class="entry-top"><h3><a href="'+esc(e.url)+'" rel="noopener">'+esc(e.name)+'</a></h3>'+(s?'<span class="badge">'+esc(s)+'</span>':'')+'</div><p>'+esc(e.description)+'</p><div class="meta">'+chips+'</div></article>';
+      const chips = [e.verified_badge?'✨ Verified':'', e.directory_title, e.language, e.license, ...(e.tags||[]).slice(0,2).map(t=>'#'+t)].filter(Boolean).map(c=>'<span class="'+(c==='✨ Verified'?'badge-verified':'chip')+'">'+esc(c)+'</span>').join('');
+      return '<article class="entry'+(e.verified_badge?' verified':'')+'"><div class="entry-top"><h3><a href="'+esc(e.url)+'" rel="noopener">'+esc(e.name)+'</a></h3>'+(s?'<span class="badge">'+esc(s)+'</span>':'')+'</div><p>'+esc(e.description)+'</p><div class="meta">'+chips+'</div></article>';
     }).join('');
   }
 
