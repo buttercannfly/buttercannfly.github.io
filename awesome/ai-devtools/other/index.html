@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Best Other AI DevTools (6 Verified) — Awesome AI DevTools</title>
+  <meta name="description" content="Explore 6 live-verified open-source tools in Other AI DevTools from Awesome AI DevTools. Checked weekly for dead links and GitHub activity." />
+  <link rel="canonical" href="https://buttercannfly.github.io/awesome/ai-devtools/other/" />
+  <link rel="alternate" type="application/rss+xml" title="Awesome AI DevTools RSS" href="https://buttercannfly.github.io/awesome/ai-devtools/feed.xml" />
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Awesome Directories","item":"https://buttercannfly.github.io/awesome/"},{"@type":"ListItem","position":2,"name":"Awesome AI DevTools","item":"https://buttercannfly.github.io/awesome/ai-devtools/"},{"@type":"ListItem","position":3,"name":"Other AI DevTools","item":"https://buttercannfly.github.io/awesome/ai-devtools/other/"}]},{"@context":"https://schema.org","@type":"CollectionPage","name":"Best Other AI DevTools — Awesome AI DevTools","url":"https://buttercannfly.github.io/awesome/ai-devtools/other/","description":"6 live-verified open-source projects in Other AI DevTools (Awesome AI DevTools).","mainEntity":{"@type":"ItemList","numberOfItems":6,"itemListElement":[{"@type":"ListItem","position":1,"name":"medusa","url":"https://github.com/medusajs/medusa"},{"@type":"ListItem","position":2,"name":"ohmygame","url":"https://github.com/WhiteTowerAI/ohmygame"},{"@type":"ListItem","position":3,"name":"CodeNomad","url":"https://github.com/NeuralNomadsAI/CodeNomad"},{"@type":"ListItem","position":4,"name":"HolyClaude","url":"https://github.com/CoderLuii/HolyClaude"},{"@type":"ListItem","position":5,"name":"Lamsa Agent","url":"https://github.com/atr7a/Lamsa"},{"@type":"ListItem","position":6,"name":"60db","url":"https://60db.ai"}]}}]</script>
+  <style>
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --accent: #2563eb;
+  --accent-bg: #eff6ff;
+  --chip: #f1f5f9;
+  --green: #047857;
+  --green-bg: rgba(16, 185, 129, 0.14);
+  --amber: #b45309;
+  --amber-bg: rgba(245, 158, 11, 0.12);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b1120;
+    --surface: #111827;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --border: #1e293b;
+    --accent: #60a5fa;
+    --accent-bg: #172554;
+    --chip: #1e293b;
+    --green: #34d399;
+    --green-bg: rgba(16, 185, 129, 0.18);
+    --amber: #fbbf24;
+    --amber-bg: rgba(245, 158, 11, 0.16);
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+  padding-bottom: 84px;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+main { max-width: 1140px; margin: 0 auto; padding: 32px 20px 48px; }
+.nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 22px; font-size: 0.9rem; color: var(--muted); }
+.nav-links { display: flex; flex-wrap: wrap; gap: 14px; }
+header h1 { font-size: clamp(1.65rem, 3vw, 2.25rem); margin: 0 0 10px; letter-spacing: -0.02em; }
+header p { color: var(--muted); margin: 0 0 18px; max-width: 820px; }
+.btn-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+.btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 13px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 0.86rem; font-weight: 500; cursor: pointer; }
+.btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn-star { border-color: #f59e0b; background: var(--amber-bg); color: var(--amber); font-weight: 600; }
+.btn-star:hover { border-color: #d97706; }
+.btn:hover { text-decoration: none; border-color: var(--accent); }
+.mcp-banner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; margin: 16px 0 24px; }
+.mcp-banner code { display: block; background: var(--chip); padding: 6px 10px; border-radius: 6px; margin-top: 6px; overflow-x: auto; max-width: 100%; }
+.flagship-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin: 14px 0 26px; }
+.flagship-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; }
+.flagship-card h3 { margin: 0; font-size: 1rem; }
+.flagship-card h3 a { color: var(--text); }
+.flagship-card p { margin: 0; font-size: 0.83rem; color: var(--muted); flex: 1; }
+.controls { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 10px; }
+.controls input, .controls select {
+  padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--text); font-size: 0.92rem;
+}
+.controls input { flex: 1 1 280px; min-width: 220px; }
+.pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 16px; }
+.pill {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 5px 11px; border-radius: 999px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--muted); font-size: 0.8rem; cursor: pointer;
+}
+.pill.active, .pill:hover { background: var(--accent-bg); border-color: var(--accent); color: var(--accent); text-decoration: none; }
+.grid-dir { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 14px; margin: 18px 0 32px; }
+.dir-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; }
+.dir-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.dir-head h2 { margin: 0; font-size: 1.02rem; }
+.dir-head h2 a { color: var(--text); }
+.badge { font-size: 0.74rem; font-weight: 600; color: var(--accent); background: var(--accent-bg); padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+.badge-verified { font-size: 0.72rem; font-weight: 600; color: var(--green); background: var(--green-bg); padding: 2px 7px; border-radius: 999px; white-space: nowrap; }
+.badge-remote { font-size: 0.72rem; font-weight: 600; color: #7c3aed; background: rgba(124, 58, 237, 0.12); padding: 2px 7px; border-radius: 999px; white-space: nowrap; }
+@media (prefers-color-scheme: dark) {
+  .badge-remote { color: #c4b5fd; background: rgba(124, 58, 237, 0.22); }
+}
+.badge-rising { font-size: 0.72rem; font-weight: 600; color: #c2410c; background: rgba(249, 115, 22, 0.14); padding: 2px 7px; border-radius: 999px; white-space: nowrap; }
+@media (prefers-color-scheme: dark) {
+  .badge-rising { color: #fdba74; background: rgba(249, 115, 22, 0.22); }
+}
+.dir-card p { color: var(--muted); font-size: 0.87rem; margin: 8px 0 12px; }
+.dir-links { display: flex; flex-wrap: wrap; gap: 10px; font-size: 0.8rem; }
+.entry-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; }
+.entry { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; gap: 7px; }
+.entry.verified { border-color: rgba(16, 185, 129, 0.55); box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.16); }
+.entry:target { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-bg); }
+.entry-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.entry h3 { margin: 0; font-size: 0.98rem; line-height: 1.3; }
+.entry h3 a { color: var(--text); }
+.entry p { margin: 0; color: var(--muted); font-size: 0.86rem; flex: 1; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px; font-size: 0.74rem; color: var(--muted); }
+.chip { background: var(--chip); padding: 2px 7px; border-radius: 6px; }
+.card-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
+.mini-btn {
+  padding: 4px 9px; border-radius: 6px; border: 1px solid var(--border);
+  background: var(--bg); color: var(--text); font-size: 0.74rem; font-weight: 500; cursor: pointer;
+}
+.mini-btn:hover { border-color: var(--accent); color: var(--accent); }
+.mini-btn.active { background: var(--accent-bg); border-color: var(--accent); color: var(--accent); }
+.section-title { font-size: 1.24rem; margin: 30px 0 8px; letter-spacing: -0.01em; }
+.count-line { font-size: 0.86rem; color: var(--muted); margin: 0 0 14px; }
+.tools-box { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; margin: 28px 0; }
+.tools-box h2 { margin: 0 0 8px; font-size: 1.1rem; }
+code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.82rem; }
+pre { background: var(--chip); padding: 12px; border-radius: 8px; overflow-x: auto; margin: 10px 0 0; }
+.stack-bar {
+  position: fixed; left: 50%; transform: translateX(-50%); bottom: 14px; z-index: 50;
+  display: none; align-items: center; flex-wrap: wrap; gap: 8px; max-width: calc(100% - 24px);
+  background: var(--surface); border: 1px solid var(--accent); border-radius: 999px;
+  padding: 8px 14px; box-shadow: 0 10px 28px rgba(15, 23, 42, 0.18); font-size: 0.84rem;
+}
+.stack-bar.show { display: flex; }
+footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.84rem; }
+</style>
+</head>
+<body>
+<main>
+  <nav class="nav">
+    <div><a href="../../">All Directories</a> / <a href="../">Awesome AI DevTools</a> / <strong>Other AI DevTools</strong></div>
+    <div class="nav-links">
+      <a href="https://github.com/buttercannfly/awesome-ai-devtools">⭐ Star awesome-ai-devtools</a>
+      <a href="../feed.xml">📡 RSS</a>
+      <a href="https://github.com/buttercannfly/awesome-ai-devtools/issues/new?template=submit.yml">Submit Entry</a>
+    </div>
+  </nav>
+  <header>
+    <h1>🛠️ Other AI DevTools</h1>
+    <p>6 live-verified open-source tools in <strong>Awesome AI DevTools</strong> — sorted by stars, checked weekly for dead links &amp; maintenance activity.</p>
+    <div class="btn-row">
+      <a class="btn btn-star" href="https://github.com/buttercannfly/awesome-ai-devtools">⭐ Star awesome-ai-devtools</a>
+      <a class="btn" href="../">← Full Awesome AI DevTools</a>
+      <a class="btn" href="../feed.xml">📡 RSS Feed</a>
+    </div>
+  </header>
+
+  <div class="pills"><a class="pill" href="../">All (90)</a>
+<a class="pill" href="../cli-coding-agents/">CLI &amp; Terminal Coding Agents (66)</a>
+<a class="pill" href="../ide-extensions/">AI IDEs &amp; Editor Extensions (6)</a>
+<a class="pill" href="../agent-skills-plugins/">Cross-Agent Skills &amp; Plugins (5)</a>
+<a class="pill" href="../sdks-gateways/">LLM SDKs, Routers &amp; Gateways (4)</a>
+<a class="pill" href="../local-inference-infra/">Local Inference &amp; AI Infrastructure (3)</a>
+<a class="pill active" href="../other/">Other AI DevTools (6)</a></div>
+  <div class="controls">
+    <input id="q" type="search" placeholder="Filter Other AI DevTools..." />
+    <select id="sortBy">
+      <option value="stars">Sort: Stars</option>
+      <option value="added">Sort: Recently added</option>
+      <option value="rising">Sort: 7d Rising</option>
+      <option value="pushed">Sort: Recently updated</option>
+      <option value="name">Sort: Name</option>
+    </select>
+  </div>
+  <div id="quickFilters" class="pills">
+    <button class="pill active" type="button" data-quick="all">All</button>
+    <button class="pill" type="button" data-quick="remote">🌐 Remote / Hosted</button>
+    <button class="pill" type="button" data-quick="oss">💻 Open Source</button>
+    <button class="pill" type="button" data-quick="new">🆕 Added ≤7d</button>
+  </div>
+  <p id="status" class="count-line">6 live-verified entries.</p>
+  <section id="list" class="entry-list"><article class="entry" id="medusa" data-dir="awesome-ai-devtools" data-cat="other" data-remote="0" data-oss="1" data-rising="0" data-stars="37801" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="medusa" data-search="medusa the world&#39;s most flexible commerce platform for agents and developers ai-coding ai-tools commerce e-commerce typescript other">
+      <div class="entry-top">
+        <h3><a href="https://github.com/medusajs/medusa" rel="noopener">medusa</a></h3>
+        <span class="badge">★37.8k</span>
+      </div>
+      <p>The world&#39;s most flexible commerce platform for agents and developers</p>
+      <div class="meta"><span class="chip">TypeScript</span><span class="chip">#ai-coding</span><span class="chip">#ai-tools</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="medusa" data-stack-name="medusa" data-stack-url="https://github.com/medusajs/medusa" data-stack-dir="Awesome AI DevTools">+ Stack</button></div>
+    </article>
+<article class="entry" id="ohmygame" data-dir="awesome-ai-devtools" data-cat="other" data-remote="0" data-oss="1" data-rising="0" data-stars="6594" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="ohmygame" data-search="ohmygame the open-source studio for making games with ai. your own one-person game studio. everything you need to make games with ai, in one app. game canvas. bring your own key. ai-coding ai-coding-agent ai-game-design ai-game-dev typescript other">
+      <div class="entry-top">
+        <h3><a href="https://github.com/WhiteTowerAI/ohmygame" rel="noopener">ohmygame</a></h3>
+        <span class="badge">★6.6k</span>
+      </div>
+      <p>The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas. Bring your own key.</p>
+      <div class="meta"><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#ai-coding</span><span class="chip">#ai-coding-agent</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="ohmygame" data-stack-name="ohmygame" data-stack-url="https://github.com/WhiteTowerAI/ohmygame" data-stack-dir="Awesome AI DevTools">+ Stack</button></div>
+    </article>
+<article class="entry" id="codenomad" data-dir="awesome-ai-devtools" data-cat="other" data-remote="0" data-oss="1" data-rising="0" data-stars="2715" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="codenomad" data-search="codenomad the native rust opencode client for developers agentic-coding ai ai-coding coding-agent rust other">
+      <div class="entry-top">
+        <h3><a href="https://github.com/NeuralNomadsAI/CodeNomad" rel="noopener">CodeNomad</a></h3>
+        <span class="badge">★2.7k</span>
+      </div>
+      <p>The Native Rust OpenCode Client for Developers</p>
+      <div class="meta"><span class="chip">Rust</span><span class="chip">MIT</span><span class="chip">#agentic-coding</span><span class="chip">#ai</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="codenomad" data-stack-name="CodeNomad" data-stack-url="https://github.com/NeuralNomadsAI/CodeNomad" data-stack-dir="Awesome AI DevTools">+ Stack</button></div>
+    </article>
+<article class="entry" id="holyclaude" data-dir="awesome-ai-devtools" data-cat="other" data-remote="0" data-oss="1" data-rising="0" data-stars="2698" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-20" data-name="holyclaude" data-search="holyclaude ai coding workstation: claude code + web ui + 8 ai clis + headless browser + 50+ tools ai ai-coding anthropic claude javascript other">
+      <div class="entry-top">
+        <h3><a href="https://github.com/CoderLuii/HolyClaude" rel="noopener">HolyClaude</a></h3>
+        <span class="badge">★2.7k</span>
+      </div>
+      <p>AI coding workstation: Claude Code + web UI + 8 AI CLIs + headless browser + 50+ tools</p>
+      <div class="meta"><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#ai</span><span class="chip">#ai-coding</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="holyclaude" data-stack-name="HolyClaude" data-stack-url="https://github.com/CoderLuii/HolyClaude" data-stack-dir="Awesome AI DevTools">+ Stack</button></div>
+    </article>
+<article class="entry" id="lamsa-agent" data-dir="awesome-ai-devtools" data-cat="other" data-remote="0" data-oss="1" data-rising="0" data-stars="1" data-verified="0" data-added="2026-12-21" data-pushed="2026-12-20" data-name="lamsa agent" data-search="lamsa agent open-source android mobile coding workspace and ai assistant with plan (read-only analysis) and build (local workspace edits with checkpoints) modes, byok multi-model support, mcp connectors, and arabic rtl/english ui. android coding-agent mcp kotlin kotlin other">
+      <div class="entry-top">
+        <h3><a href="https://github.com/atr7a/Lamsa" rel="noopener">Lamsa Agent</a></h3>
+        <span class="badge">★1</span>
+      </div>
+      <p>Open-source Android mobile coding workspace and AI assistant with Plan (read-only analysis) and Build (local workspace edits with checkpoints) modes, BYOK multi-model support, MCP connectors, and Arabic RTL/English UI.</p>
+      <div class="meta"><span class="chip">Kotlin</span><span class="chip">MIT</span><span class="chip">#android</span><span class="chip">#coding-agent</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="lamsa-agent" data-stack-name="Lamsa Agent" data-stack-url="https://github.com/atr7a/Lamsa" data-stack-dir="Awesome AI DevTools">+ Stack</button></div>
+    </article>
+<article class="entry" id="60db" data-dir="awesome-ai-devtools" data-cat="other" data-remote="0" data-oss="1" data-rising="0" data-stars="0" data-verified="0" data-added="2026-12-22" data-pushed="2026-11-12" data-name="60db" data-search="60db voice ai api for developers: streaming text to speech, speech to text with speaker labels, voice cloning and agent memory. offers a rest api, websocket streaming, sdks and an mcp server. text-to-speech speech-to-text voice-api mcp typescript other">
+      <div class="entry-top">
+        <h3><a href="https://60db.ai/" rel="noopener">60db</a></h3>
+        <span class="badge">★0</span>
+      </div>
+      <p>Voice AI API for developers: streaming text to speech, speech to text with speaker labels, voice cloning and agent memory. Offers a REST API, WebSocket streaming, SDKs and an MCP server.</p>
+      <div class="meta"><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#text-to-speech</span><span class="chip">#speech-to-text</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="60db" data-stack-name="60db" data-stack-url="https://60db.ai" data-stack-dir="Awesome AI DevTools">+ Stack</button></div>
+    </article></section>
+
+  <footer>
+    Part of <a href="../../">buttercannfly/awesome</a> · <a href="../">Awesome AI DevTools</a> · Updated 2026-12-22
+  </footer>
+</main>
+<div id="stackBar" class="stack-bar" role="region" aria-label="My Stack">
+  <strong>My Stack:</strong> <span id="stackCount">0 saved</span>
+  <button id="copyStackLink" class="mini-btn" type="button">Share Link</button>
+  <button id="copyStackMd" class="mini-btn" type="button">Copy Markdown</button>
+  <button id="clearStack" class="mini-btn" type="button">Clear</button>
+</div>
+<script>
+(function(){
+  const STACK_KEY = 'awesome_my_stack_v1';
+  const bar = document.getElementById('stackBar');
+  const barCount = document.getElementById('stackCount');
+
+  function loadStack(){
+    try { return JSON.parse(localStorage.getItem(STACK_KEY) || '[]'); } catch { return []; }
+  }
+  function saveStack(list){
+    try { localStorage.setItem(STACK_KEY, JSON.stringify(list)); } catch {}
+  }
+  function flashText(btn, label){
+    const prev = btn.textContent;
+    btn.textContent = label;
+    setTimeout(() => { btn.textContent = prev; }, 1400);
+  }
+  async function copyText(text, btn, okLabel){
+    try {
+      await navigator.clipboard.writeText(text);
+      if (btn) flashText(btn, okLabel || 'Copied!');
+    } catch {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); if (btn) flashText(btn, okLabel || 'Copied!'); } catch {}
+      document.body.removeChild(ta);
+    }
+  }
+  function syncStackUI(){
+    const list = loadStack();
+    const slugs = new Set(list.map(x => x.slug));
+    for (const btn of document.querySelectorAll('[data-stack-slug]')) {
+      const inStack = slugs.has(btn.dataset.stackSlug);
+      btn.classList.toggle('active', inStack);
+      btn.textContent = inStack ? '✓ Stacked' : '+ Stack';
+    }
+    if (bar && barCount) {
+      barCount.textContent = list.length + ' saved';
+      bar.classList.toggle('show', list.length > 0);
+    }
+  }
+
+  document.addEventListener('click', (e) => {
+    const copyBtn = e.target.closest('[data-copy]');
+    if (copyBtn) {
+      copyText(copyBtn.dataset.copy, copyBtn, '✓ Copied');
+      return;
+    }
+    const mcpBtn = e.target.closest('[data-mcp-slug]');
+    if (mcpBtn) {
+      const slug = mcpBtn.dataset.mcpSlug;
+      const url = mcpBtn.dataset.mcpUrl;
+      const isRemote = mcpBtn.dataset.mcpRemote === '1';
+      const snippet = isRemote
+        ? 'claude mcp add --transport http ' + slug + ' ' + url
+        : JSON.stringify({ mcpServers: { [slug]: { url } } }, null, 2);
+      copyText(snippet, mcpBtn, isRemote ? '✓ Copied CLI' : '✓ Copied Config');
+      return;
+    }
+    const stackBtn = e.target.closest('[data-stack-slug]');
+    if (stackBtn) {
+      const slug = stackBtn.dataset.stackSlug;
+      const list = loadStack();
+      const idx = list.findIndex(x => x.slug === slug);
+      if (idx >= 0) {
+        list.splice(idx, 1);
+      } else {
+        list.push({
+          slug,
+          name: stackBtn.dataset.stackName || slug,
+          url: stackBtn.dataset.stackUrl || '',
+          dir: stackBtn.dataset.stackDir || '',
+        });
+      }
+      saveStack(list);
+      syncStackUI();
+      return;
+    }
+    if (e.target.closest('#copyStackMd')) {
+      const list = loadStack();
+      const md = '## My Open-Source Stack\n\n' + list.map(x => '- [' + x.name + '](' + x.url + ') (' + x.dir + ')').join('\n') + '\n\n_Curated via https://buttercannfly.github.io/awesome/_';
+      copyText(md, e.target.closest('#copyStackMd'), '✓ Copied MD');
+      return;
+    }
+    if (e.target.closest('#copyStackLink')) {
+      const list = loadStack();
+      const shareUrl = 'https://buttercannfly.github.io/awesome/?stack=' + encodeURIComponent(list.map(x => x.slug).join(','));
+      copyText(shareUrl, e.target.closest('#copyStackLink'), '✓ Copied Link');
+      return;
+    }
+    if (e.target.closest('#clearStack')) {
+      saveStack([]);
+      syncStackUI();
+    }
+  });
+
+  syncStackUI();
+  window.__awesomeSyncStackUI = syncStackUI;
+})();
+</script>
+<script>
+(function(){
+  const qEl = document.getElementById('q');
+  const sortEl = document.getElementById('sortBy');
+  const quickEl = document.getElementById('quickFilters');
+  const dirEl = document.getElementById('dirSelect');
+  const listEl = document.getElementById('list');
+  const statusEl = document.getElementById('status');
+  if (!listEl) return;
+  const items = Array.from(listEl.children);
+  const weekCutoff = new Date(Date.now() - 7 * 86400000).toISOString().slice(0, 10);
+  let activeQuick = 'all';
+
+  function update(){
+    const q = qEl ? qEl.value.trim().toLowerCase() : '';
+    const tokens = q ? q.split(/\s+/).filter(Boolean) : [];
+    const sort = sortEl ? sortEl.value : 'stars';
+    const dirVal = dirEl ? dirEl.value : '';
+    let shown = 0;
+
+    const sorted = items.slice().sort((a,b) => {
+      if (sort === 'added') {
+        const ad = String(b.dataset.added||'').localeCompare(String(a.dataset.added||''));
+        if (ad !== 0) return ad;
+        return Number(b.dataset.stars||-1) - Number(a.dataset.stars||-1);
+      }
+      if (sort === 'rising') {
+        const rd = Number(b.dataset.rising||0) - Number(a.dataset.rising||0);
+        if (rd !== 0) return rd;
+        return String(b.dataset.pushed||'').localeCompare(String(a.dataset.pushed||''));
+      }
+      if (sort === 'pushed') return String(b.dataset.pushed||'').localeCompare(String(a.dataset.pushed||''));
+      if (sort === 'name') return String(a.dataset.name||'').localeCompare(String(b.dataset.name||''));
+      const bv = Number(b.dataset.verified||0);
+      const av = Number(a.dataset.verified||0);
+      if (bv !== av) return bv - av;
+      return Number(b.dataset.stars||-1) - Number(a.dataset.stars||-1);
+    });
+
+    for (const el of sorted) {
+      const dirOk = !dirVal || el.dataset.dir === dirVal;
+      let qkOk = true;
+      if (activeQuick === 'remote') qkOk = el.dataset.remote === '1';
+      else if (activeQuick === 'oss') qkOk = el.dataset.oss === '1';
+      else if (activeQuick === 'new') qkOk = (el.dataset.added || '') >= weekCutoff;
+      else if (activeQuick === 'rising') qkOk = Number(el.dataset.rising || 0) > 0;
+      const hay = el.dataset.search || '';
+      const qOk = tokens.every(t => hay.includes(t));
+      const vis = dirOk && qkOk && qOk;
+      el.style.display = vis ? '' : 'none';
+      if (vis) shown++;
+      listEl.appendChild(el);
+    }
+    if (statusEl) statusEl.textContent = 'Showing ' + shown + ' of ' + items.length + ' live-verified entries.';
+  }
+
+  if (qEl) qEl.addEventListener('input', update);
+  if (sortEl) sortEl.addEventListener('change', update);
+  if (dirEl) dirEl.addEventListener('change', update);
+  if (quickEl) {
+    quickEl.addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-quick]');
+      if (!btn) return;
+      activeQuick = btn.dataset.quick || 'all';
+      for (const b of quickEl.querySelectorAll('button[data-quick]')) b.classList.toggle('active', b === btn);
+      update();
+    });
+  }
+  const initQ = new URLSearchParams(location.search).get('q');
+  if (initQ && qEl) { qEl.value = initQ; update(); }
+})();
+</script>
+</body>
+</html>

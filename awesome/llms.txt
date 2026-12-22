@@ -1,23 +1,26 @@
-# CI-Curated Open-Source Awesome Directories (buttercannfly)
+# Live-Verified Open-Source Awesome Directories (buttercannfly)
 
-> 1204 live-verified open-source entries across 11 GitHub awesome directories with automated HTTP reachability, non-archived/non-fork repository health checks, weekly metadata refreshes, and machine-readable JSON indexes.
+> 1204 live-verified, dead-link-free open-source entries across 11 GitHub awesome directories with weekly star velocity, RSS feeds, copy-paste MCP configs, and a free zero-install Remote MCP endpoint.
 
-## Unified Endpoints
+## Unified Consumer & Agent Endpoints
 - Searchable Web Hub: https://buttercannfly.github.io/awesome/
+- Fresh Releases Radar: https://buttercannfly.github.io/awesome/new/
+- Rising Projects Radar: https://buttercannfly.github.io/awesome/rising/
+- RSS Feed (all directories): https://buttercannfly.github.io/awesome/feed.xml
+- Zero-Install Remote MCP Server (Streamable HTTP): https://awesome-directory-mcp.aipexassistant.workers.dev/mcp
 - Full JSON Catalog (1204 entries): https://buttercannfly.github.io/awesome/data/catalog.json
-- MCP Server (search & pre-flight check): https://github.com/buttercannfly/awesome-directory-mcp
-- Submitter Agent Skill (audit backlog before submitting): https://github.com/buttercannfly/awesome-submitter-skill
+- MCP Repo (Remote + stdio): https://github.com/buttercannfly/awesome-directory-mcp
 - Sitemap: https://buttercannfly.github.io/sitemap.xml
 
 ## Directories
-- [Awesome MCP Servers](https://buttercannfly.github.io/awesome/mcp-servers/) (175 entries) — GitHub: https://github.com/buttercannfly/awesome-mcp-servers | Index: https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/index.json | MCP Servers, Clients, Gateways & SDKs
-- [Awesome Claude Code](https://buttercannfly.github.io/awesome/claude-code/) (94 entries) — GitHub: https://github.com/buttercannfly/awesome-claude-code | Index: https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json | Claude Code Skills, Subagents, Hooks & Plugins
-- [Awesome AI Agents](https://buttercannfly.github.io/awesome/ai-agents/) (90 entries) — GitHub: https://github.com/buttercannfly/awesome-ai-agents | Index: https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json | Autonomous Agents, Browser Agents & Multi-Agent Frameworks
-- [Awesome AI Tools](https://buttercannfly.github.io/awesome/ai-tools/) (103 entries) — GitHub: https://github.com/buttercannfly/awesome-ai-tools | Index: https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json | AI SaaS, Indie Apps, Media, Automation & Growth Tools
-- [Awesome AI DevTools](https://buttercannfly.github.io/awesome/ai-devtools/) (90 entries) — GitHub: https://github.com/buttercannfly/awesome-ai-devtools | Index: https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json | CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra
-- [Awesome Games](https://buttercannfly.github.io/awesome/games/) (151 entries) — GitHub: https://github.com/buttercannfly/awesome-games | Index: https://raw.githubusercontent.com/buttercannfly/awesome-games/main/index.json | Browser/HTML5 Games, AI/Vibe-Coded Games, Indie & Open-Source Games
-- [Awesome SEO Tools](https://buttercannfly.github.io/awesome/seo-tools/) (133 entries) — GitHub: https://github.com/buttercannfly/awesome-seo-tools | Index: https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json | Technical SEO, GEO/AI Search, Rank Trackers & Growth Tools
-- [Awesome AI Skills](https://buttercannfly.github.io/awesome/ai-skills/) (135 entries) — GitHub: https://github.com/buttercannfly/awesome-ai-skills | Index: https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json | Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw & Antigravity
-- [Awesome Vibe Coding](https://buttercannfly.github.io/awesome/vibe-coding/) (75 entries) — GitHub: https://github.com/buttercannfly/awesome-vibe-coding | Index: https://raw.githubusercontent.com/buttercannfly/awesome-vibe-coding/main/index.json | AI App Builders, Coding Harnesses, Boilerplates & Vibe-Coded Apps
-- [Awesome SaaS Directories](https://buttercannfly.github.io/awesome/saas-directories/) (77 entries) — GitHub: https://github.com/buttercannfly/awesome-saas-directories | Index: https://raw.githubusercontent.com/buttercannfly/awesome-saas-directories/main/index.json | SaaS Launch Platforms, AI Directories & Indie Distribution Sites
-- [Awesome Chrome Extensions](https://buttercannfly.github.io/awesome/chrome-extensions/) (81 entries) — GitHub: https://github.com/buttercannfly/awesome-chrome-extensions | Index: https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/index.json | AI Browser Copilots, DevTools, Productivity & Privacy Chrome Extensions
+- [Awesome MCP Servers](https://buttercannfly.github.io/awesome/mcp-servers/) (175 entries) — GitHub: https://github.com/buttercannfly/awesome-mcp-servers | RSS: https://buttercannfly.github.io/awesome/mcp-servers/feed.xml | Index: https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/index.json
+- [Awesome Claude Code](https://buttercannfly.github.io/awesome/claude-code/) (94 entries) — GitHub: https://github.com/buttercannfly/awesome-claude-code | RSS: https://buttercannfly.github.io/awesome/claude-code/feed.xml | Index: https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json
+- [Awesome AI Agents](https://buttercannfly.github.io/awesome/ai-agents/) (90 entries) — GitHub: https://github.com/buttercannfly/awesome-ai-agents | RSS: https://buttercannfly.github.io/awesome/ai-agents/feed.xml | Index: https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json
+- [Awesome AI Tools](https://buttercannfly.github.io/awesome/ai-tools/) (103 entries) — GitHub: https://github.com/buttercannfly/awesome-ai-tools | RSS: https://buttercannfly.github.io/awesome/ai-tools/feed.xml | Index: https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json
+- [Awesome AI DevTools](https://buttercannfly.github.io/awesome/ai-devtools/) (90 entries) — GitHub: https://github.com/buttercannfly/awesome-ai-devtools | RSS: https://buttercannfly.github.io/awesome/ai-devtools/feed.xml | Index: https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json
+- [Awesome Games](https://buttercannfly.github.io/awesome/games/) (151 entries) — GitHub: https://github.com/buttercannfly/awesome-games | RSS: https://buttercannfly.github.io/awesome/games/feed.xml | Index: https://raw.githubusercontent.com/buttercannfly/awesome-games/main/index.json
+- [Awesome SEO Tools](https://buttercannfly.github.io/awesome/seo-tools/) (133 entries) — GitHub: https://github.com/buttercannfly/awesome-seo-tools | RSS: https://buttercannfly.github.io/awesome/seo-tools/feed.xml | Index: https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json
+- [Awesome AI Skills](https://buttercannfly.github.io/awesome/ai-skills/) (135 entries) — GitHub: https://github.com/buttercannfly/awesome-ai-skills | RSS: https://buttercannfly.github.io/awesome/ai-skills/feed.xml | Index: https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json
+- [Awesome Vibe Coding](https://buttercannfly.github.io/awesome/vibe-coding/) (75 entries) — GitHub: https://github.com/buttercannfly/awesome-vibe-coding | RSS: https://buttercannfly.github.io/awesome/vibe-coding/feed.xml | Index: https://raw.githubusercontent.com/buttercannfly/awesome-vibe-coding/main/index.json
+- [Awesome SaaS Directories](https://buttercannfly.github.io/awesome/saas-directories/) (77 entries) — GitHub: https://github.com/buttercannfly/awesome-saas-directories | RSS: https://buttercannfly.github.io/awesome/saas-directories/feed.xml | Index: https://raw.githubusercontent.com/buttercannfly/awesome-saas-directories/main/index.json
+- [Awesome Chrome Extensions](https://buttercannfly.github.io/awesome/chrome-extensions/) (81 entries) — GitHub: https://github.com/buttercannfly/awesome-chrome-extensions | RSS: https://buttercannfly.github.io/awesome/chrome-extensions/feed.xml | Index: https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/index.json

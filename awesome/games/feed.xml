@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Awesome Games — Live-Verified Feed</title>
+  <link>https://buttercannfly.github.io/awesome/games/</link>
+  <description>Live-verified directory of open-source browser games, HTML5 puzzles, indie builds &amp; game engines — dead-link-free, searchable web UI &amp; RSS.</description>
+  <language>en-us</language>
+  <lastBuildDate>Tue, 22 Dec 2026 13:54:59 GMT</lastBuildDate>
+  <atom:link href="https://buttercannfly.github.io/awesome/games/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Bopbop</title>
+    <link>https://www.bopbop.toys/</link>
+    <guid isPermaLink="false">awesome-games:bopbop</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>A collection of browser toys where players pop bubbles, scrub rugs and hatch chicks using taps or drags, with sound effects for each action. Source: https://www.bopbop.toys/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#bopbop</comments>
+  </item>
+  <item>
+    <title>SameRound</title>
+    <link>https://sameroundgames.com/</link>
+    <guid isPermaLink="false">awesome-games:sameround</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Curated directory of 30 instant-play browser games to play with friends across shared daily challenges, shareable score grids, and live rooms. Source: https://sameroundgames.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#sameround</comments>
+  </item>
+  <item>
+    <title>Puzzle Fern</title>
+    <link>https://puzzlefern.com</link>
+    <guid isPermaLink="false">awesome-games:puzzle-fern</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>24 free deterministic browser logic, number, and word puzzles including Nonogram, Hashi, Suguru, Nurikabe, and Slitherlink, plus a line-logic solver. Source: https://puzzlefern.com</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#puzzle-fern</comments>
+  </item>
+  <item>
+    <title>Wonderlings</title>
+    <link>https://i18n.koudaiclick.com/</link>
+    <guid isPermaLink="false">awesome-games:wonderlings</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>An idle RPG for desktop and mobile browsers. Aim a ball to catch creatures, then put a creature and its evolution on the same team. Play as a guest for free. Beta progress resets at launch. Source: https://i18n.koudaiclick.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#wonderlings</comments>
+  </item>
+  <item>
+    <title>World Mog Battle</title>
+    <link>https://worldmogbattle.pages.dev/</link>
+    <guid isPermaLink="false">awesome-games:world-mog-battle</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Browser game where every country competes with its players&#39; selfies, rated on-device. Every 12 hours the weakest country falls and is annexed by a neighbour. Source: https://worldmogbattle.pages.dev/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#world-mog-battle</comments>
+  </item>
+  <item>
+    <title>Godot Engine</title>
+    <link>https://github.com/godotengine/godot</link>
+    <guid isPermaLink="false">awesome-games:godot</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Feature-packed, cross-platform, MIT-licensed 2D and 3D open-source game engine supporting Web/HTML5 export. (★122k) [C++] Source: https://github.com/godotengine/godot</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#godot</comments>
+  </item>
+  <item>
+    <title>Mindustry</title>
+    <link>https://github.com/Anuken/Mindustry</link>
+    <guid isPermaLink="false">awesome-games:mindustry</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Open-source cross-platform automation tower-defense and sandbox factory-building game with multiplayer and mods. (★30.2k) [Java] Source: https://github.com/Anuken/Mindustry</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#mindustry</comments>
+  </item>
+  <item>
+    <title>Lichess</title>
+    <link>https://github.com/lichess-org/lila</link>
+    <guid isPermaLink="false">awesome-games:lichess</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free, ad-free, open-source online multiplayer chess server and web platform powered by Scala and WebSockets. (★19.2k) [Scala] Source: https://github.com/lichess-org/lila</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#lichess</comments>
+  </item>
+  <item>
+    <title>2048</title>
+    <link>https://github.com/gabrielecirulli/2048</link>
+    <guid isPermaLink="false">awesome-games:2048</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Classic open-source sliding tile puzzle browser game built with lightweight HTML, CSS, and JavaScript. (★13.5k) [JavaScript] Source: https://github.com/gabrielecirulli/2048</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#2048</comments>
+  </item>
+  <item>
+    <title>Egret Core</title>
+    <link>https://github.com/egret-labs/egret-core</link>
+    <guid isPermaLink="false">awesome-games:egret-core</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Egret is a brand new open mobile game and application engine which allows you to quickly build mobile games and apps on Android,iOS and Windows. (★4k) [JavaScript] Source: https://github.com/egret-labs/egret-core</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#egret-core</comments>
+  </item>
+  <item>
+    <title>OpenFrontIO</title>
+    <link>https://github.com/openfrontio/OpenFrontIO</link>
+    <guid isPermaLink="false">awesome-games:openfrontio</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Online browser-based RTS game (★3k) [TypeScript] Source: https://github.com/openfrontio/OpenFrontIO</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#openfrontio</comments>
+  </item>
+  <item>
+    <title>Biomes Game</title>
+    <link>https://github.com/ill-inc/biomes-game</link>
+    <guid isPermaLink="false">awesome-games:biomes-game</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Biomes is an open source sandbox MMORPG built for the web using web technologies such as Next.js, Typescript, React and WebAssembly. (★2.7k) [TypeScript] Source: https://github.com/ill-inc/biomes-game</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#biomes-game</comments>
+  </item>
+  <item>
+    <title>Hextris</title>
+    <link>https://github.com/Hextris/hextris</link>
+    <guid isPermaLink="false">awesome-games:hextris</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Fast-paced open-source HTML5 puzzle game inspired by Tetris where players rotate a hexagon to match falling blocks. (★2.5k) [JavaScript] Source: https://github.com/Hextris/hextris</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#hextris</comments>
+  </item>
+  <item>
+    <title>Cube Composer</title>
+    <link>https://github.com/sharkdp/cube-composer</link>
+    <guid isPermaLink="false">awesome-games:cube-composer</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>A puzzle game inspired by functional programming (★2.1k) [PureScript] Source: https://github.com/sharkdp/cube-composer</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#cube-composer</comments>
+  </item>
+  <item>
+    <title>AncientBeast</title>
+    <link>https://github.com/FreezingMoon/AncientBeast</link>
+    <guid isPermaLink="false">awesome-games:ancientbeast</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>The Turn Based Strategy Game/eSport. Master your beasts! (★1.9k) [TypeScript] Source: https://github.com/FreezingMoon/AncientBeast</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#ancientbeast</comments>
+  </item>
+  <item>
+    <title>yulegeyu</title>
+    <link>https://github.com/liyupi/yulegeyu</link>
+    <guid isPermaLink="false">awesome-games:yulegeyu</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>鱼了个鱼（yulegeyu）是程序员鱼皮基于 Vue 3、TypeScript、Vite 与 Ant Design Vue 实现的纯前端开源三消 H5 网页小游戏，完整复刻了热门叠层消除游戏羊了个羊的核心玩法。游戏内置 4 种预设难度并支持深度自定义关卡参数，允许玩家自由替换方块图案、无广告畅玩、无限使用撤回移出洗牌等辅助道具且保证可以顺利通关。项目在核心算法层面清晰实现了全局参数抽取、24x24... (★1.8k) [TypeScript] Source: https://github.com/liyupi/yulegeyu</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#yulegeyu</comments>
+  </item>
+  <item>
+    <title>Hypersomnia</title>
+    <link>https://github.com/TeamHypersomnia/Hypersomnia</link>
+    <guid isPermaLink="false">awesome-games:hypersomnia</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Multiplayer top-down shooter made from scratch in C++. Web version: https://play.hypersomnia.io Made in 🇵🇱 (★1.7k) [C++] Source: https://github.com/TeamHypersomnia/Hypersomnia</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#hypersomnia</comments>
+  </item>
+  <item>
+    <title>pacman</title>
+    <link>https://github.com/mumuy/pacman</link>
+    <guid isPermaLink="false">awesome-games:pacman</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>基于HTML5的吃豆人游戏 - 经典游戏开发样例_Pacman based on HTML5 (★1.6k) [JavaScript] Source: https://github.com/mumuy/pacman</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#pacman</comments>
+  </item>
+  <item>
+    <title>k8sgames</title>
+    <link>https://github.com/rohitg00/k8sgames</link>
+    <guid isPermaLink="false">awesome-games:k8sgames</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Learn Kubernetes by playing. Deploy pods, fix CrashLoopBackOff, type real kubectl commands: 3D browser game, no install needed. (★1.5k) [JavaScript] Source: https://github.com/rohitg00/k8sgames</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#k8sgames</comments>
+  </item>
+  <item>
+    <title>daxigua</title>
+    <link>https://github.com/liyupi/daxigua</link>
+    <guid isPermaLink="false">awesome-games:daxigua</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>合成大西瓜（daxigua）开源魔改与快速发布项目由程序员鱼皮整理制作，基于 Cocos2d-js 物理引擎与 Canvas 刚体碰撞实现经典的合成大西瓜 H5 休闲网页小游戏，并提供开箱即用的零代码魔改配置方案。开发者与普通玩家无需修改复杂源码，只需调整 extraSettings.js... (★1.4k) [JavaScript] Source: https://github.com/liyupi/daxigua</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#daxigua</comments>
+  </item>
+  <item>
+    <title>One Html Page Challenge</title>
+    <link>https://github.com/Metroxe/one-html-page-challenge</link>
+    <guid isPermaLink="false">awesome-games:one-html-page-challenge</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Can you create something cool without modern tools? (★1.4k) [HTML] Source: https://github.com/Metroxe/one-html-page-challenge</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#one-html-page-challenge</comments>
+  </item>
+  <item>
+    <title>Mykonos Island Voxels</title>
+    <link>https://github.com/boona13/mykonos-island-voxels</link>
+    <guid isPermaLink="false">awesome-games:mykonos-island-voxels</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>A browser-based isometric island builder with the soft, sun-bleached look of Mykonos. Vanilla ES modules, no bundler, mobile-friendly. (★1.1k) [JavaScript] Source: https://github.com/boona13/mykonos-island-voxels</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#mykonos-island-voxels</comments>
+  </item>
+  <item>
+    <title>Ts Redalert2</title>
+    <link>https://github.com/huangkaoya/ts-redalert2</link>
+    <guid isPermaLink="false">awesome-games:ts-redalert2</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>红色警戒2（红警2）开源网页版 RTS 引擎，支持遭遇战、录像和弹幕互动，尤里的复仇适配中。用 Vite 快速调试 Three.js 特效，面向大地图与万级单位场景优化。Open-source TypeScript RTS engine for Command &amp; Conquer: Red Alert 2 (RA2). Browser reimplementation with Three.js, WebGL and... (★1.1k) [TypeScript] Source: https://github.com/huangkaoya/ts-redalert2</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#ts-redalert2</comments>
+  </item>
+  <item>
+    <title>Phaser3 Typescript</title>
+    <link>https://github.com/digitsensitive/phaser3-typescript</link>
+    <guid isPermaLink="false">awesome-games:phaser3-typescript</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Phaser 3 and TypeScript (★1k) [TypeScript] Source: https://github.com/digitsensitive/phaser3-typescript</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#phaser3-typescript</comments>
+  </item>
+  <item>
+    <title>Rea Games</title>
+    <link>https://github.com/erkamyaman/rea-games</link>
+    <guid isPermaLink="false">awesome-games:rea-games</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format. (★882) [JavaScript] Source: https://github.com/erkamyaman/rea-games</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#rea-games</comments>
+  </item>
+  <item>
+    <title>Kaetram Open</title>
+    <link>https://github.com/Kaetram/Kaetram-Open</link>
+    <guid isPermaLink="false">awesome-games:kaetram-open</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Kaetram is an open-source 2D HTML5 MMORPG. It is an extended version of BrowserQuest (BQ). (★764) [TypeScript] Source: https://github.com/Kaetram/Kaetram-Open</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#kaetram-open</comments>
+  </item>
+  <item>
+    <title>Aurora OS.Js</title>
+    <link>https://github.com/mental-os/Aurora-OS.js</link>
+    <guid isPermaLink="false">awesome-games:aurora-os-js</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Aurora OS.js — extensible web OS game and hacking simulator framework for developers and gamers. Virtual OS experience with scripting, apps, terminals &amp; sandboxed gameplay, set in the mental.os() universe. (★760) [TypeScript] Source: https://github.com/mental-os/Aurora-OS.js</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#aurora-os-js</comments>
+  </item>
+  <item>
+    <title>leonida</title>
+    <link>https://github.com/bridge-mind/leonida</link>
+    <guid isPermaLink="false">awesome-games:leonida</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>LEONIDA — a GTA VI-style open-world crime sandbox that runs in the browser (Three.js + Rapier). Non-commercial fan project. (★743) [TypeScript] Source: https://github.com/bridge-mind/leonida</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#leonida</comments>
+  </item>
+  <item>
+    <title>ion.sound</title>
+    <link>https://github.com/IonDen/ion.sound</link>
+    <guid isPermaLink="false">awesome-games:ion-sound</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>JavaScript plugin for playing sounds and music in browsers (★710) [JavaScript] Source: https://github.com/IonDen/ion.sound</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#ion-sound</comments>
+  </item>
+  <item>
+    <title>InternalBeyond</title>
+    <link>https://github.com/Sui-IB/InternalBeyond</link>
+    <guid isPermaLink="false">awesome-games:internalbeyond</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>【Project-IB】边界之外：离线运行的单文件个人网站式项目，旨于维系情感的连续性。A single-file offline personal website, built to sustain the continuity of feeling. (★707) [HTML] Source: https://github.com/Sui-IB/InternalBeyond</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#internalbeyond</comments>
+  </item>
+</channel>
+</rss>

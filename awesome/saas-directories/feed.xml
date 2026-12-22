@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Awesome SaaS Directories — Live-Verified Feed</title>
+  <link>https://buttercannfly.github.io/awesome/saas-directories/</link>
+  <description>Live-verified directory of open-source SaaS alternatives, launch platforms &amp; indie maker tools — dead-link-free, searchable UI &amp; RSS.</description>
+  <language>en-us</language>
+  <lastBuildDate>Tue, 22 Dec 2026 13:54:59 GMT</lastBuildDate>
+  <atom:link href="https://buttercannfly.github.io/awesome/saas-directories/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>SitePatent</title>
+    <link>https://sitepatent.com/</link>
+    <guid isPermaLink="false">awesome-saas-directories:sitepatent</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>Discovery platform for startups, tools and online products, organized by category and tech stack, with a launch calendar and alternatives pages. Free listing needs a badge and waits 30+ days; paid plans from $21. Source: https://sitepatent.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#sitepatent</comments>
+  </item>
+  <item>
+    <title>CodeTrendy</title>
+    <link>https://codetrendy.com/</link>
+    <guid isPermaLink="false">awesome-saas-directories:codetrendy</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>Directory where builders list and discover new startups, dev tools and online products. Free listing with a badge and a 30+ day review, paid listings from $21. Source: https://codetrendy.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#codetrendy</comments>
+  </item>
+  <item>
+    <title>hoppscotch</title>
+    <link>https://github.com/hoppscotch/hoppscotch</link>
+    <guid isPermaLink="false">awesome-saas-directories:hoppscotch</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem &amp; Cloud • Web, Desktop &amp; CLI • Open-Source Alternative to Postman, Insomnia (★81.2k) [TypeScript] Source: https://github.com/hoppscotch/hoppscotch</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#hoppscotch</comments>
+  </item>
+  <item>
+    <title>jan</title>
+    <link>https://github.com/janhq/jan</link>
+    <guid isPermaLink="false">awesome-saas-directories:jan</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>Jan is an open source alternative to ChatGPT that runs 100% offline on your computer. (★46.8k) [Rust] Source: https://github.com/janhq/jan</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#jan</comments>
+  </item>
+  <item>
+    <title>dokploy</title>
+    <link>https://github.com/Dokploy/dokploy</link>
+    <guid isPermaLink="false">awesome-saas-directories:dokploy</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>Open Source Alternative to Vercel, Netlify and Heroku. (★39.2k) [TypeScript] Source: https://github.com/Dokploy/dokploy</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#dokploy</comments>
+  </item>
+  <item>
+    <title>freefall</title>
+    <link>https://github.com/walidboulanouar/freefall</link>
+    <guid isPermaLink="false">awesome-saas-directories:freefall</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. (★37.4k) [Python] Source: https://github.com/walidboulanouar/freefall</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#freefall</comments>
+  </item>
+  <item>
+    <title>meetily</title>
+    <link>https://github.com/Zackriya-Solutions/meetily</link>
+    <guid isPermaLink="false">awesome-saas-directories:meetily</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter... (★33.6k) [Rust] Source: https://github.com/Zackriya-Solutions/meetily</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#meetily</comments>
+  </item>
+  <item>
+    <title>Open Seo</title>
+    <link>https://github.com/every-app/open-seo</link>
+    <guid isPermaLink="false">awesome-saas-directories:open-seo</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>Open source alternative to Semrush and Ahrefs (★31.1k) [TypeScript] Source: https://github.com/every-app/open-seo</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#open-seo</comments>
+  </item>
+  <item>
+    <title>typesense</title>
+    <link>https://github.com/typesense/typesense</link>
+    <guid isPermaLink="false">awesome-saas-directories:typesense</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>Open Source alternative to Algolia + Pinecone and an Easier-to-Use alternative to ElasticSearch Fast, typo tolerant, in-memory fuzzy Search Engine for building delightful search experiences (★27.3k) [C++] Source: https://github.com/typesense/typesense</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#typesense</comments>
+  </item>
+  <item>
+    <title>openwork</title>
+    <link>https://github.com/different-ai/openwork</link>
+    <guid isPermaLink="false">awesome-saas-directories:openwork</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>The open-source alternative to Claude Cowork (powered by opencode) (★24.8k) [TypeScript] Source: https://github.com/different-ai/openwork</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#openwork</comments>
+  </item>
+  <item>
+    <title>docmost</title>
+    <link>https://github.com/docmost/docmost</link>
+    <guid isPermaLink="false">awesome-saas-directories:docmost</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>Docmost is an open-source collaborative wiki and documentation software. It is an open-source alternative to Confluence and Notion. (★22.7k) [TypeScript] Source: https://github.com/docmost/docmost</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#docmost</comments>
+  </item>
+  <item>
+    <title>OpenStock</title>
+    <link>https://github.com/Open-Dev-Society/OpenStock</link>
+    <guid isPermaLink="false">awesome-saas-directories:openstock</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>OpenStock is an open-source alternative to expensive market platforms. Track real-time prices, set personalized alerts, and explore detailed company insights — built openly, for everyone, forever free. (★22.6k) [TypeScript] Source: https://github.com/Open-Dev-Society/OpenStock</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#openstock</comments>
+  </item>
+  <item>
+    <title>matomo</title>
+    <link>https://github.com/matomo-org/matomo</link>
+    <guid isPermaLink="false">awesome-saas-directories:matomo</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>Empowering People Ethically — Matomo is hiring! Join us → https://matomo.org/jobs Matomo is the leading open-source alternative to Google Analytics, giving you complete control and built-in privacy. Easily collect,... (★22.1k) [PHP] Source: https://github.com/matomo-org/matomo</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#matomo</comments>
+  </item>
+  <item>
+    <title>devika</title>
+    <link>https://github.com/stitionai/devika</link>
+    <guid isPermaLink="false">awesome-saas-directories:devika</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>Devika is the first open-source implementation of an Agentic Software Engineer. Initially started as an open-source alternative to Devin. (★19.5k) [Python] Source: https://github.com/stitionai/devika</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#devika</comments>
+  </item>
+  <item>
+    <title>windmill</title>
+    <link>https://github.com/windmill-labs/windmill</link>
+    <guid isPermaLink="false">awesome-saas-directories:windmill</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships.... (★19.2k) [Rust] Source: https://github.com/windmill-labs/windmill</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#windmill</comments>
+  </item>
+  <item>
+    <title>apitable</title>
+    <link>https://github.com/apitable/apitable</link>
+    <guid isPermaLink="false">awesome-saas-directories:apitable</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>APITable, an API-oriented low-code platform for building collaborative apps and better than all other Airtable open-source alternatives. (★15.7k) [TypeScript] Source: https://github.com/apitable/apitable</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#apitable</comments>
+  </item>
+  <item>
+    <title>Supertokens Core</title>
+    <link>https://github.com/supertokens/supertokens-core</link>
+    <guid isPermaLink="false">awesome-saas-directories:supertokens-core</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>Open source alternative to Auth0 / Firebase Auth / AWS Cognito (★15.3k) [Java] Source: https://github.com/supertokens/supertokens-core</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#supertokens-core</comments>
+  </item>
+  <item>
+    <title>fauxpilot</title>
+    <link>https://github.com/fauxpilot/fauxpilot</link>
+    <guid isPermaLink="false">awesome-saas-directories:fauxpilot</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>FauxPilot - an open-source alternative to GitHub Copilot server (★14.6k) [Python] Source: https://github.com/fauxpilot/fauxpilot</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#fauxpilot</comments>
+  </item>
+  <item>
+    <title>ubicloud</title>
+    <link>https://github.com/ubicloud/ubicloud</link>
+    <guid isPermaLink="false">awesome-saas-directories:ubicloud</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>Open source alternative to AWS. Elastic compute, block storage (non replicated), firewall and load balancer, managed Postgres, K8s, AI inference, and IAM services. (★12.5k) [Ruby] Source: https://github.com/ubicloud/ubicloud</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#ubicloud</comments>
+  </item>
+  <item>
+    <title>FineTune</title>
+    <link>https://github.com/ronitsingh10/FineTune</link>
+    <guid isPermaLink="false">awesome-saas-directories:finetune</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource. (★10.5k) [Swift] Source: https://github.com/ronitsingh10/FineTune</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#finetune</comments>
+  </item>
+  <item>
+    <title>InternVL</title>
+    <link>https://github.com/OpenGVLab/InternVL</link>
+    <guid isPermaLink="false">awesome-saas-directories:internvl</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>[CVPR 2024 Oral] InternVL Family: A Pioneering Open-Source Alternative to GPT-4o. 接近GPT-4o表现的开源多模态对话模型 (★10.2k) [Python] Source: https://github.com/OpenGVLab/InternVL</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#internvl</comments>
+  </item>
+  <item>
+    <title>Instatic</title>
+    <link>https://github.com/CoreBunch/Instatic</link>
+    <guid isPermaLink="false">awesome-saas-directories:instatic</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>The open-source alternative to Webflow, Framer and WordPress. Agentic self-hosted visual CMS outputting clean static pages. Users, roles, plugins, content, database, it&#39;s all there. (★9.2k) [TypeScript] Source: https://github.com/CoreBunch/Instatic</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#instatic</comments>
+  </item>
+  <item>
+    <title>Open Source Alternatives</title>
+    <link>https://github.com/btw-so/open-source-alternatives</link>
+    <guid isPermaLink="false">awesome-saas-directories:open-source-alternatives</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>List of open-source alternatives to everyday SaaS products. (★9.2k) Source: https://github.com/btw-so/open-source-alternatives</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#open-source-alternatives</comments>
+  </item>
+  <item>
+    <title>laverna</title>
+    <link>https://github.com/Laverna/laverna</link>
+    <guid isPermaLink="false">awesome-saas-directories:laverna</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>Laverna is a JavaScript note taking application with Markdown editor and encryption support. Consider it like open source alternative to Evernote. (★9.2k) [JavaScript] Source: https://github.com/Laverna/laverna</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#laverna</comments>
+  </item>
+  <item>
+    <title>hanko</title>
+    <link>https://github.com/teamhanko/hanko</link>
+    <guid isPermaLink="false">awesome-saas-directories:hanko</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>Modern authentication, on your terms. Open source alternative to Auth0, Clerk, WorkOS, Stytch. (★9.1k) [Go] Source: https://github.com/teamhanko/hanko</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#hanko</comments>
+  </item>
+  <item>
+    <title>VoiceInk</title>
+    <link>https://github.com/Beingpax/VoiceInk</link>
+    <guid isPermaLink="false">awesome-saas-directories:voiceink</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>The best open-source alternative to Superwhisper &amp; Wispr Flow. Voice-to-text app for macOS with no subscription (★7.4k) [Swift] Source: https://github.com/Beingpax/VoiceInk</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#voiceink</comments>
+  </item>
+  <item>
+    <title>openpanel</title>
+    <link>https://github.com/Openpanel-dev/openpanel</link>
+    <guid isPermaLink="false">awesome-saas-directories:openpanel</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>OpenPanel is an open-source web and product analytics platform, an open-source alternative to Mixpanel with optional self-hosting. (★7.4k) [TypeScript] Source: https://github.com/Openpanel-dev/openpanel</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#openpanel</comments>
+  </item>
+  <item>
+    <title>OpenAlternative</title>
+    <link>https://github.com/piotrkulpinski/open-source-alternatives</link>
+    <guid isPermaLink="false">awesome-saas-directories:openalternative</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>Curated open-source directory cataloging free, self-hostable alternatives to popular proprietary SaaS products. (★7k) Source: https://github.com/piotrkulpinski/open-source-alternatives</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#openalternative</comments>
+  </item>
+  <item>
+    <title>AI Youtube Shorts Generator</title>
+    <link>https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator</link>
+    <guid isPermaLink="false">awesome-saas-directories:ai-youtube-shorts-generator</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>Open-source alternative to Opus Clip, Vidyo.ai, Klap &amp; SubMagic. Turn long-form YouTube videos into viral 9:16 shorts using LLM highlight detection, Whisper transcription, and auto vertical cropping — free, no... (★6.8k) [Python] Source: https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#ai-youtube-shorts-generator</comments>
+  </item>
+  <item>
+    <title>opensky</title>
+    <link>https://github.com/saadkamal/opensky</link>
+    <guid isPermaLink="false">awesome-saas-directories:opensky</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. (★6.8k) [JavaScript] Source: https://github.com/saadkamal/opensky</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#opensky</comments>
+  </item>
+</channel>
+</rss>

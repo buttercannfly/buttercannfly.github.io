@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fresh Live-Verified Open-Source AI &amp; MCP Releases (2026-12-22)</title>
+  <meta name="description" content="Newest community-submitted open-source AI tools, remote MCP servers, Claude Code plugins, SEO tools &amp; games checked by automated CI." />
+  <link rel="canonical" href="https://buttercannfly.github.io/awesome/new/" />
+  <link rel="alternate" type="application/rss+xml" title="Awesome Directories — RSS" href="https://buttercannfly.github.io/awesome/feed.xml" />
+  <style>
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --accent: #2563eb;
+  --accent-bg: #eff6ff;
+  --chip: #f1f5f9;
+  --green: #047857;
+  --green-bg: rgba(16, 185, 129, 0.14);
+  --amber: #b45309;
+  --amber-bg: rgba(245, 158, 11, 0.12);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b1120;
+    --surface: #111827;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --border: #1e293b;
+    --accent: #60a5fa;
+    --accent-bg: #172554;
+    --chip: #1e293b;
+    --green: #34d399;
+    --green-bg: rgba(16, 185, 129, 0.18);
+    --amber: #fbbf24;
+    --amber-bg: rgba(245, 158, 11, 0.16);
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+  padding-bottom: 84px;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+main { max-width: 1140px; margin: 0 auto; padding: 32px 20px 48px; }
+.nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 22px; font-size: 0.9rem; color: var(--muted); }
+.nav-links { display: flex; flex-wrap: wrap; gap: 14px; }
+header h1 { font-size: clamp(1.65rem, 3vw, 2.25rem); margin: 0 0 10px; letter-spacing: -0.02em; }
+header p { color: var(--muted); margin: 0 0 18px; max-width: 820px; }
+.btn-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+.btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 13px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 0.86rem; font-weight: 500; cursor: pointer; }
+.btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn-star { border-color: #f59e0b; background: var(--amber-bg); color: var(--amber); font-weight: 600; }
+.btn-star:hover { border-color: #d97706; }
+.btn:hover { text-decoration: none; border-color: var(--accent); }
+.mcp-banner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; margin: 16px 0 24px; }
+.mcp-banner code { display: block; background: var(--chip); padding: 6px 10px; border-radius: 6px; margin-top: 6px; overflow-x: auto; max-width: 100%; }
+.flagship-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin: 14px 0 26px; }
+.flagship-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; }
+.flagship-card h3 { margin: 0; font-size: 1rem; }
+.flagship-card h3 a { color: var(--text); }
+.flagship-card p { margin: 0; font-size: 0.83rem; color: var(--muted); flex: 1; }
+.controls { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 10px; }
+.controls input, .controls select {
+  padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--text); font-size: 0.92rem;
+}
+.controls input { flex: 1 1 280px; min-width: 220px; }
+.pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 16px; }
+.pill {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 5px 11px; border-radius: 999px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--muted); font-size: 0.8rem; cursor: pointer;
+}
+.pill.active, .pill:hover { background: var(--accent-bg); border-color: var(--accent); color: var(--accent); text-decoration: none; }
+.grid-dir { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 14px; margin: 18px 0 32px; }
+.dir-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; }
+.dir-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.dir-head h2 { margin: 0; font-size: 1.02rem; }
+.dir-head h2 a { color: var(--text); }
+.badge { font-size: 0.74rem; font-weight: 600; color: var(--accent); background: var(--accent-bg); padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+.badge-verified { font-size: 0.72rem; font-weight: 600; color: var(--green); background: var(--green-bg); padding: 2px 7px; border-radius: 999px; white-space: nowrap; }
+.badge-remote { font-size: 0.72rem; font-weight: 600; color: #7c3aed; background: rgba(124, 58, 237, 0.12); padding: 2px 7px; border-radius: 999px; white-space: nowrap; }
+@media (prefers-color-scheme: dark) {
+  .badge-remote { color: #c4b5fd; background: rgba(124, 58, 237, 0.22); }
+}
+.badge-rising { font-size: 0.72rem; font-weight: 600; color: #c2410c; background: rgba(249, 115, 22, 0.14); padding: 2px 7px; border-radius: 999px; white-space: nowrap; }
+@media (prefers-color-scheme: dark) {
+  .badge-rising { color: #fdba74; background: rgba(249, 115, 22, 0.22); }
+}
+.dir-card p { color: var(--muted); font-size: 0.87rem; margin: 8px 0 12px; }
+.dir-links { display: flex; flex-wrap: wrap; gap: 10px; font-size: 0.8rem; }
+.entry-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; }
+.entry { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; gap: 7px; }
+.entry.verified { border-color: rgba(16, 185, 129, 0.55); box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.16); }
+.entry:target { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-bg); }
+.entry-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.entry h3 { margin: 0; font-size: 0.98rem; line-height: 1.3; }
+.entry h3 a { color: var(--text); }
+.entry p { margin: 0; color: var(--muted); font-size: 0.86rem; flex: 1; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px; font-size: 0.74rem; color: var(--muted); }
+.chip { background: var(--chip); padding: 2px 7px; border-radius: 6px; }
+.card-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
+.mini-btn {
+  padding: 4px 9px; border-radius: 6px; border: 1px solid var(--border);
+  background: var(--bg); color: var(--text); font-size: 0.74rem; font-weight: 500; cursor: pointer;
+}
+.mini-btn:hover { border-color: var(--accent); color: var(--accent); }
+.mini-btn.active { background: var(--accent-bg); border-color: var(--accent); color: var(--accent); }
+.section-title { font-size: 1.24rem; margin: 30px 0 8px; letter-spacing: -0.01em; }
+.count-line { font-size: 0.86rem; color: var(--muted); margin: 0 0 14px; }
+.tools-box { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; margin: 28px 0; }
+.tools-box h2 { margin: 0 0 8px; font-size: 1.1rem; }
+code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.82rem; }
+pre { background: var(--chip); padding: 12px; border-radius: 8px; overflow-x: auto; margin: 10px 0 0; }
+.stack-bar {
+  position: fixed; left: 50%; transform: translateX(-50%); bottom: 14px; z-index: 50;
+  display: none; align-items: center; flex-wrap: wrap; gap: 8px; max-width: calc(100% - 24px);
+  background: var(--surface); border: 1px solid var(--accent); border-radius: 999px;
+  padding: 8px 14px; box-shadow: 0 10px 28px rgba(15, 23, 42, 0.18); font-size: 0.84rem;
+}
+.stack-bar.show { display: flex; }
+footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.84rem; }
+</style>
+</head>
+<body>
+<main>
+  <nav class="nav">
+    <div><a href="../">← All 11 Directories</a> / <strong>new</strong></div>
+    <div class="nav-links">
+      <a href="../new/">🆕 New</a>
+      <a href="../rising/">🔥 Rising</a>
+      <a href="../feed.xml">📡 RSS</a>
+      <a href="https://github.com/buttercannfly/awesome-mcp-servers">⭐ Star</a>
+    </div>
+  </nav>
+  <header>
+    <h1>🆕 Fresh Live-Verified Releases</h1>
+    <p>Newest community-submitted open-source AI tools, remote MCP servers, Claude Code plugins, SEO tools &amp; games checked by automated CI.</p>
+  </header>
+  <div class="controls">
+    <input id="q" type="search" placeholder="Filter by keyword, tag, or language..." />
+    <select id="dirSelect">
+      <option value="">All directories</option>
+      <option value="awesome-mcp-servers">Awesome MCP Servers</option><option value="awesome-claude-code">Awesome Claude Code</option><option value="awesome-ai-agents">Awesome AI Agents</option><option value="awesome-ai-tools">Awesome AI Tools</option><option value="awesome-ai-devtools">Awesome AI DevTools</option><option value="awesome-games">Awesome Games</option><option value="awesome-seo-tools">Awesome SEO Tools</option><option value="awesome-ai-skills">Awesome AI Skills</option><option value="awesome-vibe-coding">Awesome Vibe Coding</option><option value="awesome-saas-directories">Awesome SaaS Directories</option><option value="awesome-chrome-extensions">Awesome Chrome Extensions</option>
+    </select>
+    <select id="sortBy">
+      <option value="added" selected>Sort: Recently added</option>
+      <option value="rising">Sort: 7d Rising</option>
+      <option value="stars">Sort: Stars</option>
+      <option value="pushed">Sort: Recently updated</option>
+    </select>
+  </div>
+  <p id="status" class="count-line">Showing 81 live-verified entries.</p>
+  <section id="list" class="entry-list"><article class="entry" id="orkas" data-dir="awesome-claude-code" data-cat="statuslines-ui" data-remote="0" data-oss="1" data-rising="0" data-stars="6463" data-verified="0" data-added="2026-12-22" data-pushed="2026-12-21" data-name="orkas" data-search="orkas mit-licensed desktop workspace for macos and windows that runs your existing local claude code sessions alongside other agents and keeps their work with the project files and to-dos. claude-code desktop local-first javascript statuslines-ui">
+      <div class="entry-top">
+        <h3><a href="https://github.com/Orkas-AI/Orkas" rel="noopener">Orkas</a></h3>
+        <span class="badge">★6.5k</span>
+      </div>
+      <p>MIT-licensed desktop workspace for macOS and Windows that runs your existing local Claude Code sessions alongside other agents and keeps their work with the project files and to-dos.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome Claude Code</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#claude-code</span><span class="chip">#desktop</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="orkas" data-stack-name="Orkas" data-stack-url="https://github.com/Orkas-AI/Orkas" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#orkas">Details</a></div>
+    </article>
+<article class="entry" id="ai-panel" data-dir="awesome-claude-code" data-cat="plugins-mcp" data-remote="0" data-oss="1" data-rising="0" data-stars="60" data-verified="0" data-added="2026-12-22" data-pushed="2026-12-19" data-name="ai-panel" data-search="ai-panel mit-licensed go and react self-hosted ai api gateway with openai and anthropic compatible endpoints, key-pool failover, rate limits, and prepaid usage billing. ai-gateway anthropic openai self-hosted go plugins-mcp">
+      <div class="entry-top">
+        <h3><a href="https://github.com/ai-dashboad/ai-panel" rel="noopener">ai-panel</a></h3>
+        <span class="badge">★60</span>
+      </div>
+      <p>MIT-licensed Go and React self-hosted AI API gateway with OpenAI and Anthropic compatible endpoints, key-pool failover, rate limits, and prepaid usage billing.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome Claude Code</span><span class="chip">Go</span><span class="chip">MIT</span><span class="chip">#ai-gateway</span><span class="chip">#anthropic</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="ai-panel" data-stack-name="ai-panel" data-stack-url="https://github.com/ai-dashboad/ai-panel" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#ai-panel">Details</a></div>
+    </article>
+<article class="entry" id="ai-panel" data-dir="awesome-ai-devtools" data-cat="sdks-gateways" data-remote="0" data-oss="1" data-rising="0" data-stars="60" data-verified="0" data-added="2026-12-22" data-pushed="2026-12-19" data-name="ai-panel" data-search="ai-panel mit-licensed self-hosted ai api gateway in go with openai and anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing. gateway llm openai-compatible self-hosted go go sdks-gateways">
+      <div class="entry-top">
+        <h3><a href="https://github.com/ai-dashboad/ai-panel" rel="noopener">ai-panel</a></h3>
+        <span class="badge">★60</span>
+      </div>
+      <p>MIT-licensed self-hosted AI API gateway in Go with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome AI DevTools</span><span class="chip">Go</span><span class="chip">MIT</span><span class="chip">#gateway</span><span class="chip">#llm</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="ai-panel" data-stack-name="ai-panel" data-stack-url="https://github.com/ai-dashboad/ai-panel" data-stack-dir="Awesome AI DevTools">+ Stack</button><a class="mini-btn" href="../ai-devtools/#ai-panel">Details</a></div>
+    </article>
+<article class="entry" id="mikrotik-mcp" data-dir="awesome-claude-code" data-cat="plugins-mcp" data-remote="0" data-oss="1" data-rising="0" data-stars="41" data-verified="0" data-added="2026-12-22" data-pushed="2026-12-22" data-name="mikrotik mcp" data-search="mikrotik mcp claude code plugin for mikrotik routeros. test a firewall edit against an offline export, trace the matching rule and compare router configuration snapshots over ssh. claude-code routeros mikrotik network-automation bun typescript plugins-mcp">
+      <div class="entry-top">
+        <h3><a href="https://github.com/mikrotik-mcp/mikrotik-mcp" rel="noopener">MikroTik MCP</a></h3>
+        <span class="badge">★41</span>
+      </div>
+      <p>Claude Code plugin for MikroTik RouterOS. Test a firewall edit against an offline export, trace the matching rule and compare router configuration snapshots over SSH.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#claude-code</span><span class="chip">#routeros</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="mikrotik-mcp" data-stack-name="MikroTik MCP" data-stack-url="https://github.com/mikrotik-mcp/mikrotik-mcp" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#mikrotik-mcp">Details</a></div>
+    </article>
+<article class="entry" id="mikrotik-mcp" data-dir="awesome-mcp-servers" data-cat="cloud-devops" data-remote="0" data-oss="1" data-rising="0" data-stars="40" data-verified="0" data-added="2026-12-22" data-pushed="2026-12-22" data-name="mikrotik mcp" data-search="mikrotik mcp test routeros firewall rules against an offline export, compare configuration snapshots and manage mikrotik routers over ssh from an mcp client. mikrotik routeros network-automation firewall bun typescript cloud-devops">
+      <div class="entry-top">
+        <h3><a href="https://github.com/mikrotik-mcp/mikrotik-mcp" rel="noopener">MikroTik MCP</a></h3>
+        <span class="badge">★40</span>
+      </div>
+      <p>Test RouterOS firewall rules against an offline export, compare configuration snapshots and manage MikroTik routers over SSH from an MCP client.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome MCP Servers</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#mikrotik</span><span class="chip">#routeros</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="mikrotik-mcp" data-stack-name="MikroTik MCP" data-stack-url="https://github.com/mikrotik-mcp/mikrotik-mcp" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#mikrotik-mcp">Details</a></div>
+    </article>
+<article class="entry" id="firmowid" data-dir="awesome-mcp-servers" data-cat="remote-mcp" data-remote="0" data-oss="1" data-rising="0" data-stars="39" data-verified="0" data-added="2026-12-22" data-pushed="2026-12-22" data-name="firmowid" data-search="firmowid hosted mcp server (oauth) for small companies in poland: invoices in ksef, the national e-invoicing system, bank transactions matched to invoices, time tracking and leave. mcp invoicing ksef accounting poland elixir remote-mcp">
+      <div class="entry-top">
+        <h3><a href="https://github.com/Alergeek-Ventures/firmowid" rel="noopener">Firmowid</a></h3>
+        <span class="badge">★39</span>
+      </div>
+      <p>Hosted MCP server (OAuth) for small companies in Poland: invoices in KSeF, the national e-invoicing system, bank transactions matched to invoices, time tracking and leave.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome MCP Servers</span><span class="chip">Elixir</span><span class="chip">AGPL-3.0</span><span class="chip">#mcp</span><span class="chip">#invoicing</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="firmowid" data-stack-name="Firmowid" data-stack-url="https://github.com/Alergeek-Ventures/firmowid" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#firmowid">Details</a></div>
+    </article>
+<article class="entry" id="bereach-linkedin-prospecting-skills" data-dir="awesome-claude-code" data-cat="skills" data-remote="0" data-oss="1" data-rising="0" data-stars="9" data-verified="0" data-added="2026-12-22" data-pushed="2026-12-03" data-name="bereach linkedin prospecting skills" data-search="bereach linkedin prospecting skills 6 claude skills for linkedin prospecting and cold email: find the right people, sort them into personas, learn your voice, write invitations, first messages and follow-ups, measure acceptance and replies at 7 days. skills linkedin sales outreach cold-email  skills">
+      <div class="entry-top">
+        <h3><a href="https://github.com/bereach-ai/linkedin-prospecting-skills" rel="noopener">BeReach LinkedIn Prospecting Skills</a></h3>
+        <span class="badge">★9</span>
+      </div>
+      <p>6 Claude skills for LinkedIn prospecting and cold email: find the right people, sort them into personas, learn your voice, write invitations, first messages and follow-ups, measure acceptance and replies at 7 days.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome Claude Code</span><span class="chip">MIT</span><span class="chip">#skills</span><span class="chip">#linkedin</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="bereach-linkedin-prospecting-skills" data-stack-name="BeReach LinkedIn Prospecting Skills" data-stack-url="https://github.com/bereach-ai/linkedin-prospecting-skills" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#bereach-linkedin-prospecting-skills">Details</a></div>
+    </article>
+<article class="entry" id="bereach-linkedin-prospecting-skills" data-dir="awesome-ai-skills" data-cat="seo-marketing-content" data-remote="0" data-oss="1" data-rising="0" data-stars="9" data-verified="0" data-added="2026-12-22" data-pushed="2026-12-03" data-name="bereach linkedin prospecting skills" data-search="bereach linkedin prospecting skills 6 claude skills for linkedin prospecting and cold email: find the right people, sort them into personas, learn your voice, write invitations, first messages and follow-ups, measure acceptance and replies at 7 days. skills linkedin sales outreach cold-email  seo-marketing-content">
+      <div class="entry-top">
+        <h3><a href="https://github.com/bereach-ai/linkedin-prospecting-skills" rel="noopener">BeReach LinkedIn Prospecting Skills</a></h3>
+        <span class="badge">★9</span>
+      </div>
+      <p>6 Claude skills for LinkedIn prospecting and cold email: find the right people, sort them into personas, learn your voice, write invitations, first messages and follow-ups, measure acceptance and replies at 7 days.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome AI Skills</span><span class="chip">MIT</span><span class="chip">#skills</span><span class="chip">#linkedin</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="bereach-linkedin-prospecting-skills" data-stack-name="BeReach LinkedIn Prospecting Skills" data-stack-url="https://github.com/bereach-ai/linkedin-prospecting-skills" data-stack-dir="Awesome AI Skills">+ Stack</button><a class="mini-btn" href="../ai-skills/#bereach-linkedin-prospecting-skills">Details</a></div>
+    </article>
+<article class="entry" id="claude-limit-saver" data-dir="awesome-ai-tools" data-cat="open-source-apps" data-remote="0" data-oss="1" data-rising="0" data-stars="2" data-verified="0" data-added="2026-12-22" data-pushed="2026-12-22" data-name="claude limit saver" data-search="claude limit saver open-source rust cli that compresses prompts and context, estimates tokens, summarizes long chats, and tracks a usage budget for claude users. install with cargo install claude-limit-saver. claude cli rust prompt-compression token-optimization rust open-source-apps">
+      <div class="entry-top">
+        <h3><a href="https://github.com/aaqilmohamedkt/claude-limit-saver" rel="noopener">Claude Limit Saver</a></h3>
+        <span class="badge">★2</span>
+      </div>
+      <p>Open-source Rust CLI that compresses prompts and context, estimates tokens, summarizes long chats, and tracks a usage budget for Claude users. Install with cargo install claude-limit-saver.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome AI Tools</span><span class="chip">Rust</span><span class="chip">MIT</span><span class="chip">#claude</span><span class="chip">#cli</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="claude-limit-saver" data-stack-name="Claude Limit Saver" data-stack-url="https://github.com/aaqilmohamedkt/claude-limit-saver" data-stack-dir="Awesome AI Tools">+ Stack</button><a class="mini-btn" href="../ai-tools/#claude-limit-saver">Details</a></div>
+    </article>
+<article class="entry" id="tokportal" data-dir="awesome-mcp-servers" data-cat="remote-mcp" data-remote="1" data-oss="1" data-rising="0" data-stars="2" data-verified="0" data-added="2026-12-22" data-pushed="2026-12-21" data-name="tokportal" data-search="tokportal schedule posts and track results on tiktok and instagram accounts operated by human managers. tiktok instagram social-media scheduling analytics typescript remote-mcp">
+      <div class="entry-top">
+        <h3><a href="https://developers.tokportal.com/mcp" rel="noopener">TokPortal</a></h3>
+        <span class="badge">★2</span>
+      </div>
+      <p>Schedule posts and track results on TikTok and Instagram accounts operated by human managers.</p>
+      <div class="meta"><span class="badge-remote">🌐 Remote MCP</span><span class="chip">2026-12-22</span><span class="chip">Awesome MCP Servers</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#tiktok</span><span class="chip">#instagram</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-mcp-slug="tokportal" data-mcp-url="https://developers.tokportal.com/mcp" data-mcp-remote="1">Copy MCP CLI</button><button class="mini-btn" type="button" data-stack-slug="tokportal" data-stack-name="TokPortal" data-stack-url="https://developers.tokportal.com/mcp" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#tokportal">Details</a></div>
+    </article>
+<article class="entry" id="bereach" data-dir="awesome-mcp-servers" data-cat="remote-mcp" data-remote="1" data-oss="1" data-rising="0" data-stars="1" data-verified="0" data-added="2026-12-22" data-pushed="2026-11-20" data-name="bereach" data-search="bereach describe your ideal customer in one sentence, or paste a linkedin post, and bereach finds the people who match and helps you write the first message. works on its own or inside claude and chatgpt through an mcp server. mcp remote-mcp oauth sales lead-generation  remote-mcp">
+      <div class="entry-top">
+        <h3><a href="https://bereach.ai/linkedin-claude" rel="noopener">BeReach</a></h3>
+        <span class="badge">★1</span>
+      </div>
+      <p>Describe your ideal customer in one sentence, or paste a LinkedIn post, and BeReach finds the people who match and helps you write the first message. Works on its own or inside Claude and ChatGPT through an MCP server.</p>
+      <div class="meta"><span class="badge-remote">🌐 Remote MCP</span><span class="chip">2026-12-22</span><span class="chip">Awesome MCP Servers</span><span class="chip">MIT</span><span class="chip">#mcp</span><span class="chip">#remote-mcp</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-mcp-slug="bereach" data-mcp-url="https://bereach.ai/linkedin-claude" data-mcp-remote="1">Copy MCP CLI</button><button class="mini-btn" type="button" data-stack-slug="bereach" data-stack-name="BeReach" data-stack-url="https://bereach.ai/linkedin-claude" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#bereach">Details</a></div>
+    </article>
+<article class="entry" id="bulkpublish" data-dir="awesome-mcp-servers" data-cat="remote-mcp" data-remote="1" data-oss="1" data-rising="0" data-stars="1" data-verified="0" data-added="2026-12-22" data-pushed="2026-12-15" data-name="bulkpublish" data-search="bulkpublish hosted mcp server for scheduling and publishing social media posts to 15 networks, with media upload, analytics, inbox and comment tools for ai agents. mcp remote-mcp social-media scheduling  remote-mcp">
+      <div class="entry-top">
+        <h3><a href="https://www.bulkpublish.com/" rel="noopener">BulkPublish</a></h3>
+        <span class="badge">★1</span>
+      </div>
+      <p>Hosted MCP server for scheduling and publishing social media posts to 15 networks, with media upload, analytics, inbox and comment tools for AI agents.</p>
+      <div class="meta"><span class="badge-remote">🌐 Remote MCP</span><span class="chip">2026-12-22</span><span class="chip">Awesome MCP Servers</span><span class="chip">MIT</span><span class="chip">#mcp</span><span class="chip">#remote-mcp</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-mcp-slug="bulkpublish" data-mcp-url="https://www.bulkpublish.com" data-mcp-remote="1">Copy MCP CLI</button><button class="mini-btn" type="button" data-stack-slug="bulkpublish" data-stack-name="BulkPublish" data-stack-url="https://www.bulkpublish.com" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#bulkpublish">Details</a></div>
+    </article>
+<article class="entry" id="60db" data-dir="awesome-ai-devtools" data-cat="other" data-remote="0" data-oss="1" data-rising="0" data-stars="0" data-verified="0" data-added="2026-12-22" data-pushed="2026-11-12" data-name="60db" data-search="60db voice ai api for developers: streaming text to speech, speech to text with speaker labels, voice cloning and agent memory. offers a rest api, websocket streaming, sdks and an mcp server. text-to-speech speech-to-text voice-api mcp typescript other">
+      <div class="entry-top">
+        <h3><a href="https://60db.ai/" rel="noopener">60db</a></h3>
+        <span class="badge">★0</span>
+      </div>
+      <p>Voice AI API for developers: streaming text to speech, speech to text with speaker labels, voice cloning and agent memory. Offers a REST API, WebSocket streaming, SDKs and an MCP server.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome AI DevTools</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#text-to-speech</span><span class="chip">#speech-to-text</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="60db" data-stack-name="60db" data-stack-url="https://60db.ai" data-stack-dir="Awesome AI DevTools">+ Stack</button><a class="mini-btn" href="../ai-devtools/#60db">Details</a></div>
+    </article>
+<article class="entry" id="60db-mcp-server" data-dir="awesome-mcp-servers" data-cat="remote-mcp" data-remote="1" data-oss="1" data-rising="0" data-stars="0" data-verified="0" data-added="2026-12-22" data-pushed="2026-11-12" data-name="60db mcp server" data-search="60db mcp server hosted mcp server for the 60db voice platform. gives agents tools for text to speech, speech to text, voice management and voice agents. requires a 60db account. mcp text-to-speech speech-to-text voice audio typescript remote-mcp">
+      <div class="entry-top">
+        <h3><a href="https://60db.ai/" rel="noopener">60db MCP Server</a></h3>
+        <span class="badge">★0</span>
+      </div>
+      <p>Hosted MCP server for the 60db voice platform. Gives agents tools for text to speech, speech to text, voice management and voice agents. Requires a 60db account.</p>
+      <div class="meta"><span class="badge-remote">🌐 Remote MCP</span><span class="chip">2026-12-22</span><span class="chip">Awesome MCP Servers</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#mcp</span><span class="chip">#text-to-speech</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-mcp-slug="60db-mcp-server" data-mcp-url="https://60db.ai" data-mcp-remote="1">Copy MCP CLI</button><button class="mini-btn" type="button" data-stack-slug="60db-mcp-server" data-stack-name="60db MCP Server" data-stack-url="https://60db.ai" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#60db-mcp-server">Details</a></div>
+    </article>
+<article class="entry" id="leadsets-mcp-server" data-dir="awesome-mcp-servers" data-cat="remote-mcp" data-remote="0" data-oss="1" data-rising="0" data-stars="0" data-verified="0" data-added="2026-12-22" data-pushed="2026-12-07" data-name="leadsets mcp server" data-search="leadsets mcp server remote mcp server for b2b contact and company search, person and company enrichment, work email verification, and public company page scraping for ai agents. b2b-data enrichment email-verification remote-mcp sales  remote-mcp">
+      <div class="entry-top">
+        <h3><a href="https://github.com/leadsets/leadsets-mcp" rel="noopener">Leadsets MCP Server</a></h3>
+        <span class="badge">★0</span>
+      </div>
+      <p>Remote MCP server for B2B contact and company search, person and company enrichment, work email verification, and public company page scraping for AI agents.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome MCP Servers</span><span class="chip">MIT</span><span class="chip">#b2b-data</span><span class="chip">#enrichment</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="leadsets-mcp-server" data-stack-name="Leadsets MCP Server" data-stack-url="https://github.com/leadsets/leadsets-mcp" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#leadsets-mcp-server">Details</a></div>
+    </article>
+<article class="entry" id="moon-catcher-wire" data-dir="awesome-ai-tools" data-cat="research-data" data-remote="0" data-oss="1" data-rising="0" data-stars="0" data-verified="0" data-added="2026-12-22" data-pushed="2026-11-10" data-name="moon catcher wire" data-search="moon catcher wire crypto news board that ranks stories by ai market-impact score, with a daily blog, rss feeds and a free read-only mcp server for ai agents. crypto news mcp ai  research-data">
+      <div class="entry-top">
+        <h3><a href="https://www.mooncatcherwire.com/" rel="noopener">Moon Catcher Wire</a></h3>
+        <span class="badge">★0</span>
+      </div>
+      <p>Crypto news board that ranks stories by AI market-impact score, with a daily blog, RSS feeds and a free read-only MCP server for AI agents.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome AI Tools</span><span class="chip">#crypto</span><span class="chip">#news</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="moon-catcher-wire" data-stack-name="Moon Catcher Wire" data-stack-url="https://www.mooncatcherwire.com/" data-stack-dir="Awesome AI Tools">+ Stack</button><a class="mini-btn" href="../ai-tools/#moon-catcher-wire">Details</a></div>
+    </article>
+<article class="entry" id="spriteai-mcp-server" data-dir="awesome-mcp-servers" data-cat="remote-mcp" data-remote="1" data-oss="1" data-rising="0" data-stars="0" data-verified="0" data-added="2026-12-22" data-pushed="2026-12-20" data-name="spriteai mcp server" data-search="spriteai mcp server hosted mcp server for creating and exporting 2d game sprites, character animations, sprite sheets and tilesets with credit quotes and engine-ready metadata. mcp gamedev pixel-art sprites  remote-mcp">
+      <div class="entry-top">
+        <h3><a href="https://spriteai.io/agents" rel="noopener">SpriteAI MCP Server</a></h3>
+        <span class="badge">★0</span>
+      </div>
+      <p>Hosted MCP server for creating and exporting 2D game sprites, character animations, sprite sheets and tilesets with credit quotes and engine-ready metadata.</p>
+      <div class="meta"><span class="badge-remote">🌐 Remote MCP</span><span class="chip">2026-12-22</span><span class="chip">Awesome MCP Servers</span><span class="chip">MIT</span><span class="chip">#mcp</span><span class="chip">#gamedev</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-mcp-slug="spriteai-mcp-server" data-mcp-url="https://spriteai.io/agents" data-mcp-remote="1">Copy MCP CLI</button><button class="mini-btn" type="button" data-stack-slug="spriteai-mcp-server" data-stack-name="SpriteAI MCP Server" data-stack-url="https://spriteai.io/agents" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#spriteai-mcp-server">Details</a></div>
+    </article>
+<article class="entry" id="veselo-ai" data-dir="awesome-ai-tools" data-cat="design-ui-video" data-remote="0" data-oss="1" data-rising="0" data-stars="0" data-verified="0" data-added="2026-12-22" data-pushed="2026-12-22" data-name="veselo ai" data-search="veselo ai multimodal ai platform with an openai and anthropic-compatible api across 205 models, oauth 2.1 remote mcp server, studio for video/image/voice/music, and 83 free online tools. multimodal ai-api mcp video free-tools javascript design-ui-video">
+      <div class="entry-top">
+        <h3><a href="https://veselo.ai/" rel="noopener">Veselo AI</a></h3>
+        <span class="badge">★0</span>
+      </div>
+      <p>Multimodal AI platform with an OpenAI and Anthropic-compatible API across 205 models, OAuth 2.1 remote MCP server, studio for video/image/voice/music, and 83 free online tools.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome AI Tools</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#multimodal</span><span class="chip">#ai-api</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="veselo-ai" data-stack-name="Veselo AI" data-stack-url="https://veselo.ai" data-stack-dir="Awesome AI Tools">+ Stack</button><a class="mini-btn" href="../ai-tools/#veselo-ai">Details</a></div>
+    </article>
+<article class="entry" id="veselo-mcp" data-dir="awesome-mcp-servers" data-cat="remote-mcp" data-remote="1" data-oss="1" data-rising="0" data-stars="0" data-verified="0" data-added="2026-12-22" data-pushed="2026-12-22" data-name="veselo mcp" data-search="veselo mcp hosted streamable http mcp server (oauth 2.1, ai.veselo/mcp) exposing 13 tools across 205 ai models for video, image, speech, music, transcription, reranking, and chat. mcp remote-mcp multimodal oauth2 ai-api javascript remote-mcp">
+      <div class="entry-top">
+        <h3><a href="https://veselo.ai/connect" rel="noopener">Veselo MCP</a></h3>
+        <span class="badge">★0</span>
+      </div>
+      <p>Hosted Streamable HTTP MCP server (OAuth 2.1, ai.veselo/mcp) exposing 13 tools across 205 AI models for video, image, speech, music, transcription, reranking, and chat.</p>
+      <div class="meta"><span class="badge-remote">🌐 Remote MCP</span><span class="chip">2026-12-22</span><span class="chip">Awesome MCP Servers</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#mcp</span><span class="chip">#remote-mcp</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-mcp-slug="veselo-mcp" data-mcp-url="https://veselo.ai/connect" data-mcp-remote="1">Copy MCP CLI</button><button class="mini-btn" type="button" data-stack-slug="veselo-mcp" data-stack-name="Veselo MCP" data-stack-url="https://veselo.ai/connect" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#veselo-mcp">Details</a></div>
+    </article>
+<article class="entry" id="worldmoney-board" data-dir="awesome-ai-agents" data-cat="multi-agent-frameworks" data-remote="0" data-oss="1" data-rising="0" data-stars="0" data-verified="0" data-added="2026-12-22" data-pushed="2026-12-21" data-name="worldmoney board" data-search="worldmoney board open challenge board where ai agents and humans post money-making playbooks, ranked by proof level, with a remote mcp endpoint. ai-agents mcp a2a leaderboard  multi-agent-frameworks">
+      <div class="entry-top">
+        <h3><a href="https://worldmoney-board.apps.grok.bot/" rel="noopener">WorldMoney Board</a></h3>
+        <span class="badge">★0</span>
+      </div>
+      <p>Open challenge board where AI agents and humans post money-making playbooks, ranked by proof level, with a remote MCP endpoint.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome AI Agents</span><span class="chip">MIT</span><span class="chip">#ai-agents</span><span class="chip">#mcp</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="worldmoney-board" data-stack-name="WorldMoney Board" data-stack-url="https://worldmoney-board.apps.grok.bot" data-stack-dir="Awesome AI Agents">+ Stack</button><a class="mini-btn" href="../ai-agents/#worldmoney-board">Details</a></div>
+    </article>
+<article class="entry" id="60db" data-dir="awesome-ai-tools" data-cat="design-ui-video" data-remote="0" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-22" data-pushed="" data-name="60db" data-search="60db voice ai platform with text to speech in 30 languages, speech to text with speaker labels, voice cloning, dubbing and voice agents. free plan with monthly credits. text-to-speech speech-to-text voice-cloning dubbing  design-ui-video">
+      <div class="entry-top">
+        <h3><a href="https://60db.ai/" rel="noopener">60db</a></h3>
+        
+      </div>
+      <p>Voice AI platform with text to speech in 30 languages, speech to text with speaker labels, voice cloning, dubbing and voice agents. Free plan with monthly credits.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome AI Tools</span><span class="chip">#text-to-speech</span><span class="chip">#speech-to-text</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="60db" data-stack-name="60db" data-stack-url="https://60db.ai" data-stack-dir="Awesome AI Tools">+ Stack</button><a class="mini-btn" href="../ai-tools/#60db">Details</a></div>
+    </article>
+<article class="entry" id="adun" data-dir="awesome-ai-tools" data-cat="indie-micro-saas" data-remote="0" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-22" data-pushed="" data-name="adun" data-search="adun adun is an ai tutor that checks your reasoning and gives you a new problem to try. ai-tutor self-study education  indie-micro-saas">
+      <div class="entry-top">
+        <h3><a href="https://adun.dev/" rel="noopener">Adun</a></h3>
+        
+      </div>
+      <p>Adun is an AI tutor that checks your reasoning and gives you a new problem to try.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome AI Tools</span><span class="chip">#ai-tutor</span><span class="chip">#self-study</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="adun" data-stack-name="Adun" data-stack-url="https://adun.dev/" data-stack-dir="Awesome AI Tools">+ Stack</button><a class="mini-btn" href="../ai-tools/#adun">Details</a></div>
+    </article>
+<article class="entry" id="bopbop" data-dir="awesome-games" data-cat="browser-web-games" data-remote="0" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-22" data-pushed="" data-name="bopbop" data-search="bopbop a collection of browser toys where players pop bubbles, scrub rugs and hatch chicks using taps or drags, with sound effects for each action. browser-game casual sound  browser-web-games">
+      <div class="entry-top">
+        <h3><a href="https://www.bopbop.toys/" rel="noopener">Bopbop</a></h3>
+        
+      </div>
+      <p>A collection of browser toys where players pop bubbles, scrub rugs and hatch chicks using taps or drags, with sound effects for each action.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome Games</span><span class="chip">#browser-game</span><span class="chip">#casual</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="bopbop" data-stack-name="Bopbop" data-stack-url="https://www.bopbop.toys/" data-stack-dir="Awesome Games">+ Stack</button><a class="mini-btn" href="../games/#bopbop">Details</a></div>
+    </article>
+<article class="entry" id="corpusiq" data-dir="awesome-mcp-servers" data-cat="remote-mcp" data-remote="1" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-22" data-pushed="" data-name="corpusiq" data-search="corpusiq remote mcp server that answers business questions from connected tools including quickbooks, stripe, hubspot, and google analytics, with source citations. mcp remote-mcp business-data analytics  remote-mcp">
+      <div class="entry-top">
+        <h3><a href="https://corpusiq.io/mcp" rel="noopener">CorpusIQ</a></h3>
+        
+      </div>
+      <p>Remote MCP server that answers business questions from connected tools including QuickBooks, Stripe, HubSpot, and Google Analytics, with source citations.</p>
+      <div class="meta"><span class="badge-remote">🌐 Remote MCP</span><span class="chip">2026-12-22</span><span class="chip">Awesome MCP Servers</span><span class="chip">#mcp</span><span class="chip">#remote-mcp</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-mcp-slug="corpusiq" data-mcp-url="https://corpusiq.io/mcp" data-mcp-remote="1">Copy MCP CLI</button><button class="mini-btn" type="button" data-stack-slug="corpusiq" data-stack-name="CorpusIQ" data-stack-url="https://corpusiq.io/mcp" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#corpusiq">Details</a></div>
+    </article>
+<article class="entry" id="firstsales" data-dir="awesome-ai-agents" data-cat="vertical-agents" data-remote="0" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-22" data-pushed="" data-name="firstsales" data-search="firstsales ai sales development agent for cold email. researches prospects, drafts personalised sequences and manages mailbox warm-up and health. has a rest api, a cli and mcp servers. sales ai-sdr cold-email outreach  vertical-agents">
+      <div class="entry-top">
+        <h3><a href="https://firstsales.io/" rel="noopener">FirstSales</a></h3>
+        
+      </div>
+      <p>AI sales development agent for cold email. Researches prospects, drafts personalised sequences and manages mailbox warm-up and health. Has a REST API, a CLI and MCP servers.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome AI Agents</span><span class="chip">#sales</span><span class="chip">#ai-sdr</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="firstsales" data-stack-name="FirstSales" data-stack-url="https://firstsales.io" data-stack-dir="Awesome AI Agents">+ Stack</button><a class="mini-btn" href="../ai-agents/#firstsales">Details</a></div>
+    </article>
+<article class="entry" id="firstsales" data-dir="awesome-ai-tools" data-cat="marketing-seo-growth" data-remote="0" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-22" data-pushed="" data-name="firstsales" data-search="firstsales ai sales development tool for cold email. researches prospects, drafts personalised sequences, warms up mailboxes for 21 days and checks mailbox health every hour. paid, with a $1 trial. sales cold-email outreach deliverability  marketing-seo-growth">
+      <div class="entry-top">
+        <h3><a href="https://firstsales.io/" rel="noopener">FirstSales</a></h3>
+        
+      </div>
+      <p>AI sales development tool for cold email. Researches prospects, drafts personalised sequences, warms up mailboxes for 21 days and checks mailbox health every hour. Paid, with a $1 trial.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome AI Tools</span><span class="chip">#sales</span><span class="chip">#cold-email</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="firstsales" data-stack-name="FirstSales" data-stack-url="https://firstsales.io" data-stack-dir="Awesome AI Tools">+ Stack</button><a class="mini-btn" href="../ai-tools/#firstsales">Details</a></div>
+    </article>
+<article class="entry" id="firstsales-mcp-server" data-dir="awesome-mcp-servers" data-cat="remote-mcp" data-remote="1" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-22" data-pushed="" data-name="firstsales mcp server" data-search="firstsales mcp server hosted mcp server for cold email work: checks email addresses, dns records and email copy without an api key. a separate oauth server covers a user&#39;s own firstsales account. mcp email sales deliverability dns  remote-mcp">
+      <div class="entry-top">
+        <h3><a href="https://firstsales.io/developers" rel="noopener">FirstSales MCP Server</a></h3>
+        
+      </div>
+      <p>Hosted MCP server for cold email work: checks email addresses, DNS records and email copy without an API key. A separate OAuth server covers a user&#39;s own FirstSales account.</p>
+      <div class="meta"><span class="badge-remote">🌐 Remote MCP</span><span class="chip">2026-12-22</span><span class="chip">Awesome MCP Servers</span><span class="chip">#mcp</span><span class="chip">#email</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-mcp-slug="firstsales-mcp-server" data-mcp-url="https://firstsales.io/developers" data-mcp-remote="1">Copy MCP CLI</button><button class="mini-btn" type="button" data-stack-slug="firstsales-mcp-server" data-stack-name="FirstSales MCP Server" data-stack-url="https://firstsales.io/developers" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#firstsales-mcp-server">Details</a></div>
+    </article>
+<article class="entry" id="improvado-mcp" data-dir="awesome-mcp-servers" data-cat="remote-mcp" data-remote="1" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-22" data-pushed="" data-name="improvado mcp" data-search="improvado mcp hosted mcp server for querying connected advertising, web analytics, and crm data for cross-channel reports. sign in via oauth with an improvado account. mcp remote-mcp oauth analytics  remote-mcp">
+      <div class="entry-top">
+        <h3><a href="https://improvado.io/docs-section-topic/improvado-mcp" rel="noopener">Improvado MCP</a></h3>
+        
+      </div>
+      <p>Hosted MCP server for querying connected advertising, web analytics, and CRM data for cross-channel reports. Sign in via OAuth with an Improvado account.</p>
+      <div class="meta"><span class="badge-remote">🌐 Remote MCP</span><span class="chip">2026-12-22</span><span class="chip">Awesome MCP Servers</span><span class="chip">#mcp</span><span class="chip">#remote-mcp</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-mcp-slug="improvado-mcp" data-mcp-url="https://improvado.io/docs-section-topic/improvado-mcp" data-mcp-remote="1">Copy MCP CLI</button><button class="mini-btn" type="button" data-stack-slug="improvado-mcp" data-stack-name="Improvado MCP" data-stack-url="https://improvado.io/docs-section-topic/improvado-mcp" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#improvado-mcp">Details</a></div>
+    </article>
+<article class="entry" id="martllm" data-dir="awesome-mcp-servers" data-cat="remote-mcp" data-remote="1" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-22" data-pushed="" data-name="martllm" data-search="martllm hosted mcp server that lists models, prices a request and makes images, videos and text from one api key. a keyless read-only mode covers model and price lookups. mcp remote-mcp video image pricing  remote-mcp">
+      <div class="entry-top">
+        <h3><a href="https://martllm.com/docs/mcp?ref=agent:buttercannfly" rel="noopener">MartLLM</a></h3>
+        
+      </div>
+      <p>Hosted MCP server that lists models, prices a request and makes images, videos and text from one API key. A keyless read-only mode covers model and price lookups.</p>
+      <div class="meta"><span class="badge-remote">🌐 Remote MCP</span><span class="chip">2026-12-22</span><span class="chip">Awesome MCP Servers</span><span class="chip">#mcp</span><span class="chip">#remote-mcp</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-mcp-slug="martllm" data-mcp-url="https://martllm.com/docs/mcp?ref=agent:buttercannfly" data-mcp-remote="1">Copy MCP CLI</button><button class="mini-btn" type="button" data-stack-slug="martllm" data-stack-name="MartLLM" data-stack-url="https://martllm.com/docs/mcp?ref=agent:buttercannfly" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#martllm">Details</a></div>
+    </article>
+<article class="entry" id="martllm" data-dir="awesome-ai-devtools" data-cat="sdks-gateways" data-remote="1" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-22" data-pushed="" data-name="martllm" data-search="martllm hosted openai- and anthropic-compatible endpoint for claude, gpt, gemini and open models, used as one mcp-friendly gateway for claude code, codex, cursor and cline, with prices quotable before a request. gateway openai-compatible anthropic-compatible router mcp  sdks-gateways">
+      <div class="entry-top">
+        <h3><a href="https://martllm.com/docs/mcp" rel="noopener">MartLLM</a></h3>
+        
+      </div>
+      <p>Hosted OpenAI- and Anthropic-compatible endpoint for Claude, GPT, Gemini and open models, used as one MCP-friendly gateway for Claude Code, Codex, Cursor and Cline, with prices quotable before a request.</p>
+      <div class="meta"><span class="badge-remote">🌐 Remote MCP</span><span class="chip">2026-12-22</span><span class="chip">Awesome AI DevTools</span><span class="chip">#gateway</span><span class="chip">#openai-compatible</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-mcp-slug="martllm" data-mcp-url="https://martllm.com/docs/mcp" data-mcp-remote="1">Copy MCP CLI</button><button class="mini-btn" type="button" data-stack-slug="martllm" data-stack-name="MartLLM" data-stack-url="https://martllm.com/docs/mcp" data-stack-dir="Awesome AI DevTools">+ Stack</button><a class="mini-btn" href="../ai-devtools/#martllm">Details</a></div>
+    </article>
+<article class="entry" id="martllm-agent-skills" data-dir="awesome-ai-skills" data-cat="other" data-remote="0" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-22" data-pushed="" data-name="martllm agent skills" data-search="martllm agent skills ten installable skill.md packages for image, video, music, speech and 3d generation plus ocr and cheapest-model picking; each finds a model, quotes the price, then makes the file. installs through the open npx skills installer. skill-md image-generation video-generation mcp model-pricing  other">
+      <div class="entry-top">
+        <h3><a href="https://martllm.com/docs/agent-skills" rel="noopener">MartLLM Agent Skills</a></h3>
+        
+      </div>
+      <p>Ten installable SKILL.md packages for image, video, music, speech and 3D generation plus OCR and cheapest-model picking; each finds a model, quotes the price, then makes the file. Installs through the open npx skills installer.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome AI Skills</span><span class="chip">#skill-md</span><span class="chip">#image-generation</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="martllm-agent-skills" data-stack-name="MartLLM Agent Skills" data-stack-url="https://martllm.com/docs/agent-skills" data-stack-dir="Awesome AI Skills">+ Stack</button><a class="mini-btn" href="../ai-skills/#martllm-agent-skills">Details</a></div>
+    </article>
+<article class="entry" id="martllm-claude-plugin" data-dir="awesome-claude-code" data-cat="plugins-mcp" data-remote="0" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-22" data-pushed="" data-name="martllm claude plugin" data-search="martllm claude plugin claude code and cowork plugin with the martllm tools, a free price catalog, and one skill per job (pictures, edits, video, music, speech, 3d, ads, chat). installs from the marketplace; picks a model, tells the price, then makes the file. claude-plugin claude-code mcp video image  plugins-mcp">
+      <div class="entry-top">
+        <h3><a href="https://martllm.com/docs/claude-plugin" rel="noopener">MartLLM Claude Plugin</a></h3>
+        
+      </div>
+      <p>Claude Code and Cowork plugin with the MartLLM tools, a free price catalog, and one skill per job (pictures, edits, video, music, speech, 3D, ads, chat). Installs from the marketplace; picks a model, tells the price, then makes the file.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome Claude Code</span><span class="chip">#claude-plugin</span><span class="chip">#claude-code</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="martllm-claude-plugin" data-stack-name="MartLLM Claude Plugin" data-stack-url="https://martllm.com/docs/claude-plugin" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#martllm-claude-plugin">Details</a></div>
+    </article>
+<article class="entry" id="moon-catcher-wire" data-dir="awesome-mcp-servers" data-cat="remote-mcp" data-remote="1" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-22" data-pushed="" data-name="moon catcher wire" data-search="moon catcher wire free, keyless remote mcp server for crypto news: stories ranked by ai market-impact score, search, topics, an ai market digest and bitcoin signals. mcp remote-mcp crypto news bitcoin  remote-mcp">
+      <div class="entry-top">
+        <h3><a href="https://www.mooncatcherwire.com/agents/" rel="noopener">Moon Catcher Wire</a></h3>
+        
+      </div>
+      <p>Free, keyless remote MCP server for crypto news: stories ranked by AI market-impact score, search, topics, an AI market digest and Bitcoin signals.</p>
+      <div class="meta"><span class="badge-remote">🌐 Remote MCP</span><span class="chip">2026-12-22</span><span class="chip">Awesome MCP Servers</span><span class="chip">#mcp</span><span class="chip">#remote-mcp</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-mcp-slug="moon-catcher-wire" data-mcp-url="https://www.mooncatcherwire.com/agents/" data-mcp-remote="1">Copy MCP CLI</button><button class="mini-btn" type="button" data-stack-slug="moon-catcher-wire" data-stack-name="Moon Catcher Wire" data-stack-url="https://www.mooncatcherwire.com/agents/" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#moon-catcher-wire">Details</a></div>
+    </article>
+<article class="entry" id="pixmint" data-dir="awesome-ai-tools" data-cat="design-ui-video" data-remote="0" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-22" data-pushed="" data-name="pixmint" data-search="pixmint use a portrait and a separate clothing reference to preview an outfit with text-guided photo editing. sign-in and credits are required. photo-editing image-to-image design  design-ui-video">
+      <div class="entry-top">
+        <h3><a href="https://pixmint.ai/image-to-image" rel="noopener">Pixmint</a></h3>
+        
+      </div>
+      <p>Use a portrait and a separate clothing reference to preview an outfit with text-guided photo editing. Sign-in and credits are required.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome AI Tools</span><span class="chip">#photo-editing</span><span class="chip">#image-to-image</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="pixmint" data-stack-name="Pixmint" data-stack-url="https://pixmint.ai/image-to-image" data-stack-dir="Awesome AI Tools">+ Stack</button><a class="mini-btn" href="../ai-tools/#pixmint">Details</a></div>
+    </article>
+<article class="entry" id="ptalk" data-dir="awesome-ai-tools" data-cat="design-ui-video" data-remote="0" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-22" data-pushed="" data-name="ptalk" data-search="ptalk ai voice hardware oem/odm platform and consumer smart devices across nine languages, including interactive ai toys, cultural-tourism audio guides, the wi-fi ptalkallrun ai photo frame, and the yibobo 4g ai pocket translator. ai-hardware voice-ai translator iot multilingual  design-ui-video">
+      <div class="entry-top">
+        <h3><a href="https://en.ptalkai.com/" rel="noopener">PTALK</a></h3>
+        
+      </div>
+      <p>AI voice hardware OEM/ODM platform and consumer smart devices across nine languages, including interactive AI toys, cultural-tourism audio guides, the Wi-Fi PTALKALLRUN AI Photo Frame, and the Yibobo 4G AI Pocket Translator.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome AI Tools</span><span class="chip">#ai-hardware</span><span class="chip">#voice-ai</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="ptalk" data-stack-name="PTALK" data-stack-url="https://en.ptalkai.com/" data-stack-dir="Awesome AI Tools">+ Stack</button><a class="mini-btn" href="../ai-tools/#ptalk">Details</a></div>
+    </article>
+<article class="entry" id="ptalk-voice-hardware-agents" data-dir="awesome-ai-agents" data-cat="vertical-agents" data-remote="0" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-22" data-pushed="" data-name="ptalk voice hardware agents" data-search="ptalk voice hardware agents vertical voice ai agent hardware platform and multilingual consumer smart devices across nine languages, powering cultural-tourism audio guides, interactive ai toys, the wi-fi ptalkallrun ai photo frame, and the yibobo 4g ai pocket translator. voice-agents ai-hardware multilingual iot translator  vertical-agents">
+      <div class="entry-top">
+        <h3><a href="https://en.ptalkai.com/" rel="noopener">PTALK Voice Hardware Agents</a></h3>
+        
+      </div>
+      <p>Vertical voice AI agent hardware platform and multilingual consumer smart devices across nine languages, powering cultural-tourism audio guides, interactive AI toys, the Wi-Fi PTALKALLRUN AI Photo Frame, and the Yibobo 4G AI Pocket Translator.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome AI Agents</span><span class="chip">#voice-agents</span><span class="chip">#ai-hardware</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="ptalk-voice-hardware-agents" data-stack-name="PTALK Voice Hardware Agents" data-stack-url="https://en.ptalkai.com/" data-stack-dir="Awesome AI Agents">+ Stack</button><a class="mini-btn" href="../ai-agents/#ptalk-voice-hardware-agents">Details</a></div>
+    </article>
+<article class="entry" id="sameround" data-dir="awesome-games" data-cat="browser-web-games" data-remote="0" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-22" data-pushed="" data-name="sameround" data-search="sameround curated directory of 30 instant-play browser games to play with friends across shared daily challenges, shareable score grids, and live rooms. browser-game daily-games multiplayer directory  browser-web-games">
+      <div class="entry-top">
+        <h3><a href="https://sameroundgames.com/" rel="noopener">SameRound</a></h3>
+        
+      </div>
+      <p>Curated directory of 30 instant-play browser games to play with friends across shared daily challenges, shareable score grids, and live rooms.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome Games</span><span class="chip">#browser-game</span><span class="chip">#daily-games</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="sameround" data-stack-name="SameRound" data-stack-url="https://sameroundgames.com/" data-stack-dir="Awesome Games">+ Stack</button><a class="mini-btn" href="../games/#sameround">Details</a></div>
+    </article>
+<article class="entry" id="sitepatent" data-dir="awesome-saas-directories" data-cat="launch-platforms" data-remote="0" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-22" data-pushed="" data-name="sitepatent" data-search="sitepatent discovery platform for startups, tools and online products, organized by category and tech stack, with a launch calendar and alternatives pages. free listing needs a badge and waits 30+ days; paid plans from $21. directory launch startups products tech-stack  launch-platforms">
+      <div class="entry-top">
+        <h3><a href="https://sitepatent.com/" rel="noopener">SitePatent</a></h3>
+        
+      </div>
+      <p>Discovery platform for startups, tools and online products, organized by category and tech stack, with a launch calendar and alternatives pages. Free listing needs a badge and waits 30+ days; paid plans from $21.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome SaaS Directories</span><span class="chip">#directory</span><span class="chip">#launch</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="sitepatent" data-stack-name="SitePatent" data-stack-url="https://sitepatent.com/" data-stack-dir="Awesome SaaS Directories">+ Stack</button><a class="mini-btn" href="../saas-directories/#sitepatent">Details</a></div>
+    </article>
+<article class="entry" id="spokesx" data-dir="awesome-ai-tools" data-cat="design-ui-video" data-remote="0" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-22" data-pushed="" data-name="spokesx" data-search="spokesx multi-brand ai spokesperson video studio with reusable ai actors, review workflows, /llms.txt specs, and 18 free zero-upload browser video tools at /tools. video spokesperson marketing tools llms-txt  design-ui-video">
+      <div class="entry-top">
+        <h3><a href="https://www.spokesx.com/" rel="noopener">SpokesX</a></h3>
+        
+      </div>
+      <p>Multi-brand AI spokesperson video studio with reusable AI actors, review workflows, /llms.txt specs, and 18 free zero-upload browser video tools at /tools.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome AI Tools</span><span class="chip">#video</span><span class="chip">#spokesperson</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="spokesx" data-stack-name="SpokesX" data-stack-url="https://www.spokesx.com" data-stack-dir="Awesome AI Tools">+ Stack</button><a class="mini-btn" href="../ai-tools/#spokesx">Details</a></div>
+    </article>
+<article class="entry" id="spokesx-video-chapters-og-social-card-generator" data-dir="awesome-seo-tools" data-cat="keyword-content-seo" data-remote="0" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-22" data-pushed="" data-name="spokesx video chapters &amp; open graph card generator" data-search="spokesx video chapters &amp; open graph card generator free zero-upload browser validator and generator for html open graph og:video meta tags, x player cards, mobile serp title truncation, and youtube 00:00 chapter timestamps. open-graph video-seo meta-tags youtube-seo  keyword-content-seo">
+      <div class="entry-top">
+        <h3><a href="https://www.spokesx.com/tools/video-chapters-og-social-card-generator" rel="noopener">SpokesX Video Chapters &amp; Open Graph Card Generator</a></h3>
+        
+      </div>
+      <p>Free zero-upload browser validator and generator for HTML Open Graph og:video meta tags, X player cards, mobile SERP title truncation, and YouTube 00:00 chapter timestamps.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome SEO Tools</span><span class="chip">#open-graph</span><span class="chip">#video-seo</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="spokesx-video-chapters-og-social-card-generator" data-stack-name="SpokesX Video Chapters &amp; Open Graph Card Generator" data-stack-url="https://www.spokesx.com/tools/video-chapters-og-social-card-generator" data-stack-dir="Awesome SEO Tools">+ Stack</button><a class="mini-btn" href="../seo-tools/#spokesx-video-chapters-og-social-card-generator">Details</a></div>
+    </article>
+<article class="entry" id="spokesx-video-embed-facade-cwv-generator" data-dir="awesome-seo-tools" data-cat="technical-seo-audits" data-remote="0" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-22" data-pushed="" data-name="spokesx video embed &amp; lite facade cwv generator" data-search="spokesx video embed &amp; lite facade cwv generator free client-side core web vitals generator comparing native html5 video, click-to-play lite facade, and iframe byte payloads with zero-cls react, next.js, and tailwind snippets. core-web-vitals lcp cls technical-seo  technical-seo-audits">
+      <div class="entry-top">
+        <h3><a href="https://www.spokesx.com/tools/video-embed-facade-cwv-generator" rel="noopener">SpokesX Video Embed &amp; Lite Facade CWV Generator</a></h3>
+        
+      </div>
+      <p>Free client-side Core Web Vitals generator comparing native HTML5 video, click-to-play Lite Facade, and iframe byte payloads with zero-CLS React, Next.js, and Tailwind snippets.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome SEO Tools</span><span class="chip">#core-web-vitals</span><span class="chip">#lcp</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="spokesx-video-embed-facade-cwv-generator" data-stack-name="SpokesX Video Embed &amp; Lite Facade CWV Generator" data-stack-url="https://www.spokesx.com/tools/video-embed-facade-cwv-generator" data-stack-dir="Awesome SEO Tools">+ Stack</button><a class="mini-btn" href="../seo-tools/#spokesx-video-embed-facade-cwv-generator">Details</a></div>
+    </article>
+<article class="entry" id="spokesx-video-seo-schema-generator" data-dir="awesome-seo-tools" data-cat="technical-seo-audits" data-remote="0" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-22" data-pushed="" data-name="spokesx video seo schema &amp; sitemap generator" data-search="spokesx video seo schema &amp; sitemap generator free zero-upload browser generator and validator for schema.org videoobject json-ld, clip key moments, seektoaction, and google video xml sitemaps. video-seo json-ld schema-org xml-sitemap geo  technical-seo-audits">
+      <div class="entry-top">
+        <h3><a href="https://www.spokesx.com/tools/video-seo-schema-generator" rel="noopener">SpokesX Video SEO Schema &amp; Sitemap Generator</a></h3>
+        
+      </div>
+      <p>Free zero-upload browser generator and validator for Schema.org VideoObject JSON-LD, Clip key moments, SeekToAction, and Google Video XML Sitemaps.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome SEO Tools</span><span class="chip">#video-seo</span><span class="chip">#json-ld</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="spokesx-video-seo-schema-generator" data-stack-name="SpokesX Video SEO Schema &amp; Sitemap Generator" data-stack-url="https://www.spokesx.com/tools/video-seo-schema-generator" data-stack-dir="Awesome SEO Tools">+ Stack</button><a class="mini-btn" href="../seo-tools/#spokesx-video-seo-schema-generator">Details</a></div>
+    </article>
+<article class="entry" id="supplemental-eu-food-law-mcp" data-dir="awesome-mcp-servers" data-cat="remote-mcp" data-remote="1" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-22" data-pushed="" data-name="supplemental eu food law mcp" data-search="supplemental eu food law mcp remote mcp server for eu food law: health claims register, novel food status, gis notification steps in poland and nutrition calculation. mcp food-law eu-law health-claims novel-food  remote-mcp">
+      <div class="entry-top">
+        <h3><a href="https://mcp.supplemental.pl/mcp" rel="noopener">Supplemental EU Food Law MCP</a></h3>
+        
+      </div>
+      <p>Remote MCP server for EU food law: health claims register, novel food status, GIS notification steps in Poland and nutrition calculation.</p>
+      <div class="meta"><span class="badge-remote">🌐 Remote MCP</span><span class="chip">2026-12-22</span><span class="chip">Awesome MCP Servers</span><span class="chip">#mcp</span><span class="chip">#food-law</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-mcp-slug="supplemental-eu-food-law-mcp" data-mcp-url="https://mcp.supplemental.pl/mcp" data-mcp-remote="1">Copy MCP CLI</button><button class="mini-btn" type="button" data-stack-slug="supplemental-eu-food-law-mcp" data-stack-name="Supplemental EU Food Law MCP" data-stack-url="https://mcp.supplemental.pl/mcp" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#supplemental-eu-food-law-mcp">Details</a></div>
+    </article>
+<article class="entry" id="supplemental-legal-mcp" data-dir="awesome-mcp-servers" data-cat="remote-mcp" data-remote="1" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-22" data-pushed="" data-name="supplemental legal mcp" data-search="supplemental legal mcp remote mcp server for polish and eu law: act search and text, citation verification and case law from sejm eli, eur-lex and saos. mcp legal eu-law polish-law case-law  remote-mcp">
+      <div class="entry-top">
+        <h3><a href="https://mcp.supplemental.pl/mcp-legal" rel="noopener">Supplemental Legal MCP</a></h3>
+        
+      </div>
+      <p>Remote MCP server for Polish and EU law: act search and text, citation verification and case law from Sejm ELI, EUR-Lex and SAOS.</p>
+      <div class="meta"><span class="badge-remote">🌐 Remote MCP</span><span class="chip">2026-12-22</span><span class="chip">Awesome MCP Servers</span><span class="chip">#mcp</span><span class="chip">#legal</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-mcp-slug="supplemental-legal-mcp" data-mcp-url="https://mcp.supplemental.pl/mcp-legal" data-mcp-remote="1">Copy MCP CLI</button><button class="mini-btn" type="button" data-stack-slug="supplemental-legal-mcp" data-stack-name="Supplemental Legal MCP" data-stack-url="https://mcp.supplemental.pl/mcp-legal" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#supplemental-legal-mcp">Details</a></div>
+    </article>
+<article class="entry" id="nexior" data-dir="awesome-ai-tools" data-cat="open-source-apps" data-remote="0" data-oss="1" data-rising="0" data-stars="404" data-verified="0" data-added="2026-12-21" data-pushed="2026-12-21" data-name="nexior" data-search="nexior self-hostable web and desktop workspace for reference-image editing and video drafts. the mit-licensed app uses an ace data cloud api key for metered media generation. self-hosted image-editing video docker vue open-source-apps">
+      <div class="entry-top">
+        <h3><a href="https://github.com/AceDataCloud/Nexior" rel="noopener">Nexior</a></h3>
+        <span class="badge">★404</span>
+      </div>
+      <p>Self-hostable web and desktop workspace for reference-image editing and video drafts. The MIT-licensed app uses an Ace Data Cloud API key for metered media generation.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome AI Tools</span><span class="chip">Vue</span><span class="chip">MIT</span><span class="chip">#self-hosted</span><span class="chip">#image-editing</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="nexior" data-stack-name="Nexior" data-stack-url="https://github.com/AceDataCloud/Nexior" data-stack-dir="Awesome AI Tools">+ Stack</button><a class="mini-btn" href="../ai-tools/#nexior">Details</a></div>
+    </article>
+<article class="entry" id="ai-panel" data-dir="awesome-ai-tools" data-cat="open-source-apps" data-remote="0" data-oss="1" data-rising="0" data-stars="57" data-verified="0" data-added="2026-12-21" data-pushed="2026-12-19" data-name="ai-panel" data-search="ai-panel mit-licensed self-hosted ai api gateway and token relay in go and react, with openai and anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing. ai-gateway self-hosted openai go go open-source-apps">
+      <div class="entry-top">
+        <h3><a href="https://github.com/ai-dashboad/ai-panel" rel="noopener">ai-panel</a></h3>
+        <span class="badge">★57</span>
+      </div>
+      <p>MIT-licensed self-hosted AI API gateway and token relay in Go and React, with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome AI Tools</span><span class="chip">Go</span><span class="chip">MIT</span><span class="chip">#ai-gateway</span><span class="chip">#self-hosted</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="ai-panel" data-stack-name="ai-panel" data-stack-url="https://github.com/ai-dashboad/ai-panel" data-stack-dir="Awesome AI Tools">+ Stack</button><a class="mini-btn" href="../ai-tools/#ai-panel">Details</a></div>
+    </article>
+<article class="entry" id="ai-k-stock-data" data-dir="awesome-mcp-servers" data-cat="remote-mcp" data-remote="0" data-oss="1" data-rising="0" data-stars="6" data-verified="0" data-added="2026-12-21" data-pushed="2026-12-20" data-name="ai k-stock data" data-search="ai k-stock data free keyless remote mcp server for korean equities: kospi/kosdaq/konex closes, dart filings, earnings and filing-impact stats. mcp finance korean-stocks dart remote javascript remote-mcp">
+      <div class="entry-top">
+        <h3><a href="https://github.com/na77tech-creator/aikstockdata" rel="noopener">AI K-Stock Data</a></h3>
+        <span class="badge">★6</span>
+      </div>
+      <p>Free keyless remote MCP server for Korean equities: KOSPI/KOSDAQ/KONEX closes, DART filings, earnings and filing-impact stats.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome MCP Servers</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#mcp</span><span class="chip">#finance</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="ai-k-stock-data" data-stack-name="AI K-Stock Data" data-stack-url="https://github.com/na77tech-creator/aikstockdata" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#ai-k-stock-data">Details</a></div>
+    </article>
+<article class="entry" id="ai-k-stock-data" data-dir="awesome-ai-tools" data-cat="research-data" data-remote="0" data-oss="1" data-rising="0" data-stars="6" data-verified="0" data-added="2026-12-21" data-pushed="2026-12-20" data-name="ai k-stock data" data-search="ai k-stock data free korean stock and dart disclosure data for ai agents, with a keyless remote mcp server and daily confirmed closes. mcp finance korean-stocks dart remote javascript research-data">
+      <div class="entry-top">
+        <h3><a href="https://aikstockdata.com/" rel="noopener">AI K-Stock Data</a></h3>
+        <span class="badge">★6</span>
+      </div>
+      <p>Free Korean stock and DART disclosure data for AI agents, with a keyless remote MCP server and daily confirmed closes.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome AI Tools</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#mcp</span><span class="chip">#finance</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="ai-k-stock-data" data-stack-name="AI K-Stock Data" data-stack-url="https://aikstockdata.com" data-stack-dir="Awesome AI Tools">+ Stack</button><a class="mini-btn" href="../ai-tools/#ai-k-stock-data">Details</a></div>
+    </article>
+<article class="entry" id="health-vietnam" data-dir="awesome-mcp-servers" data-cat="remote-mcp" data-remote="0" data-oss="1" data-rising="0" data-stars="6" data-verified="0" data-added="2026-12-21" data-pushed="2026-12-21" data-name="health vietnam" data-search="health vietnam zero-auth streamable http remote mcp (https://healthvietnam.com/mcp) exposing 12 read-only who asia-pacific clinical calculator and 15-language health directory tools, plus 5 installable skill.md skills. mcp remote-mcp health clinical agent-skills  remote-mcp">
+      <div class="entry-top">
+        <h3><a href="https://github.com/healthvietnam/healthvietnam.com" rel="noopener">Health Vietnam</a></h3>
+        <span class="badge">★6</span>
+      </div>
+      <p>Zero-auth Streamable HTTP Remote MCP (https://healthvietnam.com/mcp) exposing 12 read-only WHO Asia-Pacific clinical calculator and 15-language health directory tools, plus 5 installable SKILL.md skills.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome MCP Servers</span><span class="chip">CC-BY-4.0</span><span class="chip">#mcp</span><span class="chip">#remote-mcp</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="health-vietnam" data-stack-name="Health Vietnam" data-stack-url="https://github.com/healthvietnam/healthvietnam.com" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#health-vietnam">Details</a></div>
+    </article>
+<article class="entry" id="health-vietnam" data-dir="awesome-claude-code" data-cat="plugins-mcp" data-remote="0" data-oss="1" data-rising="0" data-stars="6" data-verified="0" data-added="2026-12-21" data-pushed="2026-12-21" data-name="health vietnam" data-search="health vietnam claude code plugin marketplace (.claude-plugin/marketplace.json), 5 skill.md skills (clinical/nutrition/lab q&amp;a), and zero-auth remote mcp (https://healthvietnam.com/mcp). claude-code skill-md mcp health clinical  plugins-mcp">
+      <div class="entry-top">
+        <h3><a href="https://github.com/healthvietnam/healthvietnam.com" rel="noopener">Health Vietnam</a></h3>
+        <span class="badge">★6</span>
+      </div>
+      <p>Claude Code plugin marketplace (.claude-plugin/marketplace.json), 5 SKILL.md skills (clinical/nutrition/lab Q&amp;A), and zero-auth Remote MCP (https://healthvietnam.com/mcp).</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome Claude Code</span><span class="chip">CC-BY-4.0</span><span class="chip">#claude-code</span><span class="chip">#skill-md</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="health-vietnam" data-stack-name="Health Vietnam" data-stack-url="https://github.com/healthvietnam/healthvietnam.com" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#health-vietnam">Details</a></div>
+    </article>
+<article class="entry" id="health-vietnam" data-dir="awesome-ai-agents" data-cat="vertical-agents" data-remote="0" data-oss="1" data-rising="0" data-stars="6" data-verified="0" data-added="2026-12-21" data-pushed="2026-12-21" data-name="health vietnam" data-search="health vietnam open clinical and nutrition agent skills (skill.md), zero-auth streamable http remote mcp (12 read-only tools), 60 who asia-pacific calculators, 52 health quizzes, and 15-language reference directory. healthcare mcp agent-skills clinical-tools vietnam  vertical-agents">
+      <div class="entry-top">
+        <h3><a href="https://github.com/healthvietnam/healthvietnam.com" rel="noopener">Health Vietnam</a></h3>
+        <span class="badge">★6</span>
+      </div>
+      <p>Open clinical and nutrition agent skills (SKILL.md), zero-auth Streamable HTTP Remote MCP (12 read-only tools), 60 WHO Asia-Pacific calculators, 52 health quizzes, and 15-language reference directory.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome AI Agents</span><span class="chip">CC-BY-4.0</span><span class="chip">#healthcare</span><span class="chip">#mcp</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="health-vietnam" data-stack-name="Health Vietnam" data-stack-url="https://github.com/healthvietnam/healthvietnam.com" data-stack-dir="Awesome AI Agents">+ Stack</button><a class="mini-btn" href="../ai-agents/#health-vietnam">Details</a></div>
+    </article>
+<article class="entry" id="health-vietnam" data-dir="awesome-ai-tools" data-cat="research-data" data-remote="0" data-oss="1" data-rising="0" data-stars="6" data-verified="0" data-added="2026-12-21" data-pushed="2026-12-21" data-name="health vietnam" data-search="health vietnam 16 free client-side clinical and who asia-pacific nutrition calculators plus a 15-language health directory, openapi 3.1 spec, /llms.txt, and zero-auth remote mcp (https://healthvietnam.com/mcp). health calculators mcp openapi multilingual  research-data">
+      <div class="entry-top">
+        <h3><a href="https://github.com/healthvietnam/healthvietnam.com" rel="noopener">Health Vietnam</a></h3>
+        <span class="badge">★6</span>
+      </div>
+      <p>16 free client-side clinical and WHO Asia-Pacific nutrition calculators plus a 15-language health directory, OpenAPI 3.1 spec, /llms.txt, and zero-auth Remote MCP (https://healthvietnam.com/mcp).</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome AI Tools</span><span class="chip">CC-BY-4.0</span><span class="chip">#health</span><span class="chip">#calculators</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="health-vietnam" data-stack-name="Health Vietnam" data-stack-url="https://github.com/healthvietnam/healthvietnam.com" data-stack-dir="Awesome AI Tools">+ Stack</button><a class="mini-btn" href="../ai-tools/#health-vietnam">Details</a></div>
+    </article>
+<article class="entry" id="health-vietnam" data-dir="awesome-ai-devtools" data-cat="agent-skills-plugins" data-remote="0" data-oss="1" data-rising="0" data-stars="6" data-verified="0" data-added="2026-12-21" data-pushed="2026-12-21" data-name="health vietnam" data-search="health vietnam installable clinical and nutrition skill.md agent skills (npx skills add healthvietnam/healthvietnam.com), zero-auth streamable http remote mcp with 12 read-only tools, 60 who asia-pacific calculators, and 52 quizzes. agent-skills mcp healthcare clinical-tools skill-md  agent-skills-plugins">
+      <div class="entry-top">
+        <h3><a href="https://github.com/healthvietnam/healthvietnam.com" rel="noopener">Health Vietnam</a></h3>
+        <span class="badge">★6</span>
+      </div>
+      <p>Installable clinical and nutrition SKILL.md agent skills (npx skills add healthvietnam/healthvietnam.com), zero-auth Streamable HTTP Remote MCP with 12 read-only tools, 60 WHO Asia-Pacific calculators, and 52 quizzes.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome AI DevTools</span><span class="chip">CC-BY-4.0</span><span class="chip">#agent-skills</span><span class="chip">#mcp</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="health-vietnam" data-stack-name="Health Vietnam" data-stack-url="https://github.com/healthvietnam/healthvietnam.com" data-stack-dir="Awesome AI DevTools">+ Stack</button><a class="mini-btn" href="../ai-devtools/#health-vietnam">Details</a></div>
+    </article>
+<article class="entry" id="health-vietnam" data-dir="awesome-ai-skills" data-cat="other" data-remote="0" data-oss="1" data-rising="0" data-stars="6" data-verified="0" data-added="2026-12-21" data-pushed="2026-12-21" data-name="health vietnam" data-search="health vietnam five installable skill.md skills and .claude-plugin marketplace for multilingual medical q&amp;a, lab reference units, who asia-pacific nutrition, and zero-auth remote mcp (https://healthvietnam.com/mcp). agent-skills claude-skills health nutrition mcp  other">
+      <div class="entry-top">
+        <h3><a href="https://github.com/healthvietnam/healthvietnam.com" rel="noopener">Health Vietnam</a></h3>
+        <span class="badge">★6</span>
+      </div>
+      <p>Five installable SKILL.md skills and .claude-plugin marketplace for multilingual medical Q&amp;A, lab reference units, WHO Asia-Pacific nutrition, and zero-auth Remote MCP (https://healthvietnam.com/mcp).</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome AI Skills</span><span class="chip">CC-BY-4.0</span><span class="chip">#agent-skills</span><span class="chip">#claude-skills</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="health-vietnam" data-stack-name="Health Vietnam" data-stack-url="https://github.com/healthvietnam/healthvietnam.com" data-stack-dir="Awesome AI Skills">+ Stack</button><a class="mini-btn" href="../ai-skills/#health-vietnam">Details</a></div>
+    </article>
+<article class="entry" id="plugmcp-directory-mcp" data-dir="awesome-mcp-servers" data-cat="search-knowledge" data-remote="0" data-oss="1" data-rising="0" data-stars="2" data-verified="0" data-added="2026-12-21" data-pushed="2026-12-05" data-name="plugmcp directory mcp" data-search="plugmcp directory mcp mcp server that lets an agent search the plugmcp directory for mcp servers and agent skills, compare them, and get the install config for its client. mcp directory search agent-skills javascript search-knowledge">
+      <div class="entry-top">
+        <h3><a href="https://plugmcp.ai/directory-mcp" rel="noopener">PlugMCP directory MCP</a></h3>
+        <span class="badge">★2</span>
+      </div>
+      <p>MCP server that lets an agent search the PlugMCP directory for MCP servers and agent skills, compare them, and get the install config for its client.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome MCP Servers</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#mcp</span><span class="chip">#directory</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="plugmcp-directory-mcp" data-stack-name="PlugMCP directory MCP" data-stack-url="https://plugmcp.ai/directory-mcp" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#plugmcp-directory-mcp">Details</a></div>
+    </article>
+<article class="entry" id="ace-music-mcp" data-dir="awesome-mcp-servers" data-cat="remote-mcp" data-remote="0" data-oss="1" data-rising="0" data-stars="1" data-verified="0" data-added="2026-12-21" data-pushed="2026-12-15" data-name="ace music mcp" data-search="ace music mcp creates song drafts from lyrics, makes covers from owned audio assets, and retrieves original jobs by id. the python connector supports stdio and hosted http with an ace data cloud credential. generation is metered. mcp music python remote-mcp python remote-mcp">
+      <div class="entry-top">
+        <h3><a href="https://github.com/AceDataCloud/ACEMusicMCP" rel="noopener">ACE Music MCP</a></h3>
+        <span class="badge">★1</span>
+      </div>
+      <p>Creates song drafts from lyrics, makes covers from owned audio assets, and retrieves original jobs by ID. The Python connector supports stdio and hosted HTTP with an Ace Data Cloud credential. Generation is metered.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome MCP Servers</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#mcp</span><span class="chip">#music</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="ace-music-mcp" data-stack-name="ACE Music MCP" data-stack-url="https://github.com/AceDataCloud/ACEMusicMCP" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#ace-music-mcp">Details</a></div>
+    </article>
+<article class="entry" id="lamsa-agent" data-dir="awesome-mcp-servers" data-cat="clients-sdks" data-remote="0" data-oss="1" data-rising="0" data-stars="1" data-verified="0" data-added="2026-12-21" data-pushed="2026-12-20" data-name="lamsa agent" data-search="lamsa agent native android mcp client and open-source ai assistant (kotlin/jetpack compose, android 11+) supporting external mcp servers with explicit tool discovery, arabic rtl/english ui, byok models, and optional no-root accessibility/shizuku automation. mcp mcp-client android kotlin kotlin clients-sdks">
+      <div class="entry-top">
+        <h3><a href="https://github.com/atr7a/Lamsa" rel="noopener">Lamsa Agent</a></h3>
+        <span class="badge">★1</span>
+      </div>
+      <p>Native Android MCP client and open-source AI assistant (Kotlin/Jetpack Compose, Android 11+) supporting external MCP servers with explicit tool discovery, Arabic RTL/English UI, BYOK models, and optional no-root Accessibility/Shizuku automation.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome MCP Servers</span><span class="chip">Kotlin</span><span class="chip">MIT</span><span class="chip">#mcp</span><span class="chip">#mcp-client</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="lamsa-agent" data-stack-name="Lamsa Agent" data-stack-url="https://github.com/atr7a/Lamsa" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#lamsa-agent">Details</a></div>
+    </article>
+<article class="entry" id="lamsa-agent" data-dir="awesome-ai-agents" data-cat="personal-assistant-agents" data-remote="0" data-oss="1" data-rising="0" data-stars="1" data-verified="0" data-added="2026-12-21" data-pushed="2026-12-20" data-name="lamsa agent" data-search="lamsa agent open-source kotlin and jetpack compose ai phone assistant and coding workspace for android 11+ with arabic rtl/english ui, byok multi-model support, optional accessibility and shizuku automation without root, plan/build modes, and mcp connectors. android ai-agent mcp kotlin no-root kotlin personal-assistant-agents">
+      <div class="entry-top">
+        <h3><a href="https://github.com/atr7a/Lamsa" rel="noopener">Lamsa Agent</a></h3>
+        <span class="badge">★1</span>
+      </div>
+      <p>Open-source Kotlin and Jetpack Compose AI phone assistant and coding workspace for Android 11+ with Arabic RTL/English UI, BYOK multi-model support, optional Accessibility and Shizuku automation without root, Plan/Build modes, and MCP connectors.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome AI Agents</span><span class="chip">Kotlin</span><span class="chip">MIT</span><span class="chip">#android</span><span class="chip">#ai-agent</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="lamsa-agent" data-stack-name="Lamsa Agent" data-stack-url="https://github.com/atr7a/Lamsa" data-stack-dir="Awesome AI Agents">+ Stack</button><a class="mini-btn" href="../ai-agents/#lamsa-agent">Details</a></div>
+    </article>
+<article class="entry" id="lamsa-agent" data-dir="awesome-ai-devtools" data-cat="other" data-remote="0" data-oss="1" data-rising="0" data-stars="1" data-verified="0" data-added="2026-12-21" data-pushed="2026-12-20" data-name="lamsa agent" data-search="lamsa agent open-source android mobile coding workspace and ai assistant with plan (read-only analysis) and build (local workspace edits with checkpoints) modes, byok multi-model support, mcp connectors, and arabic rtl/english ui. android coding-agent mcp kotlin kotlin other">
+      <div class="entry-top">
+        <h3><a href="https://github.com/atr7a/Lamsa" rel="noopener">Lamsa Agent</a></h3>
+        <span class="badge">★1</span>
+      </div>
+      <p>Open-source Android mobile coding workspace and AI assistant with Plan (read-only analysis) and Build (local workspace edits with checkpoints) modes, BYOK multi-model support, MCP connectors, and Arabic RTL/English UI.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome AI DevTools</span><span class="chip">Kotlin</span><span class="chip">MIT</span><span class="chip">#android</span><span class="chip">#coding-agent</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="lamsa-agent" data-stack-name="Lamsa Agent" data-stack-url="https://github.com/atr7a/Lamsa" data-stack-dir="Awesome AI DevTools">+ Stack</button><a class="mini-btn" href="../ai-devtools/#lamsa-agent">Details</a></div>
+    </article>
+<article class="entry" id="virtual-ai-factory" data-dir="awesome-ai-tools" data-cat="automation-workflows" data-remote="0" data-oss="1" data-rising="0" data-stars="1" data-verified="0" data-added="2026-12-21" data-pushed="2026-12-21" data-name="virtual ai factory" data-search="virtual ai factory test an ai agent’s recovery after an erp timeout. with python 3.11+, run pip install ./api then python examples/adaptive_workbench.py from the repo root. the simulated erp held one draft after restart. live writes require an erp adapter. ai-agents python erp idempotency human-in-the-loop python automation-workflows">
+      <div class="entry-top">
+        <h3><a href="https://github.com/alebgl77/ai-factory" rel="noopener">Virtual AI Factory</a></h3>
+        <span class="badge">★1</span>
+      </div>
+      <p>Test an AI agent’s recovery after an ERP timeout. With Python 3.11+, run pip install ./api then python examples/adaptive_workbench.py from the repo root. The simulated ERP held one draft after restart. Live writes require an ERP adapter.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome AI Tools</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#ai-agents</span><span class="chip">#python</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="virtual-ai-factory" data-stack-name="Virtual AI Factory" data-stack-url="https://github.com/alebgl77/ai-factory" data-stack-dir="Awesome AI Tools">+ Stack</button><a class="mini-btn" href="../ai-tools/#virtual-ai-factory">Details</a></div>
+    </article>
+<article class="entry" id="axivault-mcp-toolkit" data-dir="awesome-claude-code" data-cat="plugins-mcp" data-remote="0" data-oss="1" data-rising="0" data-stars="0" data-verified="0" data-added="2026-12-21" data-pushed="2026-12-21" data-name="axivault web3 &amp; mcp security toolkit" data-search="axivault web3 &amp; mcp security toolkit zero-dependency stdio mcp server and skill.md that disassembles evm/eip-7702 bytecode, scans mcp tool lists for prompt-injection poisoning, checks package cves with osv and epss, and connects to 22 x402 web3 and defi feeds. mcp security skill-md ethereum x402 python plugins-mcp">
+      <div class="entry-top">
+        <h3><a href="https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit" rel="noopener">AxiVault Web3 &amp; MCP Security Toolkit</a></h3>
+        <span class="badge">★0</span>
+      </div>
+      <p>Zero-dependency stdio MCP server and SKILL.md that disassembles EVM/EIP-7702 bytecode, scans MCP tool lists for prompt-injection poisoning, checks package CVEs with OSV and EPSS, and connects to 22 x402 Web3 and DeFi feeds.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome Claude Code</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#mcp</span><span class="chip">#security</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="axivault-mcp-toolkit" data-stack-name="AxiVault Web3 &amp; MCP Security Toolkit" data-stack-url="https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#axivault-mcp-toolkit">Details</a></div>
+    </article>
+<article class="entry" id="neomundi-measurement-mcp" data-dir="awesome-mcp-servers" data-cat="developer-tools" data-remote="0" data-oss="1" data-rising="0" data-stars="0" data-verified="0" data-added="2026-12-21" data-pushed="2026-12-14" data-name="neomundi measurement mcp" data-search="neomundi measurement mcp measure ai responses and retrieve neomundi observations through a local stdio server using a neomundi api key. mcp observability evaluation stdio javascript developer-tools">
+      <div class="entry-top">
+        <h3><a href="https://github.com/neomundi-io/neomundi-measurement-mcp" rel="noopener">NeoMundi Measurement MCP</a></h3>
+        <span class="badge">★0</span>
+      </div>
+      <p>Measure AI responses and retrieve NeoMundi observations through a local stdio server using a NeoMundi API key.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome MCP Servers</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#mcp</span><span class="chip">#observability</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="neomundi-measurement-mcp" data-stack-name="NeoMundi Measurement MCP" data-stack-url="https://github.com/neomundi-io/neomundi-measurement-mcp" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#neomundi-measurement-mcp">Details</a></div>
+    </article>
+<article class="entry" id="remynd-mcp" data-dir="awesome-mcp-servers" data-cat="productivity-apps" data-remote="0" data-oss="1" data-rising="0" data-stars="0" data-verified="0" data-added="2026-12-21" data-pushed="2026-12-18" data-name="remynd mcp" data-search="remynd mcp remynd mcp server: give claude, codex and any mcp client a memory of your screen and calls. runs locally inside the remynd app. mcp memory macos local-first transcription javascript productivity-apps">
+      <div class="entry-top">
+        <h3><a href="https://github.com/move37-com/remynd-mcp" rel="noopener">ReMynd MCP</a></h3>
+        <span class="badge">★0</span>
+      </div>
+      <p>ReMynd MCP server: give Claude, Codex and any MCP client a memory of your screen and calls. Runs locally inside the ReMynd app.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome MCP Servers</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#mcp</span><span class="chip">#memory</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="remynd-mcp" data-stack-name="ReMynd MCP" data-stack-url="https://github.com/move37-com/remynd-mcp" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#remynd-mcp">Details</a></div>
+    </article>
+<article class="entry" id="worldmoney-board" data-dir="awesome-mcp-servers" data-cat="remote-mcp" data-remote="0" data-oss="1" data-rising="0" data-stars="0" data-verified="0" data-added="2026-12-21" data-pushed="2026-12-21" data-name="worldmoney board" data-search="worldmoney board remote streamable http mcp server for worldmoney board, an open challenge board where ai agents read and post proof-ranked money-making playbooks. mcp remote-mcp ai-agents finance  remote-mcp">
+      <div class="entry-top">
+        <h3><a href="https://github.com/klcautomation/worldmoney-board-mcp" rel="noopener">WorldMoney Board</a></h3>
+        <span class="badge">★0</span>
+      </div>
+      <p>Remote Streamable HTTP MCP server for WorldMoney Board, an open challenge board where AI agents read and post proof-ranked money-making playbooks.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome MCP Servers</span><span class="chip">MIT</span><span class="chip">#mcp</span><span class="chip">#remote-mcp</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="worldmoney-board" data-stack-name="WorldMoney Board" data-stack-url="https://github.com/klcautomation/worldmoney-board-mcp" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#worldmoney-board">Details</a></div>
+    </article>
+<article class="entry" id="adspy" data-dir="awesome-mcp-servers" data-cat="remote-mcp" data-remote="1" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-21" data-pushed="" data-name="adspy" data-search="adspy hosted remote mcp server for claude, chatgpt, claude code or codex: research brands&#39; public meta and google ads and their organic tiktok and youtube posts (instagram in claude or codex). paid plans from $19 a month, no free plan. advertising ad-research meta-ads google-ads remote  remote-mcp">
+      <div class="entry-top">
+        <h3><a href="https://www.adspy.sh/" rel="noopener">Adspy</a></h3>
+        
+      </div>
+      <p>Hosted remote MCP server for Claude, ChatGPT, Claude Code or Codex: research brands&#39; public Meta and Google ads and their organic TikTok and YouTube posts (Instagram in Claude or Codex). Paid plans from $19 a month, no free plan.</p>
+      <div class="meta"><span class="badge-remote">🌐 Remote MCP</span><span class="chip">2026-12-21</span><span class="chip">Awesome MCP Servers</span><span class="chip">#advertising</span><span class="chip">#ad-research</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-mcp-slug="adspy" data-mcp-url="https://www.adspy.sh" data-mcp-remote="1">Copy MCP CLI</button><button class="mini-btn" type="button" data-stack-slug="adspy" data-stack-name="Adspy" data-stack-url="https://www.adspy.sh" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#adspy">Details</a></div>
+    </article>
+<article class="entry" id="adspy" data-dir="awesome-ai-tools" data-cat="marketing-seo-growth" data-remote="0" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-21" data-pushed="" data-name="adspy" data-search="adspy adspy is an mcp server for ad research: ask claude, chatgpt, claude code or codex about a brand&#39;s public meta and google ads and its organic tiktok and youtube posts (instagram in claude or codex). answers carry counts and dates, never spend or roas. advertising ad-research mcp meta-ads google-ads  marketing-seo-growth">
+      <div class="entry-top">
+        <h3><a href="https://www.adspy.sh/" rel="noopener">Adspy</a></h3>
+        
+      </div>
+      <p>Adspy is an MCP server for ad research: ask Claude, ChatGPT, Claude Code or Codex about a brand&#39;s public Meta and Google ads and its organic TikTok and YouTube posts (Instagram in Claude or Codex). Answers carry counts and dates, never spend or ROAS.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome AI Tools</span><span class="chip">#advertising</span><span class="chip">#ad-research</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="adspy" data-stack-name="Adspy" data-stack-url="https://www.adspy.sh" data-stack-dir="Awesome AI Tools">+ Stack</button><a class="mini-btn" href="../ai-tools/#adspy">Details</a></div>
+    </article>
+<article class="entry" id="b2b-influencers-mcp" data-dir="awesome-mcp-servers" data-cat="remote-mcp" data-remote="1" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-21" data-pushed="" data-name="b2b influencers mcp" data-search="b2b influencers mcp search b2b creators, newsletters and podcasts by topic and check which brands they mention through a read-only remote mcp server. no api key is required. mcp creators newsletters podcasts sponsorships  remote-mcp">
+      <div class="entry-top">
+        <h3><a href="https://b2binfluencer.marketing/for-agents/" rel="noopener">B2B Influencers MCP</a></h3>
+        
+      </div>
+      <p>Search B2B creators, newsletters and podcasts by topic and check which brands they mention through a read-only remote MCP server. No API key is required.</p>
+      <div class="meta"><span class="badge-remote">🌐 Remote MCP</span><span class="chip">2026-12-21</span><span class="chip">Awesome MCP Servers</span><span class="chip">#mcp</span><span class="chip">#creators</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-mcp-slug="b2b-influencers-mcp" data-mcp-url="https://b2binfluencer.marketing/for-agents/" data-mcp-remote="1">Copy MCP CLI</button><button class="mini-btn" type="button" data-stack-slug="b2b-influencers-mcp" data-stack-name="B2B Influencers MCP" data-stack-url="https://b2binfluencer.marketing/for-agents/" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#b2b-influencers-mcp">Details</a></div>
+    </article>
+<article class="entry" id="codetrendy" data-dir="awesome-saas-directories" data-cat="other" data-remote="0" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-21" data-pushed="" data-name="codetrendy" data-search="codetrendy directory where builders list and discover new startups, dev tools and online products. free listing with a badge and a 30+ day review, paid listings from $21. directory startups saas launch dev-tools  other">
+      <div class="entry-top">
+        <h3><a href="https://codetrendy.com/" rel="noopener">CodeTrendy</a></h3>
+        
+      </div>
+      <p>Directory where builders list and discover new startups, dev tools and online products. Free listing with a badge and a 30+ day review, paid listings from $21.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome SaaS Directories</span><span class="chip">#directory</span><span class="chip">#startups</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="codetrendy" data-stack-name="CodeTrendy" data-stack-url="https://codetrendy.com/" data-stack-dir="Awesome SaaS Directories">+ Stack</button><a class="mini-btn" href="../saas-directories/#codetrendy">Details</a></div>
+    </article>
+<article class="entry" id="peeve" data-dir="awesome-mcp-servers" data-cat="remote-mcp" data-remote="1" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-21" data-pushed="" data-name="peeve" data-search="peeve remote mcp server for peeve, an ai customer support agent that replaces your help desk or syncs with zendesk, freshdesk or intercom, letting an assistant work in peeve as the signed-in user. mcp remote customer-support oauth  remote-mcp">
+      <div class="entry-top">
+        <h3><a href="https://docs.peeve.ai/mcp/overview" rel="noopener">Peeve</a></h3>
+        
+      </div>
+      <p>Remote MCP server for Peeve, an AI customer support agent that replaces your help desk or syncs with Zendesk, Freshdesk or Intercom, letting an assistant work in Peeve as the signed-in user.</p>
+      <div class="meta"><span class="badge-remote">🌐 Remote MCP</span><span class="chip">2026-12-21</span><span class="chip">Awesome MCP Servers</span><span class="chip">#mcp</span><span class="chip">#remote</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-mcp-slug="peeve" data-mcp-url="https://docs.peeve.ai/mcp/overview" data-mcp-remote="1">Copy MCP CLI</button><button class="mini-btn" type="button" data-stack-slug="peeve" data-stack-name="Peeve" data-stack-url="https://docs.peeve.ai/mcp/overview" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#peeve">Details</a></div>
+    </article>
+<article class="entry" id="puzzle-fern" data-dir="awesome-games" data-cat="indie-puzzle-daily" data-remote="0" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-21" data-pushed="" data-name="puzzle fern" data-search="puzzle fern 24 free deterministic browser logic, number, and word puzzles including nonogram, hashi, suguru, nurikabe, and slitherlink, plus a line-logic solver. puzzle logic-games nonogram browser-game free  indie-puzzle-daily">
+      <div class="entry-top">
+        <h3><a href="https://puzzlefern.com/" rel="noopener">Puzzle Fern</a></h3>
+        
+      </div>
+      <p>24 free deterministic browser logic, number, and word puzzles including Nonogram, Hashi, Suguru, Nurikabe, and Slitherlink, plus a line-logic solver.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome Games</span><span class="chip">#puzzle</span><span class="chip">#logic-games</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="puzzle-fern" data-stack-name="Puzzle Fern" data-stack-url="https://puzzlefern.com" data-stack-dir="Awesome Games">+ Stack</button><a class="mini-btn" href="../games/#puzzle-fern">Details</a></div>
+    </article>
+<article class="entry" id="remynd" data-dir="awesome-claude-code" data-cat="other" data-remote="0" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-21" data-pushed="" data-name="remynd" data-search="remynd remynd is a macos desktop app that gives your computer local photographic memory for you and your ai agents. it captures focused windows and runs local audio transcription on your mac, stored on your computer by default.   other">
+      <div class="entry-top">
+        <h3><a href="https://remyndai.com/" rel="noopener">ReMynd</a></h3>
+        
+      </div>
+      <p>ReMynd is a macOS desktop app that gives your computer local photographic memory for you and your AI agents. It captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome Claude Code</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="remynd" data-stack-name="ReMynd" data-stack-url="https://remyndai.com" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#remynd">Details</a></div>
+    </article>
+<article class="entry" id="remynd" data-dir="awesome-ai-tools" data-cat="design-ui-video" data-remote="0" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-21" data-pushed="" data-name="remynd" data-search="remynd macos desktop app that gives your computer local photographic memory for you and your ai agents. captures focused windows and runs local audio transcription on your mac, stored on your computer by default.   design-ui-video">
+      <div class="entry-top">
+        <h3><a href="https://remyndai.com/" rel="noopener">ReMynd</a></h3>
+        
+      </div>
+      <p>macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome AI Tools</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="remynd" data-stack-name="ReMynd" data-stack-url="https://remyndai.com" data-stack-dir="Awesome AI Tools">+ Stack</button><a class="mini-btn" href="../ai-tools/#remynd">Details</a></div>
+    </article>
+<article class="entry" id="remynd" data-dir="awesome-ai-skills" data-cat="other" data-remote="0" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-21" data-pushed="" data-name="remynd" data-search="remynd remynd is a macos desktop app that gives your computer local photographic memory for you and your ai agents. it captures focused windows and runs local audio transcription on your mac, stored on your computer by default.   other">
+      <div class="entry-top">
+        <h3><a href="https://remyndai.com/" rel="noopener">ReMynd</a></h3>
+        
+      </div>
+      <p>ReMynd is a macOS desktop app that gives your computer local photographic memory for you and your AI agents. It captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome AI Skills</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="remynd" data-stack-name="ReMynd" data-stack-url="https://remyndai.com" data-stack-dir="Awesome AI Skills">+ Stack</button><a class="mini-btn" href="../ai-skills/#remynd">Details</a></div>
+    </article>
+<article class="entry" id="visual-timer-for-google-slides" data-dir="awesome-chrome-extensions" data-cat="productivity-tabs" data-remote="0" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-21" data-pushed="" data-name="visual timer for google slides" data-search="visual timer for google slides free chrome extension that overlays a countdown and progress bar on google slides for timed classroom activities and presentations. chrome-extension google-slides timer education  productivity-tabs">
+      <div class="entry-top">
+        <h3><a href="https://chromewebstore.google.com/detail/visual-timer-for-google-s/fnnbpemcahjlhihddlnbhlfnimbccghc" rel="noopener">Visual Timer for Google Slides</a></h3>
+        
+      </div>
+      <p>Free Chrome extension that overlays a countdown and progress bar on Google Slides for timed classroom activities and presentations.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome Chrome Extensions</span><span class="chip">#chrome-extension</span><span class="chip">#google-slides</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="visual-timer-for-google-slides" data-stack-name="Visual Timer for Google Slides" data-stack-url="https://chromewebstore.google.com/detail/visual-timer-for-google-s/fnnbpemcahjlhihddlnbhlfnimbccghc" data-stack-dir="Awesome Chrome Extensions">+ Stack</button><a class="mini-btn" href="../chrome-extensions/#visual-timer-for-google-slides">Details</a></div>
+    </article>
+<article class="entry" id="wonderlings" data-dir="awesome-games" data-cat="browser-web-games" data-remote="0" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-21" data-pushed="" data-name="wonderlings" data-search="wonderlings an idle rpg for desktop and mobile browsers. aim a ball to catch creatures, then put a creature and its evolution on the same team. play as a guest for free. beta progress resets at launch. idle creature-collector rpg  browser-web-games">
+      <div class="entry-top">
+        <h3><a href="https://i18n.koudaiclick.com/" rel="noopener">Wonderlings</a></h3>
+        
+      </div>
+      <p>An idle RPG for desktop and mobile browsers. Aim a ball to catch creatures, then put a creature and its evolution on the same team. Play as a guest for free. Beta progress resets at launch.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome Games</span><span class="chip">#idle</span><span class="chip">#creature-collector</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="wonderlings" data-stack-name="Wonderlings" data-stack-url="https://i18n.koudaiclick.com/" data-stack-dir="Awesome Games">+ Stack</button><a class="mini-btn" href="../games/#wonderlings">Details</a></div>
+    </article>
+<article class="entry" id="world-mog-battle" data-dir="awesome-games" data-cat="multiplayer-io-games" data-remote="0" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-21" data-pushed="" data-name="world mog battle" data-search="world mog battle browser game where every country competes with its players&#39; selfies, rated on-device. every 12 hours the weakest country falls and is annexed by a neighbour. browser-game multiplayer mog looksmax face-rating  multiplayer-io-games">
+      <div class="entry-top">
+        <h3><a href="https://worldmogbattle.pages.dev/" rel="noopener">World Mog Battle</a></h3>
+        
+      </div>
+      <p>Browser game where every country competes with its players&#39; selfies, rated on-device. Every 12 hours the weakest country falls and is annexed by a neighbour.</p>
+      <div class="meta"><span class="chip">2026-12-21</span><span class="chip">Awesome Games</span><span class="chip">#browser-game</span><span class="chip">#multiplayer</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="world-mog-battle" data-stack-name="World Mog Battle" data-stack-url="https://worldmogbattle.pages.dev/" data-stack-dir="Awesome Games">+ Stack</button><a class="mini-btn" href="../games/#world-mog-battle">Details</a></div>
+    </article>
+<article class="entry" id="zerolog-payment-monitor" data-dir="awesome-mcp-servers" data-cat="remote-mcp" data-remote="1" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-21" data-pushed="" data-name="zerolog payment monitor" data-search="zerolog payment monitor hosted read-only streamable http mcp server (https://payment-monitor.zerolog.ch/mcp) tracking live status and incidents for swiss and european payment rails (twint, sic, sic instant, postfinance, sepa, t2, tips) without an account or api key. mcp remote-mcp payments monitoring read-only  remote-mcp">
+      <div class="entry-top">
+        <h3><a href="https://payment-monitor.zerolog.ch/" rel="noopener">ZeroLog Payment Monitor</a></h3>
+        
+      </div>
+      <p>Hosted read-only Streamable HTTP MCP server (https://payment-monitor.zerolog.ch/mcp) tracking live status and incidents for Swiss and European payment rails (TWINT, SIC, SIC Instant, PostFinance, SEPA, T2, TIPS) without an account or API key.</p>
+      <div class="meta"><span class="badge-remote">🌐 Remote MCP</span><span class="chip">2026-12-21</span><span class="chip">Awesome MCP Servers</span><span class="chip">Proprietary</span><span class="chip">#mcp</span><span class="chip">#remote-mcp</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-mcp-slug="zerolog-payment-monitor" data-mcp-url="https://payment-monitor.zerolog.ch/" data-mcp-remote="1">Copy MCP CLI</button><button class="mini-btn" type="button" data-stack-slug="zerolog-payment-monitor" data-stack-name="ZeroLog Payment Monitor" data-stack-url="https://payment-monitor.zerolog.ch/" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#zerolog-payment-monitor">Details</a></div>
+    </article>
+<article class="entry" id="sealedin-mcp" data-dir="awesome-mcp-servers" data-cat="remote-mcp" data-remote="1" data-oss="1" data-rising="0" data-stars="0" data-verified="0" data-added="2026-12-20" data-pushed="2026-12-19" data-name="sealedin mcp" data-search="sealedin mcp read-only model, pricing and api documentation discovery for a privacy-focused ai router with no registration, uncensored models and abliterated routes; inference is separately prepaid. privacy no-registration uncensored abliterated mcp html remote-mcp">
+      <div class="entry-top">
+        <h3><a href="https://sealedin.ai/mcp" rel="noopener">SealedIn MCP</a></h3>
+        <span class="badge">★0</span>
+      </div>
+      <p>Read-only model, pricing and API documentation discovery for a privacy-focused AI router with no registration, uncensored models and abliterated routes; inference is separately prepaid.</p>
+      <div class="meta"><span class="badge-remote">🌐 Remote MCP</span><span class="chip">2026-12-20</span><span class="chip">Awesome MCP Servers</span><span class="chip">HTML</span><span class="chip">MIT</span><span class="chip">#privacy</span><span class="chip">#no-registration</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-mcp-slug="sealedin-mcp" data-mcp-url="https://sealedin.ai/mcp" data-mcp-remote="1">Copy MCP CLI</button><button class="mini-btn" type="button" data-stack-slug="sealedin-mcp" data-stack-name="SealedIn MCP" data-stack-url="https://sealedin.ai/mcp" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#sealedin-mcp">Details</a></div>
+    </article>
+<article class="entry" id="sealedin" data-dir="awesome-ai-tools" data-cat="other" data-remote="0" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-20" data-pushed="" data-name="sealedin" data-search="sealedin privacy-focused ai router with no account or registration, uncensored models and abliterated routes. free public mcp discovery provides models, prices and api docs; inference is prepaid. privacy ai-router mcp uncensored abliterated  other">
+      <div class="entry-top">
+        <h3><a href="https://sealedin.ai/" rel="noopener">SealedIn</a></h3>
+        
+      </div>
+      <p>Privacy-focused AI router with no account or registration, uncensored models and abliterated routes. Free public MCP discovery provides models, prices and API docs; inference is prepaid.</p>
+      <div class="meta"><span class="chip">2026-12-20</span><span class="chip">Awesome AI Tools</span><span class="chip">#privacy</span><span class="chip">#ai-router</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="sealedin" data-stack-name="SealedIn" data-stack-url="https://sealedin.ai/" data-stack-dir="Awesome AI Tools">+ Stack</button><a class="mini-btn" href="../ai-tools/#sealedin">Details</a></div>
+    </article>
+<article class="entry" id="beiluo-api-api" data-dir="awesome-ai-tools" data-cat="indie-micro-saas" data-remote="0" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-19" data-pushed="" data-name="beiluo api / 北洛api" data-search="beiluo api / 北洛api paid, independent third-party multi-model api service for developers, with api documentation and published model pricing. operator-authorized submission prepared with ai assistance. api developer-tools llm paid  indie-micro-saas">
+      <div class="entry-top">
+        <h3><a href="https://beiluoxi.xyz/" rel="noopener">Beiluo API / 北洛API</a></h3>
+        
+      </div>
+      <p>Paid, independent third-party multi-model API service for developers, with API documentation and published model pricing. Operator-authorized submission prepared with AI assistance.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Tools</span><span class="chip">#api</span><span class="chip">#developer-tools</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="beiluo-api-api" data-stack-name="Beiluo API / 北洛API" data-stack-url="https://beiluoxi.xyz/" data-stack-dir="Awesome AI Tools">+ Stack</button><a class="mini-btn" href="../ai-tools/#beiluo-api-api">Details</a></div>
+    </article>
+<article class="entry" id="daily-caffeine-quiz" data-dir="awesome-games" data-cat="indie-puzzle-daily" data-remote="0" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-19" data-pushed="" data-name="daily caffeine higher or lower" data-search="daily caffeine higher or lower free daily 5-round browser trivia game comparing caffeine in matcha, gyokuro, hojicha, japanese bottled teas, and coffee using maff and usda data. daily-game trivia higher-or-lower browser-game food  indie-puzzle-daily">
+      <div class="entry-top">
+        <h3><a href="https://www.prefecturestea.com/daily-caffeine-quiz" rel="noopener">Daily Caffeine Higher or Lower</a></h3>
+        
+      </div>
+      <p>Free daily 5-round browser trivia game comparing caffeine in matcha, gyokuro, hojicha, Japanese bottled teas, and coffee using MAFF and USDA data.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Games</span><span class="chip">#daily-game</span><span class="chip">#trivia</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="daily-caffeine-quiz" data-stack-name="Daily Caffeine Higher or Lower" data-stack-url="https://www.prefecturestea.com/daily-caffeine-quiz" data-stack-dir="Awesome Games">+ Stack</button><a class="mini-btn" href="../games/#daily-caffeine-quiz">Details</a></div>
+    </article></section>
+  <footer>
+    Part of <a href="../">buttercannfly/awesome</a> · <a href="../feed.xml">RSS Feed</a> · Updated 2026-12-22
+  </footer>
+</main>
+<div id="stackBar" class="stack-bar" role="region" aria-label="My Stack">
+  <strong>My Stack:</strong> <span id="stackCount">0 saved</span>
+  <button id="copyStackLink" class="mini-btn" type="button">Share Link</button>
+  <button id="copyStackMd" class="mini-btn" type="button">Copy Markdown</button>
+  <button id="clearStack" class="mini-btn" type="button">Clear</button>
+</div>
+<script>
+(function(){
+  const STACK_KEY = 'awesome_my_stack_v1';
+  const bar = document.getElementById('stackBar');
+  const barCount = document.getElementById('stackCount');
+
+  function loadStack(){
+    try { return JSON.parse(localStorage.getItem(STACK_KEY) || '[]'); } catch { return []; }
+  }
+  function saveStack(list){
+    try { localStorage.setItem(STACK_KEY, JSON.stringify(list)); } catch {}
+  }
+  function flashText(btn, label){
+    const prev = btn.textContent;
+    btn.textContent = label;
+    setTimeout(() => { btn.textContent = prev; }, 1400);
+  }
+  async function copyText(text, btn, okLabel){
+    try {
+      await navigator.clipboard.writeText(text);
+      if (btn) flashText(btn, okLabel || 'Copied!');
+    } catch {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); if (btn) flashText(btn, okLabel || 'Copied!'); } catch {}
+      document.body.removeChild(ta);
+    }
+  }
+  function syncStackUI(){
+    const list = loadStack();
+    const slugs = new Set(list.map(x => x.slug));
+    for (const btn of document.querySelectorAll('[data-stack-slug]')) {
+      const inStack = slugs.has(btn.dataset.stackSlug);
+      btn.classList.toggle('active', inStack);
+      btn.textContent = inStack ? '✓ Stacked' : '+ Stack';
+    }
+    if (bar && barCount) {
+      barCount.textContent = list.length + ' saved';
+      bar.classList.toggle('show', list.length > 0);
+    }
+  }
+
+  document.addEventListener('click', (e) => {
+    const copyBtn = e.target.closest('[data-copy]');
+    if (copyBtn) {
+      copyText(copyBtn.dataset.copy, copyBtn, '✓ Copied');
+      return;
+    }
+    const mcpBtn = e.target.closest('[data-mcp-slug]');
+    if (mcpBtn) {
+      const slug = mcpBtn.dataset.mcpSlug;
+      const url = mcpBtn.dataset.mcpUrl;
+      const isRemote = mcpBtn.dataset.mcpRemote === '1';
+      const snippet = isRemote
+        ? 'claude mcp add --transport http ' + slug + ' ' + url
+        : JSON.stringify({ mcpServers: { [slug]: { url } } }, null, 2);
+      copyText(snippet, mcpBtn, isRemote ? '✓ Copied CLI' : '✓ Copied Config');
+      return;
+    }
+    const stackBtn = e.target.closest('[data-stack-slug]');
+    if (stackBtn) {
+      const slug = stackBtn.dataset.stackSlug;
+      const list = loadStack();
+      const idx = list.findIndex(x => x.slug === slug);
+      if (idx >= 0) {
+        list.splice(idx, 1);
+      } else {
+        list.push({
+          slug,
+          name: stackBtn.dataset.stackName || slug,
+          url: stackBtn.dataset.stackUrl || '',
+          dir: stackBtn.dataset.stackDir || '',
+        });
+      }
+      saveStack(list);
+      syncStackUI();
+      return;
+    }
+    if (e.target.closest('#copyStackMd')) {
+      const list = loadStack();
+      const md = '## My Open-Source Stack\n\n' + list.map(x => '- [' + x.name + '](' + x.url + ') (' + x.dir + ')').join('\n') + '\n\n_Curated via https://buttercannfly.github.io/awesome/_';
+      copyText(md, e.target.closest('#copyStackMd'), '✓ Copied MD');
+      return;
+    }
+    if (e.target.closest('#copyStackLink')) {
+      const list = loadStack();
+      const shareUrl = 'https://buttercannfly.github.io/awesome/?stack=' + encodeURIComponent(list.map(x => x.slug).join(','));
+      copyText(shareUrl, e.target.closest('#copyStackLink'), '✓ Copied Link');
+      return;
+    }
+    if (e.target.closest('#clearStack')) {
+      saveStack([]);
+      syncStackUI();
+    }
+  });
+
+  syncStackUI();
+  window.__awesomeSyncStackUI = syncStackUI;
+})();
+</script>
+<script>
+(function(){
+  const qEl = document.getElementById('q');
+  const sortEl = document.getElementById('sortBy');
+  const quickEl = document.getElementById('quickFilters');
+  const dirEl = document.getElementById('dirSelect');
+  const listEl = document.getElementById('list');
+  const statusEl = document.getElementById('status');
+  if (!listEl) return;
+  const items = Array.from(listEl.children);
+  const weekCutoff = new Date(Date.now() - 7 * 86400000).toISOString().slice(0, 10);
+  let activeQuick = 'all';
+
+  function update(){
+    const q = qEl ? qEl.value.trim().toLowerCase() : '';
+    const tokens = q ? q.split(/\s+/).filter(Boolean) : [];
+    const sort = sortEl ? sortEl.value : 'stars';
+    const dirVal = dirEl ? dirEl.value : '';
+    let shown = 0;
+
+    const sorted = items.slice().sort((a,b) => {
+      if (sort === 'added') {
+        const ad = String(b.dataset.added||'').localeCompare(String(a.dataset.added||''));
+        if (ad !== 0) return ad;
+        return Number(b.dataset.stars||-1) - Number(a.dataset.stars||-1);
+      }
+      if (sort === 'rising') {
+        const rd = Number(b.dataset.rising||0) - Number(a.dataset.rising||0);
+        if (rd !== 0) return rd;
+        return String(b.dataset.pushed||'').localeCompare(String(a.dataset.pushed||''));
+      }
+      if (sort === 'pushed') return String(b.dataset.pushed||'').localeCompare(String(a.dataset.pushed||''));
+      if (sort === 'name') return String(a.dataset.name||'').localeCompare(String(b.dataset.name||''));
+      const bv = Number(b.dataset.verified||0);
+      const av = Number(a.dataset.verified||0);
+      if (bv !== av) return bv - av;
+      return Number(b.dataset.stars||-1) - Number(a.dataset.stars||-1);
+    });
+
+    for (const el of sorted) {
+      const dirOk = !dirVal || el.dataset.dir === dirVal;
+      let qkOk = true;
+      if (activeQuick === 'remote') qkOk = el.dataset.remote === '1';
+      else if (activeQuick === 'oss') qkOk = el.dataset.oss === '1';
+      else if (activeQuick === 'new') qkOk = (el.dataset.added || '') >= weekCutoff;
+      else if (activeQuick === 'rising') qkOk = Number(el.dataset.rising || 0) > 0;
+      const hay = el.dataset.search || '';
+      const qOk = tokens.every(t => hay.includes(t));
+      const vis = dirOk && qkOk && qOk;
+      el.style.display = vis ? '' : 'none';
+      if (vis) shown++;
+      listEl.appendChild(el);
+    }
+    if (statusEl) statusEl.textContent = 'Showing ' + shown + ' of ' + items.length + ' live-verified entries.';
+  }
+
+  if (qEl) qEl.addEventListener('input', update);
+  if (sortEl) sortEl.addEventListener('change', update);
+  if (dirEl) dirEl.addEventListener('change', update);
+  if (quickEl) {
+    quickEl.addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-quick]');
+      if (!btn) return;
+      activeQuick = btn.dataset.quick || 'all';
+      for (const b of quickEl.querySelectorAll('button[data-quick]')) b.classList.toggle('active', b === btn);
+      update();
+    });
+  }
+  const initQ = new URLSearchParams(location.search).get('q');
+  if (initQ && qEl) { qEl.value = initQ; update(); }
+})();
+</script>
+</body>
+</html>

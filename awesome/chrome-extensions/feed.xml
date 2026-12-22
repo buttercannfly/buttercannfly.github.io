@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Awesome Chrome Extensions — Live-Verified Feed</title>
+  <link>https://buttercannfly.github.io/awesome/chrome-extensions/</link>
+  <description>Live-verified directory of open-source AI, developer, privacy &amp; productivity Chrome extensions — dead-link-free, searchable UI &amp; RSS.</description>
+  <language>en-us</language>
+  <lastBuildDate>Tue, 22 Dec 2026 13:54:59 GMT</lastBuildDate>
+  <atom:link href="https://buttercannfly.github.io/awesome/chrome-extensions/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Visual Timer for Google Slides</title>
+    <link>https://chromewebstore.google.com/detail/visual-timer-for-google-s/fnnbpemcahjlhihddlnbhlfnimbccghc</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:visual-timer-for-google-slides</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>Free Chrome extension that overlays a countdown and progress bar on Google Slides for timed classroom activities and presentations. Source: https://chromewebstore.google.com/detail/visual-timer-for-google-s/fnnbpemcahjlhihddlnbhlfnimbccghc</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#visual-timer-for-google-slides</comments>
+  </item>
+  <item>
+    <title>uBlock Origin</title>
+    <link>https://github.com/gorhill/uBlock</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:ublock-origin</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>Efficient open-source wide-spectrum content blocker designed to be light on CPU and memory usage. (★70.4k) [JavaScript] Source: https://github.com/gorhill/uBlock</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#ublock-origin</comments>
+  </item>
+  <item>
+    <title>Linux Command</title>
+    <link>https://github.com/jaywcjlove/linux-command</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:linux-command</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>Linux命令大全搜索工具，内容包含Linux命令手册、详解、学习、搜集。https://git.io/linux (★37.4k) [Markdown] Source: https://github.com/jaywcjlove/linux-command</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#linux-command</comments>
+  </item>
+  <item>
+    <title>OpenCLI</title>
+    <link>https://github.com/jackwener/OpenCLI</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:opencli</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives. (★33.7k) [JavaScript] Source: https://github.com/jackwener/OpenCLI</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#opencli</comments>
+  </item>
+  <item>
+    <title>Refined GitHub</title>
+    <link>https://github.com/refined-github/refined-github</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:refined-github</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>Open-source browser extension that simplifies the GitHub interface and adds useful workflow features for developers. (★32.7k) [TypeScript] Source: https://github.com/refined-github/refined-github</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#refined-github</comments>
+  </item>
+  <item>
+    <title>Nextai Translator</title>
+    <link>https://github.com/nextai-translator/nextai-translator</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:nextai-translator</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用 - Browser extension and cross-platform desktop application for translation based on ChatGPT API. (★25.1k) [TypeScript] Source: https://github.com/nextai-translator/nextai-translator</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#nextai-translator</comments>
+  </item>
+  <item>
+    <title>Cat Catch</title>
+    <link>https://github.com/xifangczy/cat-catch</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:cat-catch</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>猫抓 浏览器资源嗅探扩展 / cat-catch Browser Resource Sniffing Extension (★23.8k) [JavaScript] Source: https://github.com/xifangczy/cat-catch</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#cat-catch</comments>
+  </item>
+  <item>
+    <title>SingleFile</title>
+    <link>https://github.com/gildas-lormeau/SingleFile</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:singlefile</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>Web Extension for saving a faithful copy of a complete web page in a single HTML file (★23.2k) [JavaScript] Source: https://github.com/gildas-lormeau/SingleFile</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#singlefile</comments>
+  </item>
+  <item>
+    <title>Dark Reader</title>
+    <link>https://github.com/darkreader/darkreader</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:darkreader</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>Open-source browser extension that creates adjustable dark themes on websites for eye comfort and accessibility. (★22.7k) [TypeScript] Source: https://github.com/darkreader/darkreader</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#darkreader</comments>
+  </item>
+  <item>
+    <title>voyager</title>
+    <link>https://github.com/voyager-crew/voyager</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:voyager</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>Enhancement suite for Gemini, AI Studio, Claude, ChatGPT &amp; DeepSeek — plus a prompt manager for any website, DeepSeek Harness included. / 面向 Gemini、AI Studio、Claude、ChatGPT 与 DeepSeek 的增强套件；其中的提示词管理器可用于任意网站，如... (★21k) [TypeScript] Source: https://github.com/voyager-crew/voyager</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#voyager</comments>
+  </item>
+  <item>
+    <title>daily</title>
+    <link>https://github.com/dailydotdev/daily</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:daily</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>daily.dev is the personalized developer news feed and community. Get the best tech content from all over the web in your browser new tab or on mobile. Free and open source. (★20.2k) [JavaScript] Source: https://github.com/dailydotdev/daily</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#daily</comments>
+  </item>
+  <item>
+    <title>Immersive Translate</title>
+    <link>https://github.com/immersive-translate/immersive-translate</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:immersive-translate</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>沉浸式双语网页翻译扩展 , 支持输入框翻译， 鼠标悬停翻译， PDF, Epub, 字幕文件, TXT 文件翻译 - Immersive Dual Web Page Translation Extension (★20.1k) Source: https://github.com/immersive-translate/immersive-translate</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#immersive-translate</comments>
+  </item>
+  <item>
+    <title>screenity</title>
+    <link>https://github.com/alyssaxuu/screenity</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:screenity</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>The free and privacy-friendly screen recorder with no limits (★19.1k) [JavaScript] Source: https://github.com/alyssaxuu/screenity</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#screenity</comments>
+  </item>
+  <item>
+    <title>harper</title>
+    <link>https://github.com/Automattic/harper</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:harper</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>Offline, privacy-first grammar checker. Fast, open-source, Rust-powered (★18.5k) [Rust] Source: https://github.com/Automattic/harper</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#harper</comments>
+  </item>
+  <item>
+    <title>nanobrowser</title>
+    <link>https://github.com/nanobrowser/nanobrowser</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:nanobrowser</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>Open-source AI agent for web automation. Use your real, logged-in browser to automate daily tasks. (★14.6k) [TypeScript] Source: https://github.com/nanobrowser/nanobrowser</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#nanobrowser</comments>
+  </item>
+  <item>
+    <title>SponsorBlock</title>
+    <link>https://github.com/ajayyy/SponsorBlock</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:sponsorblock</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>Skip YouTube video sponsors (browser extension) (★14.4k) [TypeScript] Source: https://github.com/ajayyy/SponsorBlock</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#sponsorblock</comments>
+  </item>
+  <item>
+    <title>Return Youtube Dislike</title>
+    <link>https://github.com/Anarios/return-youtube-dislike</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:return-youtube-dislike</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>Chrome extension to return youtube dislikes (★13.9k) [JavaScript] Source: https://github.com/Anarios/return-youtube-dislike</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#return-youtube-dislike</comments>
+  </item>
+  <item>
+    <title>Ext Saladict</title>
+    <link>https://github.com/crimx/ext-saladict</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:ext-saladict</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>All-in-one professional pop-up dictionary and page translator which supports multiple search modes, page translations, new word notebook and PDF selection searching. (★13.5k) [TypeScript] Source: https://github.com/crimx/ext-saladict</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#ext-saladict</comments>
+  </item>
+  <item>
+    <title>plasmo</title>
+    <link>https://github.com/PlasmoHQ/plasmo</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:plasmo</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>The Browser Extension Framework (★13.4k) [TypeScript] Source: https://github.com/PlasmoHQ/plasmo</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#plasmo</comments>
+  </item>
+  <item>
+    <title>Google Qr Sms Helper</title>
+    <link>https://github.com/havenicec/google-qr-sms-helper</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:google-qr-sms-helper</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>Chrome Extension (MV3) to switch Google&#39;s mandatory QR code verification back to standard 6-digit SMS verification via iPad Mini profile &amp; [3,null,4] RPC fallback. (★11.9k) [JavaScript] Source: https://github.com/havenicec/google-qr-sms-helper</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#google-qr-sms-helper</comments>
+  </item>
+  <item>
+    <title>chatGPTBox</title>
+    <link>https://github.com/ChatGPTBox-dev/chatGPTBox</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:chatgptbox</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>Integrating ChatGPT into your browser deeply, everything you need is here (★10.8k) [JavaScript] Source: https://github.com/ChatGPTBox-dev/chatGPTBox</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#chatgptbox</comments>
+  </item>
+  <item>
+    <title>Read Frog</title>
+    <link>https://github.com/mengxi-ream/read-frog</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:read-frog</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>Read Frog - Open-source AI language learning &amp; flashcards, an Immersive Translate alternative | 陪读蛙 - 开源 AI 语言学习与闪词卡，沉浸式翻译替代 (★10.8k) [TypeScript] Source: https://github.com/mengxi-ream/read-frog</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#read-frog</comments>
+  </item>
+  <item>
+    <title>buster</title>
+    <link>https://github.com/dessant/buster</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:buster</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>Captcha solver extension for humans, available for Chrome, Edge and Firefox (★9.4k) [JavaScript] Source: https://github.com/dessant/buster</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#buster</comments>
+  </item>
+  <item>
+    <title>ChatGPT Shortcut</title>
+    <link>https://github.com/rockbenben/ChatGPT-Shortcut</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:chatgpt-shortcut</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>Stop writing prompts from scratch — find, customize and reuse prompts for ChatGPT, Claude, Gemini and Cursor. ｜ 别再从头写提示词，现成的拿来就用，好用的收进自己的提示词库。 (★9.1k) [TypeScript] Source: https://github.com/rockbenben/ChatGPT-Shortcut</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#chatgpt-shortcut</comments>
+  </item>
+  <item>
+    <title>floccus</title>
+    <link>https://github.com/floccusaddon/floccus</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:floccus</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>cloud: Sync your bookmarks privately across browsers and devices (★8.8k) [JavaScript] Source: https://github.com/floccusaddon/floccus</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#floccus</comments>
+  </item>
+  <item>
+    <title>simpread</title>
+    <link>https://github.com/Kenshin/simpread</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:simpread</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>简悦 ( SimpRead ) - 让你瞬间进入沉浸式阅读的扩展 (★8.8k) [JavaScript] Source: https://github.com/Kenshin/simpread</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#simpread</comments>
+  </item>
+  <item>
+    <title>dejavu</title>
+    <link>https://github.com/appbaseio/dejavu</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:dejavu</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>A Web UI for Elasticsearch and OpenSearch: Import, browse and edit data with rich filters and query views, create reference search UIs. (★8.5k) [JavaScript] Source: https://github.com/appbaseio/dejavu</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#dejavu</comments>
+  </item>
+  <item>
+    <title>Page Assist</title>
+    <link>https://github.com/n4ze3m/page-assist</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:page-assist</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>Use your locally running AI models to assist you in your web browsing (★8.4k) [TypeScript] Source: https://github.com/n4ze3m/page-assist</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#page-assist</comments>
+  </item>
+  <item>
+    <title>mcp</title>
+    <link>https://github.com/BrowserMCP/mcp</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:mcp</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser (★7.5k) [TypeScript] Source: https://github.com/BrowserMCP/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#mcp</comments>
+  </item>
+  <item>
+    <title>RSSHub Radar</title>
+    <link>https://github.com/DIYgod/RSSHub-Radar</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:rsshub-radar</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>Browser extension that simplifies finding and subscribing RSS and RSSHub (★7.5k) [TypeScript] Source: https://github.com/DIYgod/RSSHub-Radar</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#rsshub-radar</comments>
+  </item>
+</channel>
+</rss>

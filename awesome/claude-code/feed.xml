@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Awesome Claude Code — Live-Verified Feed</title>
+  <link>https://buttercannfly.github.io/awesome/claude-code/</link>
+  <description>Live-verified directory of Claude Code skills, subagents, hooks, plugins &amp; workflows — essential starter picks, weekly star velocity, searchable UI &amp; RSS.</description>
+  <language>en-us</language>
+  <lastBuildDate>Tue, 22 Dec 2026 13:54:59 GMT</lastBuildDate>
+  <atom:link href="https://buttercannfly.github.io/awesome/claude-code/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Orkas</title>
+    <link>https://github.com/Orkas-AI/Orkas</link>
+    <guid isPermaLink="false">awesome-claude-code:orkas</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>MIT-licensed desktop workspace for macOS and Windows that runs your existing local Claude Code sessions alongside other agents and keeps their work with the project files and to-dos. (★6.5k) [JavaScript] Source: https://github.com/Orkas-AI/Orkas</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#orkas</comments>
+  </item>
+  <item>
+    <title>ai-panel</title>
+    <link>https://github.com/ai-dashboad/ai-panel</link>
+    <guid isPermaLink="false">awesome-claude-code:ai-panel</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>MIT-licensed Go and React self-hosted AI API gateway with OpenAI and Anthropic compatible endpoints, key-pool failover, rate limits, and prepaid usage billing. (★60) [Go] Source: https://github.com/ai-dashboad/ai-panel</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#ai-panel</comments>
+  </item>
+  <item>
+    <title>MikroTik MCP</title>
+    <link>https://github.com/mikrotik-mcp/mikrotik-mcp</link>
+    <guid isPermaLink="false">awesome-claude-code:mikrotik-mcp</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Claude Code plugin for MikroTik RouterOS. Test a firewall edit against an offline export, trace the matching rule and compare router configuration snapshots over SSH. (★41) [TypeScript] Source: https://github.com/mikrotik-mcp/mikrotik-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#mikrotik-mcp</comments>
+  </item>
+  <item>
+    <title>BeReach LinkedIn Prospecting Skills</title>
+    <link>https://github.com/bereach-ai/linkedin-prospecting-skills</link>
+    <guid isPermaLink="false">awesome-claude-code:bereach-linkedin-prospecting-skills</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>6 Claude skills for LinkedIn prospecting and cold email: find the right people, sort them into personas, learn your voice, write invitations, first messages and follow-ups, measure acceptance and replies at 7 days. (★9) Source: https://github.com/bereach-ai/linkedin-prospecting-skills</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#bereach-linkedin-prospecting-skills</comments>
+  </item>
+  <item>
+    <title>MartLLM Claude Plugin</title>
+    <link>https://martllm.com/docs/claude-plugin</link>
+    <guid isPermaLink="false">awesome-claude-code:martllm-claude-plugin</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Claude Code and Cowork plugin with the MartLLM tools, a free price catalog, and one skill per job (pictures, edits, video, music, speech, 3D, ads, chat). Installs from the marketplace; picks a model, tells the price, then makes the file. Source: https://martllm.com/docs/claude-plugin</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#martllm-claude-plugin</comments>
+  </item>
+  <item>
+    <title>Health Vietnam</title>
+    <link>https://github.com/healthvietnam/healthvietnam.com</link>
+    <guid isPermaLink="false">awesome-claude-code:health-vietnam</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Claude Code plugin marketplace (.claude-plugin/marketplace.json), 5 SKILL.md skills (clinical/nutrition/lab Q&amp;A), and zero-auth Remote MCP (https://healthvietnam.com/mcp). (★6) Source: https://github.com/healthvietnam/healthvietnam.com</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#health-vietnam</comments>
+  </item>
+  <item>
+    <title>AxiVault Web3 &amp; MCP Security Toolkit</title>
+    <link>https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit</link>
+    <guid isPermaLink="false">awesome-claude-code:axivault-mcp-toolkit</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Zero-dependency stdio MCP server and SKILL.md that disassembles EVM/EIP-7702 bytecode, scans MCP tool lists for prompt-injection poisoning, checks package CVEs with OSV and EPSS, and connects to 22 x402 Web3 and DeFi feeds. (★0) [Python] Source: https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#axivault-mcp-toolkit</comments>
+  </item>
+  <item>
+    <title>ReMynd</title>
+    <link>https://remyndai.com</link>
+    <guid isPermaLink="false">awesome-claude-code:remynd</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>ReMynd is a macOS desktop app that gives your computer local photographic memory for you and your AI agents. It captures focused windows and runs local audio transcription on your Mac, stored on your computer by default. Source: https://remyndai.com</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#remynd</comments>
+  </item>
+  <item>
+    <title>rea</title>
+    <link>https://github.com/morluto/rea</link>
+    <guid isPermaLink="false">awesome-claude-code:rea</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools (★506k) [TypeScript] Source: https://github.com/morluto/rea</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#rea</comments>
+  </item>
+  <item>
+    <title>ECC</title>
+    <link>https://github.com/affaan-m/ECC</link>
+    <guid isPermaLink="false">awesome-claude-code:ecc</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. (★326k) [JavaScript] Source: https://github.com/affaan-m/ECC</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#ecc</comments>
+  </item>
+  <item>
+    <title>Hermes Agent</title>
+    <link>https://github.com/NousResearch/hermes-agent</link>
+    <guid isPermaLink="false">awesome-claude-code:hermes-agent</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>The agent that grows with you (★275k) [Python] Source: https://github.com/NousResearch/hermes-agent</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#hermes-agent</comments>
+  </item>
+  <item>
+    <title>ponytail</title>
+    <link>https://github.com/DietrichGebert/ponytail</link>
+    <guid isPermaLink="false">awesome-claude-code:ponytail</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. (★217k) [JavaScript] Source: https://github.com/DietrichGebert/ponytail</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#ponytail</comments>
+  </item>
+  <item>
+    <title>Anthropic Skills</title>
+    <link>https://github.com/anthropics/skills</link>
+    <guid isPermaLink="false">awesome-claude-code:anthropics-skills</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Official repository of reusable Agent Skills (SKILL.md) demonstrating how to extend Claude with specialized capabilities. (★210k) [Python] Source: https://github.com/anthropics/skills</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#anthropics-skills</comments>
+  </item>
+  <item>
+    <title>orca</title>
+    <link>https://github.com/stablyai/orca</link>
+    <guid isPermaLink="false">awesome-claude-code:orca</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. (★201k) [TypeScript] Source: https://github.com/stablyai/orca</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#orca</comments>
+  </item>
+  <item>
+    <title>Ui Ux Pro Max Skill</title>
+    <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
+    <guid isPermaLink="false">awesome-claude-code:ui-ux-pro-max-skill</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. (★165k) [Python] Source: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#ui-ux-pro-max-skill</comments>
+  </item>
+  <item>
+    <title>graphify</title>
+    <link>https://github.com/Graphify-Labs/graphify</link>
+    <guid isPermaLink="false">awesome-claude-code:graphify</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge... (★163k) [Python] Source: https://github.com/Graphify-Labs/graphify</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#graphify</comments>
+  </item>
+  <item>
+    <title>Cc Switch</title>
+    <link>https://github.com/farion1231/cc-switch</link>
+    <guid isPermaLink="false">awesome-claude-code:cc-switch</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io (★163k) [Rust] Source: https://github.com/farion1231/cc-switch</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#cc-switch</comments>
+  </item>
+  <item>
+    <title>Claude Code</title>
+    <link>https://github.com/anthropics/claude-code</link>
+    <guid isPermaLink="false">awesome-claude-code:anthropics-claude-code</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Official Anthropic agentic coding tool that lives in your terminal, understands your codebase, and executes dev workflows. (★160k) [TypeScript] Source: https://github.com/anthropics/claude-code</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#anthropics-claude-code</comments>
+  </item>
+  <item>
+    <title>gstack</title>
+    <link>https://github.com/garrytan/gstack</link>
+    <guid isPermaLink="false">awesome-claude-code:gstack</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents. (★145k) [TypeScript] Source: https://github.com/garrytan/gstack</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#gstack</comments>
+  </item>
+  <item>
+    <title>Taste Skill</title>
+    <link>https://github.com/Leonxlnx/taste-skill</link>
+    <guid isPermaLink="false">awesome-claude-code:taste-skill</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages (★131k) [JavaScript] Source: https://github.com/Leonxlnx/taste-skill</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#taste-skill</comments>
+  </item>
+  <item>
+    <title>caveman</title>
+    <link>https://github.com/JuliusBrussee/caveman</link>
+    <guid isPermaLink="false">awesome-claude-code:caveman</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable. (★128k) [Go] Source: https://github.com/JuliusBrussee/caveman</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#caveman</comments>
+  </item>
+  <item>
+    <title>Agent Skills</title>
+    <link>https://github.com/addyosmani/agent-skills</link>
+    <guid isPermaLink="false">awesome-claude-code:agent-skills</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Production-grade engineering skills for AI coding agents. (★126k) [JavaScript] Source: https://github.com/addyosmani/agent-skills</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#agent-skills</comments>
+  </item>
+  <item>
+    <title>Claude Mem</title>
+    <link>https://github.com/thedotmack/claude-mem</link>
+    <guid isPermaLink="false">awesome-claude-code:claude-mem</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code,... (★124k) [TypeScript] Source: https://github.com/thedotmack/claude-mem</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#claude-mem</comments>
+  </item>
+  <item>
+    <title>paperclip</title>
+    <link>https://github.com/paperclipai/paperclip</link>
+    <guid isPermaLink="false">awesome-claude-code:paperclip</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>The open-source app everyone uses to manage agents at work (★123k) [TypeScript] Source: https://github.com/paperclipai/paperclip</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#paperclip</comments>
+  </item>
+  <item>
+    <title>Agent Reach</title>
+    <link>https://github.com/Panniantong/Agent-Reach</link>
+    <guid isPermaLink="false">awesome-claude-code:agent-reach</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. (★123k) [Python] Source: https://github.com/Panniantong/Agent-Reach</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#agent-reach</comments>
+  </item>
+  <item>
+    <title>archify</title>
+    <link>https://github.com/tt-a1i/archify</link>
+    <guid isPermaLink="false">awesome-claude-code:archify</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. (★113k) [JavaScript] Source: https://github.com/tt-a1i/archify</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#archify</comments>
+  </item>
+  <item>
+    <title>hyperframes</title>
+    <link>https://github.com/heygen-com/hyperframes</link>
+    <guid isPermaLink="false">awesome-claude-code:hyperframes</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. (★111k) [TypeScript] Source: https://github.com/heygen-com/hyperframes</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#hyperframes</comments>
+  </item>
+  <item>
+    <title>RuView</title>
+    <link>https://github.com/ruvnet/RuView</link>
+    <guid isPermaLink="false">awesome-claude-code:ruview</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video. (★108k) [Rust] Source: https://github.com/ruvnet/RuView</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#ruview</comments>
+  </item>
+  <item>
+    <title>t3code</title>
+    <link>https://github.com/pingdotgg/t3code</link>
+    <guid isPermaLink="false">awesome-claude-code:t3code</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>The best way to control Claude Code, Codex and more from any computer or phone (★105k) [TypeScript] Source: https://github.com/pingdotgg/t3code</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#t3code</comments>
+  </item>
+  <item>
+    <title>Understand Anything</title>
+    <link>https://github.com/KnowifyLab/Understand-Anything</link>
+    <guid isPermaLink="false">awesome-claude-code:understand-anything</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Graphs that teach &gt; graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more. (★97k) [TypeScript] Source: https://github.com/KnowifyLab/Understand-Anything</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#understand-anything</comments>
+  </item>
+</channel>
+</rss>

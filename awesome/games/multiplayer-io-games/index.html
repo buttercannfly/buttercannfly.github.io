@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Best Multiplayer &amp; .io Web Games (17 Verified) — Awesome Games</title>
+  <meta name="description" content="Explore 17 live-verified open-source tools in Multiplayer &amp; .io Web Games from Awesome Games. Checked weekly for dead links and GitHub activity." />
+  <link rel="canonical" href="https://buttercannfly.github.io/awesome/games/multiplayer-io-games/" />
+  <link rel="alternate" type="application/rss+xml" title="Awesome Games RSS" href="https://buttercannfly.github.io/awesome/games/feed.xml" />
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Awesome Directories","item":"https://buttercannfly.github.io/awesome/"},{"@type":"ListItem","position":2,"name":"Awesome Games","item":"https://buttercannfly.github.io/awesome/games/"},{"@type":"ListItem","position":3,"name":"Multiplayer & .io Web Games","item":"https://buttercannfly.github.io/awesome/games/multiplayer-io-games/"}]},{"@context":"https://schema.org","@type":"CollectionPage","name":"Best Multiplayer & .io Web Games — Awesome Games","url":"https://buttercannfly.github.io/awesome/games/multiplayer-io-games/","description":"17 live-verified open-source projects in Multiplayer & .io Web Games (Awesome Games).","mainEntity":{"@type":"ItemList","numberOfItems":17,"itemListElement":[{"@type":"ListItem","position":1,"name":"Lichess","url":"https://github.com/lichess-org/lila"},{"@type":"ListItem","position":2,"name":"OpenFrontIO","url":"https://github.com/openfrontio/OpenFrontIO"},{"@type":"ListItem","position":3,"name":"scribble.rs","url":"https://github.com/scribble-rs/scribble.rs"},{"@type":"ListItem","position":4,"name":"Example .Io Game","url":"https://github.com/vzhou842/example-.io-game"},{"@type":"ListItem","position":5,"name":"Eagler Touhou","url":"https://github.com/Ritosa2333/eagler-touhou"},{"@type":"ListItem","position":6,"name":"The Tale","url":"https://github.com/the-tale/the-tale"},{"@type":"ListItem","position":7,"name":"rpg","url":"https://github.com/mchekin/rpg"},{"@type":"ListItem","position":8,"name":"RoyalUr.net","url":"https://github.com/RoyalUr/RoyalUr.net"},{"@type":"ListItem","position":9,"name":"Gta Vice City Wasm","url":"https://github.com/joncodeofficial/gta-vice-city-wasm"},{"@type":"ListItem","position":10,"name":"Bo1 Zombies Coop","url":"https://github.com/AllanLotta/bo1-zombies-coop"},{"@type":"ListItem","position":11,"name":"ArchaicQuest","url":"https://github.com/LiamKenneth/ArchaicQuest"},{"@type":"ListItem","position":12,"name":"ArmorAlley","url":"https://github.com/scottschiller/ArmorAlley"},{"@type":"ListItem","position":13,"name":"chess","url":"https://github.com/kbjorklu/chess"},{"@type":"ListItem","position":14,"name":"13","url":"https://github.com/eliasku/13"},{"@type":"ListItem","position":15,"name":"tessel","url":"https://github.com/gvtulder/tessel"},{"@type":"ListItem","position":16,"name":"librehold","url":"https://github.com/librehold-game/librehold"},{"@type":"ListItem","position":17,"name":"World Mog Battle","url":"https://worldmogbattle.pages.dev/"}]}}]</script>
+  <style>
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --accent: #2563eb;
+  --accent-bg: #eff6ff;
+  --chip: #f1f5f9;
+  --green: #047857;
+  --green-bg: rgba(16, 185, 129, 0.14);
+  --amber: #b45309;
+  --amber-bg: rgba(245, 158, 11, 0.12);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b1120;
+    --surface: #111827;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --border: #1e293b;
+    --accent: #60a5fa;
+    --accent-bg: #172554;
+    --chip: #1e293b;
+    --green: #34d399;
+    --green-bg: rgba(16, 185, 129, 0.18);
+    --amber: #fbbf24;
+    --amber-bg: rgba(245, 158, 11, 0.16);
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+  padding-bottom: 84px;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+main { max-width: 1140px; margin: 0 auto; padding: 32px 20px 48px; }
+.nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 22px; font-size: 0.9rem; color: var(--muted); }
+.nav-links { display: flex; flex-wrap: wrap; gap: 14px; }
+header h1 { font-size: clamp(1.65rem, 3vw, 2.25rem); margin: 0 0 10px; letter-spacing: -0.02em; }
+header p { color: var(--muted); margin: 0 0 18px; max-width: 820px; }
+.btn-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+.btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 13px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 0.86rem; font-weight: 500; cursor: pointer; }
+.btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn-star { border-color: #f59e0b; background: var(--amber-bg); color: var(--amber); font-weight: 600; }
+.btn-star:hover { border-color: #d97706; }
+.btn:hover { text-decoration: none; border-color: var(--accent); }
+.mcp-banner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; margin: 16px 0 24px; }
+.mcp-banner code { display: block; background: var(--chip); padding: 6px 10px; border-radius: 6px; margin-top: 6px; overflow-x: auto; max-width: 100%; }
+.flagship-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin: 14px 0 26px; }
+.flagship-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; }
+.flagship-card h3 { margin: 0; font-size: 1rem; }
+.flagship-card h3 a { color: var(--text); }
+.flagship-card p { margin: 0; font-size: 0.83rem; color: var(--muted); flex: 1; }
+.controls { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 10px; }
+.controls input, .controls select {
+  padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--text); font-size: 0.92rem;
+}
+.controls input { flex: 1 1 280px; min-width: 220px; }
+.pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 16px; }
+.pill {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 5px 11px; border-radius: 999px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--muted); font-size: 0.8rem; cursor: pointer;
+}
+.pill.active, .pill:hover { background: var(--accent-bg); border-color: var(--accent); color: var(--accent); text-decoration: none; }
+.grid-dir { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 14px; margin: 18px 0 32px; }
+.dir-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; }
+.dir-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.dir-head h2 { margin: 0; font-size: 1.02rem; }
+.dir-head h2 a { color: var(--text); }
+.badge { font-size: 0.74rem; font-weight: 600; color: var(--accent); background: var(--accent-bg); padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+.badge-verified { font-size: 0.72rem; font-weight: 600; color: var(--green); background: var(--green-bg); padding: 2px 7px; border-radius: 999px; white-space: nowrap; }
+.badge-remote { font-size: 0.72rem; font-weight: 600; color: #7c3aed; background: rgba(124, 58, 237, 0.12); padding: 2px 7px; border-radius: 999px; white-space: nowrap; }
+@media (prefers-color-scheme: dark) {
+  .badge-remote { color: #c4b5fd; background: rgba(124, 58, 237, 0.22); }
+}
+.badge-rising { font-size: 0.72rem; font-weight: 600; color: #c2410c; background: rgba(249, 115, 22, 0.14); padding: 2px 7px; border-radius: 999px; white-space: nowrap; }
+@media (prefers-color-scheme: dark) {
+  .badge-rising { color: #fdba74; background: rgba(249, 115, 22, 0.22); }
+}
+.dir-card p { color: var(--muted); font-size: 0.87rem; margin: 8px 0 12px; }
+.dir-links { display: flex; flex-wrap: wrap; gap: 10px; font-size: 0.8rem; }
+.entry-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; }
+.entry { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; gap: 7px; }
+.entry.verified { border-color: rgba(16, 185, 129, 0.55); box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.16); }
+.entry:target { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-bg); }
+.entry-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.entry h3 { margin: 0; font-size: 0.98rem; line-height: 1.3; }
+.entry h3 a { color: var(--text); }
+.entry p { margin: 0; color: var(--muted); font-size: 0.86rem; flex: 1; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px; font-size: 0.74rem; color: var(--muted); }
+.chip { background: var(--chip); padding: 2px 7px; border-radius: 6px; }
+.card-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
+.mini-btn {
+  padding: 4px 9px; border-radius: 6px; border: 1px solid var(--border);
+  background: var(--bg); color: var(--text); font-size: 0.74rem; font-weight: 500; cursor: pointer;
+}
+.mini-btn:hover { border-color: var(--accent); color: var(--accent); }
+.mini-btn.active { background: var(--accent-bg); border-color: var(--accent); color: var(--accent); }
+.section-title { font-size: 1.24rem; margin: 30px 0 8px; letter-spacing: -0.01em; }
+.count-line { font-size: 0.86rem; color: var(--muted); margin: 0 0 14px; }
+.tools-box { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; margin: 28px 0; }
+.tools-box h2 { margin: 0 0 8px; font-size: 1.1rem; }
+code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.82rem; }
+pre { background: var(--chip); padding: 12px; border-radius: 8px; overflow-x: auto; margin: 10px 0 0; }
+.stack-bar {
+  position: fixed; left: 50%; transform: translateX(-50%); bottom: 14px; z-index: 50;
+  display: none; align-items: center; flex-wrap: wrap; gap: 8px; max-width: calc(100% - 24px);
+  background: var(--surface); border: 1px solid var(--accent); border-radius: 999px;
+  padding: 8px 14px; box-shadow: 0 10px 28px rgba(15, 23, 42, 0.18); font-size: 0.84rem;
+}
+.stack-bar.show { display: flex; }
+footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.84rem; }
+</style>
+</head>
+<body>
+<main>
+  <nav class="nav">
+    <div><a href="../../">All Directories</a> / <a href="../">Awesome Games</a> / <strong>Multiplayer &amp; .io Web Games</strong></div>
+    <div class="nav-links">
+      <a href="https://github.com/buttercannfly/awesome-games">⭐ Star awesome-games</a>
+      <a href="../feed.xml">📡 RSS</a>
+      <a href="https://github.com/buttercannfly/awesome-games/issues/new?template=submit.yml">Submit Entry</a>
+    </div>
+  </nav>
+  <header>
+    <h1>🎮 Multiplayer &amp; .io Web Games</h1>
+    <p>17 live-verified open-source tools in <strong>Awesome Games</strong> — sorted by stars, checked weekly for dead links &amp; maintenance activity.</p>
+    <div class="btn-row">
+      <a class="btn btn-star" href="https://github.com/buttercannfly/awesome-games">⭐ Star awesome-games</a>
+      <a class="btn" href="../">← Full Awesome Games</a>
+      <a class="btn" href="../feed.xml">📡 RSS Feed</a>
+    </div>
+  </header>
+
+  <div class="pills"><a class="pill" href="../">All (151)</a>
+<a class="pill" href="../browser-web-games/">Browser &amp; HTML5 Web Games (47)</a>
+<a class="pill" href="../ai-vibe-coded-games/">AI-Built &amp; Vibe-Coded Games (21)</a>
+<a class="pill" href="../indie-puzzle-daily/">Indie, Puzzle &amp; Daily Games (3)</a>
+<a class="pill" href="../open-source-games/">Open-Source Native &amp; PC Games (1)</a>
+<a class="pill active" href="../multiplayer-io-games/">Multiplayer &amp; .io Web Games (17)</a>
+<a class="pill" href="../terminal-cli-games/">Terminal, CLI &amp; Retro Games (5)</a>
+<a class="pill" href="../gamedev-tools-skills/">Game Engines, Assets &amp; AI GameDev Skills (57)</a></div>
+  <div class="controls">
+    <input id="q" type="search" placeholder="Filter Multiplayer &amp; .io Web Games..." />
+    <select id="sortBy">
+      <option value="stars">Sort: Stars</option>
+      <option value="added">Sort: Recently added</option>
+      <option value="rising">Sort: 7d Rising</option>
+      <option value="pushed">Sort: Recently updated</option>
+      <option value="name">Sort: Name</option>
+    </select>
+  </div>
+  <div id="quickFilters" class="pills">
+    <button class="pill active" type="button" data-quick="all">All</button>
+    <button class="pill" type="button" data-quick="remote">🌐 Remote / Hosted</button>
+    <button class="pill" type="button" data-quick="oss">💻 Open Source</button>
+    <button class="pill" type="button" data-quick="new">🆕 Added ≤7d</button>
+  </div>
+  <p id="status" class="count-line">17 live-verified entries.</p>
+  <section id="list" class="entry-list"><article class="entry" id="lichess" data-dir="awesome-games" data-cat="multiplayer-io-games" data-remote="0" data-oss="1" data-rising="0" data-stars="19167" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-19" data-name="lichess" data-search="lichess free, ad-free, open-source online multiplayer chess server and web platform powered by scala and websockets. chess multiplayer open-source scala multiplayer-io-games">
+      <div class="entry-top">
+        <h3><a href="https://github.com/lichess-org/lila" rel="noopener">Lichess</a></h3>
+        <span class="badge">★19.2k</span>
+      </div>
+      <p>Free, ad-free, open-source online multiplayer chess server and web platform powered by Scala and WebSockets.</p>
+      <div class="meta"><span class="chip">Scala</span><span class="chip">AGPL-3.0</span><span class="chip">#chess</span><span class="chip">#multiplayer</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="lichess" data-stack-name="Lichess" data-stack-url="https://github.com/lichess-org/lila" data-stack-dir="Awesome Games">+ Stack</button></div>
+    </article>
+<article class="entry" id="openfrontio" data-dir="awesome-games" data-cat="multiplayer-io-games" data-remote="0" data-oss="1" data-rising="0" data-stars="2997" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-19" data-name="openfrontio" data-search="openfrontio online browser-based rts game browser-game game io-game rts typescript multiplayer-io-games">
+      <div class="entry-top">
+        <h3><a href="https://github.com/openfrontio/OpenFrontIO" rel="noopener">OpenFrontIO</a></h3>
+        <span class="badge">★3k</span>
+      </div>
+      <p>Online browser-based RTS game</p>
+      <div class="meta"><span class="chip">TypeScript</span><span class="chip">AGPL-3.0</span><span class="chip">#browser-game</span><span class="chip">#game</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="openfrontio" data-stack-name="OpenFrontIO" data-stack-url="https://github.com/openfrontio/OpenFrontIO" data-stack-dir="Awesome Games">+ Stack</button></div>
+    </article>
+<article class="entry" id="scribble-rs" data-dir="awesome-games" data-cat="multiplayer-io-games" data-remote="0" data-oss="1" data-rising="0" data-stars="676" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-12" data-name="scribble.rs" data-search="scribble.rs the free and privacy respecting pictionary game - play at https://scribblers.bios-marcel.link browser-game drawing drawing-game game go multiplayer-io-games">
+      <div class="entry-top">
+        <h3><a href="https://github.com/scribble-rs/scribble.rs" rel="noopener">scribble.rs</a></h3>
+        <span class="badge">★676</span>
+      </div>
+      <p>The free and privacy respecting pictionary game - Play at https://scribblers.bios-marcel.link</p>
+      <div class="meta"><span class="chip">Go</span><span class="chip">BSD-3-Clause</span><span class="chip">#browser-game</span><span class="chip">#drawing</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="scribble-rs" data-stack-name="scribble.rs" data-stack-url="https://github.com/scribble-rs/scribble.rs" data-stack-dir="Awesome Games">+ Stack</button></div>
+    </article>
+<article class="entry" id="example-io-game" data-dir="awesome-games" data-cat="multiplayer-io-games" data-remote="0" data-oss="1" data-rising="0" data-stars="455" data-verified="0" data-added="2026-12-19" data-pushed="2023-11-01" data-name="example .io game" data-search="example .io game an example multiplayer (.io) web game. example-project game html5-game io-game javascript multiplayer-io-games">
+      <div class="entry-top">
+        <h3><a href="https://github.com/vzhou842/example-.io-game" rel="noopener">Example .Io Game</a></h3>
+        <span class="badge">★455</span>
+      </div>
+      <p>An example multiplayer (.io) web game.</p>
+      <div class="meta"><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#example-project</span><span class="chip">#game</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="example-io-game" data-stack-name="Example .Io Game" data-stack-url="https://github.com/vzhou842/example-.io-game" data-stack-dir="Awesome Games">+ Stack</button></div>
+    </article>
+<article class="entry" id="eagler-touhou" data-dir="awesome-games" data-cat="multiplayer-io-games" data-remote="0" data-oss="1" data-rising="0" data-stars="309" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-19" data-name="eagler touhou" data-search="eagler touhou reconstruct and port touhou games, enhance them and make some multiplayer mods on these ports. browser-game danmaku game-launcher multiplayer c++ multiplayer-io-games">
+      <div class="entry-top">
+        <h3><a href="https://github.com/Ritosa2333/eagler-touhou" rel="noopener">Eagler Touhou</a></h3>
+        <span class="badge">★309</span>
+      </div>
+      <p>Reconstruct and port touhou games, enhance them and make some multiplayer mods on these ports.</p>
+      <div class="meta"><span class="chip">C++</span><span class="chip">#browser-game</span><span class="chip">#danmaku</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="eagler-touhou" data-stack-name="Eagler Touhou" data-stack-url="https://github.com/Ritosa2333/eagler-touhou" data-stack-dir="Awesome Games">+ Stack</button></div>
+    </article>
+<article class="entry" id="the-tale" data-dir="awesome-games" data-cat="multiplayer-io-games" data-remote="0" data-oss="1" data-rising="0" data-stars="298" data-verified="0" data-added="2026-12-19" data-pushed="2025-01-07" data-name="the tale" data-search="the tale text-based zero player mmorpg [russian language] browser-game game game-server python python multiplayer-io-games">
+      <div class="entry-top">
+        <h3><a href="https://github.com/the-tale/the-tale" rel="noopener">The Tale</a></h3>
+        <span class="badge">★298</span>
+      </div>
+      <p>Text-based Zero Player MMORPG [Russian language]</p>
+      <div class="meta"><span class="chip">Python</span><span class="chip">BSD-3-Clause</span><span class="chip">#browser-game</span><span class="chip">#game</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="the-tale" data-stack-name="The Tale" data-stack-url="https://github.com/the-tale/the-tale" data-stack-dir="Awesome Games">+ Stack</button></div>
+    </article>
+<article class="entry" id="rpg" data-dir="awesome-games" data-cat="multiplayer-io-games" data-remote="0" data-oss="1" data-rising="0" data-stars="208" data-verified="0" data-added="2026-12-19" data-pushed="2022-11-04" data-name="rpg" data-search="rpg online role playing game (based on laravel) application browser browser-game composer php multiplayer-io-games">
+      <div class="entry-top">
+        <h3><a href="https://github.com/mchekin/rpg" rel="noopener">rpg</a></h3>
+        <span class="badge">★208</span>
+      </div>
+      <p>Online Role Playing Game (based on Laravel)</p>
+      <div class="meta"><span class="chip">PHP</span><span class="chip">MIT</span><span class="chip">#application</span><span class="chip">#browser</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="rpg" data-stack-name="rpg" data-stack-url="https://github.com/mchekin/rpg" data-stack-dir="Awesome Games">+ Stack</button></div>
+    </article>
+<article class="entry" id="royalur-net" data-dir="awesome-games" data-cat="multiplayer-io-games" data-remote="0" data-oss="1" data-rising="0" data-stars="174" data-verified="0" data-added="2026-12-19" data-pushed="2024-01-16" data-name="royalur.net" data-search="royalur.net play the royal game of ur online! https://royalur.net board-game html5-game royal-game-of-ur royal-ur javascript multiplayer-io-games">
+      <div class="entry-top">
+        <h3><a href="https://github.com/RoyalUr/RoyalUr.net" rel="noopener">RoyalUr.net</a></h3>
+        <span class="badge">★174</span>
+      </div>
+      <p>Play The Royal Game of Ur online! https://royalur.net</p>
+      <div class="meta"><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#board-game</span><span class="chip">#html5-game</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="royalur-net" data-stack-name="RoyalUr.net" data-stack-url="https://github.com/RoyalUr/RoyalUr.net" data-stack-dir="Awesome Games">+ Stack</button></div>
+    </article>
+<article class="entry" id="gta-vice-city-wasm" data-dir="awesome-games" data-cat="multiplayer-io-games" data-remote="0" data-oss="1" data-rising="0" data-stars="172" data-verified="0" data-added="2026-12-19" data-pushed="2026-11-12" data-name="gta vice city wasm" data-search="gta vice city wasm gta: vice city in your browser — webassembly ️ , opfs , service worker , fully offline. no cdn, no server. browser-game game wasm webassembly javascript multiplayer-io-games">
+      <div class="entry-top">
+        <h3><a href="https://github.com/joncodeofficial/gta-vice-city-wasm" rel="noopener">Gta Vice City Wasm</a></h3>
+        <span class="badge">★172</span>
+      </div>
+      <p>GTA: Vice City in your browser — WebAssembly ️ , OPFS , Service Worker , fully offline. No CDN, no server.</p>
+      <div class="meta"><span class="chip">JavaScript</span><span class="chip">#browser-game</span><span class="chip">#game</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="gta-vice-city-wasm" data-stack-name="Gta Vice City Wasm" data-stack-url="https://github.com/joncodeofficial/gta-vice-city-wasm" data-stack-dir="Awesome Games">+ Stack</button></div>
+    </article>
+<article class="entry" id="bo1-zombies-coop" data-dir="awesome-games" data-cat="multiplayer-io-games" data-remote="0" data-oss="1" data-rising="0" data-stars="150" data-verified="0" data-added="2026-12-19" data-pushed="2026-10-19" data-name="bo1 zombies coop" data-search="bo1 zombies coop play black ops 1 zombies in the browser with up to 4 friends online. free chrome extension for vel.gg/bsz: co-op multiplayer, shared lobby, controller support, kino der toten and all 10 maps. black-ops-1 black-ops-zombies bo1 browser-game javascript multiplayer-io-games">
+      <div class="entry-top">
+        <h3><a href="https://github.com/AllanLotta/bo1-zombies-coop" rel="noopener">Bo1 Zombies Coop</a></h3>
+        <span class="badge">★150</span>
+      </div>
+      <p>Play Black Ops 1 Zombies in the browser with up to 4 friends online. Free Chrome extension for vel.gg/bsz: co-op multiplayer, shared lobby, controller support, Kino der Toten and all 10 maps.</p>
+      <div class="meta"><span class="chip">JavaScript</span><span class="chip">#black-ops-1</span><span class="chip">#black-ops-zombies</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="bo1-zombies-coop" data-stack-name="Bo1 Zombies Coop" data-stack-url="https://github.com/AllanLotta/bo1-zombies-coop" data-stack-dir="Awesome Games">+ Stack</button></div>
+    </article>
+<article class="entry" id="archaicquest" data-dir="awesome-games" data-cat="multiplayer-io-games" data-remote="0" data-oss="1" data-rising="0" data-stars="144" data-verified="0" data-added="2026-12-19" data-pushed="2018-02-14" data-name="archaicquest" data-search="archaicquest archaicquest a multi user dungeon (mud) - text based mmorpg in c# :dragon: adventure-game browser-game c-sharp csharp c# multiplayer-io-games">
+      <div class="entry-top">
+        <h3><a href="https://github.com/LiamKenneth/ArchaicQuest" rel="noopener">ArchaicQuest</a></h3>
+        <span class="badge">★144</span>
+      </div>
+      <p>ArchaicQuest a Multi User Dungeon (MUD) - Text based MMORPG in C# :dragon:</p>
+      <div class="meta"><span class="chip">C#</span><span class="chip">MIT</span><span class="chip">#adventure-game</span><span class="chip">#browser-game</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="archaicquest" data-stack-name="ArchaicQuest" data-stack-url="https://github.com/LiamKenneth/ArchaicQuest" data-stack-dir="Awesome Games">+ Stack</button></div>
+    </article>
+<article class="entry" id="armoralley" data-dir="awesome-games" data-cat="multiplayer-io-games" data-remote="0" data-oss="1" data-rising="0" data-stars="133" data-verified="0" data-added="2026-12-19" data-pushed="2026-06-16" data-name="armoralley" data-search="armoralley a browser-based interpretation of armor alley, a combat strategy game originally released in 1990 for the macintosh and ms-dos pcs. css3 game html5 html5-game javascript multiplayer-io-games">
+      <div class="entry-top">
+        <h3><a href="https://github.com/scottschiller/ArmorAlley" rel="noopener">ArmorAlley</a></h3>
+        <span class="badge">★133</span>
+      </div>
+      <p>A browser-based interpretation of Armor Alley, a combat strategy game originally released in 1990 for the Macintosh and MS-DOS PCs.</p>
+      <div class="meta"><span class="chip">JavaScript</span><span class="chip">#css3</span><span class="chip">#game</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="armoralley" data-stack-name="ArmorAlley" data-stack-url="https://github.com/scottschiller/ArmorAlley" data-stack-dir="Awesome Games">+ Stack</button></div>
+    </article>
+<article class="entry" id="chess" data-dir="awesome-games" data-cat="multiplayer-io-games" data-remote="0" data-oss="1" data-rising="0" data-stars="101" data-verified="0" data-added="2026-12-19" data-pushed="2019-10-03" data-name="chess" data-search="chess javascript chess chess game html5-game javascript javascript multiplayer-io-games">
+      <div class="entry-top">
+        <h3><a href="https://github.com/kbjorklu/chess" rel="noopener">chess</a></h3>
+        <span class="badge">★101</span>
+      </div>
+      <p>JavaScript Chess</p>
+      <div class="meta"><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#chess</span><span class="chip">#game</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="chess" data-stack-name="chess" data-stack-url="https://github.com/kbjorklu/chess" data-stack-dir="Awesome Games">+ Stack</button></div>
+    </article>
+<article class="entry" id="13" data-dir="awesome-games" data-cat="multiplayer-io-games" data-remote="0" data-oss="1" data-rising="0" data-stars="100" data-verified="0" data-added="2026-12-19" data-pushed="2023-07-24" data-name="13" data-search="13 fast-action p2p multiplayer game 13 (js13k-2022) browser-game game javascript js13k typescript multiplayer-io-games">
+      <div class="entry-top">
+        <h3><a href="https://github.com/eliasku/13" rel="noopener">13</a></h3>
+        <span class="badge">★100</span>
+      </div>
+      <p>Fast-action P2P multiplayer game 13 (js13k-2022)</p>
+      <div class="meta"><span class="chip">TypeScript</span><span class="chip">#browser-game</span><span class="chip">#game</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="13" data-stack-name="13" data-stack-url="https://github.com/eliasku/13" data-stack-dir="Awesome Games">+ Stack</button></div>
+    </article>
+<article class="entry" id="tessel" data-dir="awesome-games" data-cat="multiplayer-io-games" data-remote="0" data-oss="1" data-rising="0" data-stars="87" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-11" data-name="tessel" data-search="tessel a colorful open source tile game. place tiles with matching colors to make shapes and fill the board. play online or install the app! game html5-game puzzle-game tesselations typescript multiplayer-io-games">
+      <div class="entry-top">
+        <h3><a href="https://github.com/gvtulder/tessel" rel="noopener">tessel</a></h3>
+        <span class="badge">★87</span>
+      </div>
+      <p>A colorful open source tile game. Place tiles with matching colors to make shapes and fill the board. Play online or install the app!</p>
+      <div class="meta"><span class="chip">TypeScript</span><span class="chip">GPL-3.0</span><span class="chip">#game</span><span class="chip">#html5-game</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="tessel" data-stack-name="tessel" data-stack-url="https://github.com/gvtulder/tessel" data-stack-dir="Awesome Games">+ Stack</button></div>
+    </article>
+<article class="entry" id="librehold" data-dir="awesome-games" data-cat="multiplayer-io-games" data-remote="0" data-oss="1" data-rising="0" data-stars="70" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-13" data-name="librehold" data-search="librehold a free, open-source browser strategy game: grow a settlement from a hut to a castle, raise an army, raid and conquer. browser-game contributions-welcome golang good-first-issue go multiplayer-io-games">
+      <div class="entry-top">
+        <h3><a href="https://github.com/librehold-game/librehold" rel="noopener">librehold</a></h3>
+        <span class="badge">★70</span>
+      </div>
+      <p>A free, open-source browser strategy game: grow a settlement from a hut to a castle, raise an army, raid and conquer.</p>
+      <div class="meta"><span class="chip">Go</span><span class="chip">AGPL-3.0</span><span class="chip">#browser-game</span><span class="chip">#contributions-welcome</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="librehold" data-stack-name="librehold" data-stack-url="https://github.com/librehold-game/librehold" data-stack-dir="Awesome Games">+ Stack</button></div>
+    </article>
+<article class="entry" id="world-mog-battle" data-dir="awesome-games" data-cat="multiplayer-io-games" data-remote="0" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-21" data-pushed="" data-name="world mog battle" data-search="world mog battle browser game where every country competes with its players&#39; selfies, rated on-device. every 12 hours the weakest country falls and is annexed by a neighbour. browser-game multiplayer mog looksmax face-rating  multiplayer-io-games">
+      <div class="entry-top">
+        <h3><a href="https://worldmogbattle.pages.dev/" rel="noopener">World Mog Battle</a></h3>
+        
+      </div>
+      <p>Browser game where every country competes with its players&#39; selfies, rated on-device. Every 12 hours the weakest country falls and is annexed by a neighbour.</p>
+      <div class="meta"><span class="chip">#browser-game</span><span class="chip">#multiplayer</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="world-mog-battle" data-stack-name="World Mog Battle" data-stack-url="https://worldmogbattle.pages.dev/" data-stack-dir="Awesome Games">+ Stack</button></div>
+    </article></section>
+
+  <footer>
+    Part of <a href="../../">buttercannfly/awesome</a> · <a href="../">Awesome Games</a> · Updated 2026-12-22
+  </footer>
+</main>
+<div id="stackBar" class="stack-bar" role="region" aria-label="My Stack">
+  <strong>My Stack:</strong> <span id="stackCount">0 saved</span>
+  <button id="copyStackLink" class="mini-btn" type="button">Share Link</button>
+  <button id="copyStackMd" class="mini-btn" type="button">Copy Markdown</button>
+  <button id="clearStack" class="mini-btn" type="button">Clear</button>
+</div>
+<script>
+(function(){
+  const STACK_KEY = 'awesome_my_stack_v1';
+  const bar = document.getElementById('stackBar');
+  const barCount = document.getElementById('stackCount');
+
+  function loadStack(){
+    try { return JSON.parse(localStorage.getItem(STACK_KEY) || '[]'); } catch { return []; }
+  }
+  function saveStack(list){
+    try { localStorage.setItem(STACK_KEY, JSON.stringify(list)); } catch {}
+  }
+  function flashText(btn, label){
+    const prev = btn.textContent;
+    btn.textContent = label;
+    setTimeout(() => { btn.textContent = prev; }, 1400);
+  }
+  async function copyText(text, btn, okLabel){
+    try {
+      await navigator.clipboard.writeText(text);
+      if (btn) flashText(btn, okLabel || 'Copied!');
+    } catch {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); if (btn) flashText(btn, okLabel || 'Copied!'); } catch {}
+      document.body.removeChild(ta);
+    }
+  }
+  function syncStackUI(){
+    const list = loadStack();
+    const slugs = new Set(list.map(x => x.slug));
+    for (const btn of document.querySelectorAll('[data-stack-slug]')) {
+      const inStack = slugs.has(btn.dataset.stackSlug);
+      btn.classList.toggle('active', inStack);
+      btn.textContent = inStack ? '✓ Stacked' : '+ Stack';
+    }
+    if (bar && barCount) {
+      barCount.textContent = list.length + ' saved';
+      bar.classList.toggle('show', list.length > 0);
+    }
+  }
+
+  document.addEventListener('click', (e) => {
+    const copyBtn = e.target.closest('[data-copy]');
+    if (copyBtn) {
+      copyText(copyBtn.dataset.copy, copyBtn, '✓ Copied');
+      return;
+    }
+    const mcpBtn = e.target.closest('[data-mcp-slug]');
+    if (mcpBtn) {
+      const slug = mcpBtn.dataset.mcpSlug;
+      const url = mcpBtn.dataset.mcpUrl;
+      const isRemote = mcpBtn.dataset.mcpRemote === '1';
+      const snippet = isRemote
+        ? 'claude mcp add --transport http ' + slug + ' ' + url
+        : JSON.stringify({ mcpServers: { [slug]: { url } } }, null, 2);
+      copyText(snippet, mcpBtn, isRemote ? '✓ Copied CLI' : '✓ Copied Config');
+      return;
+    }
+    const stackBtn = e.target.closest('[data-stack-slug]');
+    if (stackBtn) {
+      const slug = stackBtn.dataset.stackSlug;
+      const list = loadStack();
+      const idx = list.findIndex(x => x.slug === slug);
+      if (idx >= 0) {
+        list.splice(idx, 1);
+      } else {
+        list.push({
+          slug,
+          name: stackBtn.dataset.stackName || slug,
+          url: stackBtn.dataset.stackUrl || '',
+          dir: stackBtn.dataset.stackDir || '',
+        });
+      }
+      saveStack(list);
+      syncStackUI();
+      return;
+    }
+    if (e.target.closest('#copyStackMd')) {
+      const list = loadStack();
+      const md = '## My Open-Source Stack\n\n' + list.map(x => '- [' + x.name + '](' + x.url + ') (' + x.dir + ')').join('\n') + '\n\n_Curated via https://buttercannfly.github.io/awesome/_';
+      copyText(md, e.target.closest('#copyStackMd'), '✓ Copied MD');
+      return;
+    }
+    if (e.target.closest('#copyStackLink')) {
+      const list = loadStack();
+      const shareUrl = 'https://buttercannfly.github.io/awesome/?stack=' + encodeURIComponent(list.map(x => x.slug).join(','));
+      copyText(shareUrl, e.target.closest('#copyStackLink'), '✓ Copied Link');
+      return;
+    }
+    if (e.target.closest('#clearStack')) {
+      saveStack([]);
+      syncStackUI();
+    }
+  });
+
+  syncStackUI();
+  window.__awesomeSyncStackUI = syncStackUI;
+})();
+</script>
+<script>
+(function(){
+  const qEl = document.getElementById('q');
+  const sortEl = document.getElementById('sortBy');
+  const quickEl = document.getElementById('quickFilters');
+  const dirEl = document.getElementById('dirSelect');
+  const listEl = document.getElementById('list');
+  const statusEl = document.getElementById('status');
+  if (!listEl) return;
+  const items = Array.from(listEl.children);
+  const weekCutoff = new Date(Date.now() - 7 * 86400000).toISOString().slice(0, 10);
+  let activeQuick = 'all';
+
+  function update(){
+    const q = qEl ? qEl.value.trim().toLowerCase() : '';
+    const tokens = q ? q.split(/\s+/).filter(Boolean) : [];
+    const sort = sortEl ? sortEl.value : 'stars';
+    const dirVal = dirEl ? dirEl.value : '';
+    let shown = 0;
+
+    const sorted = items.slice().sort((a,b) => {
+      if (sort === 'added') {
+        const ad = String(b.dataset.added||'').localeCompare(String(a.dataset.added||''));
+        if (ad !== 0) return ad;
+        return Number(b.dataset.stars||-1) - Number(a.dataset.stars||-1);
+      }
+      if (sort === 'rising') {
+        const rd = Number(b.dataset.rising||0) - Number(a.dataset.rising||0);
+        if (rd !== 0) return rd;
+        return String(b.dataset.pushed||'').localeCompare(String(a.dataset.pushed||''));
+      }
+      if (sort === 'pushed') return String(b.dataset.pushed||'').localeCompare(String(a.dataset.pushed||''));
+      if (sort === 'name') return String(a.dataset.name||'').localeCompare(String(b.dataset.name||''));
+      const bv = Number(b.dataset.verified||0);
+      const av = Number(a.dataset.verified||0);
+      if (bv !== av) return bv - av;
+      return Number(b.dataset.stars||-1) - Number(a.dataset.stars||-1);
+    });
+
+    for (const el of sorted) {
+      const dirOk = !dirVal || el.dataset.dir === dirVal;
+      let qkOk = true;
+      if (activeQuick === 'remote') qkOk = el.dataset.remote === '1';
+      else if (activeQuick === 'oss') qkOk = el.dataset.oss === '1';
+      else if (activeQuick === 'new') qkOk = (el.dataset.added || '') >= weekCutoff;
+      else if (activeQuick === 'rising') qkOk = Number(el.dataset.rising || 0) > 0;
+      const hay = el.dataset.search || '';
+      const qOk = tokens.every(t => hay.includes(t));
+      const vis = dirOk && qkOk && qOk;
+      el.style.display = vis ? '' : 'none';
+      if (vis) shown++;
+      listEl.appendChild(el);
+    }
+    if (statusEl) statusEl.textContent = 'Showing ' + shown + ' of ' + items.length + ' live-verified entries.';
+  }
+
+  if (qEl) qEl.addEventListener('input', update);
+  if (sortEl) sortEl.addEventListener('change', update);
+  if (dirEl) dirEl.addEventListener('change', update);
+  if (quickEl) {
+    quickEl.addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-quick]');
+      if (!btn) return;
+      activeQuick = btn.dataset.quick || 'all';
+      for (const b of quickEl.querySelectorAll('button[data-quick]')) b.classList.toggle('active', b === btn);
+      update();
+    });
+  }
+  const initQ = new URLSearchParams(location.search).get('q');
+  if (initQ && qEl) { qEl.value = initQ; update(); }
+})();
+</script>
+</body>
+</html>

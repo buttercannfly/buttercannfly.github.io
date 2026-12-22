@@ -1,0 +1,1427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rising &amp; Most Active Open-Source AI &amp; MCP Tools (2026-12-22)</title>
+  <meta name="description" content="Ranked by 7-day GitHub star velocity, recent push activity, and total stars across 11 CI-curated directories." />
+  <link rel="canonical" href="https://buttercannfly.github.io/awesome/rising/" />
+  <link rel="alternate" type="application/rss+xml" title="Awesome Directories — RSS" href="https://buttercannfly.github.io/awesome/feed.xml" />
+  <style>
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --accent: #2563eb;
+  --accent-bg: #eff6ff;
+  --chip: #f1f5f9;
+  --green: #047857;
+  --green-bg: rgba(16, 185, 129, 0.14);
+  --amber: #b45309;
+  --amber-bg: rgba(245, 158, 11, 0.12);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b1120;
+    --surface: #111827;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --border: #1e293b;
+    --accent: #60a5fa;
+    --accent-bg: #172554;
+    --chip: #1e293b;
+    --green: #34d399;
+    --green-bg: rgba(16, 185, 129, 0.18);
+    --amber: #fbbf24;
+    --amber-bg: rgba(245, 158, 11, 0.16);
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+  padding-bottom: 84px;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+main { max-width: 1140px; margin: 0 auto; padding: 32px 20px 48px; }
+.nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 22px; font-size: 0.9rem; color: var(--muted); }
+.nav-links { display: flex; flex-wrap: wrap; gap: 14px; }
+header h1 { font-size: clamp(1.65rem, 3vw, 2.25rem); margin: 0 0 10px; letter-spacing: -0.02em; }
+header p { color: var(--muted); margin: 0 0 18px; max-width: 820px; }
+.btn-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+.btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 13px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 0.86rem; font-weight: 500; cursor: pointer; }
+.btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn-star { border-color: #f59e0b; background: var(--amber-bg); color: var(--amber); font-weight: 600; }
+.btn-star:hover { border-color: #d97706; }
+.btn:hover { text-decoration: none; border-color: var(--accent); }
+.mcp-banner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; margin: 16px 0 24px; }
+.mcp-banner code { display: block; background: var(--chip); padding: 6px 10px; border-radius: 6px; margin-top: 6px; overflow-x: auto; max-width: 100%; }
+.flagship-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin: 14px 0 26px; }
+.flagship-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; }
+.flagship-card h3 { margin: 0; font-size: 1rem; }
+.flagship-card h3 a { color: var(--text); }
+.flagship-card p { margin: 0; font-size: 0.83rem; color: var(--muted); flex: 1; }
+.controls { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 10px; }
+.controls input, .controls select {
+  padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--text); font-size: 0.92rem;
+}
+.controls input { flex: 1 1 280px; min-width: 220px; }
+.pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 16px; }
+.pill {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 5px 11px; border-radius: 999px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--muted); font-size: 0.8rem; cursor: pointer;
+}
+.pill.active, .pill:hover { background: var(--accent-bg); border-color: var(--accent); color: var(--accent); text-decoration: none; }
+.grid-dir { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 14px; margin: 18px 0 32px; }
+.dir-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; }
+.dir-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.dir-head h2 { margin: 0; font-size: 1.02rem; }
+.dir-head h2 a { color: var(--text); }
+.badge { font-size: 0.74rem; font-weight: 600; color: var(--accent); background: var(--accent-bg); padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+.badge-verified { font-size: 0.72rem; font-weight: 600; color: var(--green); background: var(--green-bg); padding: 2px 7px; border-radius: 999px; white-space: nowrap; }
+.badge-remote { font-size: 0.72rem; font-weight: 600; color: #7c3aed; background: rgba(124, 58, 237, 0.12); padding: 2px 7px; border-radius: 999px; white-space: nowrap; }
+@media (prefers-color-scheme: dark) {
+  .badge-remote { color: #c4b5fd; background: rgba(124, 58, 237, 0.22); }
+}
+.badge-rising { font-size: 0.72rem; font-weight: 600; color: #c2410c; background: rgba(249, 115, 22, 0.14); padding: 2px 7px; border-radius: 999px; white-space: nowrap; }
+@media (prefers-color-scheme: dark) {
+  .badge-rising { color: #fdba74; background: rgba(249, 115, 22, 0.22); }
+}
+.dir-card p { color: var(--muted); font-size: 0.87rem; margin: 8px 0 12px; }
+.dir-links { display: flex; flex-wrap: wrap; gap: 10px; font-size: 0.8rem; }
+.entry-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; }
+.entry { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; gap: 7px; }
+.entry.verified { border-color: rgba(16, 185, 129, 0.55); box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.16); }
+.entry:target { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-bg); }
+.entry-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.entry h3 { margin: 0; font-size: 0.98rem; line-height: 1.3; }
+.entry h3 a { color: var(--text); }
+.entry p { margin: 0; color: var(--muted); font-size: 0.86rem; flex: 1; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px; font-size: 0.74rem; color: var(--muted); }
+.chip { background: var(--chip); padding: 2px 7px; border-radius: 6px; }
+.card-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
+.mini-btn {
+  padding: 4px 9px; border-radius: 6px; border: 1px solid var(--border);
+  background: var(--bg); color: var(--text); font-size: 0.74rem; font-weight: 500; cursor: pointer;
+}
+.mini-btn:hover { border-color: var(--accent); color: var(--accent); }
+.mini-btn.active { background: var(--accent-bg); border-color: var(--accent); color: var(--accent); }
+.section-title { font-size: 1.24rem; margin: 30px 0 8px; letter-spacing: -0.01em; }
+.count-line { font-size: 0.86rem; color: var(--muted); margin: 0 0 14px; }
+.tools-box { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; margin: 28px 0; }
+.tools-box h2 { margin: 0 0 8px; font-size: 1.1rem; }
+code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.82rem; }
+pre { background: var(--chip); padding: 12px; border-radius: 8px; overflow-x: auto; margin: 10px 0 0; }
+.stack-bar {
+  position: fixed; left: 50%; transform: translateX(-50%); bottom: 14px; z-index: 50;
+  display: none; align-items: center; flex-wrap: wrap; gap: 8px; max-width: calc(100% - 24px);
+  background: var(--surface); border: 1px solid var(--accent); border-radius: 999px;
+  padding: 8px 14px; box-shadow: 0 10px 28px rgba(15, 23, 42, 0.18); font-size: 0.84rem;
+}
+.stack-bar.show { display: flex; }
+footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.84rem; }
+</style>
+</head>
+<body>
+<main>
+  <nav class="nav">
+    <div><a href="../">← All 11 Directories</a> / <strong>rising</strong></div>
+    <div class="nav-links">
+      <a href="../new/">🆕 New</a>
+      <a href="../rising/">🔥 Rising</a>
+      <a href="../feed.xml">📡 RSS</a>
+      <a href="https://github.com/buttercannfly/awesome-mcp-servers">⭐ Star</a>
+    </div>
+  </nav>
+  <header>
+    <h1>🔥 Rising &amp; Active Open-Source Tools</h1>
+    <p>Ranked by 7-day GitHub star velocity, recent push activity, and total stars across 11 CI-curated directories.</p>
+  </header>
+  <div class="controls">
+    <input id="q" type="search" placeholder="Filter by keyword, tag, or language..." />
+    <select id="dirSelect">
+      <option value="">All directories</option>
+      <option value="awesome-mcp-servers">Awesome MCP Servers</option><option value="awesome-claude-code">Awesome Claude Code</option><option value="awesome-ai-agents">Awesome AI Agents</option><option value="awesome-ai-tools">Awesome AI Tools</option><option value="awesome-ai-devtools">Awesome AI DevTools</option><option value="awesome-games">Awesome Games</option><option value="awesome-seo-tools">Awesome SEO Tools</option><option value="awesome-ai-skills">Awesome AI Skills</option><option value="awesome-vibe-coding">Awesome Vibe Coding</option><option value="awesome-saas-directories">Awesome SaaS Directories</option><option value="awesome-chrome-extensions">Awesome Chrome Extensions</option>
+    </select>
+    <select id="sortBy">
+      <option value="added">Sort: Recently added</option>
+      <option value="rising" selected>Sort: 7d Rising</option>
+      <option value="stars">Sort: Stars</option>
+      <option value="pushed">Sort: Recently updated</option>
+    </select>
+  </div>
+  <p id="status" class="count-line">Showing 120 live-verified entries.</p>
+  <section id="list" class="entry-list"><article class="entry" id="mikrotik-mcp" data-dir="awesome-claude-code" data-cat="plugins-mcp" data-remote="0" data-oss="1" data-rising="0" data-stars="41" data-verified="0" data-added="2026-12-22" data-pushed="2026-12-22" data-name="mikrotik mcp" data-search="mikrotik mcp claude code plugin for mikrotik routeros. test a firewall edit against an offline export, trace the matching rule and compare router configuration snapshots over ssh. claude-code routeros mikrotik network-automation bun typescript plugins-mcp">
+      <div class="entry-top">
+        <h3><a href="https://github.com/mikrotik-mcp/mikrotik-mcp" rel="noopener">MikroTik MCP</a></h3>
+        <span class="badge">★41</span>
+      </div>
+      <p>Claude Code plugin for MikroTik RouterOS. Test a firewall edit against an offline export, trace the matching rule and compare router configuration snapshots over SSH.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#claude-code</span><span class="chip">#routeros</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="mikrotik-mcp" data-stack-name="MikroTik MCP" data-stack-url="https://github.com/mikrotik-mcp/mikrotik-mcp" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#mikrotik-mcp">Details</a></div>
+    </article>
+<article class="entry" id="mikrotik-mcp" data-dir="awesome-mcp-servers" data-cat="cloud-devops" data-remote="0" data-oss="1" data-rising="0" data-stars="40" data-verified="0" data-added="2026-12-22" data-pushed="2026-12-22" data-name="mikrotik mcp" data-search="mikrotik mcp test routeros firewall rules against an offline export, compare configuration snapshots and manage mikrotik routers over ssh from an mcp client. mikrotik routeros network-automation firewall bun typescript cloud-devops">
+      <div class="entry-top">
+        <h3><a href="https://github.com/mikrotik-mcp/mikrotik-mcp" rel="noopener">MikroTik MCP</a></h3>
+        <span class="badge">★40</span>
+      </div>
+      <p>Test RouterOS firewall rules against an offline export, compare configuration snapshots and manage MikroTik routers over SSH from an MCP client.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome MCP Servers</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#mikrotik</span><span class="chip">#routeros</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="mikrotik-mcp" data-stack-name="MikroTik MCP" data-stack-url="https://github.com/mikrotik-mcp/mikrotik-mcp" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#mikrotik-mcp">Details</a></div>
+    </article>
+<article class="entry" id="firmowid" data-dir="awesome-mcp-servers" data-cat="remote-mcp" data-remote="0" data-oss="1" data-rising="0" data-stars="39" data-verified="0" data-added="2026-12-22" data-pushed="2026-12-22" data-name="firmowid" data-search="firmowid hosted mcp server (oauth) for small companies in poland: invoices in ksef, the national e-invoicing system, bank transactions matched to invoices, time tracking and leave. mcp invoicing ksef accounting poland elixir remote-mcp">
+      <div class="entry-top">
+        <h3><a href="https://github.com/Alergeek-Ventures/firmowid" rel="noopener">Firmowid</a></h3>
+        <span class="badge">★39</span>
+      </div>
+      <p>Hosted MCP server (OAuth) for small companies in Poland: invoices in KSeF, the national e-invoicing system, bank transactions matched to invoices, time tracking and leave.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome MCP Servers</span><span class="chip">Elixir</span><span class="chip">AGPL-3.0</span><span class="chip">#mcp</span><span class="chip">#invoicing</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="firmowid" data-stack-name="Firmowid" data-stack-url="https://github.com/Alergeek-Ventures/firmowid" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#firmowid">Details</a></div>
+    </article>
+<article class="entry" id="claude-limit-saver" data-dir="awesome-ai-tools" data-cat="open-source-apps" data-remote="0" data-oss="1" data-rising="0" data-stars="2" data-verified="0" data-added="2026-12-22" data-pushed="2026-12-22" data-name="claude limit saver" data-search="claude limit saver open-source rust cli that compresses prompts and context, estimates tokens, summarizes long chats, and tracks a usage budget for claude users. install with cargo install claude-limit-saver. claude cli rust prompt-compression token-optimization rust open-source-apps">
+      <div class="entry-top">
+        <h3><a href="https://github.com/aaqilmohamedkt/claude-limit-saver" rel="noopener">Claude Limit Saver</a></h3>
+        <span class="badge">★2</span>
+      </div>
+      <p>Open-source Rust CLI that compresses prompts and context, estimates tokens, summarizes long chats, and tracks a usage budget for Claude users. Install with cargo install claude-limit-saver.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome AI Tools</span><span class="chip">Rust</span><span class="chip">MIT</span><span class="chip">#claude</span><span class="chip">#cli</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="claude-limit-saver" data-stack-name="Claude Limit Saver" data-stack-url="https://github.com/aaqilmohamedkt/claude-limit-saver" data-stack-dir="Awesome AI Tools">+ Stack</button><a class="mini-btn" href="../ai-tools/#claude-limit-saver">Details</a></div>
+    </article>
+<article class="entry" id="veselo-ai" data-dir="awesome-ai-tools" data-cat="design-ui-video" data-remote="0" data-oss="1" data-rising="0" data-stars="0" data-verified="0" data-added="2026-12-22" data-pushed="2026-12-22" data-name="veselo ai" data-search="veselo ai multimodal ai platform with an openai and anthropic-compatible api across 205 models, oauth 2.1 remote mcp server, studio for video/image/voice/music, and 83 free online tools. multimodal ai-api mcp video free-tools javascript design-ui-video">
+      <div class="entry-top">
+        <h3><a href="https://veselo.ai/" rel="noopener">Veselo AI</a></h3>
+        <span class="badge">★0</span>
+      </div>
+      <p>Multimodal AI platform with an OpenAI and Anthropic-compatible API across 205 models, OAuth 2.1 remote MCP server, studio for video/image/voice/music, and 83 free online tools.</p>
+      <div class="meta"><span class="chip">2026-12-22</span><span class="chip">Awesome AI Tools</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#multimodal</span><span class="chip">#ai-api</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="veselo-ai" data-stack-name="Veselo AI" data-stack-url="https://veselo.ai" data-stack-dir="Awesome AI Tools">+ Stack</button><a class="mini-btn" href="../ai-tools/#veselo-ai">Details</a></div>
+    </article>
+<article class="entry" id="veselo-mcp" data-dir="awesome-mcp-servers" data-cat="remote-mcp" data-remote="1" data-oss="1" data-rising="0" data-stars="0" data-verified="0" data-added="2026-12-22" data-pushed="2026-12-22" data-name="veselo mcp" data-search="veselo mcp hosted streamable http mcp server (oauth 2.1, ai.veselo/mcp) exposing 13 tools across 205 ai models for video, image, speech, music, transcription, reranking, and chat. mcp remote-mcp multimodal oauth2 ai-api javascript remote-mcp">
+      <div class="entry-top">
+        <h3><a href="https://veselo.ai/connect" rel="noopener">Veselo MCP</a></h3>
+        <span class="badge">★0</span>
+      </div>
+      <p>Hosted Streamable HTTP MCP server (OAuth 2.1, ai.veselo/mcp) exposing 13 tools across 205 AI models for video, image, speech, music, transcription, reranking, and chat.</p>
+      <div class="meta"><span class="badge-remote">🌐 Remote MCP</span><span class="chip">2026-12-22</span><span class="chip">Awesome MCP Servers</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#mcp</span><span class="chip">#remote-mcp</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-mcp-slug="veselo-mcp" data-mcp-url="https://veselo.ai/connect" data-mcp-remote="1">Copy MCP CLI</button><button class="mini-btn" type="button" data-stack-slug="veselo-mcp" data-stack-name="Veselo MCP" data-stack-url="https://veselo.ai/connect" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#veselo-mcp">Details</a></div>
+    </article>
+<article class="entry" id="rea" data-dir="awesome-claude-code" data-cat="skills" data-remote="0" data-oss="1" data-rising="0" data-stars="506192" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="rea" data-search="rea reverse engineer anything, reimagine everything. re anything from app behavior down to native binaries. discord: https://discord.gg/reatools agent-skills ai android claude-code typescript skills">
+      <div class="entry-top">
+        <h3><a href="https://github.com/morluto/rea" rel="noopener">rea</a></h3>
+        <span class="badge">★506k</span>
+      </div>
+      <p>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="rea" data-stack-name="rea" data-stack-url="https://github.com/morluto/rea" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#rea">Details</a></div>
+    </article>
+<article class="entry" id="ecc" data-dir="awesome-claude-code" data-cat="skills" data-remote="0" data-oss="1" data-rising="0" data-stars="325970" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="ecc" data-search="ecc the agent harness performance optimization system. skills, instincts, memory, security, and research-first development for claude code, codex, opencode, cursor and beyond. ai-agents anthropic claude claude-code javascript skills">
+      <div class="entry-top">
+        <h3><a href="https://github.com/affaan-m/ECC" rel="noopener">ECC</a></h3>
+        <span class="badge">★326k</span>
+      </div>
+      <p>The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#ai-agents</span><span class="chip">#anthropic</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="ecc" data-stack-name="ECC" data-stack-url="https://github.com/affaan-m/ECC" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#ecc">Details</a></div>
+    </article>
+<article class="entry" id="hermes-agent" data-dir="awesome-ai-agents" data-cat="coding-agents" data-remote="0" data-oss="1" data-rising="0" data-stars="275056" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="hermes agent" data-search="hermes agent the agent that grows with you ai ai-agent ai-agents anthropic python coding-agents">
+      <div class="entry-top">
+        <h3><a href="https://github.com/NousResearch/hermes-agent" rel="noopener">Hermes Agent</a></h3>
+        <span class="badge">★275k</span>
+      </div>
+      <p>The agent that grows with you</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Agents</span><span class="chip">Python</span><span class="chip">#ai</span><span class="chip">#ai-agent</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="hermes-agent" data-stack-name="Hermes Agent" data-stack-url="https://github.com/NousResearch/hermes-agent" data-stack-dir="Awesome AI Agents">+ Stack</button><a class="mini-btn" href="../ai-agents/#hermes-agent">Details</a></div>
+    </article>
+<article class="entry" id="hermes-agent" data-dir="awesome-claude-code" data-cat="other" data-remote="0" data-oss="1" data-rising="0" data-stars="275052" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="hermes agent" data-search="hermes agent the agent that grows with you ai ai-agent ai-agents anthropic python other">
+      <div class="entry-top">
+        <h3><a href="https://github.com/NousResearch/hermes-agent" rel="noopener">Hermes Agent</a></h3>
+        <span class="badge">★275k</span>
+      </div>
+      <p>The agent that grows with you</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">Python</span><span class="chip">#ai</span><span class="chip">#ai-agent</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="hermes-agent" data-stack-name="Hermes Agent" data-stack-url="https://github.com/NousResearch/hermes-agent" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#hermes-agent">Details</a></div>
+    </article>
+<article class="entry" id="opencode" data-dir="awesome-vibe-coding" data-cat="coding-agents-ides" data-remote="0" data-oss="1" data-rising="0" data-stars="234936" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="opencode" data-search="opencode open-source terminal-native ai coding agent with lsp support, multi-provider models, and fast interactive editing. terminal coding-agent open-source rust coding-agents-ides">
+      <div class="entry-top">
+        <h3><a href="https://github.com/anomalyco/opencode" rel="noopener">OpenCode</a></h3>
+        <span class="badge">★235k</span>
+      </div>
+      <p>Open-source terminal-native AI coding agent with LSP support, multi-provider models, and fast interactive editing.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Vibe Coding</span><span class="chip">Rust</span><span class="chip">MIT</span><span class="chip">#terminal</span><span class="chip">#coding-agent</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="opencode" data-stack-name="OpenCode" data-stack-url="https://github.com/anomalyco/opencode" data-stack-dir="Awesome Vibe Coding">+ Stack</button><a class="mini-btn" href="../vibe-coding/#opencode">Details</a></div>
+    </article>
+<article class="entry" id="firecrawl" data-dir="awesome-ai-tools" data-cat="research-data" data-remote="0" data-oss="1" data-rising="0" data-stars="222532" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="firecrawl" data-search="firecrawl web data api that crawls and converts entire websites into clean, llm-ready markdown and structured json. scraping markdown rag typescript research-data">
+      <div class="entry-top">
+        <h3><a href="https://github.com/firecrawl/firecrawl" rel="noopener">Firecrawl</a></h3>
+        <span class="badge">★223k</span>
+      </div>
+      <p>Web data API that crawls and converts entire websites into clean, LLM-ready Markdown and structured JSON.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Tools</span><span class="chip">TypeScript</span><span class="chip">AGPL-3.0</span><span class="chip">#scraping</span><span class="chip">#markdown</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="firecrawl" data-stack-name="Firecrawl" data-stack-url="https://github.com/firecrawl/firecrawl" data-stack-dir="Awesome AI Tools">+ Stack</button><a class="mini-btn" href="../ai-tools/#firecrawl">Details</a></div>
+    </article>
+<article class="entry" id="n8n" data-dir="awesome-ai-tools" data-cat="automation-workflows" data-remote="0" data-oss="1" data-rising="0" data-stars="214830" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="n8n" data-search="n8n fair-code workflow automation platform with native ai agent nodes, webhooks, and hundreds of app integrations. automation no-code ai-nodes typescript automation-workflows">
+      <div class="entry-top">
+        <h3><a href="https://github.com/n8n-io/n8n" rel="noopener">n8n</a></h3>
+        <span class="badge">★215k</span>
+      </div>
+      <p>Fair-code workflow automation platform with native AI agent nodes, webhooks, and hundreds of app integrations.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Tools</span><span class="chip">TypeScript</span><span class="chip">#automation</span><span class="chip">#no-code</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="n8n" data-stack-name="n8n" data-stack-url="https://github.com/n8n-io/n8n" data-stack-dir="Awesome AI Tools">+ Stack</button><a class="mini-btn" href="../ai-tools/#n8n">Details</a></div>
+    </article>
+<article class="entry" id="orca" data-dir="awesome-claude-code" data-cat="subagents" data-remote="0" data-oss="1" data-rising="0" data-stars="200891" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="orca" data-search="orca orca lets you run a fleet of bots with your own subscription (e.g. claude code, grok, agy, codex). available on desktop, mobile and remote runtime. ade agent-ide ai-agents automation typescript subagents">
+      <div class="entry-top">
+        <h3><a href="https://github.com/stablyai/orca" rel="noopener">orca</a></h3>
+        <span class="badge">★201k</span>
+      </div>
+      <p>Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#ade</span><span class="chip">#agent-ide</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="orca" data-stack-name="orca" data-stack-url="https://github.com/stablyai/orca" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#orca">Details</a></div>
+    </article>
+<article class="entry" id="ollama" data-dir="awesome-ai-devtools" data-cat="local-inference-infra" data-remote="0" data-oss="1" data-rising="0" data-stars="190926" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="ollama" data-search="ollama local runtime for pulling, configuring, and serving open-weight llms with a clean cli and rest api. local-llm inference cli go local-inference-infra">
+      <div class="entry-top">
+        <h3><a href="https://github.com/ollama/ollama" rel="noopener">Ollama</a></h3>
+        <span class="badge">★191k</span>
+      </div>
+      <p>Local runtime for pulling, configuring, and serving open-weight LLMs with a clean CLI and REST API.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI DevTools</span><span class="chip">Go</span><span class="chip">MIT</span><span class="chip">#local-llm</span><span class="chip">#inference</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="ollama" data-stack-name="Ollama" data-stack-url="https://github.com/ollama/ollama" data-stack-dir="Awesome AI DevTools">+ Stack</button><a class="mini-btn" href="../ai-devtools/#ollama">Details</a></div>
+    </article>
+<article class="entry" id="dify" data-dir="awesome-ai-tools" data-cat="automation-workflows" data-remote="0" data-oss="1" data-rising="0" data-stars="163446" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="dify" data-search="dify open-source llm app development platform combining agentic ai workflows, rag pipelines, and observability. llm workflow rag python automation-workflows">
+      <div class="entry-top">
+        <h3><a href="https://github.com/langgenius/dify" rel="noopener">Dify</a></h3>
+        <span class="badge">★163k</span>
+      </div>
+      <p>Open-source LLM app development platform combining agentic AI workflows, RAG pipelines, and observability.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Tools</span><span class="chip">Python</span><span class="chip">Apache-2.0</span><span class="chip">#llm</span><span class="chip">#workflow</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="dify" data-stack-name="Dify" data-stack-url="https://github.com/langgenius/dify" data-stack-dir="Awesome AI Tools">+ Stack</button><a class="mini-btn" href="../ai-tools/#dify">Details</a></div>
+    </article>
+<article class="entry" id="cc-switch" data-dir="awesome-claude-code" data-cat="skills" data-remote="0" data-oss="1" data-rising="0" data-stars="162909" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="cc switch" data-search="cc switch a cross-platform desktop all-in-one assistant for claude code, codex, opencode,deepseek harness and more. only official website: ccswitch.io ai-tools claude-code codex deepseek-harness rust skills">
+      <div class="entry-top">
+        <h3><a href="https://github.com/farion1231/cc-switch" rel="noopener">Cc Switch</a></h3>
+        <span class="badge">★163k</span>
+      </div>
+      <p>A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">Rust</span><span class="chip">MIT</span><span class="chip">#ai-tools</span><span class="chip">#claude-code</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="cc-switch" data-stack-name="Cc Switch" data-stack-url="https://github.com/farion1231/cc-switch" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#cc-switch">Details</a></div>
+    </article>
+<article class="entry" id="anthropics-claude-code" data-dir="awesome-claude-code" data-cat="workflows-guides" data-remote="0" data-oss="1" data-rising="0" data-stars="159962" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="claude code" data-search="claude code official anthropic agentic coding tool that lives in your terminal, understands your codebase, and executes dev workflows. official cli anthropic typescript workflows-guides">
+      <div class="entry-top">
+        <h3><a href="https://github.com/anthropics/claude-code" rel="noopener">Claude Code</a></h3>
+        <span class="badge">★160k</span>
+      </div>
+      <p>Official Anthropic agentic coding tool that lives in your terminal, understands your codebase, and executes dev workflows.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">#official</span><span class="chip">#cli</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="anthropics-claude-code" data-stack-name="Claude Code" data-stack-url="https://github.com/anthropics/claude-code" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#anthropics-claude-code">Details</a></div>
+    </article>
+<article class="entry" id="langflow" data-dir="awesome-ai-tools" data-cat="automation-workflows" data-remote="0" data-oss="1" data-rising="0" data-stars="157406" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="langflow" data-search="langflow langflow is a powerful tool for building and deploying ai-powered agents and workflows. agents chatgpt generative-ai large-language-models python automation-workflows">
+      <div class="entry-top">
+        <h3><a href="https://github.com/langflow-ai/langflow" rel="noopener">langflow</a></h3>
+        <span class="badge">★157k</span>
+      </div>
+      <p>Langflow is a powerful tool for building and deploying AI-powered agents and workflows.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Tools</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#agents</span><span class="chip">#chatgpt</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="langflow" data-stack-name="langflow" data-stack-url="https://github.com/langflow-ai/langflow" data-stack-dir="Awesome AI Tools">+ Stack</button><a class="mini-btn" href="../ai-tools/#langflow">Details</a></div>
+    </article>
+<article class="entry" id="langchain" data-dir="awesome-ai-tools" data-cat="research-data" data-remote="0" data-oss="1" data-rising="0" data-stars="151024" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="langchain" data-search="langchain the agent engineering platform. agents ai ai-agents anthropic python research-data">
+      <div class="entry-top">
+        <h3><a href="https://github.com/langchain-ai/langchain" rel="noopener">langchain</a></h3>
+        <span class="badge">★151k</span>
+      </div>
+      <p>The agent engineering platform.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Tools</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#agents</span><span class="chip">#ai</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="langchain" data-stack-name="langchain" data-stack-url="https://github.com/langchain-ai/langchain" data-stack-dir="Awesome AI Tools">+ Stack</button><a class="mini-btn" href="../ai-tools/#langchain">Details</a></div>
+    </article>
+<article class="entry" id="gstack" data-dir="awesome-claude-code" data-cat="skills" data-remote="0" data-oss="1" data-rising="0" data-stars="145204" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="gstack" data-search="gstack ship agent-written code you can trust: review, qa, a destructive-command guard and prs that carry their own evidence, for claude code and other coding agents. agent-skills ai-agents claude-code code-review typescript skills">
+      <div class="entry-top">
+        <h3><a href="https://github.com/garrytan/gstack" rel="noopener">gstack</a></h3>
+        <span class="badge">★145k</span>
+      </div>
+      <p>Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai-agents</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="gstack" data-stack-name="gstack" data-stack-url="https://github.com/garrytan/gstack" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#gstack">Details</a></div>
+    </article>
+<article class="entry" id="openai-codex" data-dir="awesome-ai-devtools" data-cat="cli-coding-agents" data-remote="0" data-oss="1" data-rising="0" data-stars="139463" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="openai codex cli" data-search="openai codex cli lightweight coding agent from openai that runs directly in your terminal to read, edit, and execute code. cli coding-agent rust rust cli-coding-agents">
+      <div class="entry-top">
+        <h3><a href="https://github.com/openai/codex" rel="noopener">OpenAI Codex CLI</a></h3>
+        <span class="badge">★139k</span>
+      </div>
+      <p>Lightweight coding agent from OpenAI that runs directly in your terminal to read, edit, and execute code.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI DevTools</span><span class="chip">Rust</span><span class="chip">Apache-2.0</span><span class="chip">#cli</span><span class="chip">#coding-agent</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="openai-codex" data-stack-name="OpenAI Codex CLI" data-stack-url="https://github.com/openai/codex" data-stack-dir="Awesome AI DevTools">+ Stack</button><a class="mini-btn" href="../ai-devtools/#openai-codex">Details</a></div>
+    </article>
+<article class="entry" id="browser-use" data-dir="awesome-ai-agents" data-cat="browser-computer-use" data-remote="0" data-oss="1" data-rising="0" data-stars="124024" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="browser-use" data-search="browser-use open-source framework that makes websites accessible to ai agents for reliable automated browser control. browser-agent python automation python browser-computer-use">
+      <div class="entry-top">
+        <h3><a href="https://github.com/browser-use/browser-use" rel="noopener">browser-use</a></h3>
+        <span class="badge">★124k</span>
+      </div>
+      <p>Open-source framework that makes websites accessible to AI agents for reliable automated browser control.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Agents</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#browser-agent</span><span class="chip">#python</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="browser-use" data-stack-name="browser-use" data-stack-url="https://github.com/browser-use/browser-use" data-stack-dir="Awesome AI Agents">+ Stack</button><a class="mini-btn" href="../ai-agents/#browser-use">Details</a></div>
+    </article>
+<article class="entry" id="claude-mem" data-dir="awesome-claude-code" data-cat="skills" data-remote="0" data-oss="1" data-rising="0" data-stars="123666" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="claude mem" data-search="claude mem persistent context across sessions for every agent – captures everything your agent does during sessions, compresses it with ai, and injects relevant context back into future sessions. works with claude code,... ai ai-agents ai-memory anthropic typescript skills">
+      <div class="entry-top">
+        <h3><a href="https://github.com/thedotmack/claude-mem" rel="noopener">Claude Mem</a></h3>
+        <span class="badge">★124k</span>
+      </div>
+      <p>Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code,...</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#ai</span><span class="chip">#ai-agents</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="claude-mem" data-stack-name="Claude Mem" data-stack-url="https://github.com/thedotmack/claude-mem" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#claude-mem">Details</a></div>
+    </article>
+<article class="entry" id="paperclip" data-dir="awesome-claude-code" data-cat="skills" data-remote="0" data-oss="1" data-rising="0" data-stars="123434" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="paperclip" data-search="paperclip the open-source app everyone uses to manage agents at work acpx agent-orchestration agent-skills agentic-ai typescript skills">
+      <div class="entry-top">
+        <h3><a href="https://github.com/paperclipai/paperclip" rel="noopener">paperclip</a></h3>
+        <span class="badge">★123k</span>
+      </div>
+      <p>The open-source app everyone uses to manage agents at work</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#acpx</span><span class="chip">#agent-orchestration</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="paperclip" data-stack-name="paperclip" data-stack-url="https://github.com/paperclipai/paperclip" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#paperclip">Details</a></div>
+    </article>
+<article class="entry" id="agent-reach" data-dir="awesome-ai-agents" data-cat="coding-agents" data-remote="0" data-oss="1" data-rising="0" data-stars="122626" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="agent reach" data-search="agent reach give your ai agent eyes to see the entire internet. read &amp; search twitter, reddit, youtube, github, bilibili, xiaohongshu — one cli, zero api fees. agent-infrastructure ai-agent ai-search automation python coding-agents">
+      <div class="entry-top">
+        <h3><a href="https://github.com/Panniantong/Agent-Reach" rel="noopener">Agent Reach</a></h3>
+        <span class="badge">★123k</span>
+      </div>
+      <p>Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Agents</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#agent-infrastructure</span><span class="chip">#ai-agent</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="agent-reach" data-stack-name="Agent Reach" data-stack-url="https://github.com/Panniantong/Agent-Reach" data-stack-dir="Awesome AI Agents">+ Stack</button><a class="mini-btn" href="../ai-agents/#agent-reach">Details</a></div>
+    </article>
+<article class="entry" id="agent-reach" data-dir="awesome-claude-code" data-cat="hooks-commands" data-remote="0" data-oss="1" data-rising="0" data-stars="122623" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="agent reach" data-search="agent reach give your ai agent eyes to see the entire internet. read &amp; search twitter, reddit, youtube, github, bilibili, xiaohongshu — one cli, zero api fees. agent-infrastructure ai-agent ai-search automation python hooks-commands">
+      <div class="entry-top">
+        <h3><a href="https://github.com/Panniantong/Agent-Reach" rel="noopener">Agent Reach</a></h3>
+        <span class="badge">★123k</span>
+      </div>
+      <p>Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#agent-infrastructure</span><span class="chip">#ai-agent</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="agent-reach" data-stack-name="Agent Reach" data-stack-url="https://github.com/Panniantong/Agent-Reach" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#agent-reach">Details</a></div>
+    </article>
+<article class="entry" id="open-design" data-dir="awesome-vibe-coding" data-cat="ai-app-builders" data-remote="0" data-oss="1" data-rising="0" data-stars="112975" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="open design" data-search="open design the 1st collaborative ai design agent workspace. local-first and open source. create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and ai agents. share work,... agent-skills ai-design byok claude-code-for-design typescript ai-app-builders">
+      <div class="entry-top">
+        <h3><a href="https://github.com/nexu-io/open-design" rel="noopener">Open Design</a></h3>
+        <span class="badge">★113k</span>
+      </div>
+      <p>The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work,...</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Vibe Coding</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#agent-skills</span><span class="chip">#ai-design</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="open-design" data-stack-name="Open Design" data-stack-url="https://github.com/nexu-io/open-design" data-stack-dir="Awesome Vibe Coding">+ Stack</button><a class="mini-btn" href="../vibe-coding/#open-design">Details</a></div>
+    </article>
+<article class="entry" id="archify" data-dir="awesome-claude-code" data-cat="skills" data-remote="0" data-oss="1" data-rising="0" data-stars="112873" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="archify" data-search="archify turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, architecture diagnosis, story video and pr walkthroughs. an agent skill for claude code, codex, cursor and more. agent-skills ai-agents architecture-diagram claude-code javascript skills">
+      <div class="entry-top">
+        <h3><a href="https://github.com/tt-a1i/archify" rel="noopener">archify</a></h3>
+        <span class="badge">★113k</span>
+      </div>
+      <p>Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">JavaScript</span><span class="chip">Apache-2.0</span><span class="chip">#agent-skills</span><span class="chip">#ai-agents</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="archify" data-stack-name="archify" data-stack-url="https://github.com/tt-a1i/archify" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#archify">Details</a></div>
+    </article>
+<article class="entry" id="hyperframes" data-dir="awesome-claude-code" data-cat="skills" data-remote="0" data-oss="1" data-rising="0" data-stars="111313" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="hyperframes" data-search="hyperframes open-source ai video editor: edit your own footage, or create and remake any video with claude code, codex or the free studio app. write html, render mp4. by heygen. agent-skills ai ai-agents ai-video typescript skills">
+      <div class="entry-top">
+        <h3><a href="https://github.com/heygen-com/hyperframes" rel="noopener">hyperframes</a></h3>
+        <span class="badge">★111k</span>
+      </div>
+      <p>Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#agent-skills</span><span class="chip">#ai</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="hyperframes" data-stack-name="hyperframes" data-stack-url="https://github.com/heygen-com/hyperframes" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#hyperframes">Details</a></div>
+    </article>
+<article class="entry" id="gemini-cli" data-dir="awesome-ai-devtools" data-cat="cli-coding-agents" data-remote="0" data-oss="1" data-rising="0" data-stars="110149" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="gemini cli" data-search="gemini cli open-source terminal ai agent bringing google gemini directly into developer shells with built-in tools and mcp support. cli gemini mcp typescript cli-coding-agents">
+      <div class="entry-top">
+        <h3><a href="https://github.com/google-gemini/gemini-cli" rel="noopener">Gemini CLI</a></h3>
+        <span class="badge">★110k</span>
+      </div>
+      <p>Open-source terminal AI agent bringing Google Gemini directly into developer shells with built-in tools and MCP support.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI DevTools</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#cli</span><span class="chip">#gemini</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="gemini-cli" data-stack-name="Gemini CLI" data-stack-url="https://github.com/google-gemini/gemini-cli" data-stack-dir="Awesome AI DevTools">+ Stack</button><a class="mini-btn" href="../ai-devtools/#gemini-cli">Details</a></div>
+    </article>
+<article class="entry" id="scrapling" data-dir="awesome-mcp-servers" data-cat="browser-web" data-remote="0" data-oss="1" data-rising="0" data-stars="110136" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="scrapling" data-search="scrapling ️ the best web scraping framework that handles everything from a single request to a full-scale crawl! don&#39;t be shy, join here: https://discord.gg/emggbdcenq and follow here for daily tips and tricks:... ai ai-scraping automation crawler python browser-web">
+      <div class="entry-top">
+        <h3><a href="https://github.com/D4Vinci/Scrapling" rel="noopener">Scrapling</a></h3>
+        <span class="badge">★110k</span>
+      </div>
+      <p>️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don&#39;t be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks:...</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome MCP Servers</span><span class="chip">Python</span><span class="chip">BSD-3-Clause</span><span class="chip">#ai</span><span class="chip">#ai-scraping</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="scrapling" data-stack-name="Scrapling" data-stack-url="https://github.com/D4Vinci/Scrapling" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#scrapling">Details</a></div>
+    </article>
+<article class="entry" id="t3code" data-dir="awesome-vibe-coding" data-cat="coding-agents-ides" data-remote="0" data-oss="1" data-rising="0" data-stars="107128" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="t3code" data-search="t3code the best way to control claude code, codex and more from any computer or phone agent-orchestration agents ai chatgpt typescript coding-agents-ides">
+      <div class="entry-top">
+        <h3><a href="https://github.com/pingdotgg/t3code" rel="noopener">t3code</a></h3>
+        <span class="badge">★107k</span>
+      </div>
+      <p>The best way to control Claude Code, Codex and more from any computer or phone</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Vibe Coding</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#agent-orchestration</span><span class="chip">#agents</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="t3code" data-stack-name="t3code" data-stack-url="https://github.com/pingdotgg/t3code" data-stack-dir="Awesome Vibe Coding">+ Stack</button><a class="mini-btn" href="../vibe-coding/#t3code">Details</a></div>
+    </article>
+<article class="entry" id="understand-anything" data-dir="awesome-vibe-coding" data-cat="coding-agents-ides" data-remote="0" data-oss="1" data-rising="0" data-stars="97243" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="understand anything" data-search="understand anything graphs that teach &gt; graphs that impress. turn any code into an interactive knowledge graph you can explore, search, and ask questions about. works with claude code, codex, cursor, copilot, gemini cli, and more. antigravity-skills business-knowledge claude-code claude-skills typescript coding-agents-ides">
+      <div class="entry-top">
+        <h3><a href="https://github.com/KnowifyLab/Understand-Anything" rel="noopener">Understand Anything</a></h3>
+        <span class="badge">★97.2k</span>
+      </div>
+      <p>Graphs that teach &gt; graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Vibe Coding</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#antigravity-skills</span><span class="chip">#business-knowledge</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="understand-anything" data-stack-name="Understand Anything" data-stack-url="https://github.com/KnowifyLab/Understand-Anything" data-stack-dir="Awesome Vibe Coding">+ Stack</button><a class="mini-btn" href="../vibe-coding/#understand-anything">Details</a></div>
+    </article>
+<article class="entry" id="openhands" data-dir="awesome-ai-agents" data-cat="coding-agents" data-remote="0" data-oss="1" data-rising="0" data-stars="95989" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="openhands" data-search="openhands open-source platform for ai software development agents capable of writing code, running commands, and browsing the web. coding-agent sandbox open-source typescript coding-agents">
+      <div class="entry-top">
+        <h3><a href="https://github.com/OpenHands/OpenHands" rel="noopener">OpenHands</a></h3>
+        <span class="badge">★96k</span>
+      </div>
+      <p>Open-source platform for AI software development agents capable of writing code, running commands, and browsing the web.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Agents</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#coding-agent</span><span class="chip">#sandbox</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="openhands" data-stack-name="OpenHands" data-stack-url="https://github.com/OpenHands/OpenHands" data-stack-dir="Awesome AI Agents">+ Stack</button><a class="mini-btn" href="../ai-agents/#openhands">Details</a></div>
+    </article>
+<article class="entry" id="omniroute" data-dir="awesome-claude-code" data-cat="plugins-mcp" data-remote="0" data-oss="1" data-rising="0" data-stars="95349" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="omniroute" data-search="omniroute ~11.8b free tokens a month. 516 providers, 78 with free access. 304 free models. one openai-compatible endpoint. smart routing, quota-aware fallback, caching, token compression, encrypted keys. free and open source... a2a ai-agents ai-gateway anthropic typescript plugins-mcp">
+      <div class="entry-top">
+        <h3><a href="https://github.com/cheaper-inference/OmniRoute" rel="noopener">OmniRoute</a></h3>
+        <span class="badge">★95.3k</span>
+      </div>
+      <p>~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source...</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#a2a</span><span class="chip">#ai-agents</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="omniroute" data-stack-name="OmniRoute" data-stack-url="https://github.com/cheaper-inference/OmniRoute" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#omniroute">Details</a></div>
+    </article>
+<article class="entry" id="modelcontextprotocol-servers" data-dir="awesome-mcp-servers" data-cat="developer-tools" data-remote="0" data-oss="1" data-rising="0" data-stars="93060" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="model context protocol servers" data-search="model context protocol servers official reference implementations of model context protocol servers maintained by the mcp team. mcp official reference typescript developer-tools">
+      <div class="entry-top">
+        <h3><a href="https://github.com/modelcontextprotocol/servers" rel="noopener">Model Context Protocol Servers</a></h3>
+        <span class="badge">★93.1k</span>
+      </div>
+      <p>Official reference implementations of Model Context Protocol servers maintained by the MCP team.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome MCP Servers</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#mcp</span><span class="chip">#official</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="modelcontextprotocol-servers" data-stack-name="Model Context Protocol Servers" data-stack-url="https://github.com/modelcontextprotocol/servers" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#modelcontextprotocol-servers">Details</a></div>
+    </article>
+<article class="entry" id="career-ops" data-dir="awesome-ai-agents" data-cat="coding-agents" data-remote="0" data-oss="1" data-rising="0" data-stars="89782" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="career ops" data-search="career ops open-source ai job search agent and job finder with a shared map of who&#39;s hiring: millions of job postings from tens of thousands of companies. scores each job 1-5 against your cv, tailors an ats-friendly resume and... agent-skills ai-agent ai-job-search ats javascript coding-agents">
+      <div class="entry-top">
+        <h3><a href="https://github.com/career-ops-hq/career-ops" rel="noopener">Career Ops</a></h3>
+        <span class="badge">★89.8k</span>
+      </div>
+      <p>Open-source AI job search agent and job finder with a shared map of who&#39;s hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and...</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Agents</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai-agent</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="career-ops" data-stack-name="Career Ops" data-stack-url="https://github.com/career-ops-hq/career-ops" data-stack-dir="Awesome AI Agents">+ Stack</button><a class="mini-btn" href="../ai-agents/#career-ops">Details</a></div>
+    </article>
+<article class="entry" id="career-ops" data-dir="awesome-claude-code" data-cat="skills" data-remote="0" data-oss="1" data-rising="0" data-stars="89780" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="career ops" data-search="career ops open-source ai job search agent and job finder with a shared map of who&#39;s hiring: millions of job postings from tens of thousands of companies. scores each job 1-5 against your cv, tailors an ats-friendly resume and... agent-skills ai-agent ai-job-search ats javascript skills">
+      <div class="entry-top">
+        <h3><a href="https://github.com/career-ops-hq/career-ops" rel="noopener">Career Ops</a></h3>
+        <span class="badge">★89.8k</span>
+      </div>
+      <p>Open-source AI job search agent and job finder with a shared map of who&#39;s hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and...</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai-agent</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="career-ops" data-stack-name="Career Ops" data-stack-url="https://github.com/career-ops-hq/career-ops" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#career-ops">Details</a></div>
+    </article>
+<article class="entry" id="lobechat" data-dir="awesome-ai-tools" data-cat="open-source-apps" data-remote="0" data-oss="1" data-rising="0" data-stars="86809" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="lobechat" data-search="lobechat open-source modern ai chat workspace supporting multiple llm providers, agents, plugins, and knowledge bases. chat-ui agents open-source typescript open-source-apps">
+      <div class="entry-top">
+        <h3><a href="https://github.com/lobehub/lobehub" rel="noopener">LobeChat</a></h3>
+        <span class="badge">★86.8k</span>
+      </div>
+      <p>Open-source modern AI chat workspace supporting multiple LLM providers, agents, plugins, and knowledge bases.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Tools</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#chat-ui</span><span class="chip">#agents</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="lobechat" data-stack-name="LobeChat" data-stack-url="https://github.com/lobehub/lobehub" data-stack-dir="Awesome AI Tools">+ Stack</button><a class="mini-btn" href="../ai-tools/#lobechat">Details</a></div>
+    </article>
+<article class="entry" id="ruflo" data-dir="awesome-claude-code" data-cat="subagents" data-remote="0" data-oss="1" data-rising="0" data-stars="84856" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="ruflo" data-search="ruflo the original agent harness. deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational ai systems. features adaptive memory, self-learning intelligence, federation, vector rag... agent-memory agent-orchestration agentic-ai agentic-workflow typescript subagents">
+      <div class="entry-top">
+        <h3><a href="https://github.com/ruvnet/ruflo" rel="noopener">ruflo</a></h3>
+        <span class="badge">★84.9k</span>
+      </div>
+      <p>The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG...</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#agent-memory</span><span class="chip">#agent-orchestration</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="ruflo" data-stack-name="ruflo" data-stack-url="https://github.com/ruvnet/ruflo" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#ruflo">Details</a></div>
+    </article>
+<article class="entry" id="ai-job-search" data-dir="awesome-claude-code" data-cat="other" data-remote="0" data-oss="1" data-rising="0" data-stars="76714" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="ai job search" data-search="ai job search the job search that runs on your machine. ai job application framework built on claude code: evaluate postings, tailor cvs, write cover letters, prep interviews. fork it and own it. ai ai-agents career claude-code python other">
+      <div class="entry-top">
+        <h3><a href="https://github.com/ai-job-search-dev/ai-job-search" rel="noopener">Ai Job Search</a></h3>
+        <span class="badge">★76.7k</span>
+      </div>
+      <p>The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#ai</span><span class="chip">#ai-agents</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="ai-job-search" data-stack-name="Ai Job Search" data-stack-url="https://github.com/ai-job-search-dev/ai-job-search" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#ai-job-search">Details</a></div>
+    </article>
+<article class="entry" id="claude-code-best-practice" data-dir="awesome-vibe-coding" data-cat="coding-agents-ides" data-remote="0" data-oss="1" data-rising="0" data-stars="74612" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="claude code best practice" data-search="claude code best practice from vibe coding to agentic engineering - practice makes claude perfect agentic-ai agentic-coding agentic-engineering agentic-workflow html coding-agents-ides">
+      <div class="entry-top">
+        <h3><a href="https://github.com/shanraisshan/claude-code-best-practice" rel="noopener">Claude Code Best Practice</a></h3>
+        <span class="badge">★74.6k</span>
+      </div>
+      <p>from vibe coding to agentic engineering - practice makes claude perfect</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Vibe Coding</span><span class="chip">HTML</span><span class="chip">MIT</span><span class="chip">#agentic-ai</span><span class="chip">#agentic-coding</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="claude-code-best-practice" data-stack-name="Claude Code Best Practice" data-stack-url="https://github.com/shanraisshan/claude-code-best-practice" data-stack-dir="Awesome Vibe Coding">+ Stack</button><a class="mini-btn" href="../vibe-coding/#claude-code-best-practice">Details</a></div>
+    </article>
+<article class="entry" id="claude-code-best-practice" data-dir="awesome-claude-code" data-cat="skills" data-remote="0" data-oss="1" data-rising="0" data-stars="74609" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="claude code best practice" data-search="claude code best practice from vibe coding to agentic engineering - practice makes claude perfect agentic-ai agentic-coding agentic-engineering agentic-workflow html skills">
+      <div class="entry-top">
+        <h3><a href="https://github.com/shanraisshan/claude-code-best-practice" rel="noopener">Claude Code Best Practice</a></h3>
+        <span class="badge">★74.6k</span>
+      </div>
+      <p>from vibe coding to agentic engineering - practice makes claude perfect</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">HTML</span><span class="chip">MIT</span><span class="chip">#agentic-ai</span><span class="chip">#agentic-coding</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="claude-code-best-practice" data-stack-name="Claude Code Best Practice" data-stack-url="https://github.com/shanraisshan/claude-code-best-practice" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#claude-code-best-practice">Details</a></div>
+    </article>
+<article class="entry" id="cline" data-dir="awesome-vibe-coding" data-cat="coding-agents-ides" data-remote="0" data-oss="1" data-rising="0" data-stars="72270" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="cline" data-search="cline autonomous coding agent right in your ide capable of creating/editing files, running commands, and using mcp tools. vscode coding-agent mcp typescript coding-agents-ides">
+      <div class="entry-top">
+        <h3><a href="https://github.com/cline/cline" rel="noopener">Cline</a></h3>
+        <span class="badge">★72.3k</span>
+      </div>
+      <p>Autonomous coding agent right in your IDE capable of creating/editing files, running commands, and using MCP tools.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Vibe Coding</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#vscode</span><span class="chip">#coding-agent</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="cline" data-stack-name="Cline" data-stack-url="https://github.com/cline/cline" data-stack-dir="Awesome Vibe Coding">+ Stack</button><a class="mini-btn" href="../vibe-coding/#cline">Details</a></div>
+    </article>
+<article class="entry" id="dsh-go" data-dir="awesome-ai-agents" data-cat="coding-agents" data-remote="0" data-oss="1" data-rising="0" data-stars="68137" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="dsh go" data-search="dsh go dsh-go — deepseek harness 装进口袋：手机本机运行，也能遥控你的电脑。 ai-agent android android-app coding-agent dart coding-agents">
+      <div class="entry-top">
+        <h3><a href="https://github.com/ccch1mneyyy/dsh-Go" rel="noopener">Dsh Go</a></h3>
+        <span class="badge">★68.1k</span>
+      </div>
+      <p>dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Agents</span><span class="chip">Dart</span><span class="chip">AGPL-3.0</span><span class="chip">#ai-agent</span><span class="chip">#android</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="dsh-go" data-stack-name="Dsh Go" data-stack-url="https://github.com/ccch1mneyyy/dsh-Go" data-stack-dir="Awesome AI Agents">+ Stack</button><a class="mini-btn" href="../ai-agents/#dsh-go">Details</a></div>
+    </article>
+<article class="entry" id="context7" data-dir="awesome-vibe-coding" data-cat="coding-agents-ides" data-remote="0" data-oss="1" data-rising="0" data-stars="66770" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="context7" data-search="context7 context7 platform -- up-to-date docs for ai agents llm mcp mcp-server vibe-coding typescript coding-agents-ides">
+      <div class="entry-top">
+        <h3><a href="https://github.com/upstash/context7" rel="noopener">context7</a></h3>
+        <span class="badge">★66.8k</span>
+      </div>
+      <p>Context7 Platform -- Up-to-date docs for AI agents</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Vibe Coding</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#llm</span><span class="chip">#mcp</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="context7" data-stack-name="context7" data-stack-url="https://github.com/upstash/context7" data-stack-dir="Awesome Vibe Coding">+ Stack</button><a class="mini-btn" href="../vibe-coding/#context7">Details</a></div>
+    </article>
+<article class="entry" id="context7-mcp" data-dir="awesome-mcp-servers" data-cat="search-knowledge" data-remote="0" data-oss="1" data-rising="0" data-stars="66768" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="context7 mcp" data-search="context7 mcp up-to-date, version-specific documentation and code examples injected directly into ai coding agent prompts via mcp. mcp docs rag typescript search-knowledge">
+      <div class="entry-top">
+        <h3><a href="https://github.com/upstash/context7" rel="noopener">Context7 MCP</a></h3>
+        <span class="badge">★66.8k</span>
+      </div>
+      <p>Up-to-date, version-specific documentation and code examples injected directly into AI coding agent prompts via MCP.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome MCP Servers</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#mcp</span><span class="chip">#docs</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="context7-mcp" data-stack-name="Context7 MCP" data-stack-url="https://github.com/upstash/context7" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#context7-mcp">Details</a></div>
+    </article>
+<article class="entry" id="chrome-devtools-mcp" data-dir="awesome-mcp-servers" data-cat="browser-web" data-remote="0" data-oss="1" data-rising="0" data-stars="64031" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="chrome devtools mcp" data-search="chrome devtools mcp chrome devtools for coding agents browser chrome chrome-devtools debugging typescript browser-web">
+      <div class="entry-top">
+        <h3><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" rel="noopener">Chrome Devtools Mcp</a></h3>
+        <span class="badge">★64k</span>
+      </div>
+      <p>Chrome DevTools for coding agents</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome MCP Servers</span><span class="chip">TypeScript</span><span class="chip">BSD-3-Clause</span><span class="chip">#browser</span><span class="chip">#chrome</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="chrome-devtools-mcp" data-stack-name="Chrome Devtools Mcp" data-stack-url="https://github.com/ChromeDevTools/chrome-devtools-mcp" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#chrome-devtools-mcp">Details</a></div>
+    </article>
+<article class="entry" id="academic-research-skills" data-dir="awesome-claude-code" data-cat="skills" data-remote="0" data-oss="1" data-rising="0" data-stars="61372" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="academic research skills" data-search="academic research skills academic research skills for claude code: research → write → review → revise → finalize academic-pipeline academic-writing ai-research claude python skills">
+      <div class="entry-top">
+        <h3><a href="https://github.com/Imbad0202/academic-research-skills" rel="noopener">Academic Research Skills</a></h3>
+        <span class="badge">★61.4k</span>
+      </div>
+      <p>Academic Research Skills for Claude Code: research → write → review → revise → finalize</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">Python</span><span class="chip">#academic-pipeline</span><span class="chip">#academic-writing</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="academic-research-skills" data-stack-name="Academic Research Skills" data-stack-url="https://github.com/Imbad0202/academic-research-skills" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#academic-research-skills">Details</a></div>
+    </article>
+<article class="entry" id="scientific-agent-skills" data-dir="awesome-ai-skills" data-cat="devops-cloud-data" data-remote="0" data-oss="1" data-rising="0" data-stars="61185" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="scientific agent skills" data-search="scientific agent skills turn any ai agent into an ai scientist. the #1 agent skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry,... agent-skills ai-scientist bioinformatics chemoinformatics python devops-cloud-data">
+      <div class="entry-top">
+        <h3><a href="https://github.com/K-Dense-AI/scientific-agent-skills" rel="noopener">Scientific Agent Skills</a></h3>
+        <span class="badge">★61.2k</span>
+      </div>
+      <p>Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry,...</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Skills</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai-scientist</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="scientific-agent-skills" data-stack-name="Scientific Agent Skills" data-stack-url="https://github.com/K-Dense-AI/scientific-agent-skills" data-stack-dir="Awesome AI Skills">+ Stack</button><a class="mini-btn" href="../ai-skills/#scientific-agent-skills">Details</a></div>
+    </article>
+<article class="entry" id="cliproxyapi" data-dir="awesome-claude-code" data-cat="other" data-remote="0" data-oss="1" data-rising="0" data-stars="61075" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="cliproxyapi" data-search="cliproxyapi wrap antigravity, chatgpt codex, claude code, grok build, muse code, devin as an openai/gemini/claude/codex compatible api service, allowing you to enjoy the free gemini series, gpt series, grok series, claude model... antigravity claude claude-code codex go other">
+      <div class="entry-top">
+        <h3><a href="https://github.com/router-for-me/CLIProxyAPI" rel="noopener">CLIProxyAPI</a></h3>
+        <span class="badge">★61.1k</span>
+      </div>
+      <p>Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model...</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">Go</span><span class="chip">MIT</span><span class="chip">#antigravity</span><span class="chip">#claude</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="cliproxyapi" data-stack-name="CLIProxyAPI" data-stack-url="https://github.com/router-for-me/CLIProxyAPI" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#cliproxyapi">Details</a></div>
+    </article>
+<article class="entry" id="agentic-awesome-skills" data-dir="awesome-ai-devtools" data-cat="cli-coding-agents" data-remote="0" data-oss="1" data-rising="0" data-stars="53159" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="agentic awesome skills" data-search="agentic awesome skills 3,823+ reusable ai agent skills for claude code, codex, cursor and gemini cli. aas core adds local catalog discovery, agent-owned selection and plan preview. cli, mcp and plugins. agent-skills agentic-skills ai-agent-skills ai-agents python cli-coding-agents">
+      <div class="entry-top">
+        <h3><a href="https://github.com/sickn33/agentic-awesome-skills" rel="noopener">Agentic Awesome Skills</a></h3>
+        <span class="badge">★53.2k</span>
+      </div>
+      <p>3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI DevTools</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#agentic-skills</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="agentic-awesome-skills" data-stack-name="Agentic Awesome Skills" data-stack-url="https://github.com/sickn33/agentic-awesome-skills" data-stack-dir="Awesome AI DevTools">+ Stack</button><a class="mini-btn" href="../ai-devtools/#agentic-awesome-skills">Details</a></div>
+    </article>
+<article class="entry" id="agentic-awesome-skills" data-dir="awesome-claude-code" data-cat="skills" data-remote="0" data-oss="1" data-rising="0" data-stars="53147" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="agentic awesome skills" data-search="agentic awesome skills 3,823+ reusable ai agent skills for claude code, codex, cursor and gemini cli. aas core adds local catalog discovery, agent-owned selection and plan preview. cli, mcp and plugins. agent-skills agentic-skills ai-agent-skills ai-agents python skills">
+      <div class="entry-top">
+        <h3><a href="https://github.com/sickn33/agentic-awesome-skills" rel="noopener">Agentic Awesome Skills</a></h3>
+        <span class="badge">★53.1k</span>
+      </div>
+      <p>3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#agentic-skills</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="agentic-awesome-skills" data-stack-name="Agentic Awesome Skills" data-stack-url="https://github.com/sickn33/agentic-awesome-skills" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#agentic-awesome-skills">Details</a></div>
+    </article>
+<article class="entry" id="magpie" data-dir="awesome-claude-code" data-cat="statuslines-ui" data-remote="0" data-oss="1" data-rising="0" data-stars="50939" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="magpie" data-search="magpie pool every plan you pay for — claude, chatgpt, copilot, glm coding plan, kimi code and more — and use them in any agent: claude code, codex, claude desktop… when one runs out, the next takes over. ai-agents chatgpt claude claude-code go statuslines-ui">
+      <div class="entry-top">
+        <h3><a href="https://github.com/yetone/magpie" rel="noopener">magpie</a></h3>
+        <span class="badge">★50.9k</span>
+      </div>
+      <p>Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">Go</span><span class="chip">MIT</span><span class="chip">#ai-agents</span><span class="chip">#chatgpt</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="magpie" data-stack-name="magpie" data-stack-url="https://github.com/yetone/magpie" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#magpie">Details</a></div>
+    </article>
+<article class="entry" id="nanobot" data-dir="awesome-ai-agents" data-cat="multi-agent-frameworks" data-remote="0" data-oss="1" data-rising="0" data-stars="50914" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="nanobot" data-search="nanobot your lightweight open-source personal agent. agent-framework ai-agent ai-agents chatbot python multi-agent-frameworks">
+      <div class="entry-top">
+        <h3><a href="https://github.com/HKUDS/nanobot" rel="noopener">nanobot</a></h3>
+        <span class="badge">★50.9k</span>
+      </div>
+      <p>Your lightweight open-source personal agent.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Agents</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#agent-framework</span><span class="chip">#ai-agent</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="nanobot" data-stack-name="nanobot" data-stack-url="https://github.com/HKUDS/nanobot" data-stack-dir="Awesome AI Agents">+ Stack</button><a class="mini-btn" href="../ai-agents/#nanobot">Details</a></div>
+    </article>
+<article class="entry" id="codebase-memory-mcp" data-dir="awesome-claude-code" data-cat="plugins-mcp" data-remote="0" data-oss="1" data-rising="0" data-stars="50222" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="codebase memory mcp" data-search="codebase memory mcp local code intelligence for developers and ai agents. connect code, docs and infrastructure in a persistent graph, with cbm lens, mcp tools, agent integrations and change-aware test selection. aider ast claude-code code-analysis c plugins-mcp">
+      <div class="entry-top">
+        <h3><a href="https://github.com/DeusData/codebase-memory-mcp" rel="noopener">Codebase Memory Mcp</a></h3>
+        <span class="badge">★50.2k</span>
+      </div>
+      <p>Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">C</span><span class="chip">MIT</span><span class="chip">#aider</span><span class="chip">#ast</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="codebase-memory-mcp" data-stack-name="Codebase Memory Mcp" data-stack-url="https://github.com/DeusData/codebase-memory-mcp" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#codebase-memory-mcp">Details</a></div>
+    </article>
+<article class="entry" id="cowagent" data-dir="awesome-claude-code" data-cat="skills" data-remote="0" data-oss="1" data-rising="0" data-stars="48443" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="cowagent" data-search="cowagent open-source personal ai assistant &amp; agent harness. plans tasks, runs tools and skills, self-evolves with memory and knowledge. multi-agent, multi-model, multi-channel. lightweight, extensible, one-line install. ai ai-agent ai-agents chatgpt-on-wechat python skills">
+      <div class="entry-top">
+        <h3><a href="https://github.com/zhayujie/CowAgent" rel="noopener">CowAgent</a></h3>
+        <span class="badge">★48.4k</span>
+      </div>
+      <p>Open-source personal AI assistant &amp; Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#ai</span><span class="chip">#ai-agent</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="cowagent" data-stack-name="CowAgent" data-stack-url="https://github.com/zhayujie/CowAgent" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#cowagent">Details</a></div>
+    </article>
+<article class="entry" id="cowagent" data-dir="awesome-ai-agents" data-cat="coding-agents" data-remote="0" data-oss="1" data-rising="0" data-stars="48443" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="cowagent" data-search="cowagent open-source personal ai assistant &amp; agent harness. plans tasks, runs tools and skills, self-evolves with memory and knowledge. multi-agent, multi-model, multi-channel. lightweight, extensible, one-line install. ai ai-agent ai-agents chatgpt-on-wechat python coding-agents">
+      <div class="entry-top">
+        <h3><a href="https://github.com/zhayujie/CowAgent" rel="noopener">CowAgent</a></h3>
+        <span class="badge">★48.4k</span>
+      </div>
+      <p>Open-source personal AI assistant &amp; Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Agents</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#ai</span><span class="chip">#ai-agent</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="cowagent" data-stack-name="CowAgent" data-stack-url="https://github.com/zhayujie/CowAgent" data-stack-dir="Awesome AI Agents">+ Stack</button><a class="mini-btn" href="../ai-agents/#cowagent">Details</a></div>
+    </article>
+<article class="entry" id="librechat" data-dir="awesome-ai-tools" data-cat="design-ui-video" data-remote="0" data-oss="1" data-rising="0" data-stars="48426" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="librechat" data-search="librechat the open-source, self-hosted ai platform. unified access to openai, claude, gemini, deepseek, local models &amp; more. features agents, subagents, mcp, skills, artifacts, code interpreter, web search, memory, projects,... agentic-ai ai ai-agents anthropic typescript design-ui-video">
+      <div class="entry-top">
+        <h3><a href="https://github.com/LibreChat-AI/LibreChat" rel="noopener">LibreChat</a></h3>
+        <span class="badge">★48.4k</span>
+      </div>
+      <p>The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models &amp; more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects,...</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Tools</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#agentic-ai</span><span class="chip">#ai</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="librechat" data-stack-name="LibreChat" data-stack-url="https://github.com/LibreChat-AI/LibreChat" data-stack-dir="Awesome AI Tools">+ Stack</button><a class="mini-btn" href="../ai-tools/#librechat">Details</a></div>
+    </article>
+<article class="entry" id="airllm" data-dir="awesome-ai-tools" data-cat="open-source-apps" data-remote="0" data-oss="1" data-rising="0" data-stars="44524" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="airllm" data-search="airllm airllm 2.8t llm inference with single 4gb gpu chinese-llm chinese-nlp finetune generative-ai jupyter notebook open-source-apps">
+      <div class="entry-top">
+        <h3><a href="https://github.com/lyogavin/airllm" rel="noopener">airllm</a></h3>
+        <span class="badge">★44.5k</span>
+      </div>
+      <p>AirLLM 2.8T LLM inference with single 4GB GPU</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Tools</span><span class="chip">Jupyter Notebook</span><span class="chip">Apache-2.0</span><span class="chip">#chinese-llm</span><span class="chip">#chinese-nlp</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="airllm" data-stack-name="airllm" data-stack-url="https://github.com/lyogavin/airllm" data-stack-dir="Awesome AI Tools">+ Stack</button><a class="mini-btn" href="../ai-tools/#airllm">Details</a></div>
+    </article>
+<article class="entry" id="skills-vercel-labs" data-dir="awesome-ai-skills" data-cat="coding-engineering" data-remote="0" data-oss="1" data-rising="0" data-stars="44504" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="skills" data-search="skills the open agent skills tool - npx skills  typescript coding-engineering">
+      <div class="entry-top">
+        <h3><a href="https://github.com/vercel-labs/skills" rel="noopener">skills</a></h3>
+        <span class="badge">★44.5k</span>
+      </div>
+      <p>The open agent skills tool - npx skills</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Skills</span><span class="chip">TypeScript</span><span class="chip">MIT</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="skills-vercel-labs" data-stack-name="skills" data-stack-url="https://github.com/vercel-labs/skills" data-stack-dir="Awesome AI Skills">+ Stack</button><a class="mini-btn" href="../ai-skills/#skills-vercel-labs">Details</a></div>
+    </article>
+<article class="entry" id="agents" data-dir="awesome-claude-code" data-cat="skills" data-remote="0" data-oss="1" data-rising="0" data-stars="43998" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="agents" data-search="agents plugins, agents, skills, and commands for claude code, codex cli, cursor, opencode, antigravity cli, github copilot, and pi, written once in markdown and adapted to each tool by generators with validation and evals. agent-skills agentic-ai ai-agents anthropic python skills">
+      <div class="entry-top">
+        <h3><a href="https://github.com/wshobson/agents" rel="noopener">agents</a></h3>
+        <span class="badge">★44k</span>
+      </div>
+      <p>Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#agentic-ai</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="agents" data-stack-name="agents" data-stack-url="https://github.com/wshobson/agents" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#agents">Details</a></div>
+    </article>
+<article class="entry" id="agents" data-dir="awesome-ai-skills" data-cat="devops-cloud-data" data-remote="0" data-oss="1" data-rising="0" data-stars="43998" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="agents" data-search="agents plugins, agents, skills, and commands for claude code, codex cli, cursor, opencode, antigravity cli, github copilot, and pi, written once in markdown and adapted to each tool by generators with validation and evals. agent-skills agentic-ai ai-agents anthropic python devops-cloud-data">
+      <div class="entry-top">
+        <h3><a href="https://github.com/wshobson/agents" rel="noopener">agents</a></h3>
+        <span class="badge">★44k</span>
+      </div>
+      <p>Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Skills</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#agentic-ai</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="agents" data-stack-name="agents" data-stack-url="https://github.com/wshobson/agents" data-stack-dir="Awesome AI Skills">+ Stack</button><a class="mini-btn" href="../ai-skills/#agents">Details</a></div>
+    </article>
+<article class="entry" id="context-mode" data-dir="awesome-claude-code" data-cat="skills" data-remote="0" data-oss="1" data-rising="0" data-stars="43511" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="context mode" data-search="context mode free, local plugin that keeps tool output out of your coding agent&#39;s context window. sandbox and sqlite fts5 search, 99% fewer bytes in context. works with claude code, codex, pi, omp, opencode, gemini cli, copilot... antigravity claude claude-code claude-code-hooks javascript skills">
+      <div class="entry-top">
+        <h3><a href="https://github.com/mksglu/context-mode" rel="noopener">Context Mode</a></h3>
+        <span class="badge">★43.5k</span>
+      </div>
+      <p>Free, local plugin that keeps tool output out of your coding agent&#39;s context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot...</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">JavaScript</span><span class="chip">#antigravity</span><span class="chip">#claude</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="context-mode" data-stack-name="Context Mode" data-stack-url="https://github.com/mksglu/context-mode" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#context-mode">Details</a></div>
+    </article>
+<article class="entry" id="oh-my-pi" data-dir="awesome-ai-agents" data-cat="coding-agents" data-remote="0" data-oss="1" data-rising="0" data-stars="41631" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="oh my pi" data-search="oh my pi ⌥ coding agent with the ide wired in. built by stencil labs. ai-agent ai-coding-agent anthropic bun typescript coding-agents">
+      <div class="entry-top">
+        <h3><a href="https://github.com/can1357/oh-my-pi" rel="noopener">Oh My Pi</a></h3>
+        <span class="badge">★41.6k</span>
+      </div>
+      <p>⌥ Coding agent with the IDE wired in. Built by Stencil Labs.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Agents</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#ai-agent</span><span class="chip">#ai-coding-agent</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="oh-my-pi" data-stack-name="Oh My Pi" data-stack-url="https://github.com/can1357/oh-my-pi" data-stack-dir="Awesome AI Agents">+ Stack</button><a class="mini-btn" href="../ai-agents/#oh-my-pi">Details</a></div>
+    </article>
+<article class="entry" id="oh-my-claudecode" data-dir="awesome-claude-code" data-cat="subagents" data-remote="0" data-oss="1" data-rising="0" data-stars="41411" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="oh my claudecode" data-search="oh my claudecode teams-first multi-agent orchestration for claude code agentic-coding ai-agents automation claude typescript subagents">
+      <div class="entry-top">
+        <h3><a href="https://github.com/Yeachan-Heo/oh-my-claudecode" rel="noopener">Oh My Claudecode</a></h3>
+        <span class="badge">★41.4k</span>
+      </div>
+      <p>Teams-first Multi-agent orchestration for Claude Code</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#agentic-coding</span><span class="chip">#ai-agents</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="oh-my-claudecode" data-stack-name="Oh My Claudecode" data-stack-url="https://github.com/Yeachan-Heo/oh-my-claudecode" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#oh-my-claudecode">Details</a></div>
+    </article>
+<article class="entry" id="oh-my-claudecode" data-dir="awesome-vibe-coding" data-cat="coding-agents-ides" data-remote="0" data-oss="1" data-rising="0" data-stars="41411" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="oh my claudecode" data-search="oh my claudecode teams-first multi-agent orchestration for claude code agentic-coding ai-agents automation claude typescript coding-agents-ides">
+      <div class="entry-top">
+        <h3><a href="https://github.com/Yeachan-Heo/oh-my-claudecode" rel="noopener">Oh My Claudecode</a></h3>
+        <span class="badge">★41.4k</span>
+      </div>
+      <p>Teams-first Multi-agent orchestration for Claude Code</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Vibe Coding</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#agentic-coding</span><span class="chip">#ai-agents</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="oh-my-claudecode" data-stack-name="Oh My Claudecode" data-stack-url="https://github.com/Yeachan-Heo/oh-my-claudecode" data-stack-dir="Awesome Vibe Coding">+ Stack</button><a class="mini-btn" href="../vibe-coding/#oh-my-claudecode">Details</a></div>
+    </article>
+<article class="entry" id="ai-website-cloner-template" data-dir="awesome-claude-code" data-cat="skills" data-remote="0" data-oss="1" data-rising="0" data-stars="41367" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="ai website cloner template" data-search="ai website cloner template clone any website with one command using ai coding agents ai ai-agents ai-tools automation typescript skills">
+      <div class="entry-top">
+        <h3><a href="https://github.com/JCodesMore/ai-website-cloner-template" rel="noopener">Ai Website Cloner Template</a></h3>
+        <span class="badge">★41.4k</span>
+      </div>
+      <p>Clone any website with one command using AI coding agents</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#ai</span><span class="chip">#ai-agents</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="ai-website-cloner-template" data-stack-name="Ai Website Cloner Template" data-stack-url="https://github.com/JCodesMore/ai-website-cloner-template" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#ai-website-cloner-template">Details</a></div>
+    </article>
+<article class="entry" id="codewhale" data-dir="awesome-ai-agents" data-cat="browser-computer-use" data-remote="0" data-oss="1" data-rising="0" data-stars="41299" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="codewhale" data-search="codewhale open-source rust coding agent for terminal, web, and desktop. any model, multi-agent fleets, mcp &amp; plugins, os sandboxing, and session receipts. agent-client-protocol agent-orchestration ai-agent ai-coding rust browser-computer-use">
+      <div class="entry-top">
+        <h3><a href="https://github.com/codewhale-hq/Codewhale" rel="noopener">Codewhale</a></h3>
+        <span class="badge">★41.3k</span>
+      </div>
+      <p>Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP &amp; plugins, OS sandboxing, and session receipts.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Agents</span><span class="chip">Rust</span><span class="chip">MIT</span><span class="chip">#agent-client-protocol</span><span class="chip">#agent-orchestration</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="codewhale" data-stack-name="Codewhale" data-stack-url="https://github.com/codewhale-hq/Codewhale" data-stack-dir="Awesome AI Agents">+ Stack</button><a class="mini-btn" href="../ai-agents/#codewhale">Details</a></div>
+    </article>
+<article class="entry" id="codewhale" data-dir="awesome-ai-devtools" data-cat="cli-coding-agents" data-remote="0" data-oss="1" data-rising="0" data-stars="41299" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="codewhale" data-search="codewhale open-source rust coding agent for terminal, web, and desktop. any model, multi-agent fleets, mcp &amp; plugins, os sandboxing, and session receipts. agent-client-protocol agent-orchestration ai-agent ai-coding rust cli-coding-agents">
+      <div class="entry-top">
+        <h3><a href="https://github.com/codewhale-hq/Codewhale" rel="noopener">Codewhale</a></h3>
+        <span class="badge">★41.3k</span>
+      </div>
+      <p>Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP &amp; plugins, OS sandboxing, and session receipts.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI DevTools</span><span class="chip">Rust</span><span class="chip">MIT</span><span class="chip">#agent-client-protocol</span><span class="chip">#agent-orchestration</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="codewhale" data-stack-name="Codewhale" data-stack-url="https://github.com/codewhale-hq/Codewhale" data-stack-dir="Awesome AI DevTools">+ Stack</button><a class="mini-btn" href="../ai-devtools/#codewhale">Details</a></div>
+    </article>
+<article class="entry" id="playwright-mcp" data-dir="awesome-mcp-servers" data-cat="browser-web" data-remote="0" data-oss="1" data-rising="0" data-stars="41293" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="playwright mcp" data-search="playwright mcp official microsoft playwright mcp server enabling llms to interact with web pages via structured accessibility snapshots. mcp playwright browser typescript browser-web">
+      <div class="entry-top">
+        <h3><a href="https://github.com/microsoft/playwright-mcp" rel="noopener">Playwright MCP</a></h3>
+        <span class="badge">★41.3k</span>
+      </div>
+      <p>Official Microsoft Playwright MCP server enabling LLMs to interact with web pages via structured accessibility snapshots.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome MCP Servers</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#mcp</span><span class="chip">#playwright</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="playwright-mcp" data-stack-name="Playwright MCP" data-stack-url="https://github.com/microsoft/playwright-mcp" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#playwright-mcp">Details</a></div>
+    </article>
+<article class="entry" id="nuwa-skill" data-dir="awesome-claude-code" data-cat="skills" data-remote="0" data-oss="1" data-rising="0" data-stars="40925" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="nuwa skill" data-search="nuwa skill 你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达dna。distill how anyone thinks. agent-skills ai-agents claude-code claude-code-skills python skills">
+      <div class="entry-top">
+        <h3><a href="https://github.com/alchaincyf/nuwa-skill" rel="noopener">Nuwa Skill</a></h3>
+        <span class="badge">★40.9k</span>
+      </div>
+      <p>你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai-agents</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="nuwa-skill" data-stack-name="Nuwa Skill" data-stack-url="https://github.com/alchaincyf/nuwa-skill" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#nuwa-skill">Details</a></div>
+    </article>
+<article class="entry" id="nuwa-skill" data-dir="awesome-ai-skills" data-cat="rules-instructions" data-remote="0" data-oss="1" data-rising="0" data-stars="40925" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="nuwa skill" data-search="nuwa skill 你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达dna。distill how anyone thinks. agent-skills ai-agents claude-code claude-code-skills python rules-instructions">
+      <div class="entry-top">
+        <h3><a href="https://github.com/alchaincyf/nuwa-skill" rel="noopener">Nuwa Skill</a></h3>
+        <span class="badge">★40.9k</span>
+      </div>
+      <p>你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Skills</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai-agents</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="nuwa-skill" data-stack-name="Nuwa Skill" data-stack-url="https://github.com/alchaincyf/nuwa-skill" data-stack-dir="Awesome AI Skills">+ Stack</button><a class="mini-btn" href="../ai-skills/#nuwa-skill">Details</a></div>
+    </article>
+<article class="entry" id="mcp-for-blender" data-dir="awesome-ai-tools" data-cat="design-ui-video" data-remote="0" data-oss="1" data-rising="0" data-stars="40424" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="mcp for blender" data-search="mcp for blender community plugin to control blender 3d with any llm of your choice. not affiliated with the official blender foundation. 3d-modeling ai blender blender-addon python design-ui-video">
+      <div class="entry-top">
+        <h3><a href="https://github.com/ahujasid/mcp-for-blender" rel="noopener">Mcp For Blender</a></h3>
+        <span class="badge">★40.4k</span>
+      </div>
+      <p>Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Tools</span><span class="chip">Python</span><span class="chip">GPL-3.0</span><span class="chip">#3d-modeling</span><span class="chip">#ai</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="mcp-for-blender" data-stack-name="Mcp For Blender" data-stack-url="https://github.com/ahujasid/mcp-for-blender" data-stack-dir="Awesome AI Tools">+ Stack</button><a class="mini-btn" href="../ai-tools/#mcp-for-blender">Details</a></div>
+    </article>
+<article class="entry" id="claude-bughunter" data-dir="awesome-claude-code" data-cat="skills" data-remote="0" data-oss="1" data-rising="0" data-stars="40066" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="claude bughunter" data-search="claude bughunter a claude code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity +... ai-security anthropic application-security bug-bounty python skills">
+      <div class="entry-top">
+        <h3><a href="https://github.com/elementalsouls/Claude-BugHunter" rel="noopener">Claude BugHunter</a></h3>
+        <span class="badge">★40.1k</span>
+      </div>
+      <p>A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity +...</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#ai-security</span><span class="chip">#anthropic</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="claude-bughunter" data-stack-name="Claude BugHunter" data-stack-url="https://github.com/elementalsouls/Claude-BugHunter" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#claude-bughunter">Details</a></div>
+    </article>
+<article class="entry" id="copilotkit" data-dir="awesome-ai-agents" data-cat="personal-assistant-agents" data-remote="0" data-oss="1" data-rising="0" data-stars="39355" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="copilotkit" data-search="copilotkit the frontend stack for agents &amp; generative ui. react, angular, mobile, slack, and more. makers of the ag-ui protocol agent agent-native agentic-ai agents typescript personal-assistant-agents">
+      <div class="entry-top">
+        <h3><a href="https://github.com/CopilotKit/CopilotKit" rel="noopener">CopilotKit</a></h3>
+        <span class="badge">★39.4k</span>
+      </div>
+      <p>The Frontend Stack for Agents &amp; Generative UI. React, Angular, Mobile, Slack, and more. Makers of the AG-UI Protocol</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Agents</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#agent</span><span class="chip">#agent-native</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="copilotkit" data-stack-name="CopilotKit" data-stack-url="https://github.com/CopilotKit/CopilotKit" data-stack-dir="Awesome AI Agents">+ Stack</button><a class="mini-btn" href="../ai-agents/#copilotkit">Details</a></div>
+    </article>
+<article class="entry" id="dokploy" data-dir="awesome-saas-directories" data-cat="open-source-directories" data-remote="0" data-oss="1" data-rising="0" data-stars="39151" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="dokploy" data-search="dokploy open source alternative to vercel, netlify and heroku. agents ai backend backups typescript open-source-directories">
+      <div class="entry-top">
+        <h3><a href="https://github.com/Dokploy/dokploy" rel="noopener">dokploy</a></h3>
+        <span class="badge">★39.2k</span>
+      </div>
+      <p>Open Source Alternative to Vercel, Netlify and Heroku.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome SaaS Directories</span><span class="chip">TypeScript</span><span class="chip">#agents</span><span class="chip">#ai</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="dokploy" data-stack-name="dokploy" data-stack-url="https://github.com/Dokploy/dokploy" data-stack-dir="Awesome SaaS Directories">+ Stack</button><a class="mini-btn" href="../saas-directories/#dokploy">Details</a></div>
+    </article>
+<article class="entry" id="qwenpaw" data-dir="awesome-ai-agents" data-cat="multi-agent-frameworks" data-remote="0" data-oss="1" data-rising="0" data-stars="38612" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="qwenpaw" data-search="qwenpaw your personal ai assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities. agent agent-harness agentscope ai-agent python multi-agent-frameworks">
+      <div class="entry-top">
+        <h3><a href="https://github.com/agentscope-ai/QwenPaw" rel="noopener">QwenPaw</a></h3>
+        <span class="badge">★38.6k</span>
+      </div>
+      <p>Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Agents</span><span class="chip">Python</span><span class="chip">Apache-2.0</span><span class="chip">#agent</span><span class="chip">#agent-harness</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="qwenpaw" data-stack-name="QwenPaw" data-stack-url="https://github.com/agentscope-ai/QwenPaw" data-stack-dir="Awesome AI Agents">+ Stack</button><a class="mini-btn" href="../ai-agents/#qwenpaw">Details</a></div>
+    </article>
+<article class="entry" id="claude-code-skills" data-dir="awesome-ai-skills" data-cat="coding-engineering" data-remote="0" data-oss="1" data-rising="0" data-stars="38384" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="claude code skills" data-search="claude code skills claude code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with claude code, codex, gemini cli, cursor, and more. agent-skills ai-agents awesome-list claude-code  coding-engineering">
+      <div class="entry-top">
+        <h3><a href="https://github.com/VoltAgent/claude-code-skills" rel="noopener">Claude Code Skills</a></h3>
+        <span class="badge">★38.4k</span>
+      </div>
+      <p>Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Skills</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai-agents</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="claude-code-skills" data-stack-name="Claude Code Skills" data-stack-url="https://github.com/VoltAgent/claude-code-skills" data-stack-dir="Awesome AI Skills">+ Stack</button><a class="mini-btn" href="../ai-skills/#claude-code-skills">Details</a></div>
+    </article>
+<article class="entry" id="claude-code-skills" data-dir="awesome-claude-code" data-cat="skills" data-remote="0" data-oss="1" data-rising="0" data-stars="38382" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="claude code skills" data-search="claude code skills claude code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with claude code, codex, gemini cli, cursor, and more. agent-skills ai-agents awesome-list claude-code  skills">
+      <div class="entry-top">
+        <h3><a href="https://github.com/VoltAgent/claude-code-skills" rel="noopener">Claude Code Skills</a></h3>
+        <span class="badge">★38.4k</span>
+      </div>
+      <p>Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai-agents</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="claude-code-skills" data-stack-name="Claude Code Skills" data-stack-url="https://github.com/VoltAgent/claude-code-skills" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#claude-code-skills">Details</a></div>
+    </article>
+<article class="entry" id="medusa" data-dir="awesome-ai-devtools" data-cat="other" data-remote="0" data-oss="1" data-rising="0" data-stars="37801" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="medusa" data-search="medusa the world&#39;s most flexible commerce platform for agents and developers ai-coding ai-tools commerce e-commerce typescript other">
+      <div class="entry-top">
+        <h3><a href="https://github.com/medusajs/medusa" rel="noopener">medusa</a></h3>
+        <span class="badge">★37.8k</span>
+      </div>
+      <p>The world&#39;s most flexible commerce platform for agents and developers</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI DevTools</span><span class="chip">TypeScript</span><span class="chip">#ai-coding</span><span class="chip">#ai-tools</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="medusa" data-stack-name="medusa" data-stack-url="https://github.com/medusajs/medusa" data-stack-dir="Awesome AI DevTools">+ Stack</button><a class="mini-btn" href="../ai-devtools/#medusa">Details</a></div>
+    </article>
+<article class="entry" id="next-ai-draw-io" data-dir="awesome-claude-code" data-cat="plugins-mcp" data-remote="0" data-oss="1" data-rising="0" data-stars="37646" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="next ai draw io" data-search="next ai draw io draw and edit draw.io diagrams by chatting with an ai. web app, desktop app, and an mcp server for claude code, cursor, codex and vs code. ai architecture-diagram claude-code deepseek-harness typescript plugins-mcp">
+      <div class="entry-top">
+        <h3><a href="https://github.com/DayuanJiang/next-ai-draw-io" rel="noopener">Next Ai Draw Io</a></h3>
+        <span class="badge">★37.6k</span>
+      </div>
+      <p>Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#ai</span><span class="chip">#architecture-diagram</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="next-ai-draw-io" data-stack-name="Next Ai Draw Io" data-stack-url="https://github.com/DayuanJiang/next-ai-draw-io" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#next-ai-draw-io">Details</a></div>
+    </article>
+<article class="entry" id="freefall" data-dir="awesome-ai-agents" data-cat="browser-computer-use" data-remote="0" data-oss="1" data-rising="0" data-stars="37450" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="freefall" data-search="freefall the #1 open-source alternative to openai skydive. talk, it clicks. voice + screen agent for macos that works with any model. ai-agent claude computer-use desktop-agent python browser-computer-use">
+      <div class="entry-top">
+        <h3><a href="https://github.com/walidboulanouar/freefall" rel="noopener">freefall</a></h3>
+        <span class="badge">★37.5k</span>
+      </div>
+      <p>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Agents</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#ai-agent</span><span class="chip">#claude</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="freefall" data-stack-name="freefall" data-stack-url="https://github.com/walidboulanouar/freefall" data-stack-dir="Awesome AI Agents">+ Stack</button><a class="mini-btn" href="../ai-agents/#freefall">Details</a></div>
+    </article>
+<article class="entry" id="freefall" data-dir="awesome-saas-directories" data-cat="open-source-directories" data-remote="0" data-oss="1" data-rising="0" data-stars="37445" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="freefall" data-search="freefall the #1 open-source alternative to openai skydive. talk, it clicks. voice + screen agent for macos that works with any model. ai-agent claude computer-use desktop-agent python open-source-directories">
+      <div class="entry-top">
+        <h3><a href="https://github.com/walidboulanouar/freefall" rel="noopener">freefall</a></h3>
+        <span class="badge">★37.4k</span>
+      </div>
+      <p>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome SaaS Directories</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#ai-agent</span><span class="chip">#claude</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="freefall" data-stack-name="freefall" data-stack-url="https://github.com/walidboulanouar/freefall" data-stack-dir="Awesome SaaS Directories">+ Stack</button><a class="mini-btn" href="../saas-directories/#freefall">Details</a></div>
+    </article>
+<article class="entry" id="cua" data-dir="awesome-ai-agents" data-cat="browser-computer-use" data-remote="0" data-oss="1" data-rising="0" data-stars="36641" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="cua" data-search="cua scale computer-use 2.0 with open-source drivers, cross-os sandboxes, and benchmarks for training, evaluation, and data generation. agent ai-agent apple computer-use rust browser-computer-use">
+      <div class="entry-top">
+        <h3><a href="https://github.com/trycua/cua" rel="noopener">cua</a></h3>
+        <span class="badge">★36.6k</span>
+      </div>
+      <p>Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Agents</span><span class="chip">Rust</span><span class="chip">MIT</span><span class="chip">#agent</span><span class="chip">#ai-agent</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="cua" data-stack-name="cua" data-stack-url="https://github.com/trycua/cua" data-stack-dir="Awesome AI Agents">+ Stack</button><a class="mini-btn" href="../ai-agents/#cua">Details</a></div>
+    </article>
+<article class="entry" id="claude-code-templates" data-dir="awesome-claude-code" data-cat="skills" data-remote="0" data-oss="1" data-rising="0" data-stars="35151" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="claude code templates" data-search="claude code templates open-source registry and cli for claude code components: agents, commands, skills, hooks, mcps, settings and mods agent-skills ai-agents anthropic anthropic-claude python skills">
+      <div class="entry-top">
+        <h3><a href="https://github.com/davila7/claude-code-templates" rel="noopener">Claude Code Templates</a></h3>
+        <span class="badge">★35.2k</span>
+      </div>
+      <p>Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai-agents</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="claude-code-templates" data-stack-name="Claude Code Templates" data-stack-url="https://github.com/davila7/claude-code-templates" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#claude-code-templates">Details</a></div>
+    </article>
+<article class="entry" id="openclaude" data-dir="awesome-ai-agents" data-cat="coding-agents" data-remote="0" data-oss="1" data-rising="0" data-stars="34853" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="openclaude" data-search="openclaude runs anywhere. uses anything ai ai-agent ai-tools cli typescript coding-agents">
+      <div class="entry-top">
+        <h3><a href="https://github.com/Twigpine/openclaude" rel="noopener">openclaude</a></h3>
+        <span class="badge">★34.9k</span>
+      </div>
+      <p>runs anywhere. uses anything</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Agents</span><span class="chip">TypeScript</span><span class="chip">#ai</span><span class="chip">#ai-agent</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="openclaude" data-stack-name="openclaude" data-stack-url="https://github.com/Twigpine/openclaude" data-stack-dir="Awesome AI Agents">+ Stack</button><a class="mini-btn" href="../ai-agents/#openclaude">Details</a></div>
+    </article>
+<article class="entry" id="sculta" data-dir="awesome-mcp-servers" data-cat="clients-sdks" data-remote="0" data-oss="1" data-rising="0" data-stars="34715" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="sculta" data-search="sculta a 1.2 mb pure-rust 3d modeling engine for ai agents, an independent alternative to headless blender: b-rep modeling, cli, and mcp server 3d 3mf ai-agents cad rust clients-sdks">
+      <div class="entry-top">
+        <h3><a href="https://github.com/wrong-nebula/sculta" rel="noopener">sculta</a></h3>
+        <span class="badge">★34.7k</span>
+      </div>
+      <p>A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome MCP Servers</span><span class="chip">Rust</span><span class="chip">GPL-3.0</span><span class="chip">#3d</span><span class="chip">#3mf</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="sculta" data-stack-name="sculta" data-stack-url="https://github.com/wrong-nebula/sculta" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#sculta">Details</a></div>
+    </article>
+<article class="entry" id="opencli" data-dir="awesome-claude-code" data-cat="hooks-commands" data-remote="0" data-oss="1" data-rising="0" data-stars="33684" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="opencli" data-search="opencli make any website your cli &amp; automate your logged-in chrome for ai agents (claude code, cursor, mcp). 170+ built-in site adapters + general browser primitives. agent-browser ai-agent ai-agents ai-tools javascript hooks-commands">
+      <div class="entry-top">
+        <h3><a href="https://github.com/jackwener/OpenCLI" rel="noopener">OpenCLI</a></h3>
+        <span class="badge">★33.7k</span>
+      </div>
+      <p>Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">JavaScript</span><span class="chip">Apache-2.0</span><span class="chip">#agent-browser</span><span class="chip">#ai-agent</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="opencli" data-stack-name="OpenCLI" data-stack-url="https://github.com/jackwener/OpenCLI" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#opencli">Details</a></div>
+    </article>
+<article class="entry" id="opencli" data-dir="awesome-ai-agents" data-cat="browser-computer-use" data-remote="0" data-oss="1" data-rising="0" data-stars="33684" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="opencli" data-search="opencli make any website your cli &amp; automate your logged-in chrome for ai agents (claude code, cursor, mcp). 170+ built-in site adapters + general browser primitives. agent-browser ai-agent ai-agents ai-tools javascript browser-computer-use">
+      <div class="entry-top">
+        <h3><a href="https://github.com/jackwener/OpenCLI" rel="noopener">OpenCLI</a></h3>
+        <span class="badge">★33.7k</span>
+      </div>
+      <p>Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Agents</span><span class="chip">JavaScript</span><span class="chip">Apache-2.0</span><span class="chip">#agent-browser</span><span class="chip">#ai-agent</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="opencli" data-stack-name="OpenCLI" data-stack-url="https://github.com/jackwener/OpenCLI" data-stack-dir="Awesome AI Agents">+ Stack</button><a class="mini-btn" href="../ai-agents/#opencli">Details</a></div>
+    </article>
+<article class="entry" id="opencli" data-dir="awesome-chrome-extensions" data-cat="ai-browser-agents" data-remote="0" data-oss="1" data-rising="0" data-stars="33684" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="opencli" data-search="opencli make any website your cli &amp; automate your logged-in chrome for ai agents (claude code, cursor, mcp). 170+ built-in site adapters + general browser primitives. agent-browser ai-agent ai-agents ai-tools javascript ai-browser-agents">
+      <div class="entry-top">
+        <h3><a href="https://github.com/jackwener/OpenCLI" rel="noopener">OpenCLI</a></h3>
+        <span class="badge">★33.7k</span>
+      </div>
+      <p>Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Chrome Extensions</span><span class="chip">JavaScript</span><span class="chip">Apache-2.0</span><span class="chip">#agent-browser</span><span class="chip">#ai-agent</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="opencli" data-stack-name="OpenCLI" data-stack-url="https://github.com/jackwener/OpenCLI" data-stack-dir="Awesome Chrome Extensions">+ Stack</button><a class="mini-btn" href="../chrome-extensions/#opencli">Details</a></div>
+    </article>
+<article class="entry" id="hypit" data-dir="awesome-ai-tools" data-cat="design-ui-video" data-remote="0" data-oss="1" data-rising="0" data-stars="33295" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="hypit" data-search="hypit clone any viral video with ai agents. not just a script, the whole workflow: swap the face, the words, the b-roll, ship 100 variants in one command, and get your 100m views. agentic-ai ai ai-agents ai-video typescript design-ui-video">
+      <div class="entry-top">
+        <h3><a href="https://github.com/hypit-ai/hypit" rel="noopener">hypit</a></h3>
+        <span class="badge">★33.3k</span>
+      </div>
+      <p>Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Tools</span><span class="chip">TypeScript</span><span class="chip">#agentic-ai</span><span class="chip">#ai</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="hypit" data-stack-name="hypit" data-stack-url="https://github.com/hypit-ai/hypit" data-stack-dir="Awesome AI Tools">+ Stack</button><a class="mini-btn" href="../ai-tools/#hypit">Details</a></div>
+    </article>
+<article class="entry" id="atuin" data-dir="awesome-claude-code" data-cat="plugins-mcp" data-remote="0" data-oss="1" data-rising="0" data-stars="33064" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="atuin" data-search="atuin shell history and ai agent sessions, searchable, resumable and synced across machines ai-agents bash claude-code codex rust plugins-mcp">
+      <div class="entry-top">
+        <h3><a href="https://github.com/atuinsh/atuin" rel="noopener">atuin</a></h3>
+        <span class="badge">★33.1k</span>
+      </div>
+      <p>Shell history and AI agent sessions, searchable, resumable and synced across machines</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">Rust</span><span class="chip">MIT</span><span class="chip">#ai-agents</span><span class="chip">#bash</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="atuin" data-stack-name="atuin" data-stack-url="https://github.com/atuinsh/atuin" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#atuin">Details</a></div>
+    </article>
+<article class="entry" id="huashu-design" data-dir="awesome-claude-code" data-cat="skills" data-remote="0" data-oss="1" data-rising="0" data-stars="32633" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="huashu design" data-search="huashu design huashu design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / app 原型 / app store 宣传图 / 小红书图文 / 可编辑 pptx / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · html-native design skill for claude code, codex, cursor &amp; any agent agent-skills ai-design animation claude-code html skills">
+      <div class="entry-top">
+        <h3><a href="https://github.com/alchaincyf/huashu-design" rel="noopener">Huashu Design</a></h3>
+        <span class="badge">★32.6k</span>
+      </div>
+      <p>Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor &amp; any agent</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">HTML</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai-design</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="huashu-design" data-stack-name="Huashu Design" data-stack-url="https://github.com/alchaincyf/huashu-design" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#huashu-design">Details</a></div>
+    </article>
+<article class="entry" id="huashu-design" data-dir="awesome-ai-skills" data-cat="frontend-design-ui" data-remote="0" data-oss="1" data-rising="0" data-stars="32633" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="huashu design" data-search="huashu design huashu design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / app 原型 / app store 宣传图 / 小红书图文 / 可编辑 pptx / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · html-native design skill for claude code, codex, cursor &amp; any agent agent-skills ai-design animation claude-code html frontend-design-ui">
+      <div class="entry-top">
+        <h3><a href="https://github.com/alchaincyf/huashu-design" rel="noopener">Huashu Design</a></h3>
+        <span class="badge">★32.6k</span>
+      </div>
+      <p>Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor &amp; any agent</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Skills</span><span class="chip">HTML</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai-design</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="huashu-design" data-stack-name="Huashu Design" data-stack-url="https://github.com/alchaincyf/huashu-design" data-stack-dir="Awesome AI Skills">+ Stack</button><a class="mini-btn" href="../ai-skills/#huashu-design">Details</a></div>
+    </article>
+<article class="entry" id="qwen-code" data-dir="awesome-ai-agents" data-cat="browser-computer-use" data-remote="0" data-oss="1" data-rising="0" data-stars="31509" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="qwen code" data-search="qwen code open-source ai coding agent for terminal, ide, desktop, browser &amp; chat — mcp, subagents, skills, multi-model (openai/anthropic/gemini/qwen) &amp; sdk. agentic ai ai-agent ai-coding typescript browser-computer-use">
+      <div class="entry-top">
+        <h3><a href="https://github.com/QwenLM/qwen-code" rel="noopener">Qwen Code</a></h3>
+        <span class="badge">★31.5k</span>
+      </div>
+      <p>Open-source AI coding agent for terminal, IDE, desktop, browser &amp; chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) &amp; SDK.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Agents</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#agentic</span><span class="chip">#ai</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="qwen-code" data-stack-name="Qwen Code" data-stack-url="https://github.com/QwenLM/qwen-code" data-stack-dir="Awesome AI Agents">+ Stack</button><a class="mini-btn" href="../ai-agents/#qwen-code">Details</a></div>
+    </article>
+<article class="entry" id="nanoclaw" data-dir="awesome-claude-code" data-cat="skills" data-remote="0" data-oss="1" data-rising="0" data-stars="31334" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="nanoclaw" data-search="nanoclaw your own always-on ai assistant: self-hosted, open source, lightweight. each agent runs in its own container on your machine, on the harness you choose (claude code, codex, cursor, opencode). talk to it from slack,... ai-agents ai-assistant claude-code claude-skills typescript skills">
+      <div class="entry-top">
+        <h3><a href="https://github.com/nanocoai/nanoclaw" rel="noopener">nanoclaw</a></h3>
+        <span class="badge">★31.3k</span>
+      </div>
+      <p>Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack,...</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#ai-agents</span><span class="chip">#ai-assistant</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="nanoclaw" data-stack-name="nanoclaw" data-stack-url="https://github.com/nanocoai/nanoclaw" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#nanoclaw">Details</a></div>
+    </article>
+<article class="entry" id="aitoearn" data-dir="awesome-mcp-servers" data-cat="developer-tools" data-remote="0" data-oss="1" data-rising="0" data-stars="30743" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="aitoearn" data-search="aitoearn let&#39;s use ai to earn! agent-skills auto-publish codex-skills douyin typescript developer-tools">
+      <div class="entry-top">
+        <h3><a href="https://github.com/yikart/AiToEarn" rel="noopener">AiToEarn</a></h3>
+        <span class="badge">★30.7k</span>
+      </div>
+      <p>Let&#39;s use AI to Earn!</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome MCP Servers</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#auto-publish</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="aitoearn" data-stack-name="AiToEarn" data-stack-url="https://github.com/yikart/AiToEarn" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#aitoearn">Details</a></div>
+    </article>
+<article class="entry" id="gdevelop" data-dir="awesome-vibe-coding" data-cat="ai-app-builders" data-remote="0" data-oss="1" data-rising="0" data-stars="30332" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="gdevelop" data-search="gdevelop open-source, cross-platform 2d/3d/multiplayer game engine designed for everyone. 2d-game 2d-game-engine 3d 3d-game javascript ai-app-builders">
+      <div class="entry-top">
+        <h3><a href="https://github.com/4ian/GDevelop" rel="noopener">GDevelop</a></h3>
+        <span class="badge">★30.3k</span>
+      </div>
+      <p>Open-source, cross-platform 2D/3D/multiplayer game engine designed for everyone.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Vibe Coding</span><span class="chip">JavaScript</span><span class="chip">#2d-game</span><span class="chip">#2d-game-engine</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="gdevelop" data-stack-name="GDevelop" data-stack-url="https://github.com/4ian/GDevelop" data-stack-dir="Awesome Vibe Coding">+ Stack</button><a class="mini-btn" href="../vibe-coding/#gdevelop">Details</a></div>
+    </article>
+<article class="entry" id="beads" data-dir="awesome-claude-code" data-cat="claudemd-templates" data-remote="0" data-oss="1" data-rising="0" data-stars="29756" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="beads" data-search="beads beads - a memory upgrade for your coding agent agents claude-code coding go claudemd-templates">
+      <div class="entry-top">
+        <h3><a href="https://github.com/gastownhall/beads" rel="noopener">beads</a></h3>
+        <span class="badge">★29.8k</span>
+      </div>
+      <p>Beads - A memory upgrade for your coding agent</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">Go</span><span class="chip">MIT</span><span class="chip">#agents</span><span class="chip">#claude-code</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="beads" data-stack-name="beads" data-stack-url="https://github.com/gastownhall/beads" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#beads">Details</a></div>
+    </article>
+<article class="entry" id="cmux" data-dir="awesome-claude-code" data-cat="statuslines-ui" data-remote="0" data-oss="1" data-rising="0" data-stars="29262" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="cmux" data-search="cmux open source ghostty-based macos terminal with vertical tabs and notifications for ai coding agents. built for multitasking, organization, and programmability. amp claude-code cli codex swift statuslines-ui">
+      <div class="entry-top">
+        <h3><a href="https://github.com/manaflow-ai/cmux" rel="noopener">cmux</a></h3>
+        <span class="badge">★29.3k</span>
+      </div>
+      <p>Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">Swift</span><span class="chip">#amp</span><span class="chip">#claude-code</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="cmux" data-stack-name="cmux" data-stack-url="https://github.com/manaflow-ai/cmux" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#cmux">Details</a></div>
+    </article>
+<article class="entry" id="ego-lite" data-dir="awesome-ai-agents" data-cat="browser-computer-use" data-remote="0" data-oss="1" data-rising="0" data-stars="29026" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="ego lite" data-search="ego lite the fastest browser for ai agents to run browser automation, built for sharing your logged-in browser state with your ai agents, like codex or claude code, without disturbing you. zero cost, zero config. agent-skills ai-agent automation browser javascript browser-computer-use">
+      <div class="entry-top">
+        <h3><a href="https://github.com/citrolabs/ego-lite" rel="noopener">Ego Lite</a></h3>
+        <span class="badge">★29k</span>
+      </div>
+      <p>The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Agents</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai-agent</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="ego-lite" data-stack-name="Ego Lite" data-stack-url="https://github.com/citrolabs/ego-lite" data-stack-dir="Awesome AI Agents">+ Stack</button><a class="mini-btn" href="../ai-agents/#ego-lite">Details</a></div>
+    </article>
+<article class="entry" id="ego-lite" data-dir="awesome-claude-code" data-cat="skills" data-remote="0" data-oss="1" data-rising="0" data-stars="29025" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="ego lite" data-search="ego lite the fastest browser for ai agents to run browser automation, built for sharing your logged-in browser state with your ai agents, like codex or claude code, without disturbing you. zero cost, zero config. agent-skills ai-agent automation browser javascript skills">
+      <div class="entry-top">
+        <h3><a href="https://github.com/citrolabs/ego-lite" rel="noopener">Ego Lite</a></h3>
+        <span class="badge">★29k</span>
+      </div>
+      <p>The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai-agent</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="ego-lite" data-stack-name="Ego Lite" data-stack-url="https://github.com/citrolabs/ego-lite" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#ego-lite">Details</a></div>
+    </article>
+<article class="entry" id="ai" data-dir="awesome-ai-tools" data-cat="design-ui-video" data-remote="0" data-oss="1" data-rising="0" data-stars="28672" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="ai" data-search="ai the ai toolkit for typescript. from the creators of next.js, the ai sdk is a free open-source library for building ai-powered applications and agents anthropic artificial-intelligence gemini generative-ai typescript design-ui-video">
+      <div class="entry-top">
+        <h3><a href="https://github.com/vercel/ai" rel="noopener">ai</a></h3>
+        <span class="badge">★28.7k</span>
+      </div>
+      <p>The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Tools</span><span class="chip">TypeScript</span><span class="chip">#anthropic</span><span class="chip">#artificial-intelligence</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="ai" data-stack-name="ai" data-stack-url="https://github.com/vercel/ai" data-stack-dir="Awesome AI Tools">+ Stack</button><a class="mini-btn" href="../ai-tools/#ai">Details</a></div>
+    </article>
+<article class="entry" id="paseo" data-dir="awesome-claude-code" data-cat="subagents" data-remote="0" data-oss="1" data-rising="0" data-stars="28546" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="paseo" data-search="paseo orchestrate multiple coding agents from desktop and mobile ade agents android claude-code typescript subagents">
+      <div class="entry-top">
+        <h3><a href="https://github.com/getpaseo/paseo" rel="noopener">paseo</a></h3>
+        <span class="badge">★28.5k</span>
+      </div>
+      <p>Orchestrate multiple coding agents from desktop and mobile</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Claude Code</span><span class="chip">TypeScript</span><span class="chip">#ade</span><span class="chip">#agents</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="paseo" data-stack-name="paseo" data-stack-url="https://github.com/getpaseo/paseo" data-stack-dir="Awesome Claude Code">+ Stack</button><a class="mini-btn" href="../claude-code/#paseo">Details</a></div>
+    </article>
+<article class="entry" id="kilocode" data-dir="awesome-ai-devtools" data-cat="cli-coding-agents" data-remote="0" data-oss="1" data-rising="0" data-stars="28370" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="kilocode" data-search="kilocode kilo is the all-in-one agentic engineering platform. build, ship, and iterate faster with the most popular open source coding agent. ai ai-age ai-coding ai-developer-tools typescript cli-coding-agents">
+      <div class="entry-top">
+        <h3><a href="https://github.com/Kilo-Org/kilocode" rel="noopener">kilocode</a></h3>
+        <span class="badge">★28.4k</span>
+      </div>
+      <p>Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI DevTools</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#ai</span><span class="chip">#ai-age</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="kilocode" data-stack-name="kilocode" data-stack-url="https://github.com/Kilo-Org/kilocode" data-stack-dir="Awesome AI DevTools">+ Stack</button><a class="mini-btn" href="../ai-devtools/#kilocode">Details</a></div>
+    </article>
+<article class="entry" id="video-shotcraft" data-dir="awesome-ai-skills" data-cat="testing-review-security" data-remote="0" data-oss="1" data-rising="0" data-stars="28186" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="video shotcraft" data-search="video shotcraft ai video skill for claude code &amp; codex — cinematic, editable product promos with remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, motion workbench &amp; jianying (capcut cn) export. agent-skills ai-agents ai-video claude-code typescript testing-review-security">
+      <div class="entry-top">
+        <h3><a href="https://github.com/Vincentwei1021/video-shotcraft" rel="noopener">Video Shotcraft</a></h3>
+        <span class="badge">★28.2k</span>
+      </div>
+      <p>AI video skill for Claude Code &amp; Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench &amp; JianYing (CapCut CN) export.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Skills</span><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#agent-skills</span><span class="chip">#ai-agents</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="video-shotcraft" data-stack-name="Video Shotcraft" data-stack-url="https://github.com/Vincentwei1021/video-shotcraft" data-stack-dir="Awesome AI Skills">+ Stack</button><a class="mini-btn" href="../ai-skills/#video-shotcraft">Details</a></div>
+    </article>
+<article class="entry" id="haystack" data-dir="awesome-ai-tools" data-cat="design-ui-video" data-remote="0" data-oss="1" data-rising="0" data-stars="27294" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="haystack" data-search="haystack open-source ai orchestration framework for building context-engineered, production-ready llm applications. design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and... agent-framework agentic-ai agentic-rag agents python design-ui-video">
+      <div class="entry-top">
+        <h3><a href="https://github.com/deepset-ai/haystack" rel="noopener">haystack</a></h3>
+        <span class="badge">★27.3k</span>
+      </div>
+      <p>Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and...</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Tools</span><span class="chip">Python</span><span class="chip">Apache-2.0</span><span class="chip">#agent-framework</span><span class="chip">#agentic-ai</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="haystack" data-stack-name="haystack" data-stack-url="https://github.com/deepset-ai/haystack" data-stack-dir="Awesome AI Tools">+ Stack</button><a class="mini-btn" href="../ai-tools/#haystack">Details</a></div>
+    </article>
+<article class="entry" id="activepieces" data-dir="awesome-ai-agents" data-cat="coding-agents" data-remote="0" data-oss="1" data-rising="0" data-stars="26224" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="activepieces" data-search="activepieces ai agents &amp; mcps &amp; ai workflow automation • (~400 mcp servers for ai agents) • ai automation / ai agent with mcps • ai workflows &amp; ai agents • mcps for ai agents ai-agent ai-agent-tools ai-agents ai-agents-framework typescript coding-agents">
+      <div class="entry-top">
+        <h3><a href="https://github.com/activepieces/activepieces" rel="noopener">activepieces</a></h3>
+        <span class="badge">★26.2k</span>
+      </div>
+      <p>AI Agents &amp; MCPs &amp; AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows &amp; AI Agents • MCPs for AI Agents</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Agents</span><span class="chip">TypeScript</span><span class="chip">#ai-agent</span><span class="chip">#ai-agent-tools</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="activepieces" data-stack-name="activepieces" data-stack-url="https://github.com/activepieces/activepieces" data-stack-dir="Awesome AI Agents">+ Stack</button><a class="mini-btn" href="../ai-agents/#activepieces">Details</a></div>
+    </article>
+<article class="entry" id="nocobase" data-dir="awesome-vibe-coding" data-cat="ai-app-builders" data-remote="0" data-oss="1" data-rising="0" data-stars="25324" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="nocobase" data-search="nocobase nocobase is the open-source platform for building, running, and evolving business systems with ai. agents write the code and do the work, nocobase provides the foundation and governance, and people make the decisions. admin-dashboard agent-harness agent-orchestration ai-governance typescript ai-app-builders">
+      <div class="entry-top">
+        <h3><a href="https://github.com/nocobase/nocobase" rel="noopener">nocobase</a></h3>
+        <span class="badge">★25.3k</span>
+      </div>
+      <p>NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the foundation and governance, and people make the decisions.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Vibe Coding</span><span class="chip">TypeScript</span><span class="chip">#admin-dashboard</span><span class="chip">#agent-harness</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="nocobase" data-stack-name="nocobase" data-stack-url="https://github.com/nocobase/nocobase" data-stack-dir="Awesome Vibe Coding">+ Stack</button><a class="mini-btn" href="../vibe-coding/#nocobase">Details</a></div>
+    </article>
+<article class="entry" id="nextai-translator" data-dir="awesome-chrome-extensions" data-cat="ai-browser-agents" data-remote="0" data-oss="1" data-rising="0" data-stars="25139" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="nextai translator" data-search="nextai translator 基于 chatgpt api 的划词翻译浏览器插件和跨平台桌面端应用 - browser extension and cross-platform desktop application for translation based on chatgpt api. browser-extension chatgpt chrome-extension openai typescript ai-browser-agents">
+      <div class="entry-top">
+        <h3><a href="https://github.com/nextai-translator/nextai-translator" rel="noopener">Nextai Translator</a></h3>
+        <span class="badge">★25.1k</span>
+      </div>
+      <p>基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用 - Browser extension and cross-platform desktop application for translation based on ChatGPT API.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Chrome Extensions</span><span class="chip">TypeScript</span><span class="chip">AGPL-3.0</span><span class="chip">#browser-extension</span><span class="chip">#chatgpt</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="nextai-translator" data-stack-name="Nextai Translator" data-stack-url="https://github.com/nextai-translator/nextai-translator" data-stack-dir="Awesome Chrome Extensions">+ Stack</button><a class="mini-btn" href="../chrome-extensions/#nextai-translator">Details</a></div>
+    </article>
+<article class="entry" id="openwork" data-dir="awesome-ai-agents" data-cat="browser-computer-use" data-remote="0" data-oss="1" data-rising="0" data-stars="24837" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="openwork" data-search="openwork the open-source alternative to claude cowork (powered by opencode) ai-agent ai-agents claude-cowork claude-cowork-alternativ typescript browser-computer-use">
+      <div class="entry-top">
+        <h3><a href="https://github.com/different-ai/openwork" rel="noopener">openwork</a></h3>
+        <span class="badge">★24.8k</span>
+      </div>
+      <p>The open-source alternative to Claude Cowork (powered by opencode)</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Agents</span><span class="chip">TypeScript</span><span class="chip">#ai-agent</span><span class="chip">#ai-agents</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="openwork" data-stack-name="openwork" data-stack-url="https://github.com/different-ai/openwork" data-stack-dir="Awesome AI Agents">+ Stack</button><a class="mini-btn" href="../ai-agents/#openwork">Details</a></div>
+    </article>
+<article class="entry" id="openwork" data-dir="awesome-saas-directories" data-cat="open-source-directories" data-remote="0" data-oss="1" data-rising="0" data-stars="24837" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="openwork" data-search="openwork the open-source alternative to claude cowork (powered by opencode) ai-agent ai-agents claude-cowork claude-cowork-alternativ typescript open-source-directories">
+      <div class="entry-top">
+        <h3><a href="https://github.com/different-ai/openwork" rel="noopener">openwork</a></h3>
+        <span class="badge">★24.8k</span>
+      </div>
+      <p>The open-source alternative to Claude Cowork (powered by opencode)</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome SaaS Directories</span><span class="chip">TypeScript</span><span class="chip">#ai-agent</span><span class="chip">#ai-agents</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="openwork" data-stack-name="openwork" data-stack-url="https://github.com/different-ai/openwork" data-stack-dir="Awesome SaaS Directories">+ Stack</button><a class="mini-btn" href="../saas-directories/#openwork">Details</a></div>
+    </article>
+<article class="entry" id="autoclip" data-dir="awesome-ai-agents" data-cat="browser-computer-use" data-remote="0" data-oss="1" data-rising="0" data-stars="24736" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="autoclip" data-search="autoclip autoclip｜the open-source opusclip alternative — local-first ai clipping &amp; mcp server, zero subscriptions. 一个链接，一键出片。开源 ai 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、tiktok、reels 与 youtube shorts。 ai-agent ai-video-editor claude-code content-repurposing python browser-computer-use">
+      <div class="entry-top">
+        <h3><a href="https://github.com/zhouxiaoka/autoclip" rel="noopener">autoclip</a></h3>
+        <span class="badge">★24.7k</span>
+      </div>
+      <p>AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Agents</span><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#ai-agent</span><span class="chip">#ai-video-editor</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="autoclip" data-stack-name="autoclip" data-stack-url="https://github.com/zhouxiaoka/autoclip" data-stack-dir="Awesome AI Agents">+ Stack</button><a class="mini-btn" href="../ai-agents/#autoclip">Details</a></div>
+    </article>
+<article class="entry" id="maxkb" data-dir="awesome-mcp-servers" data-cat="search-knowledge" data-remote="0" data-oss="1" data-rising="0" data-stars="23688" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="maxkb" data-search="maxkb maxkb is an open-source platform for building enterprise-grade agents. 强大易用的开源企业级智能体平台。 agent agentic-ai chatbot knowledgebase python search-knowledge">
+      <div class="entry-top">
+        <h3><a href="https://github.com/1Panel-dev/MaxKB" rel="noopener">MaxKB</a></h3>
+        <span class="badge">★23.7k</span>
+      </div>
+      <p>MaxKB is an open-source platform for building enterprise-grade agents. 强大易用的开源企业级智能体平台。</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome MCP Servers</span><span class="chip">Python</span><span class="chip">GPL-3.0</span><span class="chip">#agent</span><span class="chip">#agentic-ai</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="maxkb" data-stack-name="MaxKB" data-stack-url="https://github.com/1Panel-dev/MaxKB" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#maxkb">Details</a></div>
+    </article>
+<article class="entry" id="n8n-mcp" data-dir="awesome-mcp-servers" data-cat="developer-tools" data-remote="0" data-oss="1" data-rising="0" data-stars="23437" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="n8n mcp" data-search="n8n mcp mcp server that lets claude, chatgpt, cursor and other ai assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance mcp mcp-server n8n workflows typescript developer-tools">
+      <div class="entry-top">
+        <h3><a href="https://github.com/czlonkowski/n8n-mcp" rel="noopener">N8n Mcp</a></h3>
+        <span class="badge">★23.4k</span>
+      </div>
+      <p>MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome MCP Servers</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#mcp</span><span class="chip">#mcp-server</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="n8n-mcp" data-stack-name="N8n Mcp" data-stack-url="https://github.com/czlonkowski/n8n-mcp" data-stack-dir="Awesome MCP Servers">+ Stack</button><a class="mini-btn" href="../mcp-servers/#n8n-mcp">Details</a></div>
+    </article>
+<article class="entry" id="jcode" data-dir="awesome-ai-agents" data-cat="coding-agents" data-remote="0" data-oss="1" data-rising="0" data-stars="23280" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="jcode" data-search="jcode high performance coding agent harness written in rust, built for heavy multi-agent dev workflows ai ai-agent ai-coding-agent claude rust coding-agents">
+      <div class="entry-top">
+        <h3><a href="https://github.com/1jehuang/jcode" rel="noopener">jcode</a></h3>
+        <span class="badge">★23.3k</span>
+      </div>
+      <p>High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome AI Agents</span><span class="chip">Rust</span><span class="chip">MIT</span><span class="chip">#ai</span><span class="chip">#ai-agent</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="jcode" data-stack-name="jcode" data-stack-url="https://github.com/1jehuang/jcode" data-stack-dir="Awesome AI Agents">+ Stack</button><a class="mini-btn" href="../ai-agents/#jcode">Details</a></div>
+    </article>
+<article class="entry" id="darkreader" data-dir="awesome-chrome-extensions" data-cat="design-accessibility" data-remote="0" data-oss="1" data-rising="0" data-stars="22703" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="dark reader" data-search="dark reader open-source browser extension that creates adjustable dark themes on websites for eye comfort and accessibility. dark-mode accessibility open-source typescript design-accessibility">
+      <div class="entry-top">
+        <h3><a href="https://github.com/darkreader/darkreader" rel="noopener">Dark Reader</a></h3>
+        <span class="badge">★22.7k</span>
+      </div>
+      <p>Open-source browser extension that creates adjustable dark themes on websites for eye comfort and accessibility.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome Chrome Extensions</span><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#dark-mode</span><span class="chip">#accessibility</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="darkreader" data-stack-name="Dark Reader" data-stack-url="https://github.com/darkreader/darkreader" data-stack-dir="Awesome Chrome Extensions">+ Stack</button><a class="mini-btn" href="../chrome-extensions/#darkreader">Details</a></div>
+    </article>
+<article class="entry" id="docmost" data-dir="awesome-saas-directories" data-cat="open-source-directories" data-remote="0" data-oss="1" data-rising="0" data-stars="22701" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="docmost" data-search="docmost docmost is an open-source collaborative wiki and documentation software. it is an open-source alternative to confluence and notion. ai ai-agents collaborative confluence typescript open-source-directories">
+      <div class="entry-top">
+        <h3><a href="https://github.com/docmost/docmost" rel="noopener">docmost</a></h3>
+        <span class="badge">★22.7k</span>
+      </div>
+      <p>Docmost is an open-source collaborative wiki and documentation software. It is an open-source alternative to Confluence and Notion.</p>
+      <div class="meta"><span class="chip">2026-12-19</span><span class="chip">Awesome SaaS Directories</span><span class="chip">TypeScript</span><span class="chip">AGPL-3.0</span><span class="chip">#ai</span><span class="chip">#ai-agents</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="docmost" data-stack-name="docmost" data-stack-url="https://github.com/docmost/docmost" data-stack-dir="Awesome SaaS Directories">+ Stack</button><a class="mini-btn" href="../saas-directories/#docmost">Details</a></div>
+    </article></section>
+  <footer>
+    Part of <a href="../">buttercannfly/awesome</a> · <a href="../feed.xml">RSS Feed</a> · Updated 2026-12-22
+  </footer>
+</main>
+<div id="stackBar" class="stack-bar" role="region" aria-label="My Stack">
+  <strong>My Stack:</strong> <span id="stackCount">0 saved</span>
+  <button id="copyStackLink" class="mini-btn" type="button">Share Link</button>
+  <button id="copyStackMd" class="mini-btn" type="button">Copy Markdown</button>
+  <button id="clearStack" class="mini-btn" type="button">Clear</button>
+</div>
+<script>
+(function(){
+  const STACK_KEY = 'awesome_my_stack_v1';
+  const bar = document.getElementById('stackBar');
+  const barCount = document.getElementById('stackCount');
+
+  function loadStack(){
+    try { return JSON.parse(localStorage.getItem(STACK_KEY) || '[]'); } catch { return []; }
+  }
+  function saveStack(list){
+    try { localStorage.setItem(STACK_KEY, JSON.stringify(list)); } catch {}
+  }
+  function flashText(btn, label){
+    const prev = btn.textContent;
+    btn.textContent = label;
+    setTimeout(() => { btn.textContent = prev; }, 1400);
+  }
+  async function copyText(text, btn, okLabel){
+    try {
+      await navigator.clipboard.writeText(text);
+      if (btn) flashText(btn, okLabel || 'Copied!');
+    } catch {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); if (btn) flashText(btn, okLabel || 'Copied!'); } catch {}
+      document.body.removeChild(ta);
+    }
+  }
+  function syncStackUI(){
+    const list = loadStack();
+    const slugs = new Set(list.map(x => x.slug));
+    for (const btn of document.querySelectorAll('[data-stack-slug]')) {
+      const inStack = slugs.has(btn.dataset.stackSlug);
+      btn.classList.toggle('active', inStack);
+      btn.textContent = inStack ? '✓ Stacked' : '+ Stack';
+    }
+    if (bar && barCount) {
+      barCount.textContent = list.length + ' saved';
+      bar.classList.toggle('show', list.length > 0);
+    }
+  }
+
+  document.addEventListener('click', (e) => {
+    const copyBtn = e.target.closest('[data-copy]');
+    if (copyBtn) {
+      copyText(copyBtn.dataset.copy, copyBtn, '✓ Copied');
+      return;
+    }
+    const mcpBtn = e.target.closest('[data-mcp-slug]');
+    if (mcpBtn) {
+      const slug = mcpBtn.dataset.mcpSlug;
+      const url = mcpBtn.dataset.mcpUrl;
+      const isRemote = mcpBtn.dataset.mcpRemote === '1';
+      const snippet = isRemote
+        ? 'claude mcp add --transport http ' + slug + ' ' + url
+        : JSON.stringify({ mcpServers: { [slug]: { url } } }, null, 2);
+      copyText(snippet, mcpBtn, isRemote ? '✓ Copied CLI' : '✓ Copied Config');
+      return;
+    }
+    const stackBtn = e.target.closest('[data-stack-slug]');
+    if (stackBtn) {
+      const slug = stackBtn.dataset.stackSlug;
+      const list = loadStack();
+      const idx = list.findIndex(x => x.slug === slug);
+      if (idx >= 0) {
+        list.splice(idx, 1);
+      } else {
+        list.push({
+          slug,
+          name: stackBtn.dataset.stackName || slug,
+          url: stackBtn.dataset.stackUrl || '',
+          dir: stackBtn.dataset.stackDir || '',
+        });
+      }
+      saveStack(list);
+      syncStackUI();
+      return;
+    }
+    if (e.target.closest('#copyStackMd')) {
+      const list = loadStack();
+      const md = '## My Open-Source Stack\n\n' + list.map(x => '- [' + x.name + '](' + x.url + ') (' + x.dir + ')').join('\n') + '\n\n_Curated via https://buttercannfly.github.io/awesome/_';
+      copyText(md, e.target.closest('#copyStackMd'), '✓ Copied MD');
+      return;
+    }
+    if (e.target.closest('#copyStackLink')) {
+      const list = loadStack();
+      const shareUrl = 'https://buttercannfly.github.io/awesome/?stack=' + encodeURIComponent(list.map(x => x.slug).join(','));
+      copyText(shareUrl, e.target.closest('#copyStackLink'), '✓ Copied Link');
+      return;
+    }
+    if (e.target.closest('#clearStack')) {
+      saveStack([]);
+      syncStackUI();
+    }
+  });
+
+  syncStackUI();
+  window.__awesomeSyncStackUI = syncStackUI;
+})();
+</script>
+<script>
+(function(){
+  const qEl = document.getElementById('q');
+  const sortEl = document.getElementById('sortBy');
+  const quickEl = document.getElementById('quickFilters');
+  const dirEl = document.getElementById('dirSelect');
+  const listEl = document.getElementById('list');
+  const statusEl = document.getElementById('status');
+  if (!listEl) return;
+  const items = Array.from(listEl.children);
+  const weekCutoff = new Date(Date.now() - 7 * 86400000).toISOString().slice(0, 10);
+  let activeQuick = 'all';
+
+  function update(){
+    const q = qEl ? qEl.value.trim().toLowerCase() : '';
+    const tokens = q ? q.split(/\s+/).filter(Boolean) : [];
+    const sort = sortEl ? sortEl.value : 'stars';
+    const dirVal = dirEl ? dirEl.value : '';
+    let shown = 0;
+
+    const sorted = items.slice().sort((a,b) => {
+      if (sort === 'added') {
+        const ad = String(b.dataset.added||'').localeCompare(String(a.dataset.added||''));
+        if (ad !== 0) return ad;
+        return Number(b.dataset.stars||-1) - Number(a.dataset.stars||-1);
+      }
+      if (sort === 'rising') {
+        const rd = Number(b.dataset.rising||0) - Number(a.dataset.rising||0);
+        if (rd !== 0) return rd;
+        return String(b.dataset.pushed||'').localeCompare(String(a.dataset.pushed||''));
+      }
+      if (sort === 'pushed') return String(b.dataset.pushed||'').localeCompare(String(a.dataset.pushed||''));
+      if (sort === 'name') return String(a.dataset.name||'').localeCompare(String(b.dataset.name||''));
+      const bv = Number(b.dataset.verified||0);
+      const av = Number(a.dataset.verified||0);
+      if (bv !== av) return bv - av;
+      return Number(b.dataset.stars||-1) - Number(a.dataset.stars||-1);
+    });
+
+    for (const el of sorted) {
+      const dirOk = !dirVal || el.dataset.dir === dirVal;
+      let qkOk = true;
+      if (activeQuick === 'remote') qkOk = el.dataset.remote === '1';
+      else if (activeQuick === 'oss') qkOk = el.dataset.oss === '1';
+      else if (activeQuick === 'new') qkOk = (el.dataset.added || '') >= weekCutoff;
+      else if (activeQuick === 'rising') qkOk = Number(el.dataset.rising || 0) > 0;
+      const hay = el.dataset.search || '';
+      const qOk = tokens.every(t => hay.includes(t));
+      const vis = dirOk && qkOk && qOk;
+      el.style.display = vis ? '' : 'none';
+      if (vis) shown++;
+      listEl.appendChild(el);
+    }
+    if (statusEl) statusEl.textContent = 'Showing ' + shown + ' of ' + items.length + ' live-verified entries.';
+  }
+
+  if (qEl) qEl.addEventListener('input', update);
+  if (sortEl) sortEl.addEventListener('change', update);
+  if (dirEl) dirEl.addEventListener('change', update);
+  if (quickEl) {
+    quickEl.addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-quick]');
+      if (!btn) return;
+      activeQuick = btn.dataset.quick || 'all';
+      for (const b of quickEl.querySelectorAll('button[data-quick]')) b.classList.toggle('active', b === btn);
+      update();
+    });
+  }
+  const initQ = new URLSearchParams(location.search).get('q');
+  if (initQ && qEl) { qEl.value = initQ; update(); }
+})();
+</script>
+</body>
+</html>

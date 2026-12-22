@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Best Plugins &amp; MCP Integrations (13 Verified) — Awesome Claude Code</title>
+  <meta name="description" content="Explore 13 live-verified open-source tools in Plugins &amp; MCP Integrations from Awesome Claude Code. Checked weekly for dead links and GitHub activity." />
+  <link rel="canonical" href="https://buttercannfly.github.io/awesome/claude-code/plugins-mcp/" />
+  <link rel="alternate" type="application/rss+xml" title="Awesome Claude Code RSS" href="https://buttercannfly.github.io/awesome/claude-code/feed.xml" />
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Awesome Directories","item":"https://buttercannfly.github.io/awesome/"},{"@type":"ListItem","position":2,"name":"Awesome Claude Code","item":"https://buttercannfly.github.io/awesome/claude-code/"},{"@type":"ListItem","position":3,"name":"Plugins & MCP Integrations","item":"https://buttercannfly.github.io/awesome/claude-code/plugins-mcp/"}]},{"@context":"https://schema.org","@type":"CollectionPage","name":"Best Plugins & MCP Integrations — Awesome Claude Code","url":"https://buttercannfly.github.io/awesome/claude-code/plugins-mcp/","description":"13 live-verified open-source projects in Plugins & MCP Integrations (Awesome Claude Code).","mainEntity":{"@type":"ItemList","numberOfItems":13,"itemListElement":[{"@type":"ListItem","position":1,"name":"OmniRoute","url":"https://github.com/cheaper-inference/OmniRoute"},{"@type":"ListItem","position":2,"name":"headroom","url":"https://github.com/headroomlabs-ai/headroom"},{"@type":"ListItem","position":3,"name":"Codebase Memory Mcp","url":"https://github.com/DeusData/codebase-memory-mcp"},{"@type":"ListItem","position":4,"name":"Next Ai Draw Io","url":"https://github.com/DayuanJiang/next-ai-draw-io"},{"@type":"ListItem","position":5,"name":"Code Review Graph","url":"https://github.com/tirth8205/code-review-graph"},{"@type":"ListItem","position":6,"name":"atuin","url":"https://github.com/atuinsh/atuin"},{"@type":"ListItem","position":7,"name":"serena","url":"https://github.com/oraios/serena"},{"@type":"ListItem","position":8,"name":"Claude Hud","url":"https://github.com/jarrodwatts/claude-hud"},{"@type":"ListItem","position":9,"name":"ai-panel","url":"https://github.com/ai-dashboad/ai-panel"},{"@type":"ListItem","position":10,"name":"MikroTik MCP","url":"https://github.com/mikrotik-mcp/mikrotik-mcp"},{"@type":"ListItem","position":11,"name":"Health Vietnam","url":"https://github.com/healthvietnam/healthvietnam.com"},{"@type":"ListItem","position":12,"name":"AxiVault Web3 & MCP Security Toolkit","url":"https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit"},{"@type":"ListItem","position":13,"name":"MartLLM Claude Plugin","url":"https://martllm.com/docs/claude-plugin"}]}}]</script>
+  <style>
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --accent: #2563eb;
+  --accent-bg: #eff6ff;
+  --chip: #f1f5f9;
+  --green: #047857;
+  --green-bg: rgba(16, 185, 129, 0.14);
+  --amber: #b45309;
+  --amber-bg: rgba(245, 158, 11, 0.12);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b1120;
+    --surface: #111827;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --border: #1e293b;
+    --accent: #60a5fa;
+    --accent-bg: #172554;
+    --chip: #1e293b;
+    --green: #34d399;
+    --green-bg: rgba(16, 185, 129, 0.18);
+    --amber: #fbbf24;
+    --amber-bg: rgba(245, 158, 11, 0.16);
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+  padding-bottom: 84px;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+main { max-width: 1140px; margin: 0 auto; padding: 32px 20px 48px; }
+.nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 22px; font-size: 0.9rem; color: var(--muted); }
+.nav-links { display: flex; flex-wrap: wrap; gap: 14px; }
+header h1 { font-size: clamp(1.65rem, 3vw, 2.25rem); margin: 0 0 10px; letter-spacing: -0.02em; }
+header p { color: var(--muted); margin: 0 0 18px; max-width: 820px; }
+.btn-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+.btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 13px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 0.86rem; font-weight: 500; cursor: pointer; }
+.btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn-star { border-color: #f59e0b; background: var(--amber-bg); color: var(--amber); font-weight: 600; }
+.btn-star:hover { border-color: #d97706; }
+.btn:hover { text-decoration: none; border-color: var(--accent); }
+.mcp-banner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; margin: 16px 0 24px; }
+.mcp-banner code { display: block; background: var(--chip); padding: 6px 10px; border-radius: 6px; margin-top: 6px; overflow-x: auto; max-width: 100%; }
+.flagship-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin: 14px 0 26px; }
+.flagship-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; }
+.flagship-card h3 { margin: 0; font-size: 1rem; }
+.flagship-card h3 a { color: var(--text); }
+.flagship-card p { margin: 0; font-size: 0.83rem; color: var(--muted); flex: 1; }
+.controls { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 10px; }
+.controls input, .controls select {
+  padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--text); font-size: 0.92rem;
+}
+.controls input { flex: 1 1 280px; min-width: 220px; }
+.pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 16px; }
+.pill {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 5px 11px; border-radius: 999px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--muted); font-size: 0.8rem; cursor: pointer;
+}
+.pill.active, .pill:hover { background: var(--accent-bg); border-color: var(--accent); color: var(--accent); text-decoration: none; }
+.grid-dir { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 14px; margin: 18px 0 32px; }
+.dir-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; }
+.dir-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.dir-head h2 { margin: 0; font-size: 1.02rem; }
+.dir-head h2 a { color: var(--text); }
+.badge { font-size: 0.74rem; font-weight: 600; color: var(--accent); background: var(--accent-bg); padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+.badge-verified { font-size: 0.72rem; font-weight: 600; color: var(--green); background: var(--green-bg); padding: 2px 7px; border-radius: 999px; white-space: nowrap; }
+.badge-remote { font-size: 0.72rem; font-weight: 600; color: #7c3aed; background: rgba(124, 58, 237, 0.12); padding: 2px 7px; border-radius: 999px; white-space: nowrap; }
+@media (prefers-color-scheme: dark) {
+  .badge-remote { color: #c4b5fd; background: rgba(124, 58, 237, 0.22); }
+}
+.badge-rising { font-size: 0.72rem; font-weight: 600; color: #c2410c; background: rgba(249, 115, 22, 0.14); padding: 2px 7px; border-radius: 999px; white-space: nowrap; }
+@media (prefers-color-scheme: dark) {
+  .badge-rising { color: #fdba74; background: rgba(249, 115, 22, 0.22); }
+}
+.dir-card p { color: var(--muted); font-size: 0.87rem; margin: 8px 0 12px; }
+.dir-links { display: flex; flex-wrap: wrap; gap: 10px; font-size: 0.8rem; }
+.entry-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; }
+.entry { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; gap: 7px; }
+.entry.verified { border-color: rgba(16, 185, 129, 0.55); box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.16); }
+.entry:target { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-bg); }
+.entry-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.entry h3 { margin: 0; font-size: 0.98rem; line-height: 1.3; }
+.entry h3 a { color: var(--text); }
+.entry p { margin: 0; color: var(--muted); font-size: 0.86rem; flex: 1; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px; font-size: 0.74rem; color: var(--muted); }
+.chip { background: var(--chip); padding: 2px 7px; border-radius: 6px; }
+.card-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
+.mini-btn {
+  padding: 4px 9px; border-radius: 6px; border: 1px solid var(--border);
+  background: var(--bg); color: var(--text); font-size: 0.74rem; font-weight: 500; cursor: pointer;
+}
+.mini-btn:hover { border-color: var(--accent); color: var(--accent); }
+.mini-btn.active { background: var(--accent-bg); border-color: var(--accent); color: var(--accent); }
+.section-title { font-size: 1.24rem; margin: 30px 0 8px; letter-spacing: -0.01em; }
+.count-line { font-size: 0.86rem; color: var(--muted); margin: 0 0 14px; }
+.tools-box { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; margin: 28px 0; }
+.tools-box h2 { margin: 0 0 8px; font-size: 1.1rem; }
+code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.82rem; }
+pre { background: var(--chip); padding: 12px; border-radius: 8px; overflow-x: auto; margin: 10px 0 0; }
+.stack-bar {
+  position: fixed; left: 50%; transform: translateX(-50%); bottom: 14px; z-index: 50;
+  display: none; align-items: center; flex-wrap: wrap; gap: 8px; max-width: calc(100% - 24px);
+  background: var(--surface); border: 1px solid var(--accent); border-radius: 999px;
+  padding: 8px 14px; box-shadow: 0 10px 28px rgba(15, 23, 42, 0.18); font-size: 0.84rem;
+}
+.stack-bar.show { display: flex; }
+footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.84rem; }
+</style>
+</head>
+<body>
+<main>
+  <nav class="nav">
+    <div><a href="../../">All Directories</a> / <a href="../">Awesome Claude Code</a> / <strong>Plugins &amp; MCP Integrations</strong></div>
+    <div class="nav-links">
+      <a href="https://github.com/buttercannfly/awesome-claude-code">⭐ Star awesome-claude-code</a>
+      <a href="../feed.xml">📡 RSS</a>
+      <a href="https://github.com/buttercannfly/awesome-claude-code/issues/new?template=submit.yml">Submit Entry</a>
+    </div>
+  </nav>
+  <header>
+    <h1>🧠 Plugins &amp; MCP Integrations</h1>
+    <p>13 live-verified open-source tools in <strong>Awesome Claude Code</strong> — sorted by stars, checked weekly for dead links &amp; maintenance activity.</p>
+    <div class="btn-row">
+      <a class="btn btn-star" href="https://github.com/buttercannfly/awesome-claude-code">⭐ Star awesome-claude-code</a>
+      <a class="btn" href="../">← Full Awesome Claude Code</a>
+      <a class="btn" href="../feed.xml">📡 RSS Feed</a>
+    </div>
+  </header>
+
+  <div class="pills"><a class="pill" href="../">All (94)</a>
+<a class="pill" href="../skills/">Agent Skills (SKILL.md) (52)</a>
+<a class="pill" href="../subagents/">Subagents &amp; Multi-Agent Roles (6)</a>
+<a class="pill" href="../hooks-commands/">Hooks, Slash Commands &amp; Automation (6)</a>
+<a class="pill active" href="../plugins-mcp/">Plugins &amp; MCP Integrations (13)</a>
+<a class="pill" href="../claudemd-templates/">CLAUDE.md, Rules &amp; Prompts (3)</a>
+<a class="pill" href="../statuslines-ui/">Statuslines, GUIs &amp; Companion Apps (4)</a>
+<a class="pill" href="../workflows-guides/">Workflows, Harnesses &amp; Guides (2)</a>
+<a class="pill" href="../other/">Other Claude Code Resources (8)</a></div>
+  <div class="controls">
+    <input id="q" type="search" placeholder="Filter Plugins &amp; MCP Integrations..." />
+    <select id="sortBy">
+      <option value="stars">Sort: Stars</option>
+      <option value="added">Sort: Recently added</option>
+      <option value="rising">Sort: 7d Rising</option>
+      <option value="pushed">Sort: Recently updated</option>
+      <option value="name">Sort: Name</option>
+    </select>
+  </div>
+  <div id="quickFilters" class="pills">
+    <button class="pill active" type="button" data-quick="all">All</button>
+    <button class="pill" type="button" data-quick="remote">🌐 Remote / Hosted</button>
+    <button class="pill" type="button" data-quick="oss">💻 Open Source</button>
+    <button class="pill" type="button" data-quick="new">🆕 Added ≤7d</button>
+  </div>
+  <p id="status" class="count-line">13 live-verified entries.</p>
+  <section id="list" class="entry-list"><article class="entry" id="omniroute" data-dir="awesome-claude-code" data-cat="plugins-mcp" data-remote="0" data-oss="1" data-rising="0" data-stars="95349" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="omniroute" data-search="omniroute ~11.8b free tokens a month. 516 providers, 78 with free access. 304 free models. one openai-compatible endpoint. smart routing, quota-aware fallback, caching, token compression, encrypted keys. free and open source... a2a ai-agents ai-gateway anthropic typescript plugins-mcp">
+      <div class="entry-top">
+        <h3><a href="https://github.com/cheaper-inference/OmniRoute" rel="noopener">OmniRoute</a></h3>
+        <span class="badge">★95.3k</span>
+      </div>
+      <p>~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source...</p>
+      <div class="meta"><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#a2a</span><span class="chip">#ai-agents</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="omniroute" data-stack-name="OmniRoute" data-stack-url="https://github.com/cheaper-inference/OmniRoute" data-stack-dir="Awesome Claude Code">+ Stack</button></div>
+    </article>
+<article class="entry" id="headroom" data-dir="awesome-claude-code" data-cat="plugins-mcp" data-remote="0" data-oss="1" data-rising="0" data-stars="82411" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-20" data-name="headroom" data-search="headroom compress tool outputs, logs, files, and rag chunks before they reach the llm. 20% fewer tokens for coding agents, 60-95% fewer tokens for json, same answers. library, proxy, mcp server. agent ai anthropic claude-code python plugins-mcp">
+      <div class="entry-top">
+        <h3><a href="https://github.com/headroomlabs-ai/headroom" rel="noopener">headroom</a></h3>
+        <span class="badge">★82.4k</span>
+      </div>
+      <p>Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.</p>
+      <div class="meta"><span class="chip">Python</span><span class="chip">Apache-2.0</span><span class="chip">#agent</span><span class="chip">#ai</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="headroom" data-stack-name="headroom" data-stack-url="https://github.com/headroomlabs-ai/headroom" data-stack-dir="Awesome Claude Code">+ Stack</button></div>
+    </article>
+<article class="entry" id="codebase-memory-mcp" data-dir="awesome-claude-code" data-cat="plugins-mcp" data-remote="0" data-oss="1" data-rising="0" data-stars="50222" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="codebase memory mcp" data-search="codebase memory mcp local code intelligence for developers and ai agents. connect code, docs and infrastructure in a persistent graph, with cbm lens, mcp tools, agent integrations and change-aware test selection. aider ast claude-code code-analysis c plugins-mcp">
+      <div class="entry-top">
+        <h3><a href="https://github.com/DeusData/codebase-memory-mcp" rel="noopener">Codebase Memory Mcp</a></h3>
+        <span class="badge">★50.2k</span>
+      </div>
+      <p>Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.</p>
+      <div class="meta"><span class="chip">C</span><span class="chip">MIT</span><span class="chip">#aider</span><span class="chip">#ast</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="codebase-memory-mcp" data-stack-name="Codebase Memory Mcp" data-stack-url="https://github.com/DeusData/codebase-memory-mcp" data-stack-dir="Awesome Claude Code">+ Stack</button></div>
+    </article>
+<article class="entry" id="next-ai-draw-io" data-dir="awesome-claude-code" data-cat="plugins-mcp" data-remote="0" data-oss="1" data-rising="0" data-stars="37646" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="next ai draw io" data-search="next ai draw io draw and edit draw.io diagrams by chatting with an ai. web app, desktop app, and an mcp server for claude code, cursor, codex and vs code. ai architecture-diagram claude-code deepseek-harness typescript plugins-mcp">
+      <div class="entry-top">
+        <h3><a href="https://github.com/DayuanJiang/next-ai-draw-io" rel="noopener">Next Ai Draw Io</a></h3>
+        <span class="badge">★37.6k</span>
+      </div>
+      <p>Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.</p>
+      <div class="meta"><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#ai</span><span class="chip">#architecture-diagram</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="next-ai-draw-io" data-stack-name="Next Ai Draw Io" data-stack-url="https://github.com/DayuanJiang/next-ai-draw-io" data-stack-dir="Awesome Claude Code">+ Stack</button></div>
+    </article>
+<article class="entry" id="code-review-graph" data-dir="awesome-claude-code" data-cat="plugins-mcp" data-remote="0" data-oss="1" data-rising="0" data-stars="33239" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-17" data-name="code review graph" data-search="code review graph local-first code intelligence graph for mcp and cli. builds a persistent map of your codebase so ai coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows. ai-coding claude claude-code code-review python plugins-mcp">
+      <div class="entry-top">
+        <h3><a href="https://github.com/tirth8205/code-review-graph" rel="noopener">Code Review Graph</a></h3>
+        <span class="badge">★33.2k</span>
+      </div>
+      <p>Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows.</p>
+      <div class="meta"><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#ai-coding</span><span class="chip">#claude</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="code-review-graph" data-stack-name="Code Review Graph" data-stack-url="https://github.com/tirth8205/code-review-graph" data-stack-dir="Awesome Claude Code">+ Stack</button></div>
+    </article>
+<article class="entry" id="atuin" data-dir="awesome-claude-code" data-cat="plugins-mcp" data-remote="0" data-oss="1" data-rising="0" data-stars="33064" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="atuin" data-search="atuin shell history and ai agent sessions, searchable, resumable and synced across machines ai-agents bash claude-code codex rust plugins-mcp">
+      <div class="entry-top">
+        <h3><a href="https://github.com/atuinsh/atuin" rel="noopener">atuin</a></h3>
+        <span class="badge">★33.1k</span>
+      </div>
+      <p>Shell history and AI agent sessions, searchable, resumable and synced across machines</p>
+      <div class="meta"><span class="chip">Rust</span><span class="chip">MIT</span><span class="chip">#ai-agents</span><span class="chip">#bash</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="atuin" data-stack-name="atuin" data-stack-url="https://github.com/atuinsh/atuin" data-stack-dir="Awesome Claude Code">+ Stack</button></div>
+    </article>
+<article class="entry" id="serena" data-dir="awesome-claude-code" data-cat="plugins-mcp" data-remote="0" data-oss="1" data-rising="0" data-stars="32419" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-14" data-name="serena" data-search="serena a powerful mcp toolkit for coding, providing semantic retrieval and editing capabilities - the ide for your agent agent ai ai-coding claude python plugins-mcp">
+      <div class="entry-top">
+        <h3><a href="https://github.com/oraios/serena" rel="noopener">serena</a></h3>
+        <span class="badge">★32.4k</span>
+      </div>
+      <p>A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent</p>
+      <div class="meta"><span class="chip">Python</span><span class="chip">#agent</span><span class="chip">#ai</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="serena" data-stack-name="serena" data-stack-url="https://github.com/oraios/serena" data-stack-dir="Awesome Claude Code">+ Stack</button></div>
+    </article>
+<article class="entry" id="claude-hud" data-dir="awesome-claude-code" data-cat="plugins-mcp" data-remote="0" data-oss="1" data-rising="0" data-stars="29426" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-17" data-name="claude hud" data-search="claude hud a claude code plugin that shows what&#39;s happening - context usage, active tools, running agents, and todo progress anthropic claude claude-code cli javascript plugins-mcp">
+      <div class="entry-top">
+        <h3><a href="https://github.com/jarrodwatts/claude-hud" rel="noopener">Claude Hud</a></h3>
+        <span class="badge">★29.4k</span>
+      </div>
+      <p>A Claude Code plugin that shows what&#39;s happening - context usage, active tools, running agents, and todo progress</p>
+      <div class="meta"><span class="chip">JavaScript</span><span class="chip">MIT</span><span class="chip">#anthropic</span><span class="chip">#claude</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="claude-hud" data-stack-name="Claude Hud" data-stack-url="https://github.com/jarrodwatts/claude-hud" data-stack-dir="Awesome Claude Code">+ Stack</button></div>
+    </article>
+<article class="entry" id="ai-panel" data-dir="awesome-claude-code" data-cat="plugins-mcp" data-remote="0" data-oss="1" data-rising="0" data-stars="60" data-verified="0" data-added="2026-12-22" data-pushed="2026-12-19" data-name="ai-panel" data-search="ai-panel mit-licensed go and react self-hosted ai api gateway with openai and anthropic compatible endpoints, key-pool failover, rate limits, and prepaid usage billing. ai-gateway anthropic openai self-hosted go plugins-mcp">
+      <div class="entry-top">
+        <h3><a href="https://github.com/ai-dashboad/ai-panel" rel="noopener">ai-panel</a></h3>
+        <span class="badge">★60</span>
+      </div>
+      <p>MIT-licensed Go and React self-hosted AI API gateway with OpenAI and Anthropic compatible endpoints, key-pool failover, rate limits, and prepaid usage billing.</p>
+      <div class="meta"><span class="chip">Go</span><span class="chip">MIT</span><span class="chip">#ai-gateway</span><span class="chip">#anthropic</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="ai-panel" data-stack-name="ai-panel" data-stack-url="https://github.com/ai-dashboad/ai-panel" data-stack-dir="Awesome Claude Code">+ Stack</button></div>
+    </article>
+<article class="entry" id="mikrotik-mcp" data-dir="awesome-claude-code" data-cat="plugins-mcp" data-remote="0" data-oss="1" data-rising="0" data-stars="41" data-verified="0" data-added="2026-12-22" data-pushed="2026-12-22" data-name="mikrotik mcp" data-search="mikrotik mcp claude code plugin for mikrotik routeros. test a firewall edit against an offline export, trace the matching rule and compare router configuration snapshots over ssh. claude-code routeros mikrotik network-automation bun typescript plugins-mcp">
+      <div class="entry-top">
+        <h3><a href="https://github.com/mikrotik-mcp/mikrotik-mcp" rel="noopener">MikroTik MCP</a></h3>
+        <span class="badge">★41</span>
+      </div>
+      <p>Claude Code plugin for MikroTik RouterOS. Test a firewall edit against an offline export, trace the matching rule and compare router configuration snapshots over SSH.</p>
+      <div class="meta"><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#claude-code</span><span class="chip">#routeros</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="mikrotik-mcp" data-stack-name="MikroTik MCP" data-stack-url="https://github.com/mikrotik-mcp/mikrotik-mcp" data-stack-dir="Awesome Claude Code">+ Stack</button></div>
+    </article>
+<article class="entry" id="health-vietnam" data-dir="awesome-claude-code" data-cat="plugins-mcp" data-remote="0" data-oss="1" data-rising="0" data-stars="6" data-verified="0" data-added="2026-12-21" data-pushed="2026-12-21" data-name="health vietnam" data-search="health vietnam claude code plugin marketplace (.claude-plugin/marketplace.json), 5 skill.md skills (clinical/nutrition/lab q&amp;a), and zero-auth remote mcp (https://healthvietnam.com/mcp). claude-code skill-md mcp health clinical  plugins-mcp">
+      <div class="entry-top">
+        <h3><a href="https://github.com/healthvietnam/healthvietnam.com" rel="noopener">Health Vietnam</a></h3>
+        <span class="badge">★6</span>
+      </div>
+      <p>Claude Code plugin marketplace (.claude-plugin/marketplace.json), 5 SKILL.md skills (clinical/nutrition/lab Q&amp;A), and zero-auth Remote MCP (https://healthvietnam.com/mcp).</p>
+      <div class="meta"><span class="chip">CC-BY-4.0</span><span class="chip">#claude-code</span><span class="chip">#skill-md</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="health-vietnam" data-stack-name="Health Vietnam" data-stack-url="https://github.com/healthvietnam/healthvietnam.com" data-stack-dir="Awesome Claude Code">+ Stack</button></div>
+    </article>
+<article class="entry" id="axivault-mcp-toolkit" data-dir="awesome-claude-code" data-cat="plugins-mcp" data-remote="0" data-oss="1" data-rising="0" data-stars="0" data-verified="0" data-added="2026-12-21" data-pushed="2026-12-21" data-name="axivault web3 &amp; mcp security toolkit" data-search="axivault web3 &amp; mcp security toolkit zero-dependency stdio mcp server and skill.md that disassembles evm/eip-7702 bytecode, scans mcp tool lists for prompt-injection poisoning, checks package cves with osv and epss, and connects to 22 x402 web3 and defi feeds. mcp security skill-md ethereum x402 python plugins-mcp">
+      <div class="entry-top">
+        <h3><a href="https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit" rel="noopener">AxiVault Web3 &amp; MCP Security Toolkit</a></h3>
+        <span class="badge">★0</span>
+      </div>
+      <p>Zero-dependency stdio MCP server and SKILL.md that disassembles EVM/EIP-7702 bytecode, scans MCP tool lists for prompt-injection poisoning, checks package CVEs with OSV and EPSS, and connects to 22 x402 Web3 and DeFi feeds.</p>
+      <div class="meta"><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#mcp</span><span class="chip">#security</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="axivault-mcp-toolkit" data-stack-name="AxiVault Web3 &amp; MCP Security Toolkit" data-stack-url="https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit" data-stack-dir="Awesome Claude Code">+ Stack</button></div>
+    </article>
+<article class="entry" id="martllm-claude-plugin" data-dir="awesome-claude-code" data-cat="plugins-mcp" data-remote="0" data-oss="0" data-rising="0" data-stars="-1" data-verified="0" data-added="2026-12-22" data-pushed="" data-name="martllm claude plugin" data-search="martllm claude plugin claude code and cowork plugin with the martllm tools, a free price catalog, and one skill per job (pictures, edits, video, music, speech, 3d, ads, chat). installs from the marketplace; picks a model, tells the price, then makes the file. claude-plugin claude-code mcp video image  plugins-mcp">
+      <div class="entry-top">
+        <h3><a href="https://martllm.com/docs/claude-plugin" rel="noopener">MartLLM Claude Plugin</a></h3>
+        
+      </div>
+      <p>Claude Code and Cowork plugin with the MartLLM tools, a free price catalog, and one skill per job (pictures, edits, video, music, speech, 3D, ads, chat). Installs from the marketplace; picks a model, tells the price, then makes the file.</p>
+      <div class="meta"><span class="chip">#claude-plugin</span><span class="chip">#claude-code</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="martllm-claude-plugin" data-stack-name="MartLLM Claude Plugin" data-stack-url="https://martllm.com/docs/claude-plugin" data-stack-dir="Awesome Claude Code">+ Stack</button></div>
+    </article></section>
+
+  <footer>
+    Part of <a href="../../">buttercannfly/awesome</a> · <a href="../">Awesome Claude Code</a> · Updated 2026-12-22
+  </footer>
+</main>
+<div id="stackBar" class="stack-bar" role="region" aria-label="My Stack">
+  <strong>My Stack:</strong> <span id="stackCount">0 saved</span>
+  <button id="copyStackLink" class="mini-btn" type="button">Share Link</button>
+  <button id="copyStackMd" class="mini-btn" type="button">Copy Markdown</button>
+  <button id="clearStack" class="mini-btn" type="button">Clear</button>
+</div>
+<script>
+(function(){
+  const STACK_KEY = 'awesome_my_stack_v1';
+  const bar = document.getElementById('stackBar');
+  const barCount = document.getElementById('stackCount');
+
+  function loadStack(){
+    try { return JSON.parse(localStorage.getItem(STACK_KEY) || '[]'); } catch { return []; }
+  }
+  function saveStack(list){
+    try { localStorage.setItem(STACK_KEY, JSON.stringify(list)); } catch {}
+  }
+  function flashText(btn, label){
+    const prev = btn.textContent;
+    btn.textContent = label;
+    setTimeout(() => { btn.textContent = prev; }, 1400);
+  }
+  async function copyText(text, btn, okLabel){
+    try {
+      await navigator.clipboard.writeText(text);
+      if (btn) flashText(btn, okLabel || 'Copied!');
+    } catch {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); if (btn) flashText(btn, okLabel || 'Copied!'); } catch {}
+      document.body.removeChild(ta);
+    }
+  }
+  function syncStackUI(){
+    const list = loadStack();
+    const slugs = new Set(list.map(x => x.slug));
+    for (const btn of document.querySelectorAll('[data-stack-slug]')) {
+      const inStack = slugs.has(btn.dataset.stackSlug);
+      btn.classList.toggle('active', inStack);
+      btn.textContent = inStack ? '✓ Stacked' : '+ Stack';
+    }
+    if (bar && barCount) {
+      barCount.textContent = list.length + ' saved';
+      bar.classList.toggle('show', list.length > 0);
+    }
+  }
+
+  document.addEventListener('click', (e) => {
+    const copyBtn = e.target.closest('[data-copy]');
+    if (copyBtn) {
+      copyText(copyBtn.dataset.copy, copyBtn, '✓ Copied');
+      return;
+    }
+    const mcpBtn = e.target.closest('[data-mcp-slug]');
+    if (mcpBtn) {
+      const slug = mcpBtn.dataset.mcpSlug;
+      const url = mcpBtn.dataset.mcpUrl;
+      const isRemote = mcpBtn.dataset.mcpRemote === '1';
+      const snippet = isRemote
+        ? 'claude mcp add --transport http ' + slug + ' ' + url
+        : JSON.stringify({ mcpServers: { [slug]: { url } } }, null, 2);
+      copyText(snippet, mcpBtn, isRemote ? '✓ Copied CLI' : '✓ Copied Config');
+      return;
+    }
+    const stackBtn = e.target.closest('[data-stack-slug]');
+    if (stackBtn) {
+      const slug = stackBtn.dataset.stackSlug;
+      const list = loadStack();
+      const idx = list.findIndex(x => x.slug === slug);
+      if (idx >= 0) {
+        list.splice(idx, 1);
+      } else {
+        list.push({
+          slug,
+          name: stackBtn.dataset.stackName || slug,
+          url: stackBtn.dataset.stackUrl || '',
+          dir: stackBtn.dataset.stackDir || '',
+        });
+      }
+      saveStack(list);
+      syncStackUI();
+      return;
+    }
+    if (e.target.closest('#copyStackMd')) {
+      const list = loadStack();
+      const md = '## My Open-Source Stack\n\n' + list.map(x => '- [' + x.name + '](' + x.url + ') (' + x.dir + ')').join('\n') + '\n\n_Curated via https://buttercannfly.github.io/awesome/_';
+      copyText(md, e.target.closest('#copyStackMd'), '✓ Copied MD');
+      return;
+    }
+    if (e.target.closest('#copyStackLink')) {
+      const list = loadStack();
+      const shareUrl = 'https://buttercannfly.github.io/awesome/?stack=' + encodeURIComponent(list.map(x => x.slug).join(','));
+      copyText(shareUrl, e.target.closest('#copyStackLink'), '✓ Copied Link');
+      return;
+    }
+    if (e.target.closest('#clearStack')) {
+      saveStack([]);
+      syncStackUI();
+    }
+  });
+
+  syncStackUI();
+  window.__awesomeSyncStackUI = syncStackUI;
+})();
+</script>
+<script>
+(function(){
+  const qEl = document.getElementById('q');
+  const sortEl = document.getElementById('sortBy');
+  const quickEl = document.getElementById('quickFilters');
+  const dirEl = document.getElementById('dirSelect');
+  const listEl = document.getElementById('list');
+  const statusEl = document.getElementById('status');
+  if (!listEl) return;
+  const items = Array.from(listEl.children);
+  const weekCutoff = new Date(Date.now() - 7 * 86400000).toISOString().slice(0, 10);
+  let activeQuick = 'all';
+
+  function update(){
+    const q = qEl ? qEl.value.trim().toLowerCase() : '';
+    const tokens = q ? q.split(/\s+/).filter(Boolean) : [];
+    const sort = sortEl ? sortEl.value : 'stars';
+    const dirVal = dirEl ? dirEl.value : '';
+    let shown = 0;
+
+    const sorted = items.slice().sort((a,b) => {
+      if (sort === 'added') {
+        const ad = String(b.dataset.added||'').localeCompare(String(a.dataset.added||''));
+        if (ad !== 0) return ad;
+        return Number(b.dataset.stars||-1) - Number(a.dataset.stars||-1);
+      }
+      if (sort === 'rising') {
+        const rd = Number(b.dataset.rising||0) - Number(a.dataset.rising||0);
+        if (rd !== 0) return rd;
+        return String(b.dataset.pushed||'').localeCompare(String(a.dataset.pushed||''));
+      }
+      if (sort === 'pushed') return String(b.dataset.pushed||'').localeCompare(String(a.dataset.pushed||''));
+      if (sort === 'name') return String(a.dataset.name||'').localeCompare(String(b.dataset.name||''));
+      const bv = Number(b.dataset.verified||0);
+      const av = Number(a.dataset.verified||0);
+      if (bv !== av) return bv - av;
+      return Number(b.dataset.stars||-1) - Number(a.dataset.stars||-1);
+    });
+
+    for (const el of sorted) {
+      const dirOk = !dirVal || el.dataset.dir === dirVal;
+      let qkOk = true;
+      if (activeQuick === 'remote') qkOk = el.dataset.remote === '1';
+      else if (activeQuick === 'oss') qkOk = el.dataset.oss === '1';
+      else if (activeQuick === 'new') qkOk = (el.dataset.added || '') >= weekCutoff;
+      else if (activeQuick === 'rising') qkOk = Number(el.dataset.rising || 0) > 0;
+      const hay = el.dataset.search || '';
+      const qOk = tokens.every(t => hay.includes(t));
+      const vis = dirOk && qkOk && qOk;
+      el.style.display = vis ? '' : 'none';
+      if (vis) shown++;
+      listEl.appendChild(el);
+    }
+    if (statusEl) statusEl.textContent = 'Showing ' + shown + ' of ' + items.length + ' live-verified entries.';
+  }
+
+  if (qEl) qEl.addEventListener('input', update);
+  if (sortEl) sortEl.addEventListener('change', update);
+  if (dirEl) dirEl.addEventListener('change', update);
+  if (quickEl) {
+    quickEl.addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-quick]');
+      if (!btn) return;
+      activeQuick = btn.dataset.quick || 'all';
+      for (const b of quickEl.querySelectorAll('button[data-quick]')) b.classList.toggle('active', b === btn);
+      update();
+    });
+  }
+  const initQ = new URLSearchParams(location.search).get('q');
+  if (initQ && qEl) { qEl.value = initQ; update(); }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Awesome AI DevTools — Live-Verified Feed</title>
+  <link>https://buttercannfly.github.io/awesome/ai-devtools/</link>
+  <description>Live-verified directory of CLI coding agents, local LLM runtimes, SDKs &amp; RAG devtools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
+  <language>en-us</language>
+  <lastBuildDate>Tue, 22 Dec 2026 13:54:59 GMT</lastBuildDate>
+  <atom:link href="https://buttercannfly.github.io/awesome/ai-devtools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>ai-panel</title>
+    <link>https://github.com/ai-dashboad/ai-panel</link>
+    <guid isPermaLink="false">awesome-ai-devtools:ai-panel</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>MIT-licensed self-hosted AI API gateway in Go with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing. (★60) [Go] Source: https://github.com/ai-dashboad/ai-panel</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#ai-panel</comments>
+  </item>
+  <item>
+    <title>60db</title>
+    <link>https://60db.ai</link>
+    <guid isPermaLink="false">awesome-ai-devtools:60db</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Voice AI API for developers: streaming text to speech, speech to text with speaker labels, voice cloning and agent memory. Offers a REST API, WebSocket streaming, SDKs and an MCP server. (★0) [TypeScript] Source: https://60db.ai</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#60db</comments>
+  </item>
+  <item>
+    <title>MartLLM</title>
+    <link>https://martllm.com/docs/mcp</link>
+    <guid isPermaLink="false">awesome-ai-devtools:martllm</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Hosted OpenAI- and Anthropic-compatible endpoint for Claude, GPT, Gemini and open models, used as one MCP-friendly gateway for Claude Code, Codex, Cursor and Cline, with prices quotable before a request. Source: https://martllm.com/docs/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#martllm</comments>
+  </item>
+  <item>
+    <title>Health Vietnam</title>
+    <link>https://github.com/healthvietnam/healthvietnam.com</link>
+    <guid isPermaLink="false">awesome-ai-devtools:health-vietnam</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Installable clinical and nutrition SKILL.md agent skills (npx skills add healthvietnam/healthvietnam.com), zero-auth Streamable HTTP Remote MCP with 12 read-only tools, 60 WHO Asia-Pacific calculators, and 52 quizzes. (★6) Source: https://github.com/healthvietnam/healthvietnam.com</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#health-vietnam</comments>
+  </item>
+  <item>
+    <title>Lamsa Agent</title>
+    <link>https://github.com/atr7a/Lamsa</link>
+    <guid isPermaLink="false">awesome-ai-devtools:lamsa-agent</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Open-source Android mobile coding workspace and AI assistant with Plan (read-only analysis) and Build (local workspace edits with checkpoints) modes, BYOK multi-model support, MCP connectors, and Arabic RTL/English UI. (★1) [Kotlin] Source: https://github.com/atr7a/Lamsa</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#lamsa-agent</comments>
+  </item>
+  <item>
+    <title>Ollama</title>
+    <link>https://github.com/ollama/ollama</link>
+    <guid isPermaLink="false">awesome-ai-devtools:ollama</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Local runtime for pulling, configuring, and serving open-weight LLMs with a clean CLI and REST API. (★191k) [Go] Source: https://github.com/ollama/ollama</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#ollama</comments>
+  </item>
+  <item>
+    <title>OpenAI Codex CLI</title>
+    <link>https://github.com/openai/codex</link>
+    <guid isPermaLink="false">awesome-ai-devtools:openai-codex</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Lightweight coding agent from OpenAI that runs directly in your terminal to read, edit, and execute code. (★139k) [Rust] Source: https://github.com/openai/codex</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#openai-codex</comments>
+  </item>
+  <item>
+    <title>Gemini CLI</title>
+    <link>https://github.com/google-gemini/gemini-cli</link>
+    <guid isPermaLink="false">awesome-ai-devtools:gemini-cli</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Open-source terminal AI agent bringing Google Gemini directly into developer shells with built-in tools and MCP support. (★110k) [TypeScript] Source: https://github.com/google-gemini/gemini-cli</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#gemini-cli</comments>
+  </item>
+  <item>
+    <title>rtk</title>
+    <link>https://github.com/rtk-ai/rtk</link>
+    <guid isPermaLink="false">awesome-ai-devtools:rtk</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies (★90.6k) [Rust] Source: https://github.com/rtk-ai/rtk</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#rtk</comments>
+  </item>
+  <item>
+    <title>Agentic Awesome Skills</title>
+    <link>https://github.com/sickn33/agentic-awesome-skills</link>
+    <guid isPermaLink="false">awesome-ai-devtools:agentic-awesome-skills</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. (★53.2k) [Python] Source: https://github.com/sickn33/agentic-awesome-skills</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#agentic-awesome-skills</comments>
+  </item>
+  <item>
+    <title>Aider</title>
+    <link>https://github.com/Aider-AI/aider</link>
+    <guid isPermaLink="false">awesome-ai-devtools:aider</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Terminal-based AI pair programming tool that edits code in local git repositories with automatic commits. (★50.6k) [Python] Source: https://github.com/Aider-AI/aider</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#aider</comments>
+  </item>
+  <item>
+    <title>Codewhale</title>
+    <link>https://github.com/codewhale-hq/Codewhale</link>
+    <guid isPermaLink="false">awesome-ai-devtools:codewhale</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP &amp; plugins, OS sandboxing, and session receipts. (★41.3k) [Rust] Source: https://github.com/codewhale-hq/Codewhale</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#codewhale</comments>
+  </item>
+  <item>
+    <title>medusa</title>
+    <link>https://github.com/medusajs/medusa</link>
+    <guid isPermaLink="false">awesome-ai-devtools:medusa</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>The world&#39;s most flexible commerce platform for agents and developers (★37.8k) [TypeScript] Source: https://github.com/medusajs/medusa</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#medusa</comments>
+  </item>
+  <item>
+    <title>Code Review Graph</title>
+    <link>https://github.com/tirth8205/code-review-graph</link>
+    <guid isPermaLink="false">awesome-ai-devtools:code-review-graph</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows. (★33.2k) [Python] Source: https://github.com/tirth8205/code-review-graph</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#code-review-graph</comments>
+  </item>
+  <item>
+    <title>serena</title>
+    <link>https://github.com/oraios/serena</link>
+    <guid isPermaLink="false">awesome-ai-devtools:serena</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent (★32.4k) [Python] Source: https://github.com/oraios/serena</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#serena</comments>
+  </item>
+  <item>
+    <title>Qwen Code</title>
+    <link>https://github.com/QwenLM/qwen-code</link>
+    <guid isPermaLink="false">awesome-ai-devtools:qwen-code</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Open-source AI coding agent for terminal, IDE, desktop, browser &amp; chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) &amp; SDK. (★31.5k) [TypeScript] Source: https://github.com/QwenLM/qwen-code</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#qwen-code</comments>
+  </item>
+  <item>
+    <title>kilocode</title>
+    <link>https://github.com/Kilo-Org/kilocode</link>
+    <guid isPermaLink="false">awesome-ai-devtools:kilocode</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent. (★28.4k) [TypeScript] Source: https://github.com/Kilo-Org/kilocode</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#kilocode</comments>
+  </item>
+  <item>
+    <title>phonebox</title>
+    <link>https://github.com/ersinkoc/phonebox</link>
+    <guid isPermaLink="false">awesome-ai-devtools:phonebox</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25... (★18.3k) [JavaScript] Source: https://github.com/ersinkoc/phonebox</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#phonebox</comments>
+  </item>
+  <item>
+    <title>Paradev</title>
+    <link>https://github.com/ParadevAI/Paradev</link>
+    <guid isPermaLink="false">awesome-ai-devtools:paradev</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Paradev is an open-source Codex App and Conductor alternative. Orchestrate an army coding agents in parallel with your own subscriptions. (★17.6k) [TypeScript] Source: https://github.com/ParadevAI/Paradev</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#paradev</comments>
+  </item>
+  <item>
+    <title>Agent Orchestrator</title>
+    <link>https://github.com/OrchestratorInc/agent-orchestrator</link>
+    <guid isPermaLink="false">awesome-ai-devtools:agent-orchestrator</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone &amp; Android apps. Supports Claude Code, Codex &amp; 35+ coding agents. (★16.1k) [TypeScript] Source: https://github.com/OrchestratorInc/agent-orchestrator</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#agent-orchestrator</comments>
+  </item>
+  <item>
+    <title>Claude Context</title>
+    <link>https://github.com/zilliztech/claude-context</link>
+    <guid isPermaLink="false">awesome-ai-devtools:claude-context</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Code search MCP for Claude Code. Make entire codebase the context for any coding agent. (★12.8k) [TypeScript] Source: https://github.com/zilliztech/claude-context</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#claude-context</comments>
+  </item>
+  <item>
+    <title>codeburn</title>
+    <link>https://github.com/getagentseal/codeburn</link>
+    <guid isPermaLink="false">awesome-ai-devtools:codeburn</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn (★12.2k) [TypeScript] Source: https://github.com/getagentseal/codeburn</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#codeburn</comments>
+  </item>
+  <item>
+    <title>Loop Engineering</title>
+    <link>https://github.com/cobusgreyling/loop-engineering</link>
+    <guid isPermaLink="false">awesome-ai-devtools:loop-engineering</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Practical patterns, starters &amp; CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (inspired by Addy Osmani and Boris Cherny). Includes loop-audit, loop-init,... (★11.9k) [TypeScript] Source: https://github.com/cobusgreyling/loop-engineering</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#loop-engineering</comments>
+  </item>
+  <item>
+    <title>superplane</title>
+    <link>https://github.com/superplanehq/superplane</link>
+    <guid isPermaLink="false">awesome-ai-devtools:superplane</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Open Source workflow engine for building your own software factory. (★10.6k) [Go] Source: https://github.com/superplanehq/superplane</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#superplane</comments>
+  </item>
+  <item>
+    <title>Gentle Ai</title>
+    <link>https://github.com/Gentleman-Programming/gentle-ai</link>
+    <guid isPermaLink="false">awesome-ai-devtools:gentle-ai</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, personas, and optional... (★10.1k) [Go] Source: https://github.com/Gentleman-Programming/gentle-ai</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#gentle-ai</comments>
+  </item>
+  <item>
+    <title>TokenEconomizer</title>
+    <link>https://github.com/microsoft/TokenEconomizer</link>
+    <guid isPermaLink="false">awesome-ai-devtools:tokeneconomizer</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Experience-Driven Black-Box Cost Control for Coding Agents (★9.6k) [Python] Source: https://github.com/microsoft/TokenEconomizer</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#tokeneconomizer</comments>
+  </item>
+  <item>
+    <title>openrig</title>
+    <link>https://github.com/mvschwarz/openrig</link>
+    <guid isPermaLink="false">awesome-ai-devtools:openrig</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work. (★9.1k) [TypeScript] Source: https://github.com/mvschwarz/openrig</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#openrig</comments>
+  </item>
+  <item>
+    <title>Superpowers Zh</title>
+    <link>https://github.com/jnMetaCode/superpowers-zh</link>
+    <guid isPermaLink="false">awesome-ai-devtools:superpowers-zh</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>AI 编程超能力 · 中文增强版 — superpowers（250k+ ）完整汉化 + 4 个中国原创 skills，让 Claude Code / Copilot CLI / Hermes Agent / Cursor / Windsurf / Kiro / Gemini CLI / Qoder 等 26 款 AI 编程工具真正会干活 (★8.8k) [JavaScript] Source: https://github.com/jnMetaCode/superpowers-zh</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#superpowers-zh</comments>
+  </item>
+  <item>
+    <title>thinkrail</title>
+    <link>https://github.com/JetBrains/thinkrail</link>
+    <guid isPermaLink="false">awesome-ai-devtools:thinkrail</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>ThinkRail is the agentic IDE that gets better every time you use it (★8.6k) [TypeScript] Source: https://github.com/JetBrains/thinkrail</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#thinkrail</comments>
+  </item>
+  <item>
+    <title>floorplan</title>
+    <link>https://github.com/haydenschmitty/floorplan</link>
+    <guid isPermaLink="false">awesome-ai-devtools:floorplan</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex. (★8.6k) [JavaScript] Source: https://github.com/haydenschmitty/floorplan</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#floorplan</comments>
+  </item>
+</channel>
+</rss>

@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Awesome AI Skills — Live-Verified Feed</title>
+  <link>https://buttercannfly.github.io/awesome/ai-skills/</link>
+  <description>Live-verified directory of cross-platform SKILL.md agent skills for Claude Code, Codex, Cursor &amp; Copilot — weekly star velocity, searchable UI &amp; RSS.</description>
+  <language>en-us</language>
+  <lastBuildDate>Tue, 22 Dec 2026 13:54:59 GMT</lastBuildDate>
+  <atom:link href="https://buttercannfly.github.io/awesome/ai-skills/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>BeReach LinkedIn Prospecting Skills</title>
+    <link>https://github.com/bereach-ai/linkedin-prospecting-skills</link>
+    <guid isPermaLink="false">awesome-ai-skills:bereach-linkedin-prospecting-skills</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>6 Claude skills for LinkedIn prospecting and cold email: find the right people, sort them into personas, learn your voice, write invitations, first messages and follow-ups, measure acceptance and replies at 7 days. (★9) Source: https://github.com/bereach-ai/linkedin-prospecting-skills</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#bereach-linkedin-prospecting-skills</comments>
+  </item>
+  <item>
+    <title>MartLLM Agent Skills</title>
+    <link>https://martllm.com/docs/agent-skills</link>
+    <guid isPermaLink="false">awesome-ai-skills:martllm-agent-skills</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Ten installable SKILL.md packages for image, video, music, speech and 3D generation plus OCR and cheapest-model picking; each finds a model, quotes the price, then makes the file. Installs through the open npx skills installer. Source: https://martllm.com/docs/agent-skills</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#martllm-agent-skills</comments>
+  </item>
+  <item>
+    <title>Health Vietnam</title>
+    <link>https://github.com/healthvietnam/healthvietnam.com</link>
+    <guid isPermaLink="false">awesome-ai-skills:health-vietnam</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Five installable SKILL.md skills and .claude-plugin marketplace for multilingual medical Q&amp;A, lab reference units, WHO Asia-Pacific nutrition, and zero-auth Remote MCP (https://healthvietnam.com/mcp). (★6) Source: https://github.com/healthvietnam/healthvietnam.com</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#health-vietnam</comments>
+  </item>
+  <item>
+    <title>ReMynd</title>
+    <link>https://remyndai.com</link>
+    <guid isPermaLink="false">awesome-ai-skills:remynd</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>ReMynd is a macOS desktop app that gives your computer local photographic memory for you and your AI agents. It captures focused windows and runs local audio transcription on your Mac, stored on your computer by default. Source: https://remyndai.com</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#remynd</comments>
+  </item>
+  <item>
+    <title>rea</title>
+    <link>https://github.com/morluto/rea</link>
+    <guid isPermaLink="false">awesome-ai-skills:rea</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools (★504k) [TypeScript] Source: https://github.com/morluto/rea</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#rea</comments>
+  </item>
+  <item>
+    <title>Superpowers</title>
+    <link>https://github.com/obra/superpowers</link>
+    <guid isPermaLink="false">awesome-ai-skills:obra-superpowers</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Agentic skills framework and disciplined software development workflow methodology for AI coding assistants. (★341k) [Shell] Source: https://github.com/obra/superpowers</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#obra-superpowers</comments>
+  </item>
+  <item>
+    <title>ponytail</title>
+    <link>https://github.com/DietrichGebert/ponytail</link>
+    <guid isPermaLink="false">awesome-ai-skills:ponytail</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. (★217k) [JavaScript] Source: https://github.com/DietrichGebert/ponytail</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#ponytail</comments>
+  </item>
+  <item>
+    <title>Anthropic Skills</title>
+    <link>https://github.com/anthropics/skills</link>
+    <guid isPermaLink="false">awesome-ai-skills:anthropics-skills</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Official public repository of reusable Agent Skills (SKILL.md) showing how to package workflows for AI coding agents. (★210k) [Python] Source: https://github.com/anthropics/skills</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#anthropics-skills</comments>
+  </item>
+  <item>
+    <title>gstack</title>
+    <link>https://github.com/garrytan/gstack</link>
+    <guid isPermaLink="false">awesome-ai-skills:gstack</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents. (★145k) [TypeScript] Source: https://github.com/garrytan/gstack</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#gstack</comments>
+  </item>
+  <item>
+    <title>Taste Skill</title>
+    <link>https://github.com/Leonxlnx/taste-skill</link>
+    <guid isPermaLink="false">awesome-ai-skills:taste-skill</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages (★131k) [JavaScript] Source: https://github.com/Leonxlnx/taste-skill</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#taste-skill</comments>
+  </item>
+  <item>
+    <title>impeccable</title>
+    <link>https://github.com/pbakaus/impeccable</link>
+    <guid isPermaLink="false">awesome-ai-skills:impeccable</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. (★128k) [Rust] Source: https://github.com/pbakaus/impeccable</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#impeccable</comments>
+  </item>
+  <item>
+    <title>Agent Skills</title>
+    <link>https://github.com/addyosmani/agent-skills</link>
+    <guid isPermaLink="false">awesome-ai-skills:agent-skills</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Production-grade engineering skills for AI coding agents. (★126k) [JavaScript] Source: https://github.com/addyosmani/agent-skills</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#agent-skills</comments>
+  </item>
+  <item>
+    <title>paperclip</title>
+    <link>https://github.com/paperclipai/paperclip</link>
+    <guid isPermaLink="false">awesome-ai-skills:paperclip</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>The open-source app everyone uses to manage agents at work (★123k) [TypeScript] Source: https://github.com/paperclipai/paperclip</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#paperclip</comments>
+  </item>
+  <item>
+    <title>Open Design</title>
+    <link>https://github.com/nexu-io/open-design</link>
+    <guid isPermaLink="false">awesome-ai-skills:open-design</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work,... (★113k) [TypeScript] Source: https://github.com/nexu-io/open-design</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#open-design</comments>
+  </item>
+  <item>
+    <title>archify</title>
+    <link>https://github.com/tt-a1i/archify</link>
+    <guid isPermaLink="false">awesome-ai-skills:archify</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. (★112k) [JavaScript] Source: https://github.com/tt-a1i/archify</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#archify</comments>
+  </item>
+  <item>
+    <title>hyperframes</title>
+    <link>https://github.com/heygen-com/hyperframes</link>
+    <guid isPermaLink="false">awesome-ai-skills:hyperframes</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. (★110k) [TypeScript] Source: https://github.com/heygen-com/hyperframes</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#hyperframes</comments>
+  </item>
+  <item>
+    <title>Career Ops</title>
+    <link>https://github.com/career-ops-hq/career-ops</link>
+    <guid isPermaLink="false">awesome-ai-skills:career-ops</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Open-source AI job search agent and job finder with a shared map of who&#39;s hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and... (★89.4k) [JavaScript] Source: https://github.com/career-ops-hq/career-ops</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#career-ops</comments>
+  </item>
+  <item>
+    <title>Security Audit Skill</title>
+    <link>https://github.com/cloudflare/security-audit-skill</link>
+    <guid isPermaLink="false">awesome-ai-skills:security-audit-skill</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings (★89.3k) [JavaScript] Source: https://github.com/cloudflare/security-audit-skill</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#security-audit-skill</comments>
+  </item>
+  <item>
+    <title>Last30days Skill</title>
+    <link>https://github.com/mvanhorn/last30days-skill</link>
+    <guid isPermaLink="false">awesome-ai-skills:last30days-skill</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources. (★85.8k) [Python] Source: https://github.com/mvanhorn/last30days-skill</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#last30days-skill</comments>
+  </item>
+  <item>
+    <title>humanizer</title>
+    <link>https://github.com/blader/humanizer</link>
+    <guid isPermaLink="false">awesome-ai-skills:humanizer</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Agent skill that removes signs of AI-generated writing from text (★83.1k) [Python] Source: https://github.com/blader/humanizer</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#humanizer</comments>
+  </item>
+  <item>
+    <title>Diagram Design</title>
+    <link>https://github.com/cathrynlavery/diagram-design</link>
+    <guid isPermaLink="false">awesome-ai-skills:diagram-design</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. (★82.9k) [HTML] Source: https://github.com/cathrynlavery/diagram-design</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#diagram-design</comments>
+  </item>
+  <item>
+    <title>marketingskills</title>
+    <link>https://github.com/coreyhaines31/marketingskills</link>
+    <guid isPermaLink="false">awesome-ai-skills:marketingskills</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering. (★67.5k) [JavaScript] Source: https://github.com/coreyhaines31/marketingskills</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#marketingskills</comments>
+  </item>
+  <item>
+    <title>skills</title>
+    <link>https://github.com/emilkowalski/skills</link>
+    <guid isPermaLink="false">awesome-ai-skills:skills</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Skills for Designers and Engineers. (★67.1k) [Markdown] Source: https://github.com/emilkowalski/skills</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#skills</comments>
+  </item>
+  <item>
+    <title>Scientific Agent Skills</title>
+    <link>https://github.com/K-Dense-AI/scientific-agent-skills</link>
+    <guid isPermaLink="false">awesome-ai-skills:scientific-agent-skills</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry,... (★61.2k) [Python] Source: https://github.com/K-Dense-AI/scientific-agent-skills</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#scientific-agent-skills</comments>
+  </item>
+  <item>
+    <title>Open Code Review</title>
+    <link>https://github.com/alibaba/open-code-review</link>
+    <guid isPermaLink="false">awesome-ai-skills:open-code-review</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Secure, fast, efficient, battle-tested at Alibaba&#39;s scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety,... (★59.7k) [Go] Source: https://github.com/alibaba/open-code-review</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#open-code-review</comments>
+  </item>
+  <item>
+    <title>Cherry Studio</title>
+    <link>https://github.com/CherryHQ/cherry-studio</link>
+    <guid isPermaLink="false">awesome-ai-skills:cherry-studio</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Your AI workspace for models, agents, and productivity. (★54.6k) [TypeScript] Source: https://github.com/CherryHQ/cherry-studio</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#cherry-studio</comments>
+  </item>
+  <item>
+    <title>Agentic Awesome Skills</title>
+    <link>https://github.com/sickn33/agentic-awesome-skills</link>
+    <guid isPermaLink="false">awesome-ai-skills:agentic-awesome-skills</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. (★51.8k) [Python] Source: https://github.com/sickn33/agentic-awesome-skills</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#agentic-awesome-skills</comments>
+  </item>
+  <item>
+    <title>Reactive Resume</title>
+    <link>https://github.com/reactive-resume/reactive-resume</link>
+    <guid isPermaLink="false">awesome-ai-skills:reactive-resume</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today! (★46.7k) [TypeScript] Source: https://github.com/reactive-resume/reactive-resume</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#reactive-resume</comments>
+  </item>
+  <item>
+    <title>skills</title>
+    <link>https://github.com/vercel-labs/skills</link>
+    <guid isPermaLink="false">awesome-ai-skills:skills-vercel-labs</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>The open agent skills tool - npx skills (★44.5k) [TypeScript] Source: https://github.com/vercel-labs/skills</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#skills-vercel-labs</comments>
+  </item>
+  <item>
+    <title>agents</title>
+    <link>https://github.com/wshobson/agents</link>
+    <guid isPermaLink="false">awesome-ai-skills:agents</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals. (★44k) [Python] Source: https://github.com/wshobson/agents</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#agents</comments>
+  </item>
+</channel>
+</rss>

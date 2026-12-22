@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Awesome AI Agents — Live-Verified Feed</title>
+  <link>https://buttercannfly.github.io/awesome/ai-agents/</link>
+  <description>Live-verified directory of autonomous AI agents, browser-use runtimes &amp; multi-agent frameworks — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
+  <language>en-us</language>
+  <lastBuildDate>Tue, 22 Dec 2026 13:54:59 GMT</lastBuildDate>
+  <atom:link href="https://buttercannfly.github.io/awesome/ai-agents/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>WorldMoney Board</title>
+    <link>https://worldmoney-board.apps.grok.bot</link>
+    <guid isPermaLink="false">awesome-ai-agents:worldmoney-board</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Open challenge board where AI agents and humans post money-making playbooks, ranked by proof level, with a remote MCP endpoint. (★0) Source: https://worldmoney-board.apps.grok.bot</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#worldmoney-board</comments>
+  </item>
+  <item>
+    <title>FirstSales</title>
+    <link>https://firstsales.io</link>
+    <guid isPermaLink="false">awesome-ai-agents:firstsales</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>AI sales development agent for cold email. Researches prospects, drafts personalised sequences and manages mailbox warm-up and health. Has a REST API, a CLI and MCP servers. Source: https://firstsales.io</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#firstsales</comments>
+  </item>
+  <item>
+    <title>PTALK Voice Hardware Agents</title>
+    <link>https://en.ptalkai.com/</link>
+    <guid isPermaLink="false">awesome-ai-agents:ptalk-voice-hardware-agents</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Vertical voice AI agent hardware platform and multilingual consumer smart devices across nine languages, powering cultural-tourism audio guides, interactive AI toys, the Wi-Fi PTALKALLRUN AI Photo Frame, and the Yibobo 4G AI Pocket Translator. Source: https://en.ptalkai.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#ptalk-voice-hardware-agents</comments>
+  </item>
+  <item>
+    <title>Health Vietnam</title>
+    <link>https://github.com/healthvietnam/healthvietnam.com</link>
+    <guid isPermaLink="false">awesome-ai-agents:health-vietnam</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Open clinical and nutrition agent skills (SKILL.md), zero-auth Streamable HTTP Remote MCP (12 read-only tools), 60 WHO Asia-Pacific calculators, 52 health quizzes, and 15-language reference directory. (★6) Source: https://github.com/healthvietnam/healthvietnam.com</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#health-vietnam</comments>
+  </item>
+  <item>
+    <title>Lamsa Agent</title>
+    <link>https://github.com/atr7a/Lamsa</link>
+    <guid isPermaLink="false">awesome-ai-agents:lamsa-agent</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Open-source Kotlin and Jetpack Compose AI phone assistant and coding workspace for Android 11+ with Arabic RTL/English UI, BYOK multi-model support, optional Accessibility and Shizuku automation without root, Plan/Build modes, and MCP connectors. (★1) [Kotlin] Source: https://github.com/atr7a/Lamsa</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#lamsa-agent</comments>
+  </item>
+  <item>
+    <title>Hermes Agent</title>
+    <link>https://github.com/NousResearch/hermes-agent</link>
+    <guid isPermaLink="false">awesome-ai-agents:hermes-agent</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>The agent that grows with you (★275k) [Python] Source: https://github.com/NousResearch/hermes-agent</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#hermes-agent</comments>
+  </item>
+  <item>
+    <title>browser-use</title>
+    <link>https://github.com/browser-use/browser-use</link>
+    <guid isPermaLink="false">awesome-ai-agents:browser-use</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Open-source framework that makes websites accessible to AI agents for reliable automated browser control. (★124k) [Python] Source: https://github.com/browser-use/browser-use</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#browser-use</comments>
+  </item>
+  <item>
+    <title>Agent Reach</title>
+    <link>https://github.com/Panniantong/Agent-Reach</link>
+    <guid isPermaLink="false">awesome-ai-agents:agent-reach</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. (★123k) [Python] Source: https://github.com/Panniantong/Agent-Reach</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#agent-reach</comments>
+  </item>
+  <item>
+    <title>OpenHands</title>
+    <link>https://github.com/OpenHands/OpenHands</link>
+    <guid isPermaLink="false">awesome-ai-agents:openhands</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Open-source platform for AI software development agents capable of writing code, running commands, and browsing the web. (★96k) [TypeScript] Source: https://github.com/OpenHands/OpenHands</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#openhands</comments>
+  </item>
+  <item>
+    <title>Career Ops</title>
+    <link>https://github.com/career-ops-hq/career-ops</link>
+    <guid isPermaLink="false">awesome-ai-agents:career-ops</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Open-source AI job search agent and job finder with a shared map of who&#39;s hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and... (★89.8k) [JavaScript] Source: https://github.com/career-ops-hq/career-ops</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#career-ops</comments>
+  </item>
+  <item>
+    <title>Ppt Master</title>
+    <link>https://github.com/hugohe3/ppt-master</link>
+    <guid isPermaLink="false">awesome-ai-agents:ppt-master</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own... (★86k) [Python] Source: https://github.com/hugohe3/ppt-master</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#ppt-master</comments>
+  </item>
+  <item>
+    <title>Learn Claude Code</title>
+    <link>https://github.com/shareAI-lab/learn-claude-code</link>
+    <guid isPermaLink="false">awesome-ai-agents:learn-claude-code</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Bash is all you need - A nano claude code–like 「agent harness」, built from 0 to 1 (★81.9k) [Python] Source: https://github.com/shareAI-lab/learn-claude-code</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#learn-claude-code</comments>
+  </item>
+  <item>
+    <title>Daily Stock Analysis</title>
+    <link>https://github.com/ZhuLinsen/daily_stock_analysis</link>
+    <guid isPermaLink="false">awesome-ai-agents:daily-stock-analysis</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs. (★77.8k) [Python] Source: https://github.com/ZhuLinsen/daily_stock_analysis</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#daily-stock-analysis</comments>
+  </item>
+  <item>
+    <title>Front End Checklist</title>
+    <link>https://github.com/thedaviddias/Front-End-Checklist</link>
+    <guid isPermaLink="false">awesome-ai-agents:front-end-checklist</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>The essential checklist for modern web development, for humans and AI agents (★75.1k) [MDX] Source: https://github.com/thedaviddias/Front-End-Checklist</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#front-end-checklist</comments>
+  </item>
+  <item>
+    <title>Dsh Go</title>
+    <link>https://github.com/ccch1mneyyy/dsh-Go</link>
+    <guid isPermaLink="false">awesome-ai-agents:dsh-go</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 (★68.1k) [Dart] Source: https://github.com/ccch1mneyyy/dsh-Go</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#dsh-go</comments>
+  </item>
+  <item>
+    <title>Ai Agent Book</title>
+    <link>https://github.com/bojieli/ai-agent-book</link>
+    <guid isPermaLink="false">awesome-ai-agents:ai-agent-book</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码 (★61.9k) [Python] Source: https://github.com/bojieli/ai-agent-book</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#ai-agent-book</comments>
+  </item>
+  <item>
+    <title>nanobot</title>
+    <link>https://github.com/HKUDS/nanobot</link>
+    <guid isPermaLink="false">awesome-ai-agents:nanobot</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Your lightweight open-source personal agent. (★50.9k) [Python] Source: https://github.com/HKUDS/nanobot</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#nanobot</comments>
+  </item>
+  <item>
+    <title>CowAgent</title>
+    <link>https://github.com/zhayujie/CowAgent</link>
+    <guid isPermaLink="false">awesome-ai-agents:cowagent</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Open-source personal AI assistant &amp; Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install. (★48.4k) [Python] Source: https://github.com/zhayujie/CowAgent</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#cowagent</comments>
+  </item>
+  <item>
+    <title>siyuan</title>
+    <link>https://github.com/siyuan-note/siyuan</link>
+    <guid isPermaLink="false">awesome-ai-agents:siyuan</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作 (★47.7k) [TypeScript] Source: https://github.com/siyuan-note/siyuan</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#siyuan</comments>
+  </item>
+  <item>
+    <title>LangGraph</title>
+    <link>https://github.com/langchain-ai/langgraph</link>
+    <guid isPermaLink="false">awesome-ai-agents:langgraph</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Low-level orchestration framework for building resilient, stateful, multi-actor language agents with streaming and persistence. (★46.6k) [Python] Source: https://github.com/langchain-ai/langgraph</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#langgraph</comments>
+  </item>
+  <item>
+    <title>Oh My Pi</title>
+    <link>https://github.com/can1357/oh-my-pi</link>
+    <guid isPermaLink="false">awesome-ai-agents:oh-my-pi</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>⌥ Coding agent with the IDE wired in. Built by Stencil Labs. (★41.6k) [TypeScript] Source: https://github.com/can1357/oh-my-pi</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#oh-my-pi</comments>
+  </item>
+  <item>
+    <title>Codewhale</title>
+    <link>https://github.com/codewhale-hq/Codewhale</link>
+    <guid isPermaLink="false">awesome-ai-agents:codewhale</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP &amp; plugins, OS sandboxing, and session receipts. (★41.3k) [Rust] Source: https://github.com/codewhale-hq/Codewhale</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#codewhale</comments>
+  </item>
+  <item>
+    <title>Vibe Trading</title>
+    <link>https://github.com/HKUDS/Vibe-Trading</link>
+    <guid isPermaLink="false">awesome-ai-agents:vibe-trading</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>&quot;Vibe-Trading: Your Personal Trading Agent&quot; (★40.3k) [Python] Source: https://github.com/HKUDS/Vibe-Trading</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#vibe-trading</comments>
+  </item>
+  <item>
+    <title>CopilotKit</title>
+    <link>https://github.com/CopilotKit/CopilotKit</link>
+    <guid isPermaLink="false">awesome-ai-agents:copilotkit</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>The Frontend Stack for Agents &amp; Generative UI. React, Angular, Mobile, Slack, and more. Makers of the AG-UI Protocol (★39.4k) [TypeScript] Source: https://github.com/CopilotKit/CopilotKit</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#copilotkit</comments>
+  </item>
+  <item>
+    <title>QwenPaw</title>
+    <link>https://github.com/agentscope-ai/QwenPaw</link>
+    <guid isPermaLink="false">awesome-ai-agents:qwenpaw</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities. (★38.6k) [Python] Source: https://github.com/agentscope-ai/QwenPaw</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#qwenpaw</comments>
+  </item>
+  <item>
+    <title>freefall</title>
+    <link>https://github.com/walidboulanouar/freefall</link>
+    <guid isPermaLink="false">awesome-ai-agents:freefall</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. (★37.5k) [Python] Source: https://github.com/walidboulanouar/freefall</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#freefall</comments>
+  </item>
+  <item>
+    <title>cua</title>
+    <link>https://github.com/trycua/cua</link>
+    <guid isPermaLink="false">awesome-ai-agents:cua</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation. (★36.6k) [Rust] Source: https://github.com/trycua/cua</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#cua</comments>
+  </item>
+  <item>
+    <title>AionUi</title>
+    <link>https://github.com/iOfficeAI/AionUi</link>
+    <guid isPermaLink="false">awesome-ai-agents:aionui</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Customize your assistants | Team them up｜Star if you like it! (★35k) [TypeScript] Source: https://github.com/iOfficeAI/AionUi</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#aionui</comments>
+  </item>
+  <item>
+    <title>openclaude</title>
+    <link>https://github.com/Twigpine/openclaude</link>
+    <guid isPermaLink="false">awesome-ai-agents:openclaude</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>runs anywhere. uses anything (★34.9k) [TypeScript] Source: https://github.com/Twigpine/openclaude</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#openclaude</comments>
+  </item>
+  <item>
+    <title>OpenCLI</title>
+    <link>https://github.com/jackwener/OpenCLI</link>
+    <guid isPermaLink="false">awesome-ai-agents:opencli</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives. (★33.7k) [JavaScript] Source: https://github.com/jackwener/OpenCLI</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#opencli</comments>
+  </item>
+</channel>
+</rss>

@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Best Cloud, DevOps &amp; Infrastructure (17 Verified) — Awesome MCP Servers</title>
+  <meta name="description" content="Explore 17 live-verified open-source tools in Cloud, DevOps &amp; Infrastructure from Awesome MCP Servers. Checked weekly for dead links and GitHub activity." />
+  <link rel="canonical" href="https://buttercannfly.github.io/awesome/mcp-servers/cloud-devops/" />
+  <link rel="alternate" type="application/rss+xml" title="Awesome MCP Servers RSS" href="https://buttercannfly.github.io/awesome/mcp-servers/feed.xml" />
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Awesome Directories","item":"https://buttercannfly.github.io/awesome/"},{"@type":"ListItem","position":2,"name":"Awesome MCP Servers","item":"https://buttercannfly.github.io/awesome/mcp-servers/"},{"@type":"ListItem","position":3,"name":"Cloud, DevOps & Infrastructure","item":"https://buttercannfly.github.io/awesome/mcp-servers/cloud-devops/"}]},{"@context":"https://schema.org","@type":"CollectionPage","name":"Best Cloud, DevOps & Infrastructure — Awesome MCP Servers","url":"https://buttercannfly.github.io/awesome/mcp-servers/cloud-devops/","description":"17 live-verified open-source projects in Cloud, DevOps & Infrastructure (Awesome MCP Servers).","mainEntity":{"@type":"ItemList","numberOfItems":17,"itemListElement":[{"@type":"ListItem","position":1,"name":"nuclear","url":"https://github.com/nukeop/nuclear"},{"@type":"ListItem","position":2,"name":"Docker Android","url":"https://github.com/budtmo/docker-android"},{"@type":"ListItem","position":3,"name":"Hexstrike Ai","url":"https://github.com/0x4m4/hexstrike-ai"},{"@type":"ListItem","position":4,"name":"spree","url":"https://github.com/spree/spree"},{"@type":"ListItem","position":5,"name":"Nginx Ui","url":"https://github.com/0xJacky/nginx-ui"},{"@type":"ListItem","position":6,"name":"Pal Mcp Server","url":"https://github.com/BeehiveInnovations/pal-mcp-server"},{"@type":"ListItem","position":7,"name":"openshorts","url":"https://github.com/mutonby/openshorts"},{"@type":"ListItem","position":8,"name":"mcp","url":"https://github.com/awslabs/mcp"},{"@type":"ListItem","position":9,"name":"openstatus","url":"https://github.com/openstatusHQ/openstatus"},{"@type":"ListItem","position":10,"name":"Dashboard Icons","url":"https://github.com/homarr-labs/dashboard-icons"},{"@type":"ListItem","position":11,"name":"agentgateway","url":"https://github.com/agentgateway/agentgateway"},{"@type":"ListItem","position":12,"name":"MobileBuildMCP","url":"https://github.com/getsentry/MobileBuildMCP"},{"@type":"ListItem","position":13,"name":"Ghidra Mcp","url":"https://github.com/bethington/ghidra-mcp"},{"@type":"ListItem","position":14,"name":"Cloudflare MCP Server","url":"https://github.com/cloudflare/mcp-server-cloudflare"},{"@type":"ListItem","position":15,"name":"radar","url":"https://github.com/skyhook-io/radar"},{"@type":"ListItem","position":16,"name":"wslmanager","url":"https://github.com/bostrot/wslmanager"},{"@type":"ListItem","position":17,"name":"MikroTik MCP","url":"https://github.com/mikrotik-mcp/mikrotik-mcp"}]}}]</script>
+  <style>
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --accent: #2563eb;
+  --accent-bg: #eff6ff;
+  --chip: #f1f5f9;
+  --green: #047857;
+  --green-bg: rgba(16, 185, 129, 0.14);
+  --amber: #b45309;
+  --amber-bg: rgba(245, 158, 11, 0.12);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b1120;
+    --surface: #111827;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --border: #1e293b;
+    --accent: #60a5fa;
+    --accent-bg: #172554;
+    --chip: #1e293b;
+    --green: #34d399;
+    --green-bg: rgba(16, 185, 129, 0.18);
+    --amber: #fbbf24;
+    --amber-bg: rgba(245, 158, 11, 0.16);
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+  padding-bottom: 84px;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+main { max-width: 1140px; margin: 0 auto; padding: 32px 20px 48px; }
+.nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 22px; font-size: 0.9rem; color: var(--muted); }
+.nav-links { display: flex; flex-wrap: wrap; gap: 14px; }
+header h1 { font-size: clamp(1.65rem, 3vw, 2.25rem); margin: 0 0 10px; letter-spacing: -0.02em; }
+header p { color: var(--muted); margin: 0 0 18px; max-width: 820px; }
+.btn-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+.btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 13px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 0.86rem; font-weight: 500; cursor: pointer; }
+.btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn-star { border-color: #f59e0b; background: var(--amber-bg); color: var(--amber); font-weight: 600; }
+.btn-star:hover { border-color: #d97706; }
+.btn:hover { text-decoration: none; border-color: var(--accent); }
+.mcp-banner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; margin: 16px 0 24px; }
+.mcp-banner code { display: block; background: var(--chip); padding: 6px 10px; border-radius: 6px; margin-top: 6px; overflow-x: auto; max-width: 100%; }
+.flagship-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin: 14px 0 26px; }
+.flagship-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; }
+.flagship-card h3 { margin: 0; font-size: 1rem; }
+.flagship-card h3 a { color: var(--text); }
+.flagship-card p { margin: 0; font-size: 0.83rem; color: var(--muted); flex: 1; }
+.controls { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 10px; }
+.controls input, .controls select {
+  padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--text); font-size: 0.92rem;
+}
+.controls input { flex: 1 1 280px; min-width: 220px; }
+.pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 16px; }
+.pill {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 5px 11px; border-radius: 999px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--muted); font-size: 0.8rem; cursor: pointer;
+}
+.pill.active, .pill:hover { background: var(--accent-bg); border-color: var(--accent); color: var(--accent); text-decoration: none; }
+.grid-dir { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 14px; margin: 18px 0 32px; }
+.dir-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; }
+.dir-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.dir-head h2 { margin: 0; font-size: 1.02rem; }
+.dir-head h2 a { color: var(--text); }
+.badge { font-size: 0.74rem; font-weight: 600; color: var(--accent); background: var(--accent-bg); padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+.badge-verified { font-size: 0.72rem; font-weight: 600; color: var(--green); background: var(--green-bg); padding: 2px 7px; border-radius: 999px; white-space: nowrap; }
+.badge-remote { font-size: 0.72rem; font-weight: 600; color: #7c3aed; background: rgba(124, 58, 237, 0.12); padding: 2px 7px; border-radius: 999px; white-space: nowrap; }
+@media (prefers-color-scheme: dark) {
+  .badge-remote { color: #c4b5fd; background: rgba(124, 58, 237, 0.22); }
+}
+.badge-rising { font-size: 0.72rem; font-weight: 600; color: #c2410c; background: rgba(249, 115, 22, 0.14); padding: 2px 7px; border-radius: 999px; white-space: nowrap; }
+@media (prefers-color-scheme: dark) {
+  .badge-rising { color: #fdba74; background: rgba(249, 115, 22, 0.22); }
+}
+.dir-card p { color: var(--muted); font-size: 0.87rem; margin: 8px 0 12px; }
+.dir-links { display: flex; flex-wrap: wrap; gap: 10px; font-size: 0.8rem; }
+.entry-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; }
+.entry { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; gap: 7px; }
+.entry.verified { border-color: rgba(16, 185, 129, 0.55); box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.16); }
+.entry:target { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-bg); }
+.entry-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.entry h3 { margin: 0; font-size: 0.98rem; line-height: 1.3; }
+.entry h3 a { color: var(--text); }
+.entry p { margin: 0; color: var(--muted); font-size: 0.86rem; flex: 1; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px; font-size: 0.74rem; color: var(--muted); }
+.chip { background: var(--chip); padding: 2px 7px; border-radius: 6px; }
+.card-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
+.mini-btn {
+  padding: 4px 9px; border-radius: 6px; border: 1px solid var(--border);
+  background: var(--bg); color: var(--text); font-size: 0.74rem; font-weight: 500; cursor: pointer;
+}
+.mini-btn:hover { border-color: var(--accent); color: var(--accent); }
+.mini-btn.active { background: var(--accent-bg); border-color: var(--accent); color: var(--accent); }
+.section-title { font-size: 1.24rem; margin: 30px 0 8px; letter-spacing: -0.01em; }
+.count-line { font-size: 0.86rem; color: var(--muted); margin: 0 0 14px; }
+.tools-box { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; margin: 28px 0; }
+.tools-box h2 { margin: 0 0 8px; font-size: 1.1rem; }
+code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.82rem; }
+pre { background: var(--chip); padding: 12px; border-radius: 8px; overflow-x: auto; margin: 10px 0 0; }
+.stack-bar {
+  position: fixed; left: 50%; transform: translateX(-50%); bottom: 14px; z-index: 50;
+  display: none; align-items: center; flex-wrap: wrap; gap: 8px; max-width: calc(100% - 24px);
+  background: var(--surface); border: 1px solid var(--accent); border-radius: 999px;
+  padding: 8px 14px; box-shadow: 0 10px 28px rgba(15, 23, 42, 0.18); font-size: 0.84rem;
+}
+.stack-bar.show { display: flex; }
+footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.84rem; }
+</style>
+</head>
+<body>
+<main>
+  <nav class="nav">
+    <div><a href="../../">All Directories</a> / <a href="../">Awesome MCP Servers</a> / <strong>Cloud, DevOps &amp; Infrastructure</strong></div>
+    <div class="nav-links">
+      <a href="https://github.com/buttercannfly/awesome-mcp-servers">⭐ Star awesome-mcp-servers</a>
+      <a href="../feed.xml">📡 RSS</a>
+      <a href="https://github.com/buttercannfly/awesome-mcp-servers/issues/new?template=submit.yml">Submit Entry</a>
+    </div>
+  </nav>
+  <header>
+    <h1>🔌 Cloud, DevOps &amp; Infrastructure</h1>
+    <p>17 live-verified open-source tools in <strong>Awesome MCP Servers</strong> — sorted by stars, checked weekly for dead links &amp; maintenance activity.</p>
+    <div class="btn-row">
+      <a class="btn btn-star" href="https://github.com/buttercannfly/awesome-mcp-servers">⭐ Star awesome-mcp-servers</a>
+      <a class="btn" href="../">← Full Awesome MCP Servers</a>
+      <a class="btn" href="../feed.xml">📡 RSS Feed</a>
+    </div>
+  </header>
+
+  <div class="pills"><a class="pill" href="../">All (175)</a>
+<a class="pill" href="../browser-web/">Browser &amp; Web Automation (30)</a>
+<a class="pill" href="../developer-tools/">Developer Tools &amp; Code (18)</a>
+<a class="pill" href="../databases-storage/">Databases &amp; Storage (19)</a>
+<a class="pill" href="../search-knowledge/">Search, RAG &amp; Knowledge (24)</a>
+<a class="pill" href="../productivity-apps/">Productivity &amp; SaaS Integrations (7)</a>
+<a class="pill active" href="../cloud-devops/">Cloud, DevOps &amp; Infrastructure (17)</a>
+<a class="pill" href="../remote-mcp/">Remote &amp; Hosted MCP Servers (32)</a>
+<a class="pill" href="../clients-sdks/">MCP Clients, Gateways &amp; SDKs (20)</a>
+<a class="pill" href="../other/">Other MCP Servers &amp; Tools (8)</a></div>
+  <div class="controls">
+    <input id="q" type="search" placeholder="Filter Cloud, DevOps &amp; Infrastructure..." />
+    <select id="sortBy">
+      <option value="stars">Sort: Stars</option>
+      <option value="added">Sort: Recently added</option>
+      <option value="rising">Sort: 7d Rising</option>
+      <option value="pushed">Sort: Recently updated</option>
+      <option value="name">Sort: Name</option>
+    </select>
+  </div>
+  <div id="quickFilters" class="pills">
+    <button class="pill active" type="button" data-quick="all">All</button>
+    <button class="pill" type="button" data-quick="remote">🌐 Remote / Hosted</button>
+    <button class="pill" type="button" data-quick="oss">💻 Open Source</button>
+    <button class="pill" type="button" data-quick="new">🆕 Added ≤7d</button>
+  </div>
+  <p id="status" class="count-line">17 live-verified entries.</p>
+  <section id="list" class="entry-list"><article class="entry" id="nuclear" data-dir="awesome-mcp-servers" data-cat="cloud-devops" data-remote="0" data-oss="1" data-rising="0" data-stars="19204" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-20" data-name="nuclear" data-search="nuclear streaming music player that finds free music for you desktop-app linux mac mcp typescript cloud-devops">
+      <div class="entry-top">
+        <h3><a href="https://github.com/nukeop/nuclear" rel="noopener">nuclear</a></h3>
+        <span class="badge">★19.2k</span>
+      </div>
+      <p>Streaming music player that finds free music for you</p>
+      <div class="meta"><span class="chip">TypeScript</span><span class="chip">AGPL-3.0</span><span class="chip">#desktop-app</span><span class="chip">#linux</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="nuclear" data-stack-name="nuclear" data-stack-url="https://github.com/nukeop/nuclear" data-stack-dir="Awesome MCP Servers">+ Stack</button></div>
+    </article>
+<article class="entry" id="docker-android" data-dir="awesome-mcp-servers" data-cat="cloud-devops" data-remote="0" data-oss="1" data-rising="0" data-stars="16324" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="docker android" data-search="docker android android in docker solution with novnc supported, video recording, mcp server and ai-agent ai-agent android android-emulator aws python cloud-devops">
+      <div class="entry-top">
+        <h3><a href="https://github.com/budtmo/docker-android" rel="noopener">Docker Android</a></h3>
+        <span class="badge">★16.3k</span>
+      </div>
+      <p>Android in docker solution with noVNC supported, video recording, mcp server and AI-agent</p>
+      <div class="meta"><span class="chip">Python</span><span class="chip">#ai-agent</span><span class="chip">#android</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="docker-android" data-stack-name="Docker Android" data-stack-url="https://github.com/budtmo/docker-android" data-stack-dir="Awesome MCP Servers">+ Stack</button></div>
+    </article>
+<article class="entry" id="hexstrike-ai" data-dir="awesome-mcp-servers" data-cat="cloud-devops" data-remote="0" data-oss="1" data-rising="0" data-stars="16218" data-verified="0" data-added="2026-12-19" data-pushed="2026-08-03" data-name="hexstrike ai" data-search="hexstrike ai hexstrike ai mcp agents is an advanced mcp server that lets ai agents (claude, gpt, copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation,... 0x4m4 ai ai-agents ai-cybersecurity python cloud-devops">
+      <div class="entry-top">
+        <h3><a href="https://github.com/0x4m4/hexstrike-ai" rel="noopener">Hexstrike Ai</a></h3>
+        <span class="badge">★16.2k</span>
+      </div>
+      <p>HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation,...</p>
+      <div class="meta"><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#0x4m4</span><span class="chip">#ai</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="hexstrike-ai" data-stack-name="Hexstrike Ai" data-stack-url="https://github.com/0x4m4/hexstrike-ai" data-stack-dir="Awesome MCP Servers">+ Stack</button></div>
+    </article>
+<article class="entry" id="spree" data-dir="awesome-mcp-servers" data-cat="cloud-devops" data-remote="0" data-oss="1" data-rising="0" data-stars="15897" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-19" data-name="spree" data-search="spree open source platform for dtc, b2b commerce, marketplaces &amp; omnichannel. rest apis, typescript sdks, and production-ready next.js storefront. self-host it. own your data. no vendor lock-in. zero platform fees. ai-agents b2b-commerce docker e-commerce ruby cloud-devops">
+      <div class="entry-top">
+        <h3><a href="https://github.com/spree/spree" rel="noopener">spree</a></h3>
+        <span class="badge">★15.9k</span>
+      </div>
+      <p>Open Source Platform for DTC, B2B Commerce, Marketplaces &amp; Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.</p>
+      <div class="meta"><span class="chip">Ruby</span><span class="chip">BSD-3-Clause</span><span class="chip">#ai-agents</span><span class="chip">#b2b-commerce</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="spree" data-stack-name="spree" data-stack-url="https://github.com/spree/spree" data-stack-dir="Awesome MCP Servers">+ Stack</button></div>
+    </article>
+<article class="entry" id="nginx-ui" data-dir="awesome-mcp-servers" data-cat="cloud-devops" data-remote="0" data-oss="1" data-rising="0" data-stars="11969" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-19" data-name="nginx ui" data-search="nginx ui yet another webui for nginx code-completion copilot cron docker go cloud-devops">
+      <div class="entry-top">
+        <h3><a href="https://github.com/0xJacky/nginx-ui" rel="noopener">Nginx Ui</a></h3>
+        <span class="badge">★12k</span>
+      </div>
+      <p>Yet another WebUI for Nginx</p>
+      <div class="meta"><span class="chip">Go</span><span class="chip">AGPL-3.0</span><span class="chip">#code-completion</span><span class="chip">#copilot</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="nginx-ui" data-stack-name="Nginx Ui" data-stack-url="https://github.com/0xJacky/nginx-ui" data-stack-dir="Awesome MCP Servers">+ Stack</button></div>
+    </article>
+<article class="entry" id="pal-mcp-server" data-dir="awesome-mcp-servers" data-cat="cloud-devops" data-remote="0" data-oss="1" data-rising="0" data-stars="11928" data-verified="0" data-added="2026-12-19" data-pushed="2026-11-23" data-name="pal mcp server" data-search="pal mcp server the power of claude code / geminicli / codexcli + [gemini / openai / openrouter / azure / grok / ollama / custom model / all of the above] working as one.  python cloud-devops">
+      <div class="entry-top">
+        <h3><a href="https://github.com/BeehiveInnovations/pal-mcp-server" rel="noopener">Pal Mcp Server</a></h3>
+        <span class="badge">★11.9k</span>
+      </div>
+      <p>The power of Claude Code / GeminiCLI / CodexCLI + [Gemini / OpenAI / OpenRouter / Azure / Grok / Ollama / Custom Model / All Of The Above] working as one.</p>
+      <div class="meta"><span class="chip">Python</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="pal-mcp-server" data-stack-name="Pal Mcp Server" data-stack-url="https://github.com/BeehiveInnovations/pal-mcp-server" data-stack-dir="Awesome MCP Servers">+ Stack</button></div>
+    </article>
+<article class="entry" id="openshorts" data-dir="awesome-mcp-servers" data-cat="cloud-devops" data-remote="0" data-oss="1" data-rising="0" data-stars="10736" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-20" data-name="openshorts" data-search="openshorts open source ai clip generator: turns long videos into viral 9:16 shorts with ai moment detection, face tracking, subtitles and dubbing. self-host free with docker (mit), or use the cloud with gpu speed from $12/mo.... agent-skills ai-clip-generator ai-clipping ai-video-editor python cloud-devops">
+      <div class="entry-top">
+        <h3><a href="https://github.com/mutonby/openshorts" rel="noopener">openshorts</a></h3>
+        <span class="badge">★10.7k</span>
+      </div>
+      <p>Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo....</p>
+      <div class="meta"><span class="chip">Python</span><span class="chip">MIT</span><span class="chip">#agent-skills</span><span class="chip">#ai-clip-generator</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="openshorts" data-stack-name="openshorts" data-stack-url="https://github.com/mutonby/openshorts" data-stack-dir="Awesome MCP Servers">+ Stack</button></div>
+    </article>
+<article class="entry" id="mcp" data-dir="awesome-mcp-servers" data-cat="cloud-devops" data-remote="0" data-oss="1" data-rising="0" data-stars="10049" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="mcp" data-search="mcp open source mcp servers for aws aws mcp mcp-client mcp-clients python cloud-devops">
+      <div class="entry-top">
+        <h3><a href="https://github.com/awslabs/mcp" rel="noopener">mcp</a></h3>
+        <span class="badge">★10k</span>
+      </div>
+      <p>Open source MCP Servers for AWS</p>
+      <div class="meta"><span class="chip">Python</span><span class="chip">Apache-2.0</span><span class="chip">#aws</span><span class="chip">#mcp</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="mcp" data-stack-name="mcp" data-stack-url="https://github.com/awslabs/mcp" data-stack-dir="Awesome MCP Servers">+ Stack</button></div>
+    </article>
+<article class="entry" id="openstatus" data-dir="awesome-mcp-servers" data-cat="cloud-devops" data-remote="0" data-oss="1" data-rising="0" data-stars="9322" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-19" data-name="openstatus" data-search="openstatus open-source status page, incident response and uptime monitoring alerting incident-management mcp mcp-server typescript cloud-devops">
+      <div class="entry-top">
+        <h3><a href="https://github.com/openstatusHQ/openstatus" rel="noopener">openstatus</a></h3>
+        <span class="badge">★9.3k</span>
+      </div>
+      <p>Open-source status page, incident response and uptime monitoring</p>
+      <div class="meta"><span class="chip">TypeScript</span><span class="chip">AGPL-3.0</span><span class="chip">#alerting</span><span class="chip">#incident-management</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="openstatus" data-stack-name="openstatus" data-stack-url="https://github.com/openstatusHQ/openstatus" data-stack-dir="Awesome MCP Servers">+ Stack</button></div>
+    </article>
+<article class="entry" id="dashboard-icons" data-dir="awesome-mcp-servers" data-cat="cloud-devops" data-remote="0" data-oss="1" data-rising="0" data-stars="9296" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-02" data-name="dashboard icons" data-search="dashboard icons 3,400+ curated icons and logos for dashboards and ai agents. svg, png and webp on a free cdn, plus an mcp server for claude code, codex, chatgpt, cursor, hermes and openclaw. ai-agents claude-code codex dashboard typescript cloud-devops">
+      <div class="entry-top">
+        <h3><a href="https://github.com/homarr-labs/dashboard-icons" rel="noopener">Dashboard Icons</a></h3>
+        <span class="badge">★9.3k</span>
+      </div>
+      <p>3,400+ curated icons and logos for dashboards and AI agents. SVG, PNG and WEBP on a free CDN, plus an MCP server for Claude Code, Codex, ChatGPT, Cursor, Hermes and OpenClaw.</p>
+      <div class="meta"><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#ai-agents</span><span class="chip">#claude-code</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="dashboard-icons" data-stack-name="Dashboard Icons" data-stack-url="https://github.com/homarr-labs/dashboard-icons" data-stack-dir="Awesome MCP Servers">+ Stack</button></div>
+    </article>
+<article class="entry" id="agentgateway" data-dir="awesome-mcp-servers" data-cat="cloud-devops" data-remote="0" data-oss="1" data-rising="0" data-stars="6924" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-19" data-name="agentgateway" data-search="agentgateway next generation agentic proxy for ai agents and mcp servers agents ai ai-gateway api-gateway rust cloud-devops">
+      <div class="entry-top">
+        <h3><a href="https://github.com/agentgateway/agentgateway" rel="noopener">agentgateway</a></h3>
+        <span class="badge">★6.9k</span>
+      </div>
+      <p>Next Generation Agentic Proxy for AI Agents and MCP servers</p>
+      <div class="meta"><span class="chip">Rust</span><span class="chip">Apache-2.0</span><span class="chip">#agents</span><span class="chip">#ai</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="agentgateway" data-stack-name="agentgateway" data-stack-url="https://github.com/agentgateway/agentgateway" data-stack-dir="Awesome MCP Servers">+ Stack</button></div>
+    </article>
+<article class="entry" id="mobilebuildmcp" data-dir="awesome-mcp-servers" data-cat="cloud-devops" data-remote="0" data-oss="1" data-rising="0" data-stars="6678" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-17" data-name="mobilebuildmcp" data-search="mobilebuildmcp a model context protocol (mcp) server and cli that provides tools for agent use when working on ios and macos projects. mcp mcp-server model-context-protocol model-context-protocol-s typescript cloud-devops">
+      <div class="entry-top">
+        <h3><a href="https://github.com/getsentry/MobileBuildMCP" rel="noopener">MobileBuildMCP</a></h3>
+        <span class="badge">★6.7k</span>
+      </div>
+      <p>A Model Context Protocol (MCP) server and CLI that provides tools for agent use when working on iOS and macOS projects.</p>
+      <div class="meta"><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#mcp</span><span class="chip">#mcp-server</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="mobilebuildmcp" data-stack-name="MobileBuildMCP" data-stack-url="https://github.com/getsentry/MobileBuildMCP" data-stack-dir="Awesome MCP Servers">+ Stack</button></div>
+    </article>
+<article class="entry" id="ghidra-mcp" data-dir="awesome-mcp-servers" data-cat="cloud-devops" data-remote="0" data-oss="1" data-rising="0" data-stars="6540" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-18" data-name="ghidra mcp" data-search="ghidra mcp ghidra mcp server — 200+ mcp tools for ai-powered reverse engineering. gui plugin + headless server, lazy tool loading, convention enforcement, batch operations, ghidra server integration, and docker deployment. ai binary-analysis ghidra ghidra-extension java cloud-devops">
+      <div class="entry-top">
+        <h3><a href="https://github.com/bethington/ghidra-mcp" rel="noopener">Ghidra Mcp</a></h3>
+        <span class="badge">★6.5k</span>
+      </div>
+      <p>Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy tool loading, convention enforcement, batch operations, Ghidra Server integration, and Docker deployment.</p>
+      <div class="meta"><span class="chip">Java</span><span class="chip">Apache-2.0</span><span class="chip">#ai</span><span class="chip">#binary-analysis</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="ghidra-mcp" data-stack-name="Ghidra Mcp" data-stack-url="https://github.com/bethington/ghidra-mcp" data-stack-dir="Awesome MCP Servers">+ Stack</button></div>
+    </article>
+<article class="entry" id="cloudflare-mcp-server" data-dir="awesome-mcp-servers" data-cat="cloud-devops" data-remote="0" data-oss="1" data-rising="0" data-stars="4552" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-21" data-name="cloudflare mcp server" data-search="cloudflare mcp server mcp servers for managing cloudflare workers, kv, r2, d1, dns, and observability directly from ai agents. mcp cloudflare workers typescript cloud-devops">
+      <div class="entry-top">
+        <h3><a href="https://github.com/cloudflare/mcp-server-cloudflare" rel="noopener">Cloudflare MCP Server</a></h3>
+        <span class="badge">★4.6k</span>
+      </div>
+      <p>MCP servers for managing Cloudflare Workers, KV, R2, D1, DNS, and observability directly from AI agents.</p>
+      <div class="meta"><span class="chip">TypeScript</span><span class="chip">Apache-2.0</span><span class="chip">#mcp</span><span class="chip">#cloudflare</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="cloudflare-mcp-server" data-stack-name="Cloudflare MCP Server" data-stack-url="https://github.com/cloudflare/mcp-server-cloudflare" data-stack-dir="Awesome MCP Servers">+ Stack</button></div>
+    </article>
+<article class="entry" id="radar" data-dir="awesome-mcp-servers" data-cat="cloud-devops" data-remote="0" data-oss="1" data-rising="0" data-stars="4490" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-19" data-name="radar" data-search="radar the missing open-source kubernetes ui with a built-in mcp server for ai agents. see what&#39;s broken, why, and what changed. issues, topology, event timeline, helm, gitops, live service traffic, and cluster audits - all... ai-agents argocd cloud-native fluxcd go cloud-devops">
+      <div class="entry-top">
+        <h3><a href="https://github.com/skyhook-io/radar" rel="noopener">radar</a></h3>
+        <span class="badge">★4.5k</span>
+      </div>
+      <p>The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what&#39;s broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all...</p>
+      <div class="meta"><span class="chip">Go</span><span class="chip">Apache-2.0</span><span class="chip">#ai-agents</span><span class="chip">#argocd</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="radar" data-stack-name="radar" data-stack-url="https://github.com/skyhook-io/radar" data-stack-dir="Awesome MCP Servers">+ Stack</button></div>
+    </article>
+<article class="entry" id="wslmanager" data-dir="awesome-mcp-servers" data-cat="cloud-devops" data-remote="0" data-oss="1" data-rising="0" data-stars="4104" data-verified="0" data-added="2026-12-19" data-pushed="2026-12-18" data-name="wslmanager" data-search="wslmanager gui for the windows subsystem for linux — and native linux/macos vms on mac. install, back up, move and configure distros without cli flags; ai assistant with tools, mcp server for agents, remote wsl over ssh. ai developer-tools docker flutter dart cloud-devops">
+      <div class="entry-top">
+        <h3><a href="https://github.com/bostrot/wslmanager" rel="noopener">wslmanager</a></h3>
+        <span class="badge">★4.1k</span>
+      </div>
+      <p>GUI for the Windows Subsystem for Linux — and native Linux/macOS VMs on Mac. Install, back up, move and configure distros without CLI flags; AI assistant with tools, MCP server for agents, remote WSL over SSH.</p>
+      <div class="meta"><span class="chip">Dart</span><span class="chip">#ai</span><span class="chip">#developer-tools</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="wslmanager" data-stack-name="wslmanager" data-stack-url="https://github.com/bostrot/wslmanager" data-stack-dir="Awesome MCP Servers">+ Stack</button></div>
+    </article>
+<article class="entry" id="mikrotik-mcp" data-dir="awesome-mcp-servers" data-cat="cloud-devops" data-remote="0" data-oss="1" data-rising="0" data-stars="40" data-verified="0" data-added="2026-12-22" data-pushed="2026-12-22" data-name="mikrotik mcp" data-search="mikrotik mcp test routeros firewall rules against an offline export, compare configuration snapshots and manage mikrotik routers over ssh from an mcp client. mikrotik routeros network-automation firewall bun typescript cloud-devops">
+      <div class="entry-top">
+        <h3><a href="https://github.com/mikrotik-mcp/mikrotik-mcp" rel="noopener">MikroTik MCP</a></h3>
+        <span class="badge">★40</span>
+      </div>
+      <p>Test RouterOS firewall rules against an offline export, compare configuration snapshots and manage MikroTik routers over SSH from an MCP client.</p>
+      <div class="meta"><span class="chip">TypeScript</span><span class="chip">MIT</span><span class="chip">#mikrotik</span><span class="chip">#routeros</span></div>
+      <div class="card-actions"><button class="mini-btn" type="button" data-stack-slug="mikrotik-mcp" data-stack-name="MikroTik MCP" data-stack-url="https://github.com/mikrotik-mcp/mikrotik-mcp" data-stack-dir="Awesome MCP Servers">+ Stack</button></div>
+    </article></section>
+
+  <footer>
+    Part of <a href="../../">buttercannfly/awesome</a> · <a href="../">Awesome MCP Servers</a> · Updated 2026-12-22
+  </footer>
+</main>
+<div id="stackBar" class="stack-bar" role="region" aria-label="My Stack">
+  <strong>My Stack:</strong> <span id="stackCount">0 saved</span>
+  <button id="copyStackLink" class="mini-btn" type="button">Share Link</button>
+  <button id="copyStackMd" class="mini-btn" type="button">Copy Markdown</button>
+  <button id="clearStack" class="mini-btn" type="button">Clear</button>
+</div>
+<script>
+(function(){
+  const STACK_KEY = 'awesome_my_stack_v1';
+  const bar = document.getElementById('stackBar');
+  const barCount = document.getElementById('stackCount');
+
+  function loadStack(){
+    try { return JSON.parse(localStorage.getItem(STACK_KEY) || '[]'); } catch { return []; }
+  }
+  function saveStack(list){
+    try { localStorage.setItem(STACK_KEY, JSON.stringify(list)); } catch {}
+  }
+  function flashText(btn, label){
+    const prev = btn.textContent;
+    btn.textContent = label;
+    setTimeout(() => { btn.textContent = prev; }, 1400);
+  }
+  async function copyText(text, btn, okLabel){
+    try {
+      await navigator.clipboard.writeText(text);
+      if (btn) flashText(btn, okLabel || 'Copied!');
+    } catch {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); if (btn) flashText(btn, okLabel || 'Copied!'); } catch {}
+      document.body.removeChild(ta);
+    }
+  }
+  function syncStackUI(){
+    const list = loadStack();
+    const slugs = new Set(list.map(x => x.slug));
+    for (const btn of document.querySelectorAll('[data-stack-slug]')) {
+      const inStack = slugs.has(btn.dataset.stackSlug);
+      btn.classList.toggle('active', inStack);
+      btn.textContent = inStack ? '✓ Stacked' : '+ Stack';
+    }
+    if (bar && barCount) {
+      barCount.textContent = list.length + ' saved';
+      bar.classList.toggle('show', list.length > 0);
+    }
+  }
+
+  document.addEventListener('click', (e) => {
+    const copyBtn = e.target.closest('[data-copy]');
+    if (copyBtn) {
+      copyText(copyBtn.dataset.copy, copyBtn, '✓ Copied');
+      return;
+    }
+    const mcpBtn = e.target.closest('[data-mcp-slug]');
+    if (mcpBtn) {
+      const slug = mcpBtn.dataset.mcpSlug;
+      const url = mcpBtn.dataset.mcpUrl;
+      const isRemote = mcpBtn.dataset.mcpRemote === '1';
+      const snippet = isRemote
+        ? 'claude mcp add --transport http ' + slug + ' ' + url
+        : JSON.stringify({ mcpServers: { [slug]: { url } } }, null, 2);
+      copyText(snippet, mcpBtn, isRemote ? '✓ Copied CLI' : '✓ Copied Config');
+      return;
+    }
+    const stackBtn = e.target.closest('[data-stack-slug]');
+    if (stackBtn) {
+      const slug = stackBtn.dataset.stackSlug;
+      const list = loadStack();
+      const idx = list.findIndex(x => x.slug === slug);
+      if (idx >= 0) {
+        list.splice(idx, 1);
+      } else {
+        list.push({
+          slug,
+          name: stackBtn.dataset.stackName || slug,
+          url: stackBtn.dataset.stackUrl || '',
+          dir: stackBtn.dataset.stackDir || '',
+        });
+      }
+      saveStack(list);
+      syncStackUI();
+      return;
+    }
+    if (e.target.closest('#copyStackMd')) {
+      const list = loadStack();
+      const md = '## My Open-Source Stack\n\n' + list.map(x => '- [' + x.name + '](' + x.url + ') (' + x.dir + ')').join('\n') + '\n\n_Curated via https://buttercannfly.github.io/awesome/_';
+      copyText(md, e.target.closest('#copyStackMd'), '✓ Copied MD');
+      return;
+    }
+    if (e.target.closest('#copyStackLink')) {
+      const list = loadStack();
+      const shareUrl = 'https://buttercannfly.github.io/awesome/?stack=' + encodeURIComponent(list.map(x => x.slug).join(','));
+      copyText(shareUrl, e.target.closest('#copyStackLink'), '✓ Copied Link');
+      return;
+    }
+    if (e.target.closest('#clearStack')) {
+      saveStack([]);
+      syncStackUI();
+    }
+  });
+
+  syncStackUI();
+  window.__awesomeSyncStackUI = syncStackUI;
+})();
+</script>
+<script>
+(function(){
+  const qEl = document.getElementById('q');
+  const sortEl = document.getElementById('sortBy');
+  const quickEl = document.getElementById('quickFilters');
+  const dirEl = document.getElementById('dirSelect');
+  const listEl = document.getElementById('list');
+  const statusEl = document.getElementById('status');
+  if (!listEl) return;
+  const items = Array.from(listEl.children);
+  const weekCutoff = new Date(Date.now() - 7 * 86400000).toISOString().slice(0, 10);
+  let activeQuick = 'all';
+
+  function update(){
+    const q = qEl ? qEl.value.trim().toLowerCase() : '';
+    const tokens = q ? q.split(/\s+/).filter(Boolean) : [];
+    const sort = sortEl ? sortEl.value : 'stars';
+    const dirVal = dirEl ? dirEl.value : '';
+    let shown = 0;
+
+    const sorted = items.slice().sort((a,b) => {
+      if (sort === 'added') {
+        const ad = String(b.dataset.added||'').localeCompare(String(a.dataset.added||''));
+        if (ad !== 0) return ad;
+        return Number(b.dataset.stars||-1) - Number(a.dataset.stars||-1);
+      }
+      if (sort === 'rising') {
+        const rd = Number(b.dataset.rising||0) - Number(a.dataset.rising||0);
+        if (rd !== 0) return rd;
+        return String(b.dataset.pushed||'').localeCompare(String(a.dataset.pushed||''));
+      }
+      if (sort === 'pushed') return String(b.dataset.pushed||'').localeCompare(String(a.dataset.pushed||''));
+      if (sort === 'name') return String(a.dataset.name||'').localeCompare(String(b.dataset.name||''));
+      const bv = Number(b.dataset.verified||0);
+      const av = Number(a.dataset.verified||0);
+      if (bv !== av) return bv - av;
+      return Number(b.dataset.stars||-1) - Number(a.dataset.stars||-1);
+    });
+
+    for (const el of sorted) {
+      const dirOk = !dirVal || el.dataset.dir === dirVal;
+      let qkOk = true;
+      if (activeQuick === 'remote') qkOk = el.dataset.remote === '1';
+      else if (activeQuick === 'oss') qkOk = el.dataset.oss === '1';
+      else if (activeQuick === 'new') qkOk = (el.dataset.added || '') >= weekCutoff;
+      else if (activeQuick === 'rising') qkOk = Number(el.dataset.rising || 0) > 0;
+      const hay = el.dataset.search || '';
+      const qOk = tokens.every(t => hay.includes(t));
+      const vis = dirOk && qkOk && qOk;
+      el.style.display = vis ? '' : 'none';
+      if (vis) shown++;
+      listEl.appendChild(el);
+    }
+    if (statusEl) statusEl.textContent = 'Showing ' + shown + ' of ' + items.length + ' live-verified entries.';
+  }
+
+  if (qEl) qEl.addEventListener('input', update);
+  if (sortEl) sortEl.addEventListener('change', update);
+  if (dirEl) dirEl.addEventListener('change', update);
+  if (quickEl) {
+    quickEl.addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-quick]');
+      if (!btn) return;
+      activeQuick = btn.dataset.quick || 'all';
+      for (const b of quickEl.querySelectorAll('button[data-quick]')) b.classList.toggle('active', b === btn);
+      update();
+    });
+  }
+  const initQ = new URLSearchParams(location.search).get('q');
+  if (initQ && qEl) { qEl.value = initQ; update(); }
+})();
+</script>
+</body>
+</html>
