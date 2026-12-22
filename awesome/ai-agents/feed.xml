@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/ai-agents/</link>
   <description>Live-verified directory of autonomous AI agents, browser-use runtimes &amp; multi-agent frameworks — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 22 Dec 2026 13:54:59 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 23:00:01 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-agents/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>WorldMoney Board</title>
@@ -24,6 +24,15 @@
     <category>Awesome AI Agents</category>
     <description>AI sales development agent for cold email. Researches prospects, drafts personalised sequences and manages mailbox warm-up and health. Has a REST API, a CLI and MCP servers. Source: https://firstsales.io</description>
     <comments>https://buttercannfly.github.io/awesome/ai-agents/#firstsales</comments>
+  </item>
+  <item>
+    <title>Mooncatcher Wire</title>
+    <link>https://www.mooncatcherwire.com/agents/</link>
+    <guid isPermaLink="false">awesome-ai-agents:mooncatcher-wire</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Free live crypto news wire for AI agents: stories ranked by market impact, with search, topic pages, a daily digest and a read-only MCP server, no API key. Source: https://www.mooncatcherwire.com/agents/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#mooncatcher-wire</comments>
   </item>
   <item>
     <title>PTALK Voice Hardware Agents</title>
@@ -267,15 +276,6 @@
     <category>Awesome AI Agents</category>
     <description>runs anywhere. uses anything (★34.9k) [TypeScript] Source: https://github.com/Twigpine/openclaude</description>
     <comments>https://buttercannfly.github.io/awesome/ai-agents/#openclaude</comments>
-  </item>
-  <item>
-    <title>OpenCLI</title>
-    <link>https://github.com/jackwener/OpenCLI</link>
-    <guid isPermaLink="false">awesome-ai-agents:opencli</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Agents</category>
-    <description>Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives. (★33.7k) [JavaScript] Source: https://github.com/jackwener/OpenCLI</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-agents/#opencli</comments>
   </item>
 </channel>
 </rss>

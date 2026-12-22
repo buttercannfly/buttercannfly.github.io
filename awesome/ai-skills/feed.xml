@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/ai-skills/</link>
   <description>Live-verified directory of cross-platform SKILL.md agent skills for Claude Code, Codex, Cursor &amp; Copilot — weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 22 Dec 2026 13:54:59 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 23:00:01 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-skills/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>OrkasVideoStudio Composition Design Review</title>
+    <link>https://github.com/Orkas-AI/Orkas-VideoStudio/tree/main/packages/skills/composition-design-review</link>
+    <guid isPermaLink="false">awesome-ai-skills:orkasvideostudio-composition-design-review</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>An OrkasVideoStudio agent skill for reviewing video drafts and previews. Inspect the snapshot frame index, open flagged frames at full size and return actionable repair notes. (★740) [TypeScript] Source: https://github.com/Orkas-AI/Orkas-VideoStudio/tree/main/packages/skills/composition-design-review</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#orkasvideostudio-composition-design-review</comments>
+  </item>
   <item>
     <title>BeReach LinkedIn Prospecting Skills</title>
     <link>https://github.com/bereach-ai/linkedin-prospecting-skills</link>
@@ -15,6 +24,15 @@
     <category>Awesome AI Skills</category>
     <description>6 Claude skills for LinkedIn prospecting and cold email: find the right people, sort them into personas, learn your voice, write invitations, first messages and follow-ups, measure acceptance and replies at 7 days. (★9) Source: https://github.com/bereach-ai/linkedin-prospecting-skills</description>
     <comments>https://buttercannfly.github.io/awesome/ai-skills/#bereach-linkedin-prospecting-skills</comments>
+  </item>
+  <item>
+    <title>Maestro Ad Library Skill</title>
+    <link>https://library.maestrogtm.com/skill.md</link>
+    <guid isPermaLink="false">awesome-ai-skills:maestro-ad-library-skill</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>A SKILL.md guide for researching competitor ads with Maestro’s MCP server. It covers finding creative examples, comparing landing pages and using video transcripts in briefs. Source: https://library.maestrogtm.com/skill.md</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#maestro-ad-library-skill</comments>
   </item>
   <item>
     <title>MartLLM Agent Skills</title>
@@ -258,24 +276,6 @@
     <category>Awesome AI Skills</category>
     <description>A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today! (★46.7k) [TypeScript] Source: https://github.com/reactive-resume/reactive-resume</description>
     <comments>https://buttercannfly.github.io/awesome/ai-skills/#reactive-resume</comments>
-  </item>
-  <item>
-    <title>skills</title>
-    <link>https://github.com/vercel-labs/skills</link>
-    <guid isPermaLink="false">awesome-ai-skills:skills-vercel-labs</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Skills</category>
-    <description>The open agent skills tool - npx skills (★44.5k) [TypeScript] Source: https://github.com/vercel-labs/skills</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-skills/#skills-vercel-labs</comments>
-  </item>
-  <item>
-    <title>agents</title>
-    <link>https://github.com/wshobson/agents</link>
-    <guid isPermaLink="false">awesome-ai-skills:agents</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Skills</category>
-    <description>Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals. (★44k) [Python] Source: https://github.com/wshobson/agents</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-skills/#agents</comments>
   </item>
 </channel>
 </rss>

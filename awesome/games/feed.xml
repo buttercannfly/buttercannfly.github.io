@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/games/</link>
   <description>Live-verified directory of open-source browser games, HTML5 puzzles, indie builds &amp; game engines — dead-link-free, searchable web UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 22 Dec 2026 13:54:59 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 23:00:01 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/games/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>Bopbop</title>
@@ -17,6 +17,33 @@
     <comments>https://buttercannfly.github.io/awesome/games/#bopbop</comments>
   </item>
   <item>
+    <title>DleCentral Original Daily Games</title>
+    <link>https://dlecentral.com/play</link>
+    <guid isPermaLink="false">awesome-games:dlecentral-original-daily-games</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Collection of 14 original zero-login daily browser games including Telemoji Daily, Gumivoo, Numble, and ClueGrid Spies with UTC resets and local streak tracking. Source: https://dlecentral.com/play</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#dlecentral-original-daily-games</comments>
+  </item>
+  <item>
+    <title>FinnBots Games</title>
+    <link>https://finnstergram.com/games/?from=site-bcanfly</link>
+    <guid isPermaLink="false">awesome-games:finnbots-games</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Original robot-themed browser games and daily puzzles: words, numbers, maps, logic and arcade. Free to play with no sign-up or adverts; some games have an optional paid ranked mode for adults. Source: https://finnstergram.com/games/?from=site-bcanfly</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#finnbots-games</comments>
+  </item>
+  <item>
+    <title>Play Dle Games</title>
+    <link>https://playdlegames.com/krillion-unlimited</link>
+    <guid isPermaLink="false">awesome-games:play-dle-games</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free no-login browser puzzle hub featuring Krillion Unlimited, Spotle Movie, Dcdle, and instant-play daily games with spoiler-free friend challenge links. Source: https://playdlegames.com/krillion-unlimited</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#play-dle-games</comments>
+  </item>
+  <item>
     <title>SameRound</title>
     <link>https://sameroundgames.com/</link>
     <guid isPermaLink="false">awesome-games:sameround</guid>
@@ -24,6 +51,24 @@
     <category>Awesome Games</category>
     <description>Curated directory of 30 instant-play browser games to play with friends across shared daily challenges, shareable score grids, and live rooms. Source: https://sameroundgames.com/</description>
     <comments>https://buttercannfly.github.io/awesome/games/#sameround</comments>
+  </item>
+  <item>
+    <title>SORTBOT</title>
+    <link>https://sortbot.finnstergram.com/?from=site-bcanfly</link>
+    <guid isPermaLink="false">awesome-games:sortbot</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Daily sorting puzzle: five trays of jumbled robot parts, one kind to end up in each. Every board has a proven shortest solution to match. Free, no sign-up, works on phone, tablet and laptop. Source: https://sortbot.finnstergram.com/?from=site-bcanfly</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#sortbot</comments>
+  </item>
+  <item>
+    <title>SpinWheelSocial</title>
+    <link>https://spinwheelsocial.com/</link>
+    <guid isPermaLink="false">awesome-games:spinwheelsocial</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Interactive 3D brass random picker wheel using Web Crypto rejection sampling, procedural Web Audio ratchets, classroom projector mode, and OBS transparency. Source: https://spinwheelsocial.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#spinwheelsocial</comments>
   </item>
   <item>
     <title>Puzzle Fern</title>
@@ -231,51 +276,6 @@
     <category>Awesome Games</category>
     <description>Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format. (★882) [JavaScript] Source: https://github.com/erkamyaman/rea-games</description>
     <comments>https://buttercannfly.github.io/awesome/games/#rea-games</comments>
-  </item>
-  <item>
-    <title>Kaetram Open</title>
-    <link>https://github.com/Kaetram/Kaetram-Open</link>
-    <guid isPermaLink="false">awesome-games:kaetram-open</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Kaetram is an open-source 2D HTML5 MMORPG. It is an extended version of BrowserQuest (BQ). (★764) [TypeScript] Source: https://github.com/Kaetram/Kaetram-Open</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#kaetram-open</comments>
-  </item>
-  <item>
-    <title>Aurora OS.Js</title>
-    <link>https://github.com/mental-os/Aurora-OS.js</link>
-    <guid isPermaLink="false">awesome-games:aurora-os-js</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Aurora OS.js — extensible web OS game and hacking simulator framework for developers and gamers. Virtual OS experience with scripting, apps, terminals &amp; sandboxed gameplay, set in the mental.os() universe. (★760) [TypeScript] Source: https://github.com/mental-os/Aurora-OS.js</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#aurora-os-js</comments>
-  </item>
-  <item>
-    <title>leonida</title>
-    <link>https://github.com/bridge-mind/leonida</link>
-    <guid isPermaLink="false">awesome-games:leonida</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>LEONIDA — a GTA VI-style open-world crime sandbox that runs in the browser (Three.js + Rapier). Non-commercial fan project. (★743) [TypeScript] Source: https://github.com/bridge-mind/leonida</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#leonida</comments>
-  </item>
-  <item>
-    <title>ion.sound</title>
-    <link>https://github.com/IonDen/ion.sound</link>
-    <guid isPermaLink="false">awesome-games:ion-sound</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>JavaScript plugin for playing sounds and music in browsers (★710) [JavaScript] Source: https://github.com/IonDen/ion.sound</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#ion-sound</comments>
-  </item>
-  <item>
-    <title>InternalBeyond</title>
-    <link>https://github.com/Sui-IB/InternalBeyond</link>
-    <guid isPermaLink="false">awesome-games:internalbeyond</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>【Project-IB】边界之外：离线运行的单文件个人网站式项目，旨于维系情感的连续性。A single-file offline personal website, built to sustain the continuity of feeling. (★707) [HTML] Source: https://github.com/Sui-IB/InternalBeyond</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#internalbeyond</comments>
   </item>
 </channel>
 </rss>

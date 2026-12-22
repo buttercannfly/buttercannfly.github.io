@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/saas-directories/</link>
   <description>Live-verified directory of open-source SaaS alternatives, launch platforms &amp; indie maker tools — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 22 Dec 2026 13:54:59 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 23:00:01 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/saas-directories/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>SitePatent</title>
@@ -15,6 +15,15 @@
     <category>Awesome SaaS Directories</category>
     <description>Discovery platform for startups, tools and online products, organized by category and tech stack, with a launch calendar and alternatives pages. Free listing needs a badge and waits 30+ days; paid plans from $21. Source: https://sitepatent.com/</description>
     <comments>https://buttercannfly.github.io/awesome/saas-directories/#sitepatent</comments>
+  </item>
+  <item>
+    <title>Tool Index</title>
+    <link>https://toolindex.net</link>
+    <guid isPermaLink="false">awesome-saas-directories:tool-index</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>Curated directory of AI tools, SaaS and developer software, with free listings in exchange for a link back and paid listings. Source: https://toolindex.net</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#tool-index</comments>
   </item>
   <item>
     <title>CodeTrendy</title>
@@ -267,15 +276,6 @@
     <category>Awesome SaaS Directories</category>
     <description>Open-source alternative to Opus Clip, Vidyo.ai, Klap &amp; SubMagic. Turn long-form YouTube videos into viral 9:16 shorts using LLM highlight detection, Whisper transcription, and auto vertical cropping — free, no... (★6.8k) [Python] Source: https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator</description>
     <comments>https://buttercannfly.github.io/awesome/saas-directories/#ai-youtube-shorts-generator</comments>
-  </item>
-  <item>
-    <title>opensky</title>
-    <link>https://github.com/saadkamal/opensky</link>
-    <guid isPermaLink="false">awesome-saas-directories:opensky</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SaaS Directories</category>
-    <description>The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. (★6.8k) [JavaScript] Source: https://github.com/saadkamal/opensky</description>
-    <comments>https://buttercannfly.github.io/awesome/saas-directories/#opensky</comments>
   </item>
 </channel>
 </rss>

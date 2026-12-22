@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/ai-tools/</link>
   <description>Live-verified directory of open-source AI apps, automation platforms &amp; indie AI tools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 22 Dec 2026 13:54:59 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 23:00:01 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-tools/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>Claude Limit Saver</title>
@@ -15,6 +15,24 @@
     <category>Awesome AI Tools</category>
     <description>Open-source Rust CLI that compresses prompts and context, estimates tokens, summarizes long chats, and tracks a usage budget for Claude users. Install with cargo install claude-limit-saver. (★2) [Rust] Source: https://github.com/aaqilmohamedkt/claude-limit-saver</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#claude-limit-saver</comments>
+  </item>
+  <item>
+    <title>AI Fusion One</title>
+    <link>https://theaiworldnetwork.com</link>
+    <guid isPermaLink="false">awesome-ai-tools:ai-fusion-one</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Hosted remote MCP server and API for agents with 366 live pay-per-call services for company and product lookups, supplier verification and public-data checks. 3 free trial calls a day. (★0) Source: https://theaiworldnetwork.com</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#ai-fusion-one</comments>
+  </item>
+  <item>
+    <title>All AI Data API</title>
+    <link>https://allai-api.allaihq.workers.dev</link>
+    <guid isPermaLink="false">awesome-ai-tools:all-ai-data-api</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Hosted remote MCP server and API for agents that generate finished PDF and Word documents, invoices and quotes and run small-business calculators. 1,385 tools, free daily trial. (★0) [Python] Source: https://allai-api.allaihq.workers.dev</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#all-ai-data-api</comments>
   </item>
   <item>
     <title>Moon Catcher Wire</title>
@@ -53,6 +71,24 @@
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#adun</comments>
   </item>
   <item>
+    <title>ALL AI FORMS</title>
+    <link>https://allaiforms.com</link>
+    <guid isPermaLink="false">awesome-ai-tools:all-ai-forms</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Catalog of 7,727 blank U.S. government and court forms, contract templates and guides with official source links, searchable through a free read-only API and remote MCP server. Source: https://allaiforms.com</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#all-ai-forms</comments>
+  </item>
+  <item>
+    <title>AllAITools.app</title>
+    <link>https://allaitools.app/</link>
+    <guid isPermaLink="false">awesome-ai-tools:allaitools-app</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Source-verified directory of 107 AI tools across 18 categories with side-by-side pricing comparison, browser-local AI stacks, and Markdown endpoints. Source: https://allaitools.app/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#allaitools-app</comments>
+  </item>
+  <item>
     <title>FirstSales</title>
     <link>https://firstsales.io</link>
     <guid isPermaLink="false">awesome-ai-tools:firstsales</guid>
@@ -60,6 +96,15 @@
     <category>Awesome AI Tools</category>
     <description>AI sales development tool for cold email. Researches prospects, drafts personalised sequences, warms up mailboxes for 21 days and checks mailbox health every hour. Paid, with a $1 trial. Source: https://firstsales.io</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#firstsales</comments>
+  </item>
+  <item>
+    <title>Maestro B2B Ad Library</title>
+    <link>https://maestrogtm.com/b2b-ad-library/</link>
+    <guid isPermaLink="false">awesome-ai-tools:maestro-b2b-ad-library</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Search LinkedIn and Meta ads by advertiser or phrase in Claude or ChatGPT. Open the original ad to check its copy and compare the offer with the landing page. Source: https://maestrogtm.com/b2b-ad-library/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#maestro-b2b-ad-library</comments>
   </item>
   <item>
     <title>Pixmint</title>
@@ -78,6 +123,15 @@
     <category>Awesome AI Tools</category>
     <description>AI voice hardware OEM/ODM platform and consumer smart devices across nine languages, including interactive AI toys, cultural-tourism audio guides, the Wi-Fi PTALKALLRUN AI Photo Frame, and the Yibobo 4G AI Pocket Translator. Source: https://en.ptalkai.com/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#ptalk</comments>
+  </item>
+  <item>
+    <title>Quarry MCP</title>
+    <link>https://thestoryshack.com/writer/ai-assisted-writing/</link>
+    <guid isPermaLink="false">awesome-ai-tools:quarry-mcp</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Connect an external AI assistant to check manuscript scenes against linked character notes with the writer’s permission. Source: https://thestoryshack.com/writer/ai-assisted-writing/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#quarry-mcp</comments>
   </item>
   <item>
     <title>SpokesX</title>
@@ -222,60 +276,6 @@
     <category>Awesome AI Tools</category>
     <description>Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own. (★131k) [TypeScript] Source: https://github.com/shadcn-ui/ui</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#ui</comments>
-  </item>
-  <item>
-    <title>Generative Ai For Beginners</title>
-    <link>https://github.com/microsoft/generative-ai-for-beginners</link>
-    <guid isPermaLink="false">awesome-ai-tools:generative-ai-for-beginners</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>21 Lessons, Get Started Building with Generative AI (★126k) [Jupyter Notebook] Source: https://github.com/microsoft/generative-ai-for-beginners</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#generative-ai-for-beginners</comments>
-  </item>
-  <item>
-    <title>LLMs From Scratch</title>
-    <link>https://github.com/rasbt/LLMs-from-scratch</link>
-    <guid isPermaLink="false">awesome-ai-tools:llms-from-scratch</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Implement a ChatGPT-like LLM in PyTorch from scratch, step by step (★110k) [Jupyter Notebook] Source: https://github.com/rasbt/LLMs-from-scratch</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#llms-from-scratch</comments>
-  </item>
-  <item>
-    <title>LobeChat</title>
-    <link>https://github.com/lobehub/lobehub</link>
-    <guid isPermaLink="false">awesome-ai-tools:lobechat</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Open-source modern AI chat workspace supporting multiple LLM providers, agents, plugins, and knowledge bases. (★86.8k) [TypeScript] Source: https://github.com/lobehub/lobehub</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#lobechat</comments>
-  </item>
-  <item>
-    <title>Ai Engineering From Scratch</title>
-    <link>https://github.com/rohitg00/ai-engineering-from-scratch</link>
-    <guid isPermaLink="false">awesome-ai-tools:ai-engineering-from-scratch</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Learn AI Engineering! Learn it. Build it. Ship it for others. (★83.8k) [Python] Source: https://github.com/rohitg00/ai-engineering-from-scratch</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#ai-engineering-from-scratch</comments>
-  </item>
-  <item>
-    <title>Ai Agents For Beginners</title>
-    <link>https://github.com/microsoft/ai-agents-for-beginners</link>
-    <guid isPermaLink="false">awesome-ai-tools:ai-agents-for-beginners</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>18 Lessons to Get Started Building AI Agents (★83.7k) [Jupyter Notebook] Source: https://github.com/microsoft/ai-agents-for-beginners</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#ai-agents-for-beginners</comments>
-  </item>
-  <item>
-    <title>System Prompts Leaks</title>
-    <link>https://github.com/asgeirtj/system_prompts_leaks</link>
-    <guid isPermaLink="false">awesome-ai-tools:system-prompts-leaks</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI... (★75k) [Python] Source: https://github.com/asgeirtj/system_prompts_leaks</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#system-prompts-leaks</comments>
   </item>
 </channel>
 </rss>

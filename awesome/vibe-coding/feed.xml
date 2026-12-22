@@ -5,8 +5,35 @@
   <link>https://buttercannfly.github.io/awesome/vibe-coding/</link>
   <description>Live-verified directory of AI coding agents, app builders, IDE workflows &amp; vibe-coding templates — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 22 Dec 2026 13:54:59 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 23:00:01 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/vibe-coding/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>GradeCalculator.top</title>
+    <link>https://gradecalculator.top/</link>
+    <guid isPermaLink="false">awesome-vibe-coding:gradecalculator-top</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Vibe Coding</category>
+    <description>Suite of 26 client-side grade, final exam, EZ grader, curve, and university GPA calculators built on one pure TypeScript math core with zero server uploads. Source: https://gradecalculator.top/</description>
+    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#gradecalculator-top</comments>
+  </item>
+  <item>
+    <title>KaomojiCopy</title>
+    <link>https://kaomojicopy.org/</link>
+    <guid isPermaLink="false">awesome-vibe-coding:kaomojicopy</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Vibe Coding</category>
+    <description>Zero-cookie static web library of 1,782 Unicode-verified kaomoji, heart emoji, symbols, and invisible characters paired with a 7-slot symmetry maker. Source: https://kaomojicopy.org/</description>
+    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#kaomojicopy</comments>
+  </item>
+  <item>
+    <title>SoundboardTap</title>
+    <link>https://soundboardtap.com/</link>
+    <guid isPermaLink="false">awesome-vibe-coding:soundboardtap</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Vibe Coding</category>
+    <description>Browser-local Web Audio soundboard studio with 376 procedural synth presets, zero external MP3 files, a 12-pad custom maker, and 44.1kHz 16-bit WAV export. Source: https://soundboardtap.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#soundboardtap</comments>
+  </item>
   <item>
     <title>OpenCode</title>
     <link>https://github.com/anomalyco/opencode</link>
@@ -249,33 +276,6 @@
     <category>Awesome Vibe Coding</category>
     <description>See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex. (★8.6k) [JavaScript] Source: https://github.com/haydenschmitty/floorplan</description>
     <comments>https://buttercannfly.github.io/awesome/vibe-coding/#floorplan</comments>
-  </item>
-  <item>
-    <title>ccpm</title>
-    <link>https://github.com/automazeio/ccpm</link>
-    <guid isPermaLink="false">awesome-vibe-coding:ccpm</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Vibe Coding</category>
-    <description>Project management skill system for Agents that uses GitHub Issues and Git worktrees for parallel agent execution. (★8.5k) [Shell] Source: https://github.com/automazeio/ccpm</description>
-    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#ccpm</comments>
-  </item>
-  <item>
-    <title>Claude Code Ultimate Guide</title>
-    <link>https://github.com/FlorianBruniaux/claude-code-ultimate-guide</link>
-    <guid isPermaLink="false">awesome-vibe-coding:claude-code-ultimate-guide</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Vibe Coding</category>
-    <description>The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready templates. 430K+ lines. (★7.7k) [Python] Source: https://github.com/FlorianBruniaux/claude-code-ultimate-guide</description>
-    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#claude-code-ultimate-guide</comments>
-  </item>
-  <item>
-    <title>refly</title>
-    <link>https://github.com/refly-ai/refly</link>
-    <guid isPermaLink="false">awesome-vibe-coding:refly</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Vibe Coding</category>
-    <description>The first open-source agent skills builder. Define skills by vibe workflow, run on Claude Code, Cursor, Codex &amp; more. Build Clawdbot · APIs for Lovable · Bots for Slack &amp; Lark/Feishu · Skills are infrastructure, not... (★7.6k) [TypeScript] Source: https://github.com/refly-ai/refly</description>
-    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#refly</comments>
   </item>
 </channel>
 </rss>

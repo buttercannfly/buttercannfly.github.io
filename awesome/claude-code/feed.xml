@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/claude-code/</link>
   <description>Live-verified directory of Claude Code skills, subagents, hooks, plugins &amp; workflows — essential starter picks, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 22 Dec 2026 13:54:59 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 23:00:01 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/claude-code/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>Orkas</title>
@@ -42,6 +42,24 @@
     <category>Awesome Claude Code</category>
     <description>6 Claude skills for LinkedIn prospecting and cold email: find the right people, sort them into personas, learn your voice, write invitations, first messages and follow-ups, measure acceptance and replies at 7 days. (★9) Source: https://github.com/bereach-ai/linkedin-prospecting-skills</description>
     <comments>https://buttercannfly.github.io/awesome/claude-code/#bereach-linkedin-prospecting-skills</comments>
+  </item>
+  <item>
+    <title>Maestro Ad Library MCP</title>
+    <link>https://maestrogtm.com/b2b-ad-library/connect/</link>
+    <guid isPermaLink="false">awesome-claude-code:maestro-ad-library-mcp</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Connect Claude Code to Maestro’s MCP server to find B2B ads and cite individual examples. The setup guide includes the install command and sample searches. Source: https://maestrogtm.com/b2b-ad-library/connect/</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#maestro-ad-library-mcp</comments>
+  </item>
+  <item>
+    <title>Maestro Ad Library Skill</title>
+    <link>https://library.maestrogtm.com/skill.md</link>
+    <guid isPermaLink="false">awesome-claude-code:maestro-ad-library-skill</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>A Claude Code skill for researching B2B ads. It explains which search to start with, how to broaden a search with few matches and how to find video transcripts for a creative brief. Source: https://library.maestrogtm.com/skill.md</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#maestro-ad-library-skill</comments>
   </item>
   <item>
     <title>MartLLM Claude Plugin</title>
@@ -258,24 +276,6 @@
     <category>Awesome Claude Code</category>
     <description>π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video. (★108k) [Rust] Source: https://github.com/ruvnet/RuView</description>
     <comments>https://buttercannfly.github.io/awesome/claude-code/#ruview</comments>
-  </item>
-  <item>
-    <title>t3code</title>
-    <link>https://github.com/pingdotgg/t3code</link>
-    <guid isPermaLink="false">awesome-claude-code:t3code</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Claude Code</category>
-    <description>The best way to control Claude Code, Codex and more from any computer or phone (★105k) [TypeScript] Source: https://github.com/pingdotgg/t3code</description>
-    <comments>https://buttercannfly.github.io/awesome/claude-code/#t3code</comments>
-  </item>
-  <item>
-    <title>Understand Anything</title>
-    <link>https://github.com/KnowifyLab/Understand-Anything</link>
-    <guid isPermaLink="false">awesome-claude-code:understand-anything</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Claude Code</category>
-    <description>Graphs that teach &gt; graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more. (★97k) [TypeScript] Source: https://github.com/KnowifyLab/Understand-Anything</description>
-    <comments>https://buttercannfly.github.io/awesome/claude-code/#understand-anything</comments>
   </item>
 </channel>
 </rss>

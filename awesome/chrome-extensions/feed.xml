@@ -5,8 +5,26 @@
   <link>https://buttercannfly.github.io/awesome/chrome-extensions/</link>
   <description>Live-verified directory of open-source AI, developer, privacy &amp; productivity Chrome extensions — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 22 Dec 2026 13:54:59 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 23:00:01 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/chrome-extensions/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>ContextCat Foreign Web &amp; PDF Reader</title>
+    <link>https://contextcat.app/read</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:contextcat-foreign-web-pdf-reader</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>Open-source zero-tracking Manifest V3 extension with a Shadow DOM inline drawer to save foreign words in sentence context and open free A1-C1 graded stories across 39 languages. (★0) [JavaScript] Source: https://contextcat.app/read</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#contextcat-foreign-web-pdf-reader</comments>
+  </item>
+  <item>
+    <title>Formise Zero-Upload PDF Toolkit</title>
+    <link>https://formise.app/tools</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:formise-zero-upload-pdf-toolkit</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>Open-source Manifest V3 Chrome extension that inspects PDFs 100% locally in browser RAM for Dynamic XFA locks, portal size caps, and active /JavaScript triggers with contextMenus-only permissions. (★0) [JavaScript] Source: https://formise.app/tools</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#formise-zero-upload-pdf-toolkit</comments>
+  </item>
   <item>
     <title>Visual Timer for Google Slides</title>
     <link>https://chromewebstore.google.com/detail/visual-timer-for-google-s/fnnbpemcahjlhihddlnbhlfnimbccghc</link>
@@ -258,24 +276,6 @@
     <category>Awesome Chrome Extensions</category>
     <description>Use your locally running AI models to assist you in your web browsing (★8.4k) [TypeScript] Source: https://github.com/n4ze3m/page-assist</description>
     <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#page-assist</comments>
-  </item>
-  <item>
-    <title>mcp</title>
-    <link>https://github.com/BrowserMCP/mcp</link>
-    <guid isPermaLink="false">awesome-chrome-extensions:mcp</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Chrome Extensions</category>
-    <description>Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser (★7.5k) [TypeScript] Source: https://github.com/BrowserMCP/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#mcp</comments>
-  </item>
-  <item>
-    <title>RSSHub Radar</title>
-    <link>https://github.com/DIYgod/RSSHub-Radar</link>
-    <guid isPermaLink="false">awesome-chrome-extensions:rsshub-radar</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Chrome Extensions</category>
-    <description>Browser extension that simplifies finding and subscribing RSS and RSSHub (★7.5k) [TypeScript] Source: https://github.com/DIYgod/RSSHub-Radar</description>
-    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#rsshub-radar</comments>
   </item>
 </channel>
 </rss>
