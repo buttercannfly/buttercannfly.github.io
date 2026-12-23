@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/claude-code/</link>
   <description>Live-verified directory of Claude Code skills, subagents, hooks, plugins &amp; workflows — essential starter picks, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 23 Dec 2026 13:40:07 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 22:52:50 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/claude-code/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Viewlify TikTok Skills</title>
+    <link>https://github.com/benjaminb10/viewlify-mcp</link>
+    <guid isPermaLink="false">awesome-claude-code:viewlify-tiktok-skills</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Claude Code plugin with 3 skills on public TikTok data: find the videos that really break out in a niche and why, get video ideas modeled on real breakouts, and a weekly trend brief of rising formats, hashtags and sounds. (★1) Source: https://github.com/benjaminb10/viewlify-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#viewlify-tiktok-skills</comments>
+  </item>
   <item>
     <title>Orkas</title>
     <link>https://github.com/Orkas-AI/Orkas</link>
@@ -267,15 +276,6 @@
     <category>Awesome Claude Code</category>
     <description>Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. (★111k) [TypeScript] Source: https://github.com/heygen-com/hyperframes</description>
     <comments>https://buttercannfly.github.io/awesome/claude-code/#hyperframes</comments>
-  </item>
-  <item>
-    <title>RuView</title>
-    <link>https://github.com/ruvnet/RuView</link>
-    <guid isPermaLink="false">awesome-claude-code:ruview</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Claude Code</category>
-    <description>π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video. (★108k) [Rust] Source: https://github.com/ruvnet/RuView</description>
-    <comments>https://buttercannfly.github.io/awesome/claude-code/#ruview</comments>
   </item>
 </channel>
 </rss>

@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/ai-skills/</link>
   <description>Live-verified directory of cross-platform SKILL.md agent skills for Claude Code, Codex, Cursor &amp; Copilot — weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 23 Dec 2026 13:40:07 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 22:52:50 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-skills/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Viewlify TikTok Skills</title>
+    <link>https://github.com/benjaminb10/viewlify-mcp</link>
+    <guid isPermaLink="false">awesome-ai-skills:viewlify-tiktok-skills</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Claude Code plugin with 3 skills on public TikTok data: find the videos that really break out in a niche and why, get video ideas modeled on real breakouts, and a weekly trend brief of rising formats, hashtags and sounds. (★1) Source: https://github.com/benjaminb10/viewlify-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#viewlify-tiktok-skills</comments>
+  </item>
   <item>
     <title>OrkasVideoStudio Composition Design Review</title>
     <link>https://github.com/Orkas-AI/Orkas-VideoStudio/tree/main/packages/skills/composition-design-review</link>
@@ -267,15 +276,6 @@
     <category>Awesome AI Skills</category>
     <description>3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. (★51.8k) [Python] Source: https://github.com/sickn33/agentic-awesome-skills</description>
     <comments>https://buttercannfly.github.io/awesome/ai-skills/#agentic-awesome-skills</comments>
-  </item>
-  <item>
-    <title>Reactive Resume</title>
-    <link>https://github.com/reactive-resume/reactive-resume</link>
-    <guid isPermaLink="false">awesome-ai-skills:reactive-resume</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Skills</category>
-    <description>A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today! (★46.7k) [TypeScript] Source: https://github.com/reactive-resume/reactive-resume</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-skills/#reactive-resume</comments>
   </item>
 </channel>
 </rss>

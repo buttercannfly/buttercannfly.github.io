@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/games/</link>
   <description>Live-verified directory of open-source browser games, HTML5 puzzles, indie builds &amp; game engines — dead-link-free, searchable web UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 23 Dec 2026 13:40:07 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 22:52:50 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/games/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Celery Leaf Lab (18+)</title>
+    <link>https://celery-web.github.io/leaf-lab/pack.html?race=14&amp;lang=en#picks=AAAAAACBACAAAA</link>
+    <guid isPermaLink="false">awesome-games:celery-leaf-lab-18</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>18+ card puzzle. Keep one of three cards per pack to beat a 7/8 run and fill eight Bronze slots in 14 packs. Free, no login, wallet or prizes. An optional link previews separate paid BNB Chain draws, random and nonrefundable once accepted. (★0) [HTML] Source: https://celery-web.github.io/leaf-lab/pack.html?race=14&amp;lang=en#picks=AAAAAACBACAAAA</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#celery-leaf-lab-18</comments>
+  </item>
   <item>
     <title>Dust Circuit</title>
     <link>https://dustcircuit.designmaster.com.br/?utm_source=awesome-games&amp;utm_medium=referral&amp;utm_campaign=browser</link>
@@ -267,15 +276,6 @@
     <category>Awesome Games</category>
     <description>合成大西瓜（daxigua）开源魔改与快速发布项目由程序员鱼皮整理制作，基于 Cocos2d-js 物理引擎与 Canvas 刚体碰撞实现经典的合成大西瓜 H5 休闲网页小游戏，并提供开箱即用的零代码魔改配置方案。开发者与普通玩家无需修改复杂源码，只需调整 extraSettings.js... (★1.4k) [JavaScript] Source: https://github.com/liyupi/daxigua</description>
     <comments>https://buttercannfly.github.io/awesome/games/#daxigua</comments>
-  </item>
-  <item>
-    <title>One Html Page Challenge</title>
-    <link>https://github.com/Metroxe/one-html-page-challenge</link>
-    <guid isPermaLink="false">awesome-games:one-html-page-challenge</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Can you create something cool without modern tools? (★1.4k) [HTML] Source: https://github.com/Metroxe/one-html-page-challenge</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#one-html-page-challenge</comments>
   </item>
 </channel>
 </rss>

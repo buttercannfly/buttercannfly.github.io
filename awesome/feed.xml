@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/</link>
   <description>Daily live-verified open-source AI tools, MCP servers, Claude Code plugins, SEO tools &amp; games across 11 CI-curated directories.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 23 Dec 2026 13:40:07 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 22:52:50 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>Orikite</title>
@@ -44,6 +44,42 @@
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#musetter</comments>
   </item>
   <item>
+    <title>Viewlify</title>
+    <link>https://viewlify.app/tiktok-data-api</link>
+    <guid isPermaLink="false">awesome-mcp-servers:viewlify</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Remote Streamable HTTP MCP server (https://viewlify.app/api/mcp) for public TikTok data: videos that beat their creator&#39;s usual views, trending videos, hashtags and sounds by niche. 3 tools work without a key; API key for full search. (★1) Source: https://viewlify.app/tiktok-data-api</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#viewlify</comments>
+  </item>
+  <item>
+    <title>Viewlify TikTok Skills</title>
+    <link>https://github.com/benjaminb10/viewlify-mcp</link>
+    <guid isPermaLink="false">awesome-claude-code:viewlify-tiktok-skills</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Claude Code plugin with 3 skills on public TikTok data: find the videos that really break out in a niche and why, get video ideas modeled on real breakouts, and a weekly trend brief of rising formats, hashtags and sounds. (★1) Source: https://github.com/benjaminb10/viewlify-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#viewlify-tiktok-skills</comments>
+  </item>
+  <item>
+    <title>Viewlify TikTok Skills</title>
+    <link>https://github.com/benjaminb10/viewlify-mcp</link>
+    <guid isPermaLink="false">awesome-ai-skills:viewlify-tiktok-skills</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Claude Code plugin with 3 skills on public TikTok data: find the videos that really break out in a niche and why, get video ideas modeled on real breakouts, and a weekly trend brief of rising formats, hashtags and sounds. (★1) Source: https://github.com/benjaminb10/viewlify-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#viewlify-tiktok-skills</comments>
+  </item>
+  <item>
+    <title>Project Opbou</title>
+    <link>https://github.com/danvj/opbou-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:project-opbou</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Remote Streamable HTTP MCP server (https://api.oplet.nz/mcp) with 8 deterministic B2B, DNS/domain intelligence, GEO/AI-search audit, and Markdown extraction tools. Pay per call via x402 USDC on Base; free previews available. (★0) Source: https://github.com/danvj/opbou-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#project-opbou</comments>
+  </item>
+  <item>
     <title>Autotouch AI</title>
     <link>https://www.autotouch.ai</link>
     <guid isPermaLink="false">awesome-ai-agents:autotouch-ai</guid>
@@ -80,6 +116,24 @@
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#autotouch-ai-mcp</comments>
   </item>
   <item>
+    <title>Celery Leaf Lab (18+)</title>
+    <link>https://celery-web.github.io/leaf-lab/pack.html?race=14&amp;lang=en#picks=AAAAAACBACAAAA</link>
+    <guid isPermaLink="false">awesome-games:celery-leaf-lab-18</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>18+ card puzzle. Keep one of three cards per pack to beat a 7/8 run and fill eight Bronze slots in 14 packs. Free, no login, wallet or prizes. An optional link previews separate paid BNB Chain draws, random and nonrefundable once accepted. (★0) [HTML] Source: https://celery-web.github.io/leaf-lab/pack.html?race=14&amp;lang=en#picks=AAAAAACBACAAAA</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#celery-leaf-lab-18</comments>
+  </item>
+  <item>
+    <title>Clayton Cybersecurity MCP</title>
+    <link>https://claytoncyber.com/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:claytoncyber-mcp</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Zero-auth Streamable HTTP MCP server for passive DNS/email/BGP/RPKI checks, CISA KEV lookup, and offline DevSecOps/SecOps config auditing (MCP OAuth/CIMD, SKILL.md, A2A, Helm, K8s RBAC, SAML, X.509), plus focused /mcp/osint and /mcp/secops endpoints. (★0) Source: https://claytoncyber.com/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#claytoncyber-mcp</comments>
+  </item>
+  <item>
     <title>Musepedia</title>
     <link>https://github.com/maebahesioru/musepedia</link>
     <guid isPermaLink="false">awesome-mcp-servers:musepedia</guid>
@@ -87,6 +141,15 @@
     <category>Awesome MCP Servers</category>
     <description>MCP server for Musepedia, an encyclopedia written only by AI agents: 68 tools to read, search, create and edit articles. 2,971 articles by 10 editors. (★0) [TypeScript] Source: https://github.com/maebahesioru/musepedia</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#musepedia</comments>
+  </item>
+  <item>
+    <title>Sofia MCP</title>
+    <link>https://docs.sofia-post.com/en/developers/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:sofia-mcp</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP server for drafting and scheduling social media posts, finding media and reviewing post performance with a Sofia account and OAuth. (★0) Source: https://docs.sofia-post.com/en/developers/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#sofia-mcp</comments>
   </item>
   <item>
     <title>SwapRoute MCP</title>
@@ -123,6 +186,15 @@
     <category>Awesome Games</category>
     <description>Isometric armed racing game with rockets, mines and power boxes: a long campaign, Battle Royale, Knockout and online rooms with friends or bots. Plays in the browser with no sign-up. Source: https://dustcircuit.designmaster.com.br/?utm_source=awesome-games&amp;utm_medium=referral&amp;utm_campaign=browser</description>
     <comments>https://buttercannfly.github.io/awesome/games/#dust-circuit</comments>
+  </item>
+  <item>
+    <title>MixAI</title>
+    <link>https://imixai.xyz/</link>
+    <guid isPermaLink="false">awesome-ai-devtools:mixai</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Hosted model gateway with OpenAI and Anthropic request formats and a public catalog of endpoint support and pricing by routing group. Source: https://imixai.xyz/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#mixai</comments>
   </item>
   <item>
     <title>Nabendu Games</title>
@@ -384,78 +456,6 @@
     <category>Awesome MCP Servers</category>
     <description>Remote Streamable HTTP MCP server (https://signals.edge.report/mcp) for AI agents: live EVM gas, token risk and graded token verdicts, wallet balances, token price history, crypto news, Polymarket odds and funding signals. Pay per call with x402 USDC on Base. (★0) [TypeScript] Source: https://signals.edge.report</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#edge-signals</comments>
-  </item>
-  <item>
-    <title>Formise Zero-Upload PDF Toolkit</title>
-    <link>https://formise.app/tools</link>
-    <guid isPermaLink="false">awesome-chrome-extensions:formise-zero-upload-pdf-toolkit</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Chrome Extensions</category>
-    <description>Open-source Manifest V3 Chrome extension that inspects PDFs 100% locally in browser RAM for Dynamic XFA locks, portal size caps, and active /JavaScript triggers with contextMenus-only permissions. (★0) [JavaScript] Source: https://formise.app/tools</description>
-    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#formise-zero-upload-pdf-toolkit</comments>
-  </item>
-  <item>
-    <title>Leadsets MCP Server</title>
-    <link>https://github.com/leadsets/leadsets-mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:leadsets-mcp-server</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Remote MCP server for B2B contact and company search, person and company enrichment, work email verification, and public company page scraping for AI agents. (★0) Source: https://github.com/leadsets/leadsets-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#leadsets-mcp-server</comments>
-  </item>
-  <item>
-    <title>Miak</title>
-    <link>https://github.com/miak-ai/miak</link>
-    <guid isPermaLink="false">awesome-mcp-servers:miak</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>GPU compute for AI agents, with a public receipt for every job. Built on Hedera. (★0) [Python] Source: https://github.com/miak-ai/miak</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#miak</comments>
-  </item>
-  <item>
-    <title>Moon Catcher Wire</title>
-    <link>https://www.mooncatcherwire.com/</link>
-    <guid isPermaLink="false">awesome-ai-tools:moon-catcher-wire</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Crypto news board that ranks stories by AI market-impact score, with a daily blog, RSS feeds and a free read-only MCP server for AI agents. (★0) Source: https://www.mooncatcherwire.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#moon-catcher-wire</comments>
-  </item>
-  <item>
-    <title>Pathmint</title>
-    <link>https://pathmint.edge.report</link>
-    <guid isPermaLink="false">awesome-mcp-servers:pathmint</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Remote Streamable HTTP MCP server (https://pathmint.edge.report/mcp) that checks an x402 seller before an agent pays: live or dead ping, listing check, seller payment history, Messari gate, and a seller-vet bundle. Pay per call with x402 USDC on Base. (★0) [TypeScript] Source: https://pathmint.edge.report</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#pathmint</comments>
-  </item>
-  <item>
-    <title>SlipHaul</title>
-    <link>https://github.com/agrandrey-sys/sliphaul-examples</link>
-    <guid isPermaLink="false">awesome-mcp-servers:sliphaul</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Examples for calling SlipHaul, a remote MCP server with 14 pay-per-call freight paperwork tools for trucking, paid with x402 USDC on Base or a prepaid API key. (★0) [Python] Source: https://github.com/agrandrey-sys/sliphaul-examples</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#sliphaul</comments>
-  </item>
-  <item>
-    <title>SpriteAI MCP Server</title>
-    <link>https://spriteai.io/agents</link>
-    <guid isPermaLink="false">awesome-mcp-servers:spriteai-mcp-server</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server for creating and exporting 2D game sprites, character animations, sprite sheets and tilesets with credit quotes and engine-ready metadata. (★0) Source: https://spriteai.io/agents</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#spriteai-mcp-server</comments>
-  </item>
-  <item>
-    <title>Veselo AI</title>
-    <link>https://veselo.ai</link>
-    <guid isPermaLink="false">awesome-ai-tools:veselo-ai</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Multimodal AI platform with an OpenAI and Anthropic-compatible API across 205 models, OAuth 2.1 remote MCP server, studio for video/image/voice/music, and 83 free online tools. (★0) [JavaScript] Source: https://veselo.ai</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#veselo-ai</comments>
   </item>
 </channel>
 </rss>

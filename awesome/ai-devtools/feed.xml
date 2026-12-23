@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/ai-devtools/</link>
   <description>Live-verified directory of CLI coding agents, local LLM runtimes, SDKs &amp; RAG devtools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 23 Dec 2026 13:40:07 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 22:52:50 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-devtools/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>Autotouch AI MCP</title>
@@ -15,6 +15,15 @@
     <category>Awesome AI DevTools</category>
     <description>Official hosted Connected Apps MCP server and REST API SDK for Autotouch AI. Gives AI agents tools for B2B research tables, verified contact enrichment, multichannel outreach sequences, and Attio/HubSpot sync. (★0) Source: https://www.autotouch.ai/docs</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#autotouch-ai-mcp</comments>
+  </item>
+  <item>
+    <title>MixAI</title>
+    <link>https://imixai.xyz/</link>
+    <guid isPermaLink="false">awesome-ai-devtools:mixai</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Hosted model gateway with OpenAI and Anthropic request formats and a public catalog of endpoint support and pricing by routing group. Source: https://imixai.xyz/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#mixai</comments>
   </item>
   <item>
     <title>ai-panel</title>
@@ -267,15 +276,6 @@
     <category>Awesome AI DevTools</category>
     <description>AI 编程超能力 · 中文增强版 — superpowers（250k+ ）完整汉化 + 4 个中国原创 skills，让 Claude Code / Copilot CLI / Hermes Agent / Cursor / Windsurf / Kiro / Gemini CLI / Qoder 等 26 款 AI 编程工具真正会干活 (★8.8k) [JavaScript] Source: https://github.com/jnMetaCode/superpowers-zh</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#superpowers-zh</comments>
-  </item>
-  <item>
-    <title>thinkrail</title>
-    <link>https://github.com/JetBrains/thinkrail</link>
-    <guid isPermaLink="false">awesome-ai-devtools:thinkrail</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>ThinkRail is the agentic IDE that gets better every time you use it (★8.6k) [TypeScript] Source: https://github.com/JetBrains/thinkrail</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#thinkrail</comments>
   </item>
 </channel>
 </rss>
