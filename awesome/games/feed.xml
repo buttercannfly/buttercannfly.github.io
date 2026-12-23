@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/games/</link>
   <description>Live-verified directory of open-source browser games, HTML5 puzzles, indie builds &amp; game engines — dead-link-free, searchable web UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 22 Dec 2026 23:00:01 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 05:54:53 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/games/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>PlayFind</title>
+    <link>https://findasmallgametoplay.com/</link>
+    <guid isPermaLink="false">awesome-games:playfind</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Curated collection of free small browser games, playable instantly with no download or sign-up, grouped by categories such as puzzles, relaxing, mouse-only and touch-friendly games. Source: https://findasmallgametoplay.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#playfind</comments>
+  </item>
   <item>
     <title>Bopbop</title>
     <link>https://www.bopbop.toys/</link>
@@ -267,15 +276,6 @@
     <category>Awesome Games</category>
     <description>Phaser 3 and TypeScript (★1k) [TypeScript] Source: https://github.com/digitsensitive/phaser3-typescript</description>
     <comments>https://buttercannfly.github.io/awesome/games/#phaser3-typescript</comments>
-  </item>
-  <item>
-    <title>Rea Games</title>
-    <link>https://github.com/erkamyaman/rea-games</link>
-    <guid isPermaLink="false">awesome-games:rea-games</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format. (★882) [JavaScript] Source: https://github.com/erkamyaman/rea-games</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#rea-games</comments>
   </item>
 </channel>
 </rss>

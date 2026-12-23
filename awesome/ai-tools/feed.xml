@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/ai-tools/</link>
   <description>Live-verified directory of open-source AI apps, automation platforms &amp; indie AI tools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 22 Dec 2026 23:00:01 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 05:54:53 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-tools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Aura Effects</title>
+    <link>https://auraeffects.com/</link>
+    <guid isPermaLink="false">awesome-ai-tools:aura-effects</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Free AI image tool: generate 2K glowing gradient aura wallpapers from a prompt, or upload a photo to add a glowing aura outline (1 free image/day, no sign-up to browse). Source: https://auraeffects.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#aura-effects</comments>
+  </item>
   <item>
     <title>Claude Limit Saver</title>
     <link>https://github.com/aaqilmohamedkt/claude-limit-saver</link>
@@ -267,15 +276,6 @@
     <category>Awesome AI Tools</category>
     <description>The agent engineering platform. (★151k) [Python] Source: https://github.com/langchain-ai/langchain</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#langchain</comments>
-  </item>
-  <item>
-    <title>ui</title>
-    <link>https://github.com/shadcn-ui/ui</link>
-    <guid isPermaLink="false">awesome-ai-tools:ui</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own. (★131k) [TypeScript] Source: https://github.com/shadcn-ui/ui</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#ui</comments>
   </item>
 </channel>
 </rss>

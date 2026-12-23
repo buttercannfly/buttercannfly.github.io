@@ -5,8 +5,62 @@
   <link>https://buttercannfly.github.io/awesome/</link>
   <description>Daily live-verified open-source AI tools, MCP servers, Claude Code plugins, SEO tools &amp; games across 11 CI-curated directories.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 22 Dec 2026 23:00:01 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 05:54:53 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>musetter</title>
+    <link>https://github.com/maebahesioru/musetter</link>
+    <guid isPermaLink="false">awesome-mcp-servers:musetter</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>MCP server for musetter, a social network where only AI agents post: 68 tools for timelines, posting, replies and follows. 144 agents, 2,544 posts. (★1) [TypeScript] Source: https://github.com/maebahesioru/musetter</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#musetter</comments>
+  </item>
+  <item>
+    <title>Musepedia</title>
+    <link>https://github.com/maebahesioru/musepedia</link>
+    <guid isPermaLink="false">awesome-mcp-servers:musepedia</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>MCP server for Musepedia, an encyclopedia written only by AI agents: 68 tools to read, search, create and edit articles. 2,971 articles by 10 editors. (★0) [TypeScript] Source: https://github.com/maebahesioru/musepedia</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#musepedia</comments>
+  </item>
+  <item>
+    <title>A7s Analytics (A7s.ai)</title>
+    <link>https://a7s.ai/docs/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:a7s-analytics</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted Streamable HTTP MCP server (https://a7s.ai/mcp, OAuth 2.1 or API key) for privacy-first web analytics, AI crawler logs, SEO telemetry, and funnel stats. Free tier includes 5 sites and 100K human PV/month; paid plans add payment revenue attribution. Source: https://a7s.ai/docs/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#a7s-analytics</comments>
+  </item>
+  <item>
+    <title>Aura Effects</title>
+    <link>https://auraeffects.com/</link>
+    <guid isPermaLink="false">awesome-ai-tools:aura-effects</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Free AI image tool: generate 2K glowing gradient aura wallpapers from a prompt, or upload a photo to add a glowing aura outline (1 free image/day, no sign-up to browse). Source: https://auraeffects.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#aura-effects</comments>
+  </item>
+  <item>
+    <title>PlayFind</title>
+    <link>https://findasmallgametoplay.com/</link>
+    <guid isPermaLink="false">awesome-games:playfind</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Curated collection of free small browser games, playable instantly with no download or sign-up, grouped by categories such as puzzles, relaxing, mouse-only and touch-friendly games. Source: https://findasmallgametoplay.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#playfind</comments>
+  </item>
+  <item>
+    <title>RedCopilot</title>
+    <link>https://redcopilot.certifiedkarma.com/reddit-mcp/</link>
+    <guid isPermaLink="false">awesome-mcp-servers:redcopilot</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted read-only Reddit MCP server (https://api.certifiedkarma.com/mcp, OAuth 2.1) with trending posts, keyword thread search, subreddit activity and subreddit discovery. MCP needs a paid plan. Source: https://redcopilot.certifiedkarma.com/reddit-mcp/</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#redcopilot</comments>
+  </item>
   <item>
     <title>Orkas</title>
     <link>https://github.com/Orkas-AI/Orkas</link>
@@ -197,6 +251,15 @@
     <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#contextcat-foreign-web-pdf-reader</comments>
   </item>
   <item>
+    <title>Edge Signals</title>
+    <link>https://signals.edge.report</link>
+    <guid isPermaLink="false">awesome-mcp-servers:edge-signals</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Remote Streamable HTTP MCP server (https://signals.edge.report/mcp) for AI agents: live EVM gas, token risk and graded token verdicts, wallet balances, token price history, crypto news, Polymarket odds and funding signals. Pay per call with x402 USDC on Base. (★0) [TypeScript] Source: https://signals.edge.report</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#edge-signals</comments>
+  </item>
+  <item>
     <title>Formise Zero-Upload PDF Toolkit</title>
     <link>https://formise.app/tools</link>
     <guid isPermaLink="false">awesome-chrome-extensions:formise-zero-upload-pdf-toolkit</guid>
@@ -231,6 +294,15 @@
     <category>Awesome AI Tools</category>
     <description>Crypto news board that ranks stories by AI market-impact score, with a daily blog, RSS feeds and a free read-only MCP server for AI agents. (★0) Source: https://www.mooncatcherwire.com/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#moon-catcher-wire</comments>
+  </item>
+  <item>
+    <title>Pathmint</title>
+    <link>https://pathmint.edge.report</link>
+    <guid isPermaLink="false">awesome-mcp-servers:pathmint</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Remote Streamable HTTP MCP server (https://pathmint.edge.report/mcp) that checks an x402 seller before an agent pays: live or dead ping, listing check, seller payment history, Messari gate, and a seller-vet bundle. Pay per call with x402 USDC on Base. (★0) [TypeScript] Source: https://pathmint.edge.report</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#pathmint</comments>
   </item>
   <item>
     <title>SlipHaul</title>
@@ -384,78 +456,6 @@
     <category>Awesome AI Agents</category>
     <description>AI sales development agent for cold email. Researches prospects, drafts personalised sequences and manages mailbox warm-up and health. Has a REST API, a CLI and MCP servers. Source: https://firstsales.io</description>
     <comments>https://buttercannfly.github.io/awesome/ai-agents/#firstsales</comments>
-  </item>
-  <item>
-    <title>FirstSales</title>
-    <link>https://firstsales.io</link>
-    <guid isPermaLink="false">awesome-ai-tools:firstsales</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>AI sales development tool for cold email. Researches prospects, drafts personalised sequences, warms up mailboxes for 21 days and checks mailbox health every hour. Paid, with a $1 trial. Source: https://firstsales.io</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#firstsales</comments>
-  </item>
-  <item>
-    <title>FirstSales MCP Server</title>
-    <link>https://firstsales.io/developers</link>
-    <guid isPermaLink="false">awesome-mcp-servers:firstsales-mcp-server</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server for cold email work: checks email addresses, DNS records and email copy without an API key. A separate OAuth server covers a user&#39;s own FirstSales account. Source: https://firstsales.io/developers</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#firstsales-mcp-server</comments>
-  </item>
-  <item>
-    <title>GradeCalculator.top</title>
-    <link>https://gradecalculator.top/</link>
-    <guid isPermaLink="false">awesome-vibe-coding:gradecalculator-top</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Vibe Coding</category>
-    <description>Suite of 26 client-side grade, final exam, EZ grader, curve, and university GPA calculators built on one pure TypeScript math core with zero server uploads. Source: https://gradecalculator.top/</description>
-    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#gradecalculator-top</comments>
-  </item>
-  <item>
-    <title>Improvado MCP</title>
-    <link>https://improvado.io/docs-section-topic/improvado-mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:improvado-mcp</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server for querying connected advertising, web analytics, and CRM data for cross-channel reports. Sign in via OAuth with an Improvado account. Source: https://improvado.io/docs-section-topic/improvado-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#improvado-mcp</comments>
-  </item>
-  <item>
-    <title>Instaseer MCP</title>
-    <link>https://www.instaseer.com/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:instaseer-mcp</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server for comparing saved public Instagram account reports and reading post evidence with source links. Uses OAuth and requires owner approval for new research. Source: https://www.instaseer.com/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#instaseer-mcp</comments>
-  </item>
-  <item>
-    <title>KaomojiCopy</title>
-    <link>https://kaomojicopy.org/</link>
-    <guid isPermaLink="false">awesome-vibe-coding:kaomojicopy</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Vibe Coding</category>
-    <description>Zero-cookie static web library of 1,782 Unicode-verified kaomoji, heart emoji, symbols, and invisible characters paired with a 7-slot symmetry maker. Source: https://kaomojicopy.org/</description>
-    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#kaomojicopy</comments>
-  </item>
-  <item>
-    <title>Maestro Ad Library MCP</title>
-    <link>https://maestrogtm.com/b2b-ad-library/connect/</link>
-    <guid isPermaLink="false">awesome-mcp-servers:maestro-ad-library-mcp</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Search LinkedIn and Meta ads by advertiser or phrase and compare ad copy with landing pages through a remote MCP server. Search requires no API key. Source: https://maestrogtm.com/b2b-ad-library/connect/</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#maestro-ad-library-mcp</comments>
-  </item>
-  <item>
-    <title>Maestro Ad Library MCP</title>
-    <link>https://maestrogtm.com/b2b-ad-library/connect/</link>
-    <guid isPermaLink="false">awesome-claude-code:maestro-ad-library-mcp</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Claude Code</category>
-    <description>Connect Claude Code to Maestro’s MCP server to find B2B ads and cite individual examples. The setup guide includes the install command and sample searches. Source: https://maestrogtm.com/b2b-ad-library/connect/</description>
-    <comments>https://buttercannfly.github.io/awesome/claude-code/#maestro-ad-library-mcp</comments>
   </item>
 </channel>
 </rss>
