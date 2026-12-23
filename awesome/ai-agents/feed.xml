@@ -5,8 +5,26 @@
   <link>https://buttercannfly.github.io/awesome/ai-agents/</link>
   <description>Live-verified directory of autonomous AI agents, browser-use runtimes &amp; multi-agent frameworks — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 23 Dec 2026 05:54:53 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 13:40:07 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-agents/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Orikite</title>
+    <link>https://github.com/2092372408-pixel/Orikite</link>
+    <guid isPermaLink="false">awesome-ai-agents:orikite</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>A bilingual learning agent that organizes lecture notes into lessons, retrieves course context for follow-up questions and guides students through practice exercises. (★4) [JavaScript] Source: https://github.com/2092372408-pixel/Orikite</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#orikite</comments>
+  </item>
+  <item>
+    <title>Autotouch AI</title>
+    <link>https://www.autotouch.ai</link>
+    <guid isPermaLink="false">awesome-ai-agents:autotouch-ai</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>B2B outbound sales agent platform with AI Research Tables, 5-provider contact enrichment, multichannel sequences across email, LinkedIn and parallel dialer, unified inbox, and Connected Apps MCP. (★0) Source: https://www.autotouch.ai</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#autotouch-ai</comments>
+  </item>
   <item>
     <title>WorldMoney Board</title>
     <link>https://worldmoney-board.apps.grok.bot</link>
@@ -258,24 +276,6 @@
     <category>Awesome AI Agents</category>
     <description>Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation. (★36.6k) [Rust] Source: https://github.com/trycua/cua</description>
     <comments>https://buttercannfly.github.io/awesome/ai-agents/#cua</comments>
-  </item>
-  <item>
-    <title>AionUi</title>
-    <link>https://github.com/iOfficeAI/AionUi</link>
-    <guid isPermaLink="false">awesome-ai-agents:aionui</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Agents</category>
-    <description>Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Customize your assistants | Team them up｜Star if you like it! (★35k) [TypeScript] Source: https://github.com/iOfficeAI/AionUi</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-agents/#aionui</comments>
-  </item>
-  <item>
-    <title>openclaude</title>
-    <link>https://github.com/Twigpine/openclaude</link>
-    <guid isPermaLink="false">awesome-ai-agents:openclaude</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Agents</category>
-    <description>runs anywhere. uses anything (★34.9k) [TypeScript] Source: https://github.com/Twigpine/openclaude</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-agents/#openclaude</comments>
   </item>
 </channel>
 </rss>

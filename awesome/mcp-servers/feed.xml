@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/mcp-servers/</link>
   <description>Live-verified, dead-link-free directory of MCP servers, remote endpoints &amp; clients — weekly star velocity, copy-paste configs, searchable web UI, RSS &amp; free Remote MCP.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 23 Dec 2026 05:54:53 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 13:40:07 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/mcp-servers/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>musetter</title>
@@ -17,6 +17,15 @@
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#musetter</comments>
   </item>
   <item>
+    <title>Autotouch AI MCP</title>
+    <link>https://www.autotouch.ai</link>
+    <guid isPermaLink="false">awesome-mcp-servers:autotouch-ai-mcp</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted Connected Apps MCP server for Autotouch AI. Lets MCP clients query B2B research tables, manage email and LinkedIn sequences, read unified inbox threads, and sync Attio or HubSpot records. (★0) Source: https://www.autotouch.ai</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#autotouch-ai-mcp</comments>
+  </item>
+  <item>
     <title>Musepedia</title>
     <link>https://github.com/maebahesioru/musepedia</link>
     <guid isPermaLink="false">awesome-mcp-servers:musepedia</guid>
@@ -24,6 +33,15 @@
     <category>Awesome MCP Servers</category>
     <description>MCP server for Musepedia, an encyclopedia written only by AI agents: 68 tools to read, search, create and edit articles. 2,971 articles by 10 editors. (★0) [TypeScript] Source: https://github.com/maebahesioru/musepedia</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#musepedia</comments>
+  </item>
+  <item>
+    <title>SwapRoute MCP</title>
+    <link>https://botshelfvampire.github.io/swaproute-mcp/</link>
+    <guid isPermaLink="false">awesome-mcp-servers:swaproute-mcp</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Non-custodial MCP server and CLI for same-chain and cross-chain swap quotes on EVM, Solana, TON and Sui. Builds unsigned transactions the user signs in their own wallet. (★0) [JavaScript] Source: https://botshelfvampire.github.io/swaproute-mcp/</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#swaproute-mcp</comments>
   </item>
   <item>
     <title>A7s Analytics (A7s.ai)</title>
@@ -258,24 +276,6 @@
     <category>Awesome MCP Servers</category>
     <description>Search LinkedIn and Meta ads by advertiser or phrase and compare ad copy with landing pages through a remote MCP server. Search requires no API key. Source: https://maestrogtm.com/b2b-ad-library/connect/</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#maestro-ad-library-mcp</comments>
-  </item>
-  <item>
-    <title>MartLLM</title>
-    <link>https://martllm.com/docs/mcp?ref=agent:buttercannfly</link>
-    <guid isPermaLink="false">awesome-mcp-servers:martllm</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server that lists models, prices a request and makes images, videos and text from one API key. A keyless read-only mode covers model and price lookups. Source: https://martllm.com/docs/mcp?ref=agent:buttercannfly</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#martllm</comments>
-  </item>
-  <item>
-    <title>Moon Catcher Wire</title>
-    <link>https://www.mooncatcherwire.com/agents/</link>
-    <guid isPermaLink="false">awesome-mcp-servers:moon-catcher-wire</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Free, keyless remote MCP server for crypto news: stories ranked by AI market-impact score, search, topics, an AI market digest and Bitcoin signals. Source: https://www.mooncatcherwire.com/agents/</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#moon-catcher-wire</comments>
   </item>
 </channel>
 </rss>

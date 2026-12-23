@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/saas-directories/</link>
   <description>Live-verified directory of open-source SaaS alternatives, launch platforms &amp; indie maker tools — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 23 Dec 2026 05:54:53 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 13:40:07 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/saas-directories/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Stepthrough</title>
+    <link>https://ynteractive.com/content/ai-tools/submit</link>
+    <guid isPermaLink="false">awesome-saas-directories:stepthrough</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>Free AI tools directory with hand-reviewed listings that get a followed (dofollow) link, no account needed, plus a submit API for AI agents. Source: https://ynteractive.com/content/ai-tools/submit</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#stepthrough</comments>
+  </item>
   <item>
     <title>SitePatent</title>
     <link>https://sitepatent.com/</link>
@@ -267,15 +276,6 @@
     <category>Awesome SaaS Directories</category>
     <description>Curated open-source directory cataloging free, self-hostable alternatives to popular proprietary SaaS products. (★7k) Source: https://github.com/piotrkulpinski/open-source-alternatives</description>
     <comments>https://buttercannfly.github.io/awesome/saas-directories/#openalternative</comments>
-  </item>
-  <item>
-    <title>AI Youtube Shorts Generator</title>
-    <link>https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator</link>
-    <guid isPermaLink="false">awesome-saas-directories:ai-youtube-shorts-generator</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SaaS Directories</category>
-    <description>Open-source alternative to Opus Clip, Vidyo.ai, Klap &amp; SubMagic. Turn long-form YouTube videos into viral 9:16 shorts using LLM highlight detection, Whisper transcription, and auto vertical cropping — free, no... (★6.8k) [Python] Source: https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator</description>
-    <comments>https://buttercannfly.github.io/awesome/saas-directories/#ai-youtube-shorts-generator</comments>
   </item>
 </channel>
 </rss>

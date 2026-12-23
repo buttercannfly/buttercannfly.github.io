@@ -5,8 +5,35 @@
   <link>https://buttercannfly.github.io/awesome/ai-tools/</link>
   <description>Live-verified directory of open-source AI apps, automation platforms &amp; indie AI tools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 23 Dec 2026 05:54:53 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 13:40:07 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-tools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>BulkPublish</title>
+    <link>https://www.bulkpublish.com</link>
+    <guid isPermaLink="false">awesome-ai-tools:bulkpublish</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Social media scheduling and publishing platform with a hosted MCP server for drafting, scheduling, publishing and analyzing posts across 15 social platforms. (★1) Source: https://www.bulkpublish.com</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#bulkpublish</comments>
+  </item>
+  <item>
+    <title>Lille</title>
+    <link>https://bitcoin-or-nothing.pages.dev/invite</link>
+    <guid isPermaLink="false">awesome-ai-tools:lille</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Free, open-source autonomous AI agent for Android with persistent chats, a visible browser panel for tasks, encrypted backup to the user&#39;s own Google Drive, and a companion wallet capped at USD 5 per transaction and USD 20 per day. (★1) [Kotlin] Source: https://bitcoin-or-nothing.pages.dev/invite</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#lille</comments>
+  </item>
+  <item>
+    <title>Autotouch AI</title>
+    <link>https://www.autotouch.ai</link>
+    <guid isPermaLink="false">awesome-ai-tools:autotouch-ai</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>AI sales engagement workspace combining Research Tables, 5-provider email and mobile waterfall enrichment, multichannel sequences across email, LinkedIn and dialer, unified inbox, and 2-way Attio/HubSpot CRM sync. (★0) Source: https://www.autotouch.ai</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#autotouch-ai</comments>
+  </item>
   <item>
     <title>Aura Effects</title>
     <link>https://auraeffects.com/</link>
@@ -15,6 +42,24 @@
     <category>Awesome AI Tools</category>
     <description>Free AI image tool: generate 2K glowing gradient aura wallpapers from a prompt, or upload a photo to add a glowing aura outline (1 free image/day, no sign-up to browse). Source: https://auraeffects.com/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#aura-effects</comments>
+  </item>
+  <item>
+    <title>RedCopilot</title>
+    <link>https://redcopilot.certifiedkarma.com/</link>
+    <guid isPermaLink="false">awesome-ai-tools:redcopilot</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>AI chat over recent Reddit data for market research: what people in a niche discuss, trending posts per subreddit and threads by keyword, with links to the source threads. Also a hosted read-only MCP server. Source: https://redcopilot.certifiedkarma.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#redcopilot</comments>
+  </item>
+  <item>
+    <title>Seb AI</title>
+    <link>https://sebaioffical.lovable.app</link>
+    <guid isPermaLink="false">awesome-ai-tools:seb-ai</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>AI chat provider with free S1Mini, S1, S1Pro, S2, Coder and S3 models, plus premium S4 and S4.1 models. Source: https://sebaioffical.lovable.app</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#seb-ai</comments>
   </item>
   <item>
     <title>Claude Limit Saver</title>
@@ -231,51 +276,6 @@
     <category>Awesome AI Tools</category>
     <description>Web data API that crawls and converts entire websites into clean, LLM-ready Markdown and structured JSON. (★223k) [TypeScript] Source: https://github.com/firecrawl/firecrawl</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#firecrawl</comments>
-  </item>
-  <item>
-    <title>n8n</title>
-    <link>https://github.com/n8n-io/n8n</link>
-    <guid isPermaLink="false">awesome-ai-tools:n8n</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Fair-code workflow automation platform with native AI agent nodes, webhooks, and hundreds of app integrations. (★215k) [TypeScript] Source: https://github.com/n8n-io/n8n</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#n8n</comments>
-  </item>
-  <item>
-    <title>Dify</title>
-    <link>https://github.com/langgenius/dify</link>
-    <guid isPermaLink="false">awesome-ai-tools:dify</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Open-source LLM app development platform combining agentic AI workflows, RAG pipelines, and observability. (★163k) [Python] Source: https://github.com/langgenius/dify</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#dify</comments>
-  </item>
-  <item>
-    <title>Open WebUI</title>
-    <link>https://github.com/open-webui/open-webui</link>
-    <guid isPermaLink="false">awesome-ai-tools:open-webui</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>User-friendly, self-hosted AI web interface supporting Ollama, OpenAI-compatible APIs, tools, and RAG. (★162k) [Svelte] Source: https://github.com/open-webui/open-webui</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#open-webui</comments>
-  </item>
-  <item>
-    <title>langflow</title>
-    <link>https://github.com/langflow-ai/langflow</link>
-    <guid isPermaLink="false">awesome-ai-tools:langflow</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Langflow is a powerful tool for building and deploying AI-powered agents and workflows. (★157k) [Python] Source: https://github.com/langflow-ai/langflow</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#langflow</comments>
-  </item>
-  <item>
-    <title>langchain</title>
-    <link>https://github.com/langchain-ai/langchain</link>
-    <guid isPermaLink="false">awesome-ai-tools:langchain</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>The agent engineering platform. (★151k) [Python] Source: https://github.com/langchain-ai/langchain</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#langchain</comments>
   </item>
 </channel>
 </rss>

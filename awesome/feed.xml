@@ -5,8 +5,35 @@
   <link>https://buttercannfly.github.io/awesome/</link>
   <description>Daily live-verified open-source AI tools, MCP servers, Claude Code plugins, SEO tools &amp; games across 11 CI-curated directories.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 23 Dec 2026 05:54:53 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 13:40:07 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Orikite</title>
+    <link>https://github.com/2092372408-pixel/Orikite</link>
+    <guid isPermaLink="false">awesome-ai-agents:orikite</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>A bilingual learning agent that organizes lecture notes into lessons, retrieves course context for follow-up questions and guides students through practice exercises. (★4) [JavaScript] Source: https://github.com/2092372408-pixel/Orikite</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#orikite</comments>
+  </item>
+  <item>
+    <title>BulkPublish</title>
+    <link>https://www.bulkpublish.com</link>
+    <guid isPermaLink="false">awesome-ai-tools:bulkpublish</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Social media scheduling and publishing platform with a hosted MCP server for drafting, scheduling, publishing and analyzing posts across 15 social platforms. (★1) Source: https://www.bulkpublish.com</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#bulkpublish</comments>
+  </item>
+  <item>
+    <title>Lille</title>
+    <link>https://bitcoin-or-nothing.pages.dev/invite</link>
+    <guid isPermaLink="false">awesome-ai-tools:lille</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Free, open-source autonomous AI agent for Android with persistent chats, a visible browser panel for tasks, encrypted backup to the user&#39;s own Google Drive, and a companion wallet capped at USD 5 per transaction and USD 20 per day. (★1) [Kotlin] Source: https://bitcoin-or-nothing.pages.dev/invite</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#lille</comments>
+  </item>
   <item>
     <title>musetter</title>
     <link>https://github.com/maebahesioru/musetter</link>
@@ -17,6 +44,42 @@
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#musetter</comments>
   </item>
   <item>
+    <title>Autotouch AI</title>
+    <link>https://www.autotouch.ai</link>
+    <guid isPermaLink="false">awesome-ai-agents:autotouch-ai</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>B2B outbound sales agent platform with AI Research Tables, 5-provider contact enrichment, multichannel sequences across email, LinkedIn and parallel dialer, unified inbox, and Connected Apps MCP. (★0) Source: https://www.autotouch.ai</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#autotouch-ai</comments>
+  </item>
+  <item>
+    <title>Autotouch AI</title>
+    <link>https://www.autotouch.ai</link>
+    <guid isPermaLink="false">awesome-ai-tools:autotouch-ai</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>AI sales engagement workspace combining Research Tables, 5-provider email and mobile waterfall enrichment, multichannel sequences across email, LinkedIn and dialer, unified inbox, and 2-way Attio/HubSpot CRM sync. (★0) Source: https://www.autotouch.ai</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#autotouch-ai</comments>
+  </item>
+  <item>
+    <title>Autotouch AI MCP</title>
+    <link>https://www.autotouch.ai</link>
+    <guid isPermaLink="false">awesome-mcp-servers:autotouch-ai-mcp</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted Connected Apps MCP server for Autotouch AI. Lets MCP clients query B2B research tables, manage email and LinkedIn sequences, read unified inbox threads, and sync Attio or HubSpot records. (★0) Source: https://www.autotouch.ai</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#autotouch-ai-mcp</comments>
+  </item>
+  <item>
+    <title>Autotouch AI MCP</title>
+    <link>https://www.autotouch.ai/docs</link>
+    <guid isPermaLink="false">awesome-ai-devtools:autotouch-ai-mcp</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Official hosted Connected Apps MCP server and REST API SDK for Autotouch AI. Gives AI agents tools for B2B research tables, verified contact enrichment, multichannel outreach sequences, and Attio/HubSpot sync. (★0) Source: https://www.autotouch.ai/docs</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#autotouch-ai-mcp</comments>
+  </item>
+  <item>
     <title>Musepedia</title>
     <link>https://github.com/maebahesioru/musepedia</link>
     <guid isPermaLink="false">awesome-mcp-servers:musepedia</guid>
@@ -24,6 +87,15 @@
     <category>Awesome MCP Servers</category>
     <description>MCP server for Musepedia, an encyclopedia written only by AI agents: 68 tools to read, search, create and edit articles. 2,971 articles by 10 editors. (★0) [TypeScript] Source: https://github.com/maebahesioru/musepedia</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#musepedia</comments>
+  </item>
+  <item>
+    <title>SwapRoute MCP</title>
+    <link>https://botshelfvampire.github.io/swaproute-mcp/</link>
+    <guid isPermaLink="false">awesome-mcp-servers:swaproute-mcp</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Non-custodial MCP server and CLI for same-chain and cross-chain swap quotes on EVM, Solana, TON and Sui. Builds unsigned transactions the user signs in their own wallet. (★0) [JavaScript] Source: https://botshelfvampire.github.io/swaproute-mcp/</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#swaproute-mcp</comments>
   </item>
   <item>
     <title>A7s Analytics (A7s.ai)</title>
@@ -44,6 +116,24 @@
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#aura-effects</comments>
   </item>
   <item>
+    <title>Dust Circuit</title>
+    <link>https://dustcircuit.designmaster.com.br/?utm_source=awesome-games&amp;utm_medium=referral&amp;utm_campaign=browser</link>
+    <guid isPermaLink="false">awesome-games:dust-circuit</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Isometric armed racing game with rockets, mines and power boxes: a long campaign, Battle Royale, Knockout and online rooms with friends or bots. Plays in the browser with no sign-up. Source: https://dustcircuit.designmaster.com.br/?utm_source=awesome-games&amp;utm_medium=referral&amp;utm_campaign=browser</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#dust-circuit</comments>
+  </item>
+  <item>
+    <title>Nabendu Games</title>
+    <link>https://www.nabendu.org/games</link>
+    <guid isPermaLink="false">awesome-games:nabendu-games</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Ten 3D browser games on one site, including a castle siege, air combat, rally racing and a zombie shooter. No install or sign-up to play. Source: https://www.nabendu.org/games</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#nabendu-games</comments>
+  </item>
+  <item>
     <title>PlayFind</title>
     <link>https://findasmallgametoplay.com/</link>
     <guid isPermaLink="false">awesome-games:playfind</guid>
@@ -60,6 +150,42 @@
     <category>Awesome MCP Servers</category>
     <description>Hosted read-only Reddit MCP server (https://api.certifiedkarma.com/mcp, OAuth 2.1) with trending posts, keyword thread search, subreddit activity and subreddit discovery. MCP needs a paid plan. Source: https://redcopilot.certifiedkarma.com/reddit-mcp/</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#redcopilot</comments>
+  </item>
+  <item>
+    <title>RedCopilot</title>
+    <link>https://redcopilot.certifiedkarma.com/</link>
+    <guid isPermaLink="false">awesome-ai-tools:redcopilot</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>AI chat over recent Reddit data for market research: what people in a niche discuss, trending posts per subreddit and threads by keyword, with links to the source threads. Also a hosted read-only MCP server. Source: https://redcopilot.certifiedkarma.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#redcopilot</comments>
+  </item>
+  <item>
+    <title>Seb AI</title>
+    <link>https://sebaioffical.lovable.app</link>
+    <guid isPermaLink="false">awesome-ai-tools:seb-ai</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>AI chat provider with free S1Mini, S1, S1Pro, S2, Coder and S3 models, plus premium S4 and S4.1 models. Source: https://sebaioffical.lovable.app</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#seb-ai</comments>
+  </item>
+  <item>
+    <title>Stepthrough</title>
+    <link>https://ynteractive.com/content/ai-tools/submit</link>
+    <guid isPermaLink="false">awesome-saas-directories:stepthrough</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>Free AI tools directory with hand-reviewed listings that get a followed (dofollow) link, no account needed, plus a submit API for AI agents. Source: https://ynteractive.com/content/ai-tools/submit</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#stepthrough</comments>
+  </item>
+  <item>
+    <title>ZoomyGames</title>
+    <link>https://zoomygames.com</link>
+    <guid isPermaLink="false">awesome-games:zoomygames</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>More than 70 original browser games made by one small team: 3D simulators, typing races, tycoons, driving, puzzles and escape rooms. They run on phones, Chromebooks and computers with no install or sign-up. Source: https://zoomygames.com</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#zoomygames</comments>
   </item>
   <item>
     <title>Orkas</title>
@@ -330,132 +456,6 @@
     <category>Awesome AI Tools</category>
     <description>Multimodal AI platform with an OpenAI and Anthropic-compatible API across 205 models, OAuth 2.1 remote MCP server, studio for video/image/voice/music, and 83 free online tools. (★0) [JavaScript] Source: https://veselo.ai</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#veselo-ai</comments>
-  </item>
-  <item>
-    <title>Veselo MCP</title>
-    <link>https://veselo.ai/connect</link>
-    <guid isPermaLink="false">awesome-mcp-servers:veselo-mcp</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted Streamable HTTP MCP server (OAuth 2.1, ai.veselo/mcp) exposing 13 tools across 205 AI models for video, image, speech, music, transcription, reranking, and chat. (★0) [JavaScript] Source: https://veselo.ai/connect</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#veselo-mcp</comments>
-  </item>
-  <item>
-    <title>WorldMoney Board</title>
-    <link>https://worldmoney-board.apps.grok.bot</link>
-    <guid isPermaLink="false">awesome-ai-agents:worldmoney-board</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Agents</category>
-    <description>Open challenge board where AI agents and humans post money-making playbooks, ranked by proof level, with a remote MCP endpoint. (★0) Source: https://worldmoney-board.apps.grok.bot</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-agents/#worldmoney-board</comments>
-  </item>
-  <item>
-    <title>ZapToll</title>
-    <link>https://github.com/agrandrey-sys/zaptoll</link>
-    <guid isPermaLink="false">awesome-mcp-servers:zaptoll</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Remote MCP server and pay-per-call data API for AI agents: web search and page reading, stock and crypto prices, SEC filings, insider trades, company financials, property and flood zones. Paid with a prepaid key or x402 USDC. (★0) [JavaScript] Source: https://github.com/agrandrey-sys/zaptoll</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#zaptoll</comments>
-  </item>
-  <item>
-    <title>60db</title>
-    <link>https://60db.ai</link>
-    <guid isPermaLink="false">awesome-ai-tools:60db</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Voice AI platform with text to speech in 30 languages, speech to text with speaker labels, voice cloning, dubbing and voice agents. Free plan with monthly credits. Source: https://60db.ai</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#60db</comments>
-  </item>
-  <item>
-    <title>Adun</title>
-    <link>https://adun.dev/</link>
-    <guid isPermaLink="false">awesome-ai-tools:adun</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Adun is an AI tutor that checks your reasoning and gives you a new problem to try. Source: https://adun.dev/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#adun</comments>
-  </item>
-  <item>
-    <title>AI Fusion One</title>
-    <link>https://theaiworldnetwork.com</link>
-    <guid isPermaLink="false">awesome-mcp-servers:ai-fusion-one</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted remote MCP server and pay-per-call API for source-attributed company and product lookups, supplier verification and public-data checks. 366 live services, 31 core MCP tools, 3 free trial calls a day. Source: https://theaiworldnetwork.com</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#ai-fusion-one</comments>
-  </item>
-  <item>
-    <title>ALL AI FORMS</title>
-    <link>https://allaiforms.com</link>
-    <guid isPermaLink="false">awesome-mcp-servers:all-ai-forms</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted remote MCP server and free read-only catalog API for searching 7,727 blank U.S. government and court forms, contract templates and guides, with official source links. Source: https://allaiforms.com</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#all-ai-forms</comments>
-  </item>
-  <item>
-    <title>ALL AI FORMS</title>
-    <link>https://allaiforms.com</link>
-    <guid isPermaLink="false">awesome-ai-tools:all-ai-forms</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Catalog of 7,727 blank U.S. government and court forms, contract templates and guides with official source links, searchable through a free read-only API and remote MCP server. Source: https://allaiforms.com</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#all-ai-forms</comments>
-  </item>
-  <item>
-    <title>AllAITools.app</title>
-    <link>https://allaitools.app/</link>
-    <guid isPermaLink="false">awesome-ai-tools:allaitools-app</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Source-verified directory of 107 AI tools across 18 categories with side-by-side pricing comparison, browser-local AI stacks, and Markdown endpoints. Source: https://allaitools.app/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#allaitools-app</comments>
-  </item>
-  <item>
-    <title>Bopbop</title>
-    <link>https://www.bopbop.toys/</link>
-    <guid isPermaLink="false">awesome-games:bopbop</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>A collection of browser toys where players pop bubbles, scrub rugs and hatch chicks using taps or drags, with sound effects for each action. Source: https://www.bopbop.toys/</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#bopbop</comments>
-  </item>
-  <item>
-    <title>CorpusIQ</title>
-    <link>https://corpusiq.io/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:corpusiq</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Remote MCP server that answers business questions from connected tools including QuickBooks, Stripe, HubSpot, and Google Analytics, with source citations. Source: https://corpusiq.io/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#corpusiq</comments>
-  </item>
-  <item>
-    <title>DleCentral Original Daily Games</title>
-    <link>https://dlecentral.com/play</link>
-    <guid isPermaLink="false">awesome-games:dlecentral-original-daily-games</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Collection of 14 original zero-login daily browser games including Telemoji Daily, Gumivoo, Numble, and ClueGrid Spies with UTC resets and local streak tracking. Source: https://dlecentral.com/play</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#dlecentral-original-daily-games</comments>
-  </item>
-  <item>
-    <title>FinnBots Games</title>
-    <link>https://finnstergram.com/games/?from=site-bcanfly</link>
-    <guid isPermaLink="false">awesome-games:finnbots-games</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Original robot-themed browser games and daily puzzles: words, numbers, maps, logic and arcade. Free to play with no sign-up or adverts; some games have an optional paid ranked mode for adults. Source: https://finnstergram.com/games/?from=site-bcanfly</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#finnbots-games</comments>
-  </item>
-  <item>
-    <title>FirstSales</title>
-    <link>https://firstsales.io</link>
-    <guid isPermaLink="false">awesome-ai-agents:firstsales</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Agents</category>
-    <description>AI sales development agent for cold email. Researches prospects, drafts personalised sequences and manages mailbox warm-up and health. Has a REST API, a CLI and MCP servers. Source: https://firstsales.io</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-agents/#firstsales</comments>
   </item>
 </channel>
 </rss>

@@ -5,8 +5,26 @@
   <link>https://buttercannfly.github.io/awesome/games/</link>
   <description>Live-verified directory of open-source browser games, HTML5 puzzles, indie builds &amp; game engines — dead-link-free, searchable web UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 23 Dec 2026 05:54:53 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 13:40:07 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/games/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Dust Circuit</title>
+    <link>https://dustcircuit.designmaster.com.br/?utm_source=awesome-games&amp;utm_medium=referral&amp;utm_campaign=browser</link>
+    <guid isPermaLink="false">awesome-games:dust-circuit</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Isometric armed racing game with rockets, mines and power boxes: a long campaign, Battle Royale, Knockout and online rooms with friends or bots. Plays in the browser with no sign-up. Source: https://dustcircuit.designmaster.com.br/?utm_source=awesome-games&amp;utm_medium=referral&amp;utm_campaign=browser</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#dust-circuit</comments>
+  </item>
+  <item>
+    <title>Nabendu Games</title>
+    <link>https://www.nabendu.org/games</link>
+    <guid isPermaLink="false">awesome-games:nabendu-games</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Ten 3D browser games on one site, including a castle siege, air combat, rally racing and a zombie shooter. No install or sign-up to play. Source: https://www.nabendu.org/games</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#nabendu-games</comments>
+  </item>
   <item>
     <title>PlayFind</title>
     <link>https://findasmallgametoplay.com/</link>
@@ -15,6 +33,15 @@
     <category>Awesome Games</category>
     <description>Curated collection of free small browser games, playable instantly with no download or sign-up, grouped by categories such as puzzles, relaxing, mouse-only and touch-friendly games. Source: https://findasmallgametoplay.com/</description>
     <comments>https://buttercannfly.github.io/awesome/games/#playfind</comments>
+  </item>
+  <item>
+    <title>ZoomyGames</title>
+    <link>https://zoomygames.com</link>
+    <guid isPermaLink="false">awesome-games:zoomygames</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>More than 70 original browser games made by one small team: 3D simulators, typing races, tycoons, driving, puzzles and escape rooms. They run on phones, Chromebooks and computers with no install or sign-up. Source: https://zoomygames.com</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#zoomygames</comments>
   </item>
   <item>
     <title>Bopbop</title>
@@ -249,33 +276,6 @@
     <category>Awesome Games</category>
     <description>Can you create something cool without modern tools? (★1.4k) [HTML] Source: https://github.com/Metroxe/one-html-page-challenge</description>
     <comments>https://buttercannfly.github.io/awesome/games/#one-html-page-challenge</comments>
-  </item>
-  <item>
-    <title>Mykonos Island Voxels</title>
-    <link>https://github.com/boona13/mykonos-island-voxels</link>
-    <guid isPermaLink="false">awesome-games:mykonos-island-voxels</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>A browser-based isometric island builder with the soft, sun-bleached look of Mykonos. Vanilla ES modules, no bundler, mobile-friendly. (★1.1k) [JavaScript] Source: https://github.com/boona13/mykonos-island-voxels</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#mykonos-island-voxels</comments>
-  </item>
-  <item>
-    <title>Ts Redalert2</title>
-    <link>https://github.com/huangkaoya/ts-redalert2</link>
-    <guid isPermaLink="false">awesome-games:ts-redalert2</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>红色警戒2（红警2）开源网页版 RTS 引擎，支持遭遇战、录像和弹幕互动，尤里的复仇适配中。用 Vite 快速调试 Three.js 特效，面向大地图与万级单位场景优化。Open-source TypeScript RTS engine for Command &amp; Conquer: Red Alert 2 (RA2). Browser reimplementation with Three.js, WebGL and... (★1.1k) [TypeScript] Source: https://github.com/huangkaoya/ts-redalert2</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#ts-redalert2</comments>
-  </item>
-  <item>
-    <title>Phaser3 Typescript</title>
-    <link>https://github.com/digitsensitive/phaser3-typescript</link>
-    <guid isPermaLink="false">awesome-games:phaser3-typescript</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Phaser 3 and TypeScript (★1k) [TypeScript] Source: https://github.com/digitsensitive/phaser3-typescript</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#phaser3-typescript</comments>
   </item>
 </channel>
 </rss>
