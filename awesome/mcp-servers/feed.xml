@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/mcp-servers/</link>
   <description>Live-verified, dead-link-free directory of MCP servers, remote endpoints &amp; clients — weekly star velocity, copy-paste configs, searchable web UI, RSS &amp; free Remote MCP.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 24 Dec 2026 13:45:01 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 22:49:26 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/mcp-servers/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>ReplyNodes MCP</title>
@@ -33,6 +33,15 @@
     <category>Awesome MCP Servers</category>
     <description>Hosted MCP server that hands a web task to a cloud browser agent, then tracks its progress and returns the session history. Tool calls need a Nova account. (★0) Source: https://nova.civai.co/agent/browsergpt-agent</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#browsergpt-agent-by-nova-civai</comments>
+  </item>
+  <item>
+    <title>CoreHu GPU Cloud</title>
+    <link>https://corehu.com/developers/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:corehu-gpu-cloud</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Remote MCP server to search live cloud GPU offers, compare hourly prices, estimate job cost and, with OAuth and user approval, rent and manage GPU machines. (★0) Source: https://corehu.com/developers/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#corehu-gpu-cloud</comments>
   </item>
   <item>
     <title>Memory Cloud</title>
@@ -71,6 +80,33 @@
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#spideydata-mcp-server</comments>
   </item>
   <item>
+    <title>TxGuard</title>
+    <link>https://github.com/idioma/txguard</link>
+    <guid isPermaLink="false">awesome-mcp-servers:txguard</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Pre-sign Web3 security firewall for AI agents on 10 EVM chains and Solana, via remote MCP (15 tools), A2A and HTTP; simulates transactions, detects honeypots and checks EIP-712 signatures before signing. (★0) [JavaScript] Source: https://github.com/idioma/txguard</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#txguard</comments>
+  </item>
+  <item>
+    <title>Bitpont MCP</title>
+    <link>https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/</link>
+    <guid isPermaLink="false">awesome-mcp-servers:bitpont-mcp</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP server for comparing DeFi lending rates, modeling yield after costs and checking swap and bridge quotes, with separate tools for preparing and submitting signed transactions. Source: https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#bitpont-mcp</comments>
+  </item>
+  <item>
+    <title>CorpusIQ</title>
+    <link>https://www.corpusiq.io/</link>
+    <guid isPermaLink="false">awesome-mcp-servers:corpusiq-corpusiq</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted remote MCP server that reads live data from 40+ connected business systems such as QuickBooks, Shopify, HubSpot and Google Analytics and returns source-cited answers. Source: https://www.corpusiq.io/</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#corpusiq-corpusiq</comments>
+  </item>
+  <item>
     <title>Inbox eSIM</title>
     <link>https://inboxesim.com/mcp-docs</link>
     <guid isPermaLink="false">awesome-mcp-servers:inbox-esim</guid>
@@ -87,6 +123,15 @@
     <category>Awesome MCP Servers</category>
     <description>Hosted, read-only Streamable HTTP MCP server (https://mcp.tenderline.uk/mcp, OAuth 2.1) for UK public procurement intelligence: search live Find a Tender and Contracts Finder notices, profile contracting authorities and winning suppliers, look up CPV... Source: https://tenderline.uk/ai-assistant</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#tenderline</comments>
+  </item>
+  <item>
+    <title>whichprogram</title>
+    <link>https://www.whichprogram.com/mcp/help</link>
+    <guid isPermaLink="false">awesome-mcp-servers:whichprogram</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>A hosted, read-only MCP server for finding affiliate programs by country or network and comparing commission rates and cookie windows. Source: https://www.whichprogram.com/mcp/help</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#whichprogram</comments>
   </item>
   <item>
     <title>Project Opbou</title>
@@ -231,51 +276,6 @@
     <category>Awesome MCP Servers</category>
     <description>Describe your ideal customer in one sentence, or paste a LinkedIn post, and BeReach finds the people who match and helps you write the first message. Works on its own or inside Claude and ChatGPT through an MCP server. (★1) Source: https://bereach.ai/linkedin-claude</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#bereach</comments>
-  </item>
-  <item>
-    <title>BulkPublish</title>
-    <link>https://www.bulkpublish.com</link>
-    <guid isPermaLink="false">awesome-mcp-servers:bulkpublish</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server for scheduling and publishing social media posts to 15 networks, with media upload, analytics, inbox and comment tools for AI agents. (★1) Source: https://www.bulkpublish.com</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#bulkpublish</comments>
-  </item>
-  <item>
-    <title>60db MCP Server</title>
-    <link>https://60db.ai</link>
-    <guid isPermaLink="false">awesome-mcp-servers:60db-mcp-server</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server for the 60db voice platform. Gives agents tools for text to speech, speech to text, voice management and voice agents. Requires a 60db account. (★0) [TypeScript] Source: https://60db.ai</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#60db-mcp-server</comments>
-  </item>
-  <item>
-    <title>All AI Data API</title>
-    <link>https://allai-api.allaihq.workers.dev</link>
-    <guid isPermaLink="false">awesome-mcp-servers:all-ai-data-api</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted remote MCP server and API that generate finished PDF and Word documents, invoices and quotes and run small-business calculators. 30 annotated MCP tools, 1,385 tools in the full catalog, free daily trial. (★0) [Python] Source: https://allai-api.allaihq.workers.dev</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#all-ai-data-api</comments>
-  </item>
-  <item>
-    <title>Edge Signals</title>
-    <link>https://signals.edge.report</link>
-    <guid isPermaLink="false">awesome-mcp-servers:edge-signals</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Remote Streamable HTTP MCP server (https://signals.edge.report/mcp) for AI agents: live EVM gas, token risk and graded token verdicts, wallet balances, token price history, crypto news, Polymarket odds and funding signals. Pay per call with x402 USDC on Base. (★0) [TypeScript] Source: https://signals.edge.report</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#edge-signals</comments>
-  </item>
-  <item>
-    <title>Leadsets MCP Server</title>
-    <link>https://github.com/leadsets/leadsets-mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:leadsets-mcp-server</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Remote MCP server for B2B contact and company search, person and company enrichment, work email verification, and public company page scraping for AI agents. (★0) Source: https://github.com/leadsets/leadsets-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#leadsets-mcp-server</comments>
   </item>
 </channel>
 </rss>

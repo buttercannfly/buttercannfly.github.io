@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/vibe-coding/</link>
   <description>Live-verified directory of AI coding agents, app builders, IDE workflows &amp; vibe-coding templates — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 24 Dec 2026 13:45:01 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 22:49:26 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/vibe-coding/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Prism</title>
+    <link>https://thamaraiselvans2005.github.io/prism/</link>
+    <guid isPermaLink="false">awesome-vibe-coding:prism</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Vibe Coding</category>
+    <description>An AI-assisted open-source project for comparing translation JSON files and testing whether translated checkout labels fit at larger text sizes. (★0) [JavaScript] Source: https://thamaraiselvans2005.github.io/prism/</description>
+    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#prism</comments>
+  </item>
   <item>
     <title>GradeCalculator.top</title>
     <link>https://gradecalculator.top/</link>
@@ -267,15 +276,6 @@
     <category>Awesome Vibe Coding</category>
     <description>ThinkRail is the agentic IDE that gets better every time you use it (★8.6k) [TypeScript] Source: https://github.com/JetBrains/thinkrail</description>
     <comments>https://buttercannfly.github.io/awesome/vibe-coding/#thinkrail</comments>
-  </item>
-  <item>
-    <title>floorplan</title>
-    <link>https://github.com/haydenschmitty/floorplan</link>
-    <guid isPermaLink="false">awesome-vibe-coding:floorplan</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Vibe Coding</category>
-    <description>See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex. (★8.6k) [JavaScript] Source: https://github.com/haydenschmitty/floorplan</description>
-    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#floorplan</comments>
   </item>
 </channel>
 </rss>

@@ -8,7 +8,7 @@
   "submitter_skill": "https://github.com/buttercannfly/awesome-submitter-skill",
   "updated_at": "2026-12-24",
   "directory_count": 11,
-  "total_entries": 1290,
+  "total_entries": 1298,
   "directories": [
     {
       "repo": "awesome-mcp-servers",
@@ -48,7 +48,7 @@
       ],
       "max_inactive_days": 180,
       "require_mcp_signal": true,
-      "entry_count": 206,
+      "entry_count": 211,
       "github_url": "https://github.com/buttercannfly/awesome-mcp-servers",
       "web_url": "https://buttercannfly.github.io/awesome/mcp-servers/",
       "feed_url": "https://buttercannfly.github.io/awesome/mcp-servers/feed.xml",
@@ -443,7 +443,7 @@
       ],
       "max_inactive_days": null,
       "require_mcp_signal": false,
-      "entry_count": 165,
+      "entry_count": 167,
       "github_url": "https://github.com/buttercannfly/awesome-games",
       "web_url": "https://buttercannfly.github.io/awesome/games/",
       "feed_url": "https://buttercannfly.github.io/awesome/games/feed.xml",
@@ -680,7 +680,7 @@
       ],
       "max_inactive_days": 180,
       "require_mcp_signal": false,
-      "entry_count": 78,
+      "entry_count": 79,
       "github_url": "https://github.com/buttercannfly/awesome-vibe-coding",
       "web_url": "https://buttercannfly.github.io/awesome/vibe-coding/",
       "feed_url": "https://buttercannfly.github.io/awesome/vibe-coding/feed.xml",
@@ -30530,6 +30530,32 @@
       "directory": "awesome-mcp-servers",
       "short_slug": "mcp-servers",
       "directory_title": "Awesome MCP Servers",
+      "slug": "corehu-gpu-cloud",
+      "name": "CoreHu GPU Cloud",
+      "url": "https://corehu.com/developers/mcp",
+      "description": "Remote MCP server to search live cloud GPU offers, compare hourly prices, estimate job cost and, with OAuth and user approval, rent and manage GPU machines.",
+      "category": "remote-mcp",
+      "tags": [
+        "gpu",
+        "cloud",
+        "remote",
+        "oauth"
+      ],
+      "github": "https://github.com/halituzun/corehu-mcp",
+      "license": "MIT",
+      "stars": 0,
+      "stars_delta_7d": 0,
+      "language": null,
+      "pushed_at": "2026-12-23",
+      "added_at": "2026-12-24",
+      "checked_at": null,
+      "submitted_by": "halituzun",
+      "verified_badge": false
+    },
+    {
+      "directory": "awesome-mcp-servers",
+      "short_slug": "mcp-servers",
+      "directory_title": "Awesome MCP Servers",
       "slug": "edge-signals",
       "name": "Edge Signals",
       "url": "https://signals.edge.report",
@@ -30845,6 +30871,31 @@
       "verified_badge": false
     },
     {
+      "directory": "awesome-vibe-coding",
+      "short_slug": "vibe-coding",
+      "directory_title": "Awesome Vibe Coding",
+      "slug": "prism",
+      "name": "Prism",
+      "url": "https://thamaraiselvans2005.github.io/prism/",
+      "description": "An AI-assisted open-source project for comparing translation JSON files and testing whether translated checkout labels fit at larger text sizes.",
+      "category": "vibe-coded-products",
+      "tags": [
+        "localization",
+        "accessibility",
+        "playwright"
+      ],
+      "github": "https://github.com/ThamaraiselvanS2005/prism",
+      "license": "MIT",
+      "stars": 0,
+      "stars_delta_7d": 0,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-24",
+      "added_at": "2026-12-24",
+      "checked_at": null,
+      "submitted_by": "ThamaraiselvanS2005",
+      "verified_badge": false
+    },
+    {
       "directory": "awesome-mcp-servers",
       "short_slug": "mcp-servers",
       "directory_title": "Awesome MCP Servers",
@@ -31027,6 +31078,33 @@
       "added_at": "2026-12-23",
       "checked_at": null,
       "submitted_by": "BotShelfVampire",
+      "verified_badge": false
+    },
+    {
+      "directory": "awesome-mcp-servers",
+      "short_slug": "mcp-servers",
+      "directory_title": "Awesome MCP Servers",
+      "slug": "txguard",
+      "name": "TxGuard",
+      "url": "https://github.com/idioma/txguard",
+      "description": "Pre-sign Web3 security firewall for AI agents on 10 EVM chains and Solana, via remote MCP (15 tools), A2A and HTTP; simulates transactions, detects honeypots and checks EIP-712 signatures before signing.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote-mcp",
+        "security",
+        "web3",
+        "x402"
+      ],
+      "github": "https://github.com/idioma/txguard",
+      "license": "MIT",
+      "stars": 0,
+      "stars_delta_7d": 0,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-24",
+      "added_at": "2026-12-24",
+      "checked_at": null,
+      "submitted_by": "idioma",
       "verified_badge": false
     },
     {
@@ -31600,6 +31678,33 @@
       "verified_badge": false
     },
     {
+      "directory": "awesome-mcp-servers",
+      "short_slug": "mcp-servers",
+      "directory_title": "Awesome MCP Servers",
+      "slug": "bitpont-mcp",
+      "name": "Bitpont MCP",
+      "url": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
+      "description": "Hosted MCP server for comparing DeFi lending rates, modeling yield after costs and checking swap and bridge quotes, with separate tools for preparing and submitting signed transactions.",
+      "category": "remote-mcp",
+      "tags": [
+        "defi",
+        "lending",
+        "ethereum",
+        "solana",
+        "market-data"
+      ],
+      "github": null,
+      "license": null,
+      "stars": null,
+      "stars_delta_7d": 0,
+      "language": null,
+      "pushed_at": null,
+      "added_at": "2026-12-24",
+      "checked_at": null,
+      "submitted_by": "bitpont",
+      "verified_badge": false
+    },
+    {
       "directory": "awesome-games",
       "short_slug": "games",
       "directory_title": "Awesome Games",
@@ -31674,6 +31779,32 @@
       "added_at": "2026-12-21",
       "checked_at": null,
       "submitted_by": "CodeTrendy",
+      "verified_badge": false
+    },
+    {
+      "directory": "awesome-mcp-servers",
+      "short_slug": "mcp-servers",
+      "directory_title": "Awesome MCP Servers",
+      "slug": "corpusiq-corpusiq",
+      "name": "CorpusIQ",
+      "url": "https://www.corpusiq.io/",
+      "description": "Hosted remote MCP server that reads live data from 40+ connected business systems such as QuickBooks, Shopify, HubSpot and Google Analytics and returns source-cited answers.",
+      "category": "databases-storage",
+      "tags": [
+        "mcp",
+        "remote-mcp",
+        "business-data",
+        "analytics"
+      ],
+      "github": null,
+      "license": null,
+      "stars": null,
+      "stars_delta_7d": 0,
+      "language": null,
+      "pushed_at": null,
+      "added_at": "2026-12-24",
+      "checked_at": null,
+      "submitted_by": "Ben-Home",
       "verified_badge": false
     },
     {
@@ -32422,6 +32553,33 @@
       "added_at": "2026-12-19",
       "checked_at": null,
       "submitted_by": "buttercannfly",
+      "verified_badge": false
+    },
+    {
+      "directory": "awesome-games",
+      "short_slug": "games",
+      "directory_title": "Awesome Games",
+      "slug": "little-game-hall",
+      "name": "Little Game Hall",
+      "url": "https://littlegamehall.com/",
+      "description": "Small browser games by indie makers: puzzle, arcade and board games. No download or sign-up, on phone or computer. Five languages, and every game page names its author.",
+      "category": "browser-web-games",
+      "tags": [
+        "browser-game",
+        "html5",
+        "puzzle",
+        "arcade",
+        "board-game"
+      ],
+      "github": null,
+      "license": null,
+      "stars": null,
+      "stars_delta_7d": 0,
+      "language": null,
+      "pushed_at": null,
+      "added_at": "2026-12-24",
+      "checked_at": null,
+      "submitted_by": "qiaoshouqing",
       "verified_badge": false
     },
     {
@@ -33968,6 +34126,32 @@
       "verified_badge": false
     },
     {
+      "directory": "awesome-mcp-servers",
+      "short_slug": "mcp-servers",
+      "directory_title": "Awesome MCP Servers",
+      "slug": "whichprogram",
+      "name": "whichprogram",
+      "url": "https://www.whichprogram.com/mcp/help",
+      "description": "A hosted, read-only MCP server for finding affiliate programs by country or network and comparing commission rates and cookie windows.",
+      "category": "remote-mcp",
+      "tags": [
+        "affiliate-marketing",
+        "research",
+        "ecommerce",
+        "search"
+      ],
+      "github": null,
+      "license": null,
+      "stars": null,
+      "stars_delta_7d": 0,
+      "language": null,
+      "pushed_at": null,
+      "added_at": "2026-12-24",
+      "checked_at": null,
+      "submitted_by": "blogmojo",
+      "verified_badge": false
+    },
+    {
       "directory": "awesome-games",
       "short_slug": "games",
       "directory_title": "Awesome Games",
@@ -34044,6 +34228,33 @@
       "added_at": "2026-12-21",
       "checked_at": null,
       "submitted_by": "asierruizsolinis-eng",
+      "verified_badge": false
+    },
+    {
+      "directory": "awesome-games",
+      "short_slug": "games",
+      "directory_title": "Awesome Games",
+      "slug": "zeno-arcade",
+      "name": "Zeno Craft Arcade 3D",
+      "url": "https://zeno-arcade-tma.pages.dev/",
+      "description": "Free browser and Telegram Mini App arcade with 36 handcrafted 3D WebGL mini games, playable instantly with a bilingual English and Chinese interface.",
+      "category": "browser-web-games",
+      "tags": [
+        "browser-game",
+        "3d",
+        "webgl",
+        "telegram-mini-app",
+        "arcade"
+      ],
+      "github": null,
+      "license": null,
+      "stars": null,
+      "stars_delta_7d": 0,
+      "language": null,
+      "pushed_at": null,
+      "added_at": "2026-12-24",
+      "checked_at": null,
+      "submitted_by": "n9896027",
       "verified_badge": false
     },
     {
