@@ -5,8 +5,35 @@
   <link>https://buttercannfly.github.io/awesome/mcp-servers/</link>
   <description>Live-verified, dead-link-free directory of MCP servers, remote endpoints &amp; clients — weekly star velocity, copy-paste configs, searchable web UI, RSS &amp; free Remote MCP.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 23 Dec 2026 22:52:50 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 05:57:54 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/mcp-servers/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Remembrance</title>
+    <link>https://remembrance.dev/docs/remembrancer#opt-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:remembrance</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>DreamArk&#39;s MCP server lets coding agents find and reuse reviewed skills from a hosted registry. For example, the public web-ui-ux-qa skill can guide a keyboard focus check before and after adding a form field. Searches send a task description to the registry. (★1) [JavaScript] Source: https://remembrance.dev/docs/remembrancer#opt-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#remembrance</comments>
+  </item>
+  <item>
+    <title>Memory Cloud</title>
+    <link>https://github.com/DomiAi2026/memory-cloud</link>
+    <guid isPermaLink="false">awesome-mcp-servers:memory-cloud</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Stdio MCP server that gives AI Agents such as Claude Code, Codex and Cursor a shared cloud memory, so context saved in one Agent can be recalled in another. (★0) [TypeScript] Source: https://github.com/DomiAi2026/memory-cloud</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#memory-cloud</comments>
+  </item>
+  <item>
+    <title>SpideyData MCP Server</title>
+    <link>https://kieapi.com/mcp-server</link>
+    <guid isPermaLink="false">awesome-mcp-servers:spideydata-mcp-server</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Remote MCP server for Google/Bing SERP, web scraping, SEO intelligence, and Reddit/YouTube/Amazon/TikTok/X data extraction via Streamable HTTP. (★0) Source: https://kieapi.com/mcp-server</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#spideydata-mcp-server</comments>
+  </item>
   <item>
     <title>Project Opbou</title>
     <link>https://github.com/danvj/opbou-mcp</link>
@@ -249,33 +276,6 @@
     <category>Awesome MCP Servers</category>
     <description>Remote MCP server and pay-per-call data API for AI agents: web search and page reading, stock and crypto prices, SEC filings, insider trades, company financials, property and flood zones. Paid with a prepaid key or x402 USDC. (★0) [JavaScript] Source: https://github.com/agrandrey-sys/zaptoll</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#zaptoll</comments>
-  </item>
-  <item>
-    <title>AI Fusion One</title>
-    <link>https://theaiworldnetwork.com</link>
-    <guid isPermaLink="false">awesome-mcp-servers:ai-fusion-one</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted remote MCP server and pay-per-call API for source-attributed company and product lookups, supplier verification and public-data checks. 366 live services, 31 core MCP tools, 3 free trial calls a day. Source: https://theaiworldnetwork.com</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#ai-fusion-one</comments>
-  </item>
-  <item>
-    <title>ALL AI FORMS</title>
-    <link>https://allaiforms.com</link>
-    <guid isPermaLink="false">awesome-mcp-servers:all-ai-forms</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted remote MCP server and free read-only catalog API for searching 7,727 blank U.S. government and court forms, contract templates and guides, with official source links. Source: https://allaiforms.com</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#all-ai-forms</comments>
-  </item>
-  <item>
-    <title>CorpusIQ</title>
-    <link>https://corpusiq.io/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:corpusiq</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Remote MCP server that answers business questions from connected tools including QuickBooks, Stripe, HubSpot, and Google Analytics, with source citations. Source: https://corpusiq.io/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#corpusiq</comments>
   </item>
 </channel>
 </rss>

@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/ai-tools/</link>
   <description>Live-verified directory of open-source AI apps, automation platforms &amp; indie AI tools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 23 Dec 2026 22:52:50 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 05:57:54 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-tools/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>BulkPublish</title>
@@ -42,6 +42,24 @@
     <category>Awesome AI Tools</category>
     <description>Free AI image tool: generate 2K glowing gradient aura wallpapers from a prompt, or upload a photo to add a glowing aura outline (1 free image/day, no sign-up to browse). Source: https://auraeffects.com/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#aura-effects</comments>
+  </item>
+  <item>
+    <title>Elma</title>
+    <link>https://elma.sh/</link>
+    <guid isPermaLink="false">awesome-ai-tools:elma</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Email platform for transactional email, campaigns and automation on one contact graph, with deliverability monitoring. Free plan with 1,000 email credits a month; paid plans from $5 a month. Source: https://elma.sh/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#elma</comments>
+  </item>
+  <item>
+    <title>Greta.sh</title>
+    <link>https://www.greta.sh/</link>
+    <guid isPermaLink="false">awesome-ai-tools:greta-sh</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>AI app builder for vibe coding: describe an idea in plain English, then build, edit and deploy a full-stack web app. Free plan with daily credits. Source: https://www.greta.sh/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#greta-sh</comments>
   </item>
   <item>
     <title>RedCopilot</title>
@@ -258,24 +276,6 @@
     <category>Awesome AI Tools</category>
     <description>macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default. Source: https://remyndai.com</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#remynd</comments>
-  </item>
-  <item>
-    <title>SealedIn</title>
-    <link>https://sealedin.ai/</link>
-    <guid isPermaLink="false">awesome-ai-tools:sealedin</guid>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Privacy-focused AI router with no account or registration, uncensored models and abliterated routes. Free public MCP discovery provides models, prices and API docs; inference is prepaid. Source: https://sealedin.ai/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#sealedin</comments>
-  </item>
-  <item>
-    <title>Firecrawl</title>
-    <link>https://github.com/firecrawl/firecrawl</link>
-    <guid isPermaLink="false">awesome-ai-tools:firecrawl</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Web data API that crawls and converts entire websites into clean, LLM-ready Markdown and structured JSON. (★223k) [TypeScript] Source: https://github.com/firecrawl/firecrawl</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#firecrawl</comments>
   </item>
 </channel>
 </rss>

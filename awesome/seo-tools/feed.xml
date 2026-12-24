@@ -5,8 +5,35 @@
   <link>https://buttercannfly.github.io/awesome/seo-tools/</link>
   <description>Live-verified directory of open-source SEO, GEO/AI-search (llms.txt), analytics &amp; technical audit tools — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 23 Dec 2026 22:52:50 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 05:57:54 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/seo-tools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>AI Visibility Tracker</title>
+    <link>https://ai-visibility.richexplorer.com/</link>
+    <guid isPermaLink="false">awesome-seo-tools:ai-visibility-tracker</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SEO Tools</category>
+    <description>Desktop app for Mac and Windows that measures brand mentions and citations in ChatGPT, Claude, Gemini, Perplexity and Grok through provider APIs with your own keys, with a daily scoreboard and PDF or CSV reports. Source: https://ai-visibility.richexplorer.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/seo-tools/#ai-visibility-tracker</comments>
+  </item>
+  <item>
+    <title>Fenn.sh</title>
+    <link>https://fenn.sh/</link>
+    <guid isPermaLink="false">awesome-seo-tools:fenn-sh</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SEO Tools</category>
+    <description>AI search visibility tool that audits how AI answer engines see a website, tracks prompts across AI assistants and suggests fixes, with changes queued for a person to approve. Source: https://fenn.sh/</description>
+    <comments>https://buttercannfly.github.io/awesome/seo-tools/#fenn-sh</comments>
+  </item>
+  <item>
+    <title>Indexa</title>
+    <link>https://indexa.richexplorer.com/</link>
+    <guid isPermaLink="false">awesome-seo-tools:indexa</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SEO Tools</category>
+    <description>Desktop app for Mac and Windows that checks a sitemap daily and submits new and changed URLs to IndexNow engines such as Bing, Yandex, Naver and Seznam, and to Google&#39;s Indexing API for eligible job and livestream pages. Source: https://indexa.richexplorer.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/seo-tools/#indexa</comments>
+  </item>
   <item>
     <title>SpokesX Video Chapters &amp; Open Graph Card Generator</title>
     <link>https://www.spokesx.com/tools/video-chapters-og-social-card-generator</link>
@@ -249,33 +276,6 @@
     <category>Awesome SEO Tools</category>
     <description>Open-source AI marketing skills — growth experiments, sales pipeline, content ops, outbound, SEO, and finance automation (★4k) [Python] Source: https://github.com/ericosiu/ai-marketing-skills</description>
     <comments>https://buttercannfly.github.io/awesome/seo-tools/#ai-marketing-skills</comments>
-  </item>
-  <item>
-    <title>lighthouse</title>
-    <link>https://github.com/sigp/lighthouse</link>
-    <guid isPermaLink="false">awesome-seo-tools:lighthouse</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SEO Tools</category>
-    <description>Ethereum consensus client in Rust (★3.5k) [Rust] Source: https://github.com/sigp/lighthouse</description>
-    <comments>https://buttercannfly.github.io/awesome/seo-tools/#lighthouse</comments>
-  </item>
-  <item>
-    <title>lighthouse</title>
-    <link>https://github.com/nuwave/lighthouse</link>
-    <guid isPermaLink="false">awesome-seo-tools:lighthouse-nuwave</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SEO Tools</category>
-    <description>A framework for serving GraphQL from Laravel (★3.5k) [PHP] Source: https://github.com/nuwave/lighthouse</description>
-    <comments>https://buttercannfly.github.io/awesome/seo-tools/#lighthouse-nuwave</comments>
-  </item>
-  <item>
-    <title>Web Quality Skills</title>
-    <link>https://github.com/addyosmani/web-quality-skills</link>
-    <guid isPermaLink="false">awesome-seo-tools:web-quality-skills</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SEO Tools</category>
-    <description>Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals. (★3.3k) [Shell] Source: https://github.com/addyosmani/web-quality-skills</description>
-    <comments>https://buttercannfly.github.io/awesome/seo-tools/#web-quality-skills</comments>
   </item>
 </channel>
 </rss>

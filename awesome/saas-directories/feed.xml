@@ -5,8 +5,26 @@
   <link>https://buttercannfly.github.io/awesome/saas-directories/</link>
   <description>Live-verified directory of open-source SaaS alternatives, launch platforms &amp; indie maker tools — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 23 Dec 2026 22:52:50 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 05:57:54 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/saas-directories/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>AIHuntList</title>
+    <link>https://aihuntlist.com/</link>
+    <guid isPermaLink="false">awesome-saas-directories:aihuntlist</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>AIHuntList is a free AI product discovery platform. Browse AI tools by category, tag and use case, with listings reviewed by editors for accuracy, category fit and pricing. Source: https://aihuntlist.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#aihuntlist</comments>
+  </item>
+  <item>
+    <title>AITrustList</title>
+    <link>https://aitrustlist.com/</link>
+    <guid isPermaLink="false">awesome-saas-directories:aitrustlist</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>A free, public AI software directory. Ranks AI tools by estimated monthly visits and traffic growth, indexes them by job to be done, and tracks lifetime software deals. No paywall, no registration, no pay-to-rank. Source: https://aitrustlist.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#aitrustlist</comments>
+  </item>
   <item>
     <title>Stepthrough</title>
     <link>https://ynteractive.com/content/ai-tools/submit</link>
@@ -258,24 +276,6 @@
     <category>Awesome SaaS Directories</category>
     <description>The best open-source alternative to Superwhisper &amp; Wispr Flow. Voice-to-text app for macOS with no subscription (★7.4k) [Swift] Source: https://github.com/Beingpax/VoiceInk</description>
     <comments>https://buttercannfly.github.io/awesome/saas-directories/#voiceink</comments>
-  </item>
-  <item>
-    <title>openpanel</title>
-    <link>https://github.com/Openpanel-dev/openpanel</link>
-    <guid isPermaLink="false">awesome-saas-directories:openpanel</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SaaS Directories</category>
-    <description>OpenPanel is an open-source web and product analytics platform, an open-source alternative to Mixpanel with optional self-hosting. (★7.4k) [TypeScript] Source: https://github.com/Openpanel-dev/openpanel</description>
-    <comments>https://buttercannfly.github.io/awesome/saas-directories/#openpanel</comments>
-  </item>
-  <item>
-    <title>OpenAlternative</title>
-    <link>https://github.com/piotrkulpinski/open-source-alternatives</link>
-    <guid isPermaLink="false">awesome-saas-directories:openalternative</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SaaS Directories</category>
-    <description>Curated open-source directory cataloging free, self-hostable alternatives to popular proprietary SaaS products. (★7k) Source: https://github.com/piotrkulpinski/open-source-alternatives</description>
-    <comments>https://buttercannfly.github.io/awesome/saas-directories/#openalternative</comments>
   </item>
 </channel>
 </rss>

@@ -5,8 +5,35 @@
   <link>https://buttercannfly.github.io/awesome/games/</link>
   <description>Live-verified directory of open-source browser games, HTML5 puzzles, indie builds &amp; game engines — dead-link-free, searchable web UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 23 Dec 2026 22:52:50 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 05:57:54 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/games/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Ikar</title>
+    <link>https://ikar.xtrslab.com/</link>
+    <guid isPermaLink="false">awesome-games:ikar</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free browser flight simulator over the whole Earth with 103 aircraft and helicopters, live weather and live air traffic that the player can take over. No download or account. Source: https://ikar.xtrslab.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#ikar</comments>
+  </item>
+  <item>
+    <title>Smuk</title>
+    <link>https://smuk.xtrslab.com/?lang=en</link>
+    <guid isPermaLink="false">awesome-games:smuk</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free browser ski game with 37 real ski areas in Slovenia and Austria, built on laser-scanned terrain with live weather and online play with friends. No download or account. Source: https://smuk.xtrslab.com/?lang=en</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#smuk</comments>
+  </item>
+  <item>
+    <title>WordJump</title>
+    <link>https://wordjump.fun/</link>
+    <guid isPermaLink="false">awesome-games:wordjump</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>A free daily word ladder game: change one letter at a time to climb from the start word to the target word, with unlimited practice, a word ladder solver and printable worksheets. Made by the game&#39;s creator, prepared with AI assistance. Source: https://wordjump.fun/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#wordjump</comments>
+  </item>
   <item>
     <title>Celery Leaf Lab (18+)</title>
     <link>https://celery-web.github.io/leaf-lab/pack.html?race=14&amp;lang=en#picks=AAAAAACBACAAAA</link>
@@ -249,33 +276,6 @@
     <category>Awesome Games</category>
     <description>Multiplayer top-down shooter made from scratch in C++. Web version: https://play.hypersomnia.io Made in 🇵🇱 (★1.7k) [C++] Source: https://github.com/TeamHypersomnia/Hypersomnia</description>
     <comments>https://buttercannfly.github.io/awesome/games/#hypersomnia</comments>
-  </item>
-  <item>
-    <title>pacman</title>
-    <link>https://github.com/mumuy/pacman</link>
-    <guid isPermaLink="false">awesome-games:pacman</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>基于HTML5的吃豆人游戏 - 经典游戏开发样例_Pacman based on HTML5 (★1.6k) [JavaScript] Source: https://github.com/mumuy/pacman</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#pacman</comments>
-  </item>
-  <item>
-    <title>k8sgames</title>
-    <link>https://github.com/rohitg00/k8sgames</link>
-    <guid isPermaLink="false">awesome-games:k8sgames</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Learn Kubernetes by playing. Deploy pods, fix CrashLoopBackOff, type real kubectl commands: 3D browser game, no install needed. (★1.5k) [JavaScript] Source: https://github.com/rohitg00/k8sgames</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#k8sgames</comments>
-  </item>
-  <item>
-    <title>daxigua</title>
-    <link>https://github.com/liyupi/daxigua</link>
-    <guid isPermaLink="false">awesome-games:daxigua</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>合成大西瓜（daxigua）开源魔改与快速发布项目由程序员鱼皮整理制作，基于 Cocos2d-js 物理引擎与 Canvas 刚体碰撞实现经典的合成大西瓜 H5 休闲网页小游戏，并提供开箱即用的零代码魔改配置方案。开发者与普通玩家无需修改复杂源码，只需调整 extraSettings.js... (★1.4k) [JavaScript] Source: https://github.com/liyupi/daxigua</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#daxigua</comments>
   </item>
 </channel>
 </rss>
