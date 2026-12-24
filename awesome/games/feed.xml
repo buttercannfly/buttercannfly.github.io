@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/games/</link>
   <description>Live-verified directory of open-source browser games, HTML5 puzzles, indie builds &amp; game engines — dead-link-free, searchable web UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 24 Dec 2026 05:57:54 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 13:45:01 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/games/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>Ikar</title>
@@ -24,6 +24,15 @@
     <category>Awesome Games</category>
     <description>Free browser ski game with 37 real ski areas in Slovenia and Austria, built on laser-scanned terrain with live weather and online play with friends. No download or account. Source: https://smuk.xtrslab.com/?lang=en</description>
     <comments>https://buttercannfly.github.io/awesome/games/#smuk</comments>
+  </item>
+  <item>
+    <title>Sundial Strait</title>
+    <link>https://lz020316.github.io/sundial-strait/#daily</link>
+    <guid isPermaLink="false">awesome-games:sundial-strait</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Sail every ferry route once and finish at the lighthouse. Each crossing switches day and night, changing which routes are open. A new puzzle appears at midnight UTC, with 18 practice charts available anytime. Source: https://lz020316.github.io/sundial-strait/#daily</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#sundial-strait</comments>
   </item>
   <item>
     <title>WordJump</title>
@@ -267,15 +276,6 @@
     <category>Awesome Games</category>
     <description>鱼了个鱼（yulegeyu）是程序员鱼皮基于 Vue 3、TypeScript、Vite 与 Ant Design Vue 实现的纯前端开源三消 H5 网页小游戏，完整复刻了热门叠层消除游戏羊了个羊的核心玩法。游戏内置 4 种预设难度并支持深度自定义关卡参数，允许玩家自由替换方块图案、无广告畅玩、无限使用撤回移出洗牌等辅助道具且保证可以顺利通关。项目在核心算法层面清晰实现了全局参数抽取、24x24... (★1.8k) [TypeScript] Source: https://github.com/liyupi/yulegeyu</description>
     <comments>https://buttercannfly.github.io/awesome/games/#yulegeyu</comments>
-  </item>
-  <item>
-    <title>Hypersomnia</title>
-    <link>https://github.com/TeamHypersomnia/Hypersomnia</link>
-    <guid isPermaLink="false">awesome-games:hypersomnia</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Multiplayer top-down shooter made from scratch in C++. Web version: https://play.hypersomnia.io Made in 🇵🇱 (★1.7k) [C++] Source: https://github.com/TeamHypersomnia/Hypersomnia</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#hypersomnia</comments>
   </item>
 </channel>
 </rss>

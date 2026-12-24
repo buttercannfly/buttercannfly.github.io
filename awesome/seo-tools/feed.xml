@@ -5,8 +5,35 @@
   <link>https://buttercannfly.github.io/awesome/seo-tools/</link>
   <description>Live-verified directory of open-source SEO, GEO/AI-search (llms.txt), analytics &amp; technical audit tools — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 24 Dec 2026 05:57:54 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 13:45:01 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/seo-tools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Enfect Redirect Checker</title>
+    <link>https://www.enfect.com/url-tools/redirect-detector</link>
+    <guid isPermaLink="false">awesome-seo-tools:enfect-redirect-checker</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SEO Tools</category>
+    <description>Traces HTTP redirects one hop at a time, shows the status code at each step, and flags loops before users open the destination. Source: https://www.enfect.com/url-tools/redirect-detector</description>
+    <comments>https://buttercannfly.github.io/awesome/seo-tools/#enfect-redirect-checker</comments>
+  </item>
+  <item>
+    <title>Enfect Sitemap Extractor</title>
+    <link>https://www.enfect.com/url-tools/sitemap-extractor</link>
+    <guid isPermaLink="false">awesome-seo-tools:enfect-sitemap-extractor</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SEO Tools</category>
+    <description>Extracts URLs from XML sitemaps and sitemap indexes, optionally checks their HTTP status codes, and exports the results as CSV. Source: https://www.enfect.com/url-tools/sitemap-extractor</description>
+    <comments>https://buttercannfly.github.io/awesome/seo-tools/#enfect-sitemap-extractor</comments>
+  </item>
+  <item>
+    <title>Staila AI Visibility Checker</title>
+    <link>https://staila.app/ai-visibility-checker?utm_source=github-buttercannfly&amp;utm_medium=github&amp;utm_campaign=staila</link>
+    <guid isPermaLink="false">awesome-seo-tools:staila-ai-visibility-checker</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SEO Tools</category>
+    <description>Free check that asks ChatGPT, Gemini and Claude five buyer questions for a site&#39;s category and shows whether each names the brand and which companies it names instead. Asks for a work email. Source: https://staila.app/ai-visibility-checker?utm_source=github-buttercannfly&amp;utm_medium=github&amp;utm_campaign=staila</description>
+    <comments>https://buttercannfly.github.io/awesome/seo-tools/#staila-ai-visibility-checker</comments>
+  </item>
   <item>
     <title>AI Visibility Tracker</title>
     <link>https://ai-visibility.richexplorer.com/</link>
@@ -249,33 +276,6 @@
     <category>Awesome SEO Tools</category>
     <description>Open-source SEO, GEO, and marketing skills for AI agents. (★4.4k) Source: https://github.com/nowork-studio/notfair-plugin</description>
     <comments>https://buttercannfly.github.io/awesome/seo-tools/#notfair-plugin</comments>
-  </item>
-  <item>
-    <title>GEOFlow</title>
-    <link>https://github.com/yaojingang/GEOFlow</link>
-    <guid isPermaLink="false">awesome-seo-tools:geoflow</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SEO Tools</category>
-    <description>Open-source GEO content engineering and multi-site distribution platform with AI quality inspection, illustrated admin help, hosted sites, browser-assisted publishing, and signed updates. (★4.3k) [PHP] Source: https://github.com/yaojingang/GEOFlow</description>
-    <comments>https://buttercannfly.github.io/awesome/seo-tools/#geoflow</comments>
-  </item>
-  <item>
-    <title>1000UserGuide</title>
-    <link>https://github.com/naxiaoduo/1000UserGuide</link>
-    <guid isPermaLink="false">awesome-seo-tools:1000userguide</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SEO Tools</category>
-    <description>1000UserGuide：对独立开发者和创业者来说，找到前1000个早期用户太关键了。这里精心整理了300多个国内外渠道，适合独立开发者和创业者推广产品的渠道。 (★4.2k) [HTML] Source: https://github.com/naxiaoduo/1000UserGuide</description>
-    <comments>https://buttercannfly.github.io/awesome/seo-tools/#1000userguide</comments>
-  </item>
-  <item>
-    <title>Ai Marketing Skills</title>
-    <link>https://github.com/ericosiu/ai-marketing-skills</link>
-    <guid isPermaLink="false">awesome-seo-tools:ai-marketing-skills</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SEO Tools</category>
-    <description>Open-source AI marketing skills — growth experiments, sales pipeline, content ops, outbound, SEO, and finance automation (★4k) [Python] Source: https://github.com/ericosiu/ai-marketing-skills</description>
-    <comments>https://buttercannfly.github.io/awesome/seo-tools/#ai-marketing-skills</comments>
   </item>
 </channel>
 </rss>

@@ -1,6 +1,6 @@
 # Live-Verified Open-Source Awesome Directories (buttercannfly)
 
-> 1280 live-verified, dead-link-free open-source entries across 11 GitHub awesome directories with weekly star velocity, RSS feeds, copy-paste MCP configs, and a free zero-install Remote MCP endpoint.
+> 1290 live-verified, dead-link-free open-source entries across 11 GitHub awesome directories with weekly star velocity, RSS feeds, copy-paste MCP configs, and a free zero-install Remote MCP endpoint.
 
 ## Unified Consumer & Agent Endpoints
 - Searchable Web Hub: https://buttercannfly.github.io/awesome/
@@ -8,18 +8,18 @@
 - Rising Projects Radar: https://buttercannfly.github.io/awesome/rising/
 - RSS Feed (all directories): https://buttercannfly.github.io/awesome/feed.xml
 - Zero-Install Remote MCP Server (Streamable HTTP): https://awesome-directory-mcp.aipexassistant.workers.dev/mcp
-- Full JSON Catalog (1280 entries): https://buttercannfly.github.io/awesome/data/catalog.json
+- Full JSON Catalog (1290 entries): https://buttercannfly.github.io/awesome/data/catalog.json
 - MCP Repo (Remote + stdio): https://github.com/buttercannfly/awesome-directory-mcp
 - Sitemap: https://buttercannfly.github.io/sitemap.xml
 
 ## Directories
-- [Awesome MCP Servers](https://buttercannfly.github.io/awesome/mcp-servers/) (200 entries) — GitHub: https://github.com/buttercannfly/awesome-mcp-servers | RSS: https://buttercannfly.github.io/awesome/mcp-servers/feed.xml | Index: https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/index.json
+- [Awesome MCP Servers](https://buttercannfly.github.io/awesome/mcp-servers/) (206 entries) — GitHub: https://github.com/buttercannfly/awesome-mcp-servers | RSS: https://buttercannfly.github.io/awesome/mcp-servers/feed.xml | Index: https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/index.json
 - [Awesome Claude Code](https://buttercannfly.github.io/awesome/claude-code/) (97 entries) — GitHub: https://github.com/buttercannfly/awesome-claude-code | RSS: https://buttercannfly.github.io/awesome/claude-code/feed.xml | Index: https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json
 - [Awesome AI Agents](https://buttercannfly.github.io/awesome/ai-agents/) (93 entries) — GitHub: https://github.com/buttercannfly/awesome-ai-agents | RSS: https://buttercannfly.github.io/awesome/ai-agents/feed.xml | Index: https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json
 - [Awesome AI Tools](https://buttercannfly.github.io/awesome/ai-tools/) (117 entries) — GitHub: https://github.com/buttercannfly/awesome-ai-tools | RSS: https://buttercannfly.github.io/awesome/ai-tools/feed.xml | Index: https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json
 - [Awesome AI DevTools](https://buttercannfly.github.io/awesome/ai-devtools/) (93 entries) — GitHub: https://github.com/buttercannfly/awesome-ai-devtools | RSS: https://buttercannfly.github.io/awesome/ai-devtools/feed.xml | Index: https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json
-- [Awesome Games](https://buttercannfly.github.io/awesome/games/) (164 entries) — GitHub: https://github.com/buttercannfly/awesome-games | RSS: https://buttercannfly.github.io/awesome/games/feed.xml | Index: https://raw.githubusercontent.com/buttercannfly/awesome-games/main/index.json
-- [Awesome SEO Tools](https://buttercannfly.github.io/awesome/seo-tools/) (136 entries) — GitHub: https://github.com/buttercannfly/awesome-seo-tools | RSS: https://buttercannfly.github.io/awesome/seo-tools/feed.xml | Index: https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json
+- [Awesome Games](https://buttercannfly.github.io/awesome/games/) (165 entries) — GitHub: https://github.com/buttercannfly/awesome-games | RSS: https://buttercannfly.github.io/awesome/games/feed.xml | Index: https://raw.githubusercontent.com/buttercannfly/awesome-games/main/index.json
+- [Awesome SEO Tools](https://buttercannfly.github.io/awesome/seo-tools/) (139 entries) — GitHub: https://github.com/buttercannfly/awesome-seo-tools | RSS: https://buttercannfly.github.io/awesome/seo-tools/feed.xml | Index: https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json
 - [Awesome AI Skills](https://buttercannfly.github.io/awesome/ai-skills/) (138 entries) — GitHub: https://github.com/buttercannfly/awesome-ai-skills | RSS: https://buttercannfly.github.io/awesome/ai-skills/feed.xml | Index: https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json
 - [Awesome Vibe Coding](https://buttercannfly.github.io/awesome/vibe-coding/) (78 entries) — GitHub: https://github.com/buttercannfly/awesome-vibe-coding | RSS: https://buttercannfly.github.io/awesome/vibe-coding/feed.xml | Index: https://raw.githubusercontent.com/buttercannfly/awesome-vibe-coding/main/index.json
 - [Awesome SaaS Directories](https://buttercannfly.github.io/awesome/saas-directories/) (81 entries) — GitHub: https://github.com/buttercannfly/awesome-saas-directories | RSS: https://buttercannfly.github.io/awesome/saas-directories/feed.xml | Index: https://raw.githubusercontent.com/buttercannfly/awesome-saas-directories/main/index.json

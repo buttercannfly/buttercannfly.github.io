@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/mcp-servers/</link>
   <description>Live-verified, dead-link-free directory of MCP servers, remote endpoints &amp; clients — weekly star velocity, copy-paste configs, searchable web UI, RSS &amp; free Remote MCP.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 24 Dec 2026 05:57:54 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 13:45:01 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/mcp-servers/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>ReplyNodes MCP</title>
+    <link>https://mcp.replynodes.com/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:replynodes-mcp</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted remote MCP server (https://mcp.replynodes.com/mcp) for AI agents: web search, Markdown extraction, crawling, URL maps, brand profiles, and public Reddit, YouTube, App Store, Google Play and Hacker News research. (★4) [JavaScript] Source: https://mcp.replynodes.com/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#replynodes-mcp</comments>
+  </item>
   <item>
     <title>Remembrance</title>
     <link>https://remembrance.dev/docs/remembrancer#opt-mcp</link>
@@ -15,6 +24,15 @@
     <category>Awesome MCP Servers</category>
     <description>DreamArk&#39;s MCP server lets coding agents find and reuse reviewed skills from a hosted registry. For example, the public web-ui-ux-qa skill can guide a keyboard focus check before and after adding a form field. Searches send a task description to the registry. (★1) [JavaScript] Source: https://remembrance.dev/docs/remembrancer#opt-mcp</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#remembrance</comments>
+  </item>
+  <item>
+    <title>BrowserGPT Agent by Nova (CIVAI)</title>
+    <link>https://nova.civai.co/agent/browsergpt-agent</link>
+    <guid isPermaLink="false">awesome-mcp-servers:browsergpt-agent-by-nova-civai</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP server that hands a web task to a cloud browser agent, then tracks its progress and returns the session history. Tool calls need a Nova account. (★0) Source: https://nova.civai.co/agent/browsergpt-agent</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#browsergpt-agent-by-nova-civai</comments>
   </item>
   <item>
     <title>Memory Cloud</title>
@@ -26,6 +44,24 @@
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#memory-cloud</comments>
   </item>
   <item>
+    <title>OpeningsFirst</title>
+    <link>https://github.com/arpitpatel25/openingsfirst-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:openingsfirst</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted job search MCP server over 150,000+ company career pages in the US and India: search jobs, check H-1B filings, tailor a résumé, track applications. OAuth; one free run, then paid. (★0) Source: https://github.com/arpitpatel25/openingsfirst-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#openingsfirst</comments>
+  </item>
+  <item>
+    <title>PDF Agent by Nova (CIVAI)</title>
+    <link>https://nova.civai.co/agent/pdf-agent</link>
+    <guid isPermaLink="false">awesome-mcp-servers:pdf-agent-by-nova-civai</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP server that turns markdown into a PDF: preview the document first, then generate a downloadable file. Tool calls need a Nova account. (★0) Source: https://nova.civai.co/agent/pdf-agent</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#pdf-agent-by-nova-civai</comments>
+  </item>
+  <item>
     <title>SpideyData MCP Server</title>
     <link>https://kieapi.com/mcp-server</link>
     <guid isPermaLink="false">awesome-mcp-servers:spideydata-mcp-server</guid>
@@ -33,6 +69,24 @@
     <category>Awesome MCP Servers</category>
     <description>Remote MCP server for Google/Bing SERP, web scraping, SEO intelligence, and Reddit/YouTube/Amazon/TikTok/X data extraction via Streamable HTTP. (★0) Source: https://kieapi.com/mcp-server</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#spideydata-mcp-server</comments>
+  </item>
+  <item>
+    <title>Inbox eSIM</title>
+    <link>https://inboxesim.com/mcp-docs</link>
+    <guid isPermaLink="false">awesome-mcp-servers:inbox-esim</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted Streamable HTTP MCP server (https://inboxesim.com/mcp, no sign-in) to find travel eSIM data plans, compare dated eSIM prices across brands, check whether a phone takes an eSIM and look up an order. Source: https://inboxesim.com/mcp-docs</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#inbox-esim</comments>
+  </item>
+  <item>
+    <title>Tenderline.uk</title>
+    <link>https://tenderline.uk/ai-assistant</link>
+    <guid isPermaLink="false">awesome-mcp-servers:tenderline</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted, read-only Streamable HTTP MCP server (https://mcp.tenderline.uk/mcp, OAuth 2.1) for UK public procurement intelligence: search live Find a Tender and Contracts Finder notices, profile contracting authorities and winning suppliers, look up CPV... Source: https://tenderline.uk/ai-assistant</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#tenderline</comments>
   </item>
   <item>
     <title>Project Opbou</title>
@@ -222,60 +276,6 @@
     <category>Awesome MCP Servers</category>
     <description>Remote MCP server for B2B contact and company search, person and company enrichment, work email verification, and public company page scraping for AI agents. (★0) Source: https://github.com/leadsets/leadsets-mcp</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#leadsets-mcp-server</comments>
-  </item>
-  <item>
-    <title>Miak</title>
-    <link>https://github.com/miak-ai/miak</link>
-    <guid isPermaLink="false">awesome-mcp-servers:miak</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>GPU compute for AI agents, with a public receipt for every job. Built on Hedera. (★0) [Python] Source: https://github.com/miak-ai/miak</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#miak</comments>
-  </item>
-  <item>
-    <title>Pathmint</title>
-    <link>https://pathmint.edge.report</link>
-    <guid isPermaLink="false">awesome-mcp-servers:pathmint</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Remote Streamable HTTP MCP server (https://pathmint.edge.report/mcp) that checks an x402 seller before an agent pays: live or dead ping, listing check, seller payment history, Messari gate, and a seller-vet bundle. Pay per call with x402 USDC on Base. (★0) [TypeScript] Source: https://pathmint.edge.report</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#pathmint</comments>
-  </item>
-  <item>
-    <title>SlipHaul</title>
-    <link>https://github.com/agrandrey-sys/sliphaul-examples</link>
-    <guid isPermaLink="false">awesome-mcp-servers:sliphaul</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Examples for calling SlipHaul, a remote MCP server with 14 pay-per-call freight paperwork tools for trucking, paid with x402 USDC on Base or a prepaid API key. (★0) [Python] Source: https://github.com/agrandrey-sys/sliphaul-examples</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#sliphaul</comments>
-  </item>
-  <item>
-    <title>SpriteAI MCP Server</title>
-    <link>https://spriteai.io/agents</link>
-    <guid isPermaLink="false">awesome-mcp-servers:spriteai-mcp-server</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server for creating and exporting 2D game sprites, character animations, sprite sheets and tilesets with credit quotes and engine-ready metadata. (★0) Source: https://spriteai.io/agents</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#spriteai-mcp-server</comments>
-  </item>
-  <item>
-    <title>Veselo MCP</title>
-    <link>https://veselo.ai/connect</link>
-    <guid isPermaLink="false">awesome-mcp-servers:veselo-mcp</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted Streamable HTTP MCP server (OAuth 2.1, ai.veselo/mcp) exposing 13 tools across 205 AI models for video, image, speech, music, transcription, reranking, and chat. (★0) [JavaScript] Source: https://veselo.ai/connect</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#veselo-mcp</comments>
-  </item>
-  <item>
-    <title>ZapToll</title>
-    <link>https://github.com/agrandrey-sys/zaptoll</link>
-    <guid isPermaLink="false">awesome-mcp-servers:zaptoll</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Remote MCP server and pay-per-call data API for AI agents: web search and page reading, stock and crypto prices, SEC filings, insider trades, company financials, property and flood zones. Paid with a prepaid key or x402 USDC. (★0) [JavaScript] Source: https://github.com/agrandrey-sys/zaptoll</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#zaptoll</comments>
   </item>
 </channel>
 </rss>
