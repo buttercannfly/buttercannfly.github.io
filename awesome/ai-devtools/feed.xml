@@ -5,8 +5,26 @@
   <link>https://buttercannfly.github.io/awesome/ai-devtools/</link>
   <description>Live-verified directory of CLI coding agents, local LLM runtimes, SDKs &amp; RAG devtools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 24 Dec 2026 22:49:26 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 05:53:26 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-devtools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>AxiVault Web3 &amp; MCP Security Toolkit</title>
+    <link>https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit</link>
+    <guid isPermaLink="false">awesome-ai-devtools:axivault-mcp-toolkit</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Zero-dependency CLI, Claude Code plugin, Codex plugin, and Gemini CLI extension providing 6 keyless security auditors for EVM/EIP-7702 bytecode, MCP tool-poisoning payloads, OSV+EPSS supply-chain CVEs, and ERC-7802/MetaMorpho contracts. (★0) [Python] Source: https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#axivault-mcp-toolkit</comments>
+  </item>
+  <item>
+    <title>WebMCPly Free WebMCP Tools</title>
+    <link>https://webmcply.com/tools</link>
+    <guid isPermaLink="false">awesome-ai-devtools:webmcply-tools</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Suite of 15 free browser tools for WebMCP schema validation, HTML form conversion, compatibility checks, security review, schema diff, and starter code generation. Source: https://webmcply.com/tools</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#webmcply-tools</comments>
+  </item>
   <item>
     <title>Memory Cloud</title>
     <link>https://github.com/DomiAi2026/memory-cloud</link>
@@ -258,24 +276,6 @@
     <category>Awesome AI DevTools</category>
     <description>Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, personas, and optional... (★10.1k) [Go] Source: https://github.com/Gentleman-Programming/gentle-ai</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#gentle-ai</comments>
-  </item>
-  <item>
-    <title>TokenEconomizer</title>
-    <link>https://github.com/microsoft/TokenEconomizer</link>
-    <guid isPermaLink="false">awesome-ai-devtools:tokeneconomizer</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Experience-Driven Black-Box Cost Control for Coding Agents (★9.6k) [Python] Source: https://github.com/microsoft/TokenEconomizer</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#tokeneconomizer</comments>
-  </item>
-  <item>
-    <title>openrig</title>
-    <link>https://github.com/mvschwarz/openrig</link>
-    <guid isPermaLink="false">awesome-ai-devtools:openrig</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work. (★9.1k) [TypeScript] Source: https://github.com/mvschwarz/openrig</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#openrig</comments>
   </item>
 </channel>
 </rss>

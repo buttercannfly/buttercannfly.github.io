@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/games/</link>
   <description>Live-verified directory of open-source browser games, HTML5 puzzles, indie builds &amp; game engines — dead-link-free, searchable web UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 24 Dec 2026 22:49:26 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 05:53:26 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/games/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Kintsugi Sand</title>
+    <link>https://sand.deepfundai.com/</link>
+    <guid isPermaLink="false">awesome-games:kintsugi-sand</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free browser HTML5 falling-sand block puzzle on a 96x144 grid (~131 KiB single file, zero install, zero login, zero cookies). Drop blocks into mineral sand grains and bridge wall-to-wall for Golden Seam clears. Endless and Daily Sand UTC modes. Source: https://sand.deepfundai.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#kintsugi-sand</comments>
+  </item>
   <item>
     <title>Ikar</title>
     <link>https://ikar.xtrslab.com/</link>
@@ -267,15 +276,6 @@
     <category>Awesome Games</category>
     <description>Fast-paced open-source HTML5 puzzle game inspired by Tetris where players rotate a hexagon to match falling blocks. (★2.5k) [JavaScript] Source: https://github.com/Hextris/hextris</description>
     <comments>https://buttercannfly.github.io/awesome/games/#hextris</comments>
-  </item>
-  <item>
-    <title>Cube Composer</title>
-    <link>https://github.com/sharkdp/cube-composer</link>
-    <guid isPermaLink="false">awesome-games:cube-composer</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>A puzzle game inspired by functional programming (★2.1k) [PureScript] Source: https://github.com/sharkdp/cube-composer</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#cube-composer</comments>
   </item>
 </channel>
 </rss>

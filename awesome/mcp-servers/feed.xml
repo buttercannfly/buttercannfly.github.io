@@ -5,8 +5,35 @@
   <link>https://buttercannfly.github.io/awesome/mcp-servers/</link>
   <description>Live-verified, dead-link-free directory of MCP servers, remote endpoints &amp; clients — weekly star velocity, copy-paste configs, searchable web UI, RSS &amp; free Remote MCP.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 24 Dec 2026 22:49:26 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 05:53:26 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/mcp-servers/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>SportScore MCP</title>
+    <link>https://github.com/Backspace-me/sportscore-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:sportscore-mcp</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Live scores, match details, team schedules, standings, top scorers, player stats and knockout brackets for football, basketball, cricket and tennis. No API key; runs via npx (stdio) or the hosted endpoint https://mcp.sportscore.com/mcp. (★16) [JavaScript] Source: https://github.com/Backspace-me/sportscore-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#sportscore-mcp</comments>
+  </item>
+  <item>
+    <title>AxiVault Web3 &amp; MCP Security Toolkit</title>
+    <link>https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit</link>
+    <guid isPermaLink="false">awesome-mcp-servers:axivault-mcp-toolkit</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Zero-dependency Python MCP server with 6 keyless local security tools: EVM and EIP-7702 bytecode disassembler, MCP tool-poisoning scanner, OSV+EPSS vulnerability gate, ERC-7802, OpenZeppelin Timelock, MetaMorpho vault, and x402 preflight auditors. (★0) [Python] Source: https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#axivault-mcp-toolkit</comments>
+  </item>
+  <item>
+    <title>Magent</title>
+    <link>https://github.com/Marciola/magent-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:magent</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted Streamable HTTP MCP server for cited clinical calculators and ICD-10-CM, RxNorm, and LOINC code lookup for AI agents. (★0) Source: https://github.com/Marciola/magent-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#magent</comments>
+  </item>
   <item>
     <title>ReplyNodes MCP</title>
     <link>https://mcp.replynodes.com/mcp</link>
@@ -249,33 +276,6 @@
     <category>Awesome MCP Servers</category>
     <description>Hosted MCP server (OAuth) for small companies in Poland: invoices in KSeF, the national e-invoicing system, bank transactions matched to invoices, time tracking and leave. (★39) [Elixir] Source: https://github.com/Alergeek-Ventures/firmowid</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#firmowid</comments>
-  </item>
-  <item>
-    <title>x402 Conformance</title>
-    <link>https://github.com/atsp-protocol/x402-conformance</link>
-    <guid isPermaLink="false">awesome-mcp-servers:x402-conformance</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Checks an x402 endpoint&#39;s 402 answer before an agent pays it: one unpaid request, a result for each rule, and how to fix what fails. Hosted and local, free. (★31) [Python] Source: https://github.com/atsp-protocol/x402-conformance</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#x402-conformance</comments>
-  </item>
-  <item>
-    <title>TokPortal</title>
-    <link>https://developers.tokportal.com/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:tokportal</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Schedule posts and track results on TikTok and Instagram accounts operated by human managers. (★2) [TypeScript] Source: https://developers.tokportal.com/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#tokportal</comments>
-  </item>
-  <item>
-    <title>BeReach</title>
-    <link>https://bereach.ai/linkedin-claude</link>
-    <guid isPermaLink="false">awesome-mcp-servers:bereach</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Describe your ideal customer in one sentence, or paste a LinkedIn post, and BeReach finds the people who match and helps you write the first message. Works on its own or inside Claude and ChatGPT through an MCP server. (★1) Source: https://bereach.ai/linkedin-claude</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#bereach</comments>
   </item>
 </channel>
 </rss>

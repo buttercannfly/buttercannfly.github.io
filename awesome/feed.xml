@@ -5,8 +5,107 @@
   <link>https://buttercannfly.github.io/awesome/</link>
   <description>Daily live-verified open-source AI tools, MCP servers, Claude Code plugins, SEO tools &amp; games across 11 CI-curated directories.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 24 Dec 2026 22:49:26 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 05:53:26 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>SportScore MCP</title>
+    <link>https://github.com/Backspace-me/sportscore-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:sportscore-mcp</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Live scores, match details, team schedules, standings, top scorers, player stats and knockout brackets for football, basketball, cricket and tennis. No API key; runs via npx (stdio) or the hosted endpoint https://mcp.sportscore.com/mcp. (★16) [JavaScript] Source: https://github.com/Backspace-me/sportscore-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#sportscore-mcp</comments>
+  </item>
+  <item>
+    <title>Leadsets Agent Skills</title>
+    <link>https://github.com/leadsets/leadsets-skills</link>
+    <guid isPermaLink="false">awesome-ai-skills:leadsets-agent-skills</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Open-source SKILL.md workflows for B2B prospecting, contact and company enrichment, work email verification, and hiring-signal research via the Leadsets MCP server. (★1) [JavaScript] Source: https://github.com/leadsets/leadsets-skills</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#leadsets-agent-skills</comments>
+  </item>
+  <item>
+    <title>AxiVault Web3 &amp; MCP Security Skill</title>
+    <link>https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit</link>
+    <guid isPermaLink="false">awesome-ai-skills:axivault-x402</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Portable SKILL.md and zero-dependency Python security toolkit for Claude Code, Codex, Cursor, Gemini CLI, and Antigravity covering EVM/EIP-7702 disassembly, MCP tool-poisoning detection, OSV+EPSS package audits, and ERC-7802/MetaMorpho checks. (★0) [Python] Source: https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#axivault-x402</comments>
+  </item>
+  <item>
+    <title>AxiVault Web3 &amp; MCP Security Toolkit</title>
+    <link>https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit</link>
+    <guid isPermaLink="false">awesome-mcp-servers:axivault-mcp-toolkit</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Zero-dependency Python MCP server with 6 keyless local security tools: EVM and EIP-7702 bytecode disassembler, MCP tool-poisoning scanner, OSV+EPSS vulnerability gate, ERC-7802, OpenZeppelin Timelock, MetaMorpho vault, and x402 preflight auditors. (★0) [Python] Source: https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#axivault-mcp-toolkit</comments>
+  </item>
+  <item>
+    <title>AxiVault Web3 &amp; MCP Security Toolkit</title>
+    <link>https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit</link>
+    <guid isPermaLink="false">awesome-ai-devtools:axivault-mcp-toolkit</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Zero-dependency CLI, Claude Code plugin, Codex plugin, and Gemini CLI extension providing 6 keyless security auditors for EVM/EIP-7702 bytecode, MCP tool-poisoning payloads, OSV+EPSS supply-chain CVEs, and ERC-7802/MetaMorpho contracts. (★0) [Python] Source: https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#axivault-mcp-toolkit</comments>
+  </item>
+  <item>
+    <title>Magent</title>
+    <link>https://github.com/Marciola/magent-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:magent</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted Streamable HTTP MCP server for cited clinical calculators and ICD-10-CM, RxNorm, and LOINC code lookup for AI agents. (★0) Source: https://github.com/Marciola/magent-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#magent</comments>
+  </item>
+  <item>
+    <title>Kintsugi Sand</title>
+    <link>https://sand.deepfundai.com/</link>
+    <guid isPermaLink="false">awesome-games:kintsugi-sand</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free browser HTML5 falling-sand block puzzle on a 96x144 grid (~131 KiB single file, zero install, zero login, zero cookies). Drop blocks into mineral sand grains and bridge wall-to-wall for Golden Seam clears. Endless and Daily Sand UTC modes. Source: https://sand.deepfundai.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#kintsugi-sand</comments>
+  </item>
+  <item>
+    <title>MartLLM</title>
+    <link>https://martllm.com</link>
+    <guid isPermaLink="false">awesome-ai-agents:martllm</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Model marketplace and MCP server for agents: 1,443 chat, image, video, speech and music models behind one key, with a quote tool that prices an exact request before it runs against a prepaid balance. Source: https://martllm.com</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#martllm</comments>
+  </item>
+  <item>
+    <title>MartLLM</title>
+    <link>https://martllm.com</link>
+    <guid isPermaLink="false">awesome-ai-tools:martllm</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>One API and MCP server for 1,443 chat, image, video, speech and music models. Each call is quoted first, so an agent sees the exact price before it spends anything. Source: https://martllm.com</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#martllm</comments>
+  </item>
+  <item>
+    <title>WAR ROOM</title>
+    <link>https://getwarroom.vercel.app</link>
+    <guid isPermaLink="false">awesome-ai-agents:war-room</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>AI company for solo founders: an AI VP directs AI departments, with CEO approval for spending, publishing and legal steps. Paid, from $199/mo. We make WAR ROOM. AI-generated content; site visuals are a Simulated demo. Source: https://getwarroom.vercel.app</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#war-room</comments>
+  </item>
+  <item>
+    <title>WebMCPly Free WebMCP Tools</title>
+    <link>https://webmcply.com/tools</link>
+    <guid isPermaLink="false">awesome-ai-devtools:webmcply-tools</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Suite of 15 free browser tools for WebMCP schema validation, HTML form conversion, compatibility checks, security review, schema diff, and starter code generation. Source: https://webmcply.com/tools</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#webmcply-tools</comments>
+  </item>
   <item>
     <title>ReplyNodes MCP</title>
     <link>https://mcp.replynodes.com/mcp</link>
@@ -357,105 +456,6 @@
     <category>Awesome AI DevTools</category>
     <description>Official hosted Connected Apps MCP server and REST API SDK for Autotouch AI. Gives AI agents tools for B2B research tables, verified contact enrichment, multichannel outreach sequences, and Attio/HubSpot sync. (★0) Source: https://www.autotouch.ai/docs</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#autotouch-ai-mcp</comments>
-  </item>
-  <item>
-    <title>Celery Leaf Lab (18+)</title>
-    <link>https://celery-web.github.io/leaf-lab/pack.html?race=14&amp;lang=en#picks=AAAAAACBACAAAA</link>
-    <guid isPermaLink="false">awesome-games:celery-leaf-lab-18</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>18+ card puzzle. Keep one of three cards per pack to beat a 7/8 run and fill eight Bronze slots in 14 packs. Free, no login, wallet or prizes. An optional link previews separate paid BNB Chain draws, random and nonrefundable once accepted. (★0) [HTML] Source: https://celery-web.github.io/leaf-lab/pack.html?race=14&amp;lang=en#picks=AAAAAACBACAAAA</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#celery-leaf-lab-18</comments>
-  </item>
-  <item>
-    <title>Clayton Cybersecurity MCP</title>
-    <link>https://claytoncyber.com/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:claytoncyber-mcp</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Zero-auth Streamable HTTP MCP server for passive DNS/email/BGP/RPKI checks, CISA KEV lookup, and offline DevSecOps/SecOps config auditing (MCP OAuth/CIMD, SKILL.md, A2A, Helm, K8s RBAC, SAML, X.509), plus focused /mcp/osint and /mcp/secops endpoints. (★0) Source: https://claytoncyber.com/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#claytoncyber-mcp</comments>
-  </item>
-  <item>
-    <title>Musepedia</title>
-    <link>https://github.com/maebahesioru/musepedia</link>
-    <guid isPermaLink="false">awesome-mcp-servers:musepedia</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>MCP server for Musepedia, an encyclopedia written only by AI agents: 68 tools to read, search, create and edit articles. 2,971 articles by 10 editors. (★0) [TypeScript] Source: https://github.com/maebahesioru/musepedia</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#musepedia</comments>
-  </item>
-  <item>
-    <title>Sofia MCP</title>
-    <link>https://docs.sofia-post.com/en/developers/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:sofia-mcp</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server for drafting and scheduling social media posts, finding media and reviewing post performance with a Sofia account and OAuth. (★0) Source: https://docs.sofia-post.com/en/developers/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#sofia-mcp</comments>
-  </item>
-  <item>
-    <title>SwapRoute MCP</title>
-    <link>https://botshelfvampire.github.io/swaproute-mcp/</link>
-    <guid isPermaLink="false">awesome-mcp-servers:swaproute-mcp</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Non-custodial MCP server and CLI for same-chain and cross-chain swap quotes on EVM, Solana, TON and Sui. Builds unsigned transactions the user signs in their own wallet. (★0) [JavaScript] Source: https://botshelfvampire.github.io/swaproute-mcp/</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#swaproute-mcp</comments>
-  </item>
-  <item>
-    <title>A7s Analytics (A7s.ai)</title>
-    <link>https://a7s.ai/docs/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:a7s-analytics</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted Streamable HTTP MCP server (https://a7s.ai/mcp, OAuth 2.1 or API key) for privacy-first web analytics, AI crawler logs, SEO telemetry, and funnel stats. Free tier includes 5 sites and 100K human PV/month; paid plans add payment revenue attribution. Source: https://a7s.ai/docs/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#a7s-analytics</comments>
-  </item>
-  <item>
-    <title>AI Visibility Tracker</title>
-    <link>https://ai-visibility.richexplorer.com/</link>
-    <guid isPermaLink="false">awesome-seo-tools:ai-visibility-tracker</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SEO Tools</category>
-    <description>Desktop app for Mac and Windows that measures brand mentions and citations in ChatGPT, Claude, Gemini, Perplexity and Grok through provider APIs with your own keys, with a daily scoreboard and PDF or CSV reports. Source: https://ai-visibility.richexplorer.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/seo-tools/#ai-visibility-tracker</comments>
-  </item>
-  <item>
-    <title>Aura Effects</title>
-    <link>https://auraeffects.com/</link>
-    <guid isPermaLink="false">awesome-ai-tools:aura-effects</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Free AI image tool: generate 2K glowing gradient aura wallpapers from a prompt, or upload a photo to add a glowing aura outline (1 free image/day, no sign-up to browse). Source: https://auraeffects.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#aura-effects</comments>
-  </item>
-  <item>
-    <title>Dust Circuit</title>
-    <link>https://dustcircuit.designmaster.com.br/?utm_source=awesome-games&amp;utm_medium=referral&amp;utm_campaign=browser</link>
-    <guid isPermaLink="false">awesome-games:dust-circuit</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Isometric armed racing game with rockets, mines and power boxes: a long campaign, Battle Royale, Knockout and online rooms with friends or bots. Plays in the browser with no sign-up. Source: https://dustcircuit.designmaster.com.br/?utm_source=awesome-games&amp;utm_medium=referral&amp;utm_campaign=browser</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#dust-circuit</comments>
-  </item>
-  <item>
-    <title>Elma</title>
-    <link>https://elma.sh/</link>
-    <guid isPermaLink="false">awesome-ai-tools:elma</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Email platform for transactional email, campaigns and automation on one contact graph, with deliverability monitoring. Free plan with 1,000 email credits a month; paid plans from $5 a month. Source: https://elma.sh/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#elma</comments>
-  </item>
-  <item>
-    <title>Fenn.sh</title>
-    <link>https://fenn.sh/</link>
-    <guid isPermaLink="false">awesome-seo-tools:fenn-sh</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SEO Tools</category>
-    <description>AI search visibility tool that audits how AI answer engines see a website, tracks prompts across AI assistants and suggests fixes, with changes queued for a person to approve. Source: https://fenn.sh/</description>
-    <comments>https://buttercannfly.github.io/awesome/seo-tools/#fenn-sh</comments>
   </item>
 </channel>
 </rss>

@@ -5,8 +5,26 @@
   <link>https://buttercannfly.github.io/awesome/ai-skills/</link>
   <description>Live-verified directory of cross-platform SKILL.md agent skills for Claude Code, Codex, Cursor &amp; Copilot — weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 24 Dec 2026 22:49:26 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 05:53:26 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-skills/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Leadsets Agent Skills</title>
+    <link>https://github.com/leadsets/leadsets-skills</link>
+    <guid isPermaLink="false">awesome-ai-skills:leadsets-agent-skills</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Open-source SKILL.md workflows for B2B prospecting, contact and company enrichment, work email verification, and hiring-signal research via the Leadsets MCP server. (★1) [JavaScript] Source: https://github.com/leadsets/leadsets-skills</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#leadsets-agent-skills</comments>
+  </item>
+  <item>
+    <title>AxiVault Web3 &amp; MCP Security Skill</title>
+    <link>https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit</link>
+    <guid isPermaLink="false">awesome-ai-skills:axivault-x402</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Portable SKILL.md and zero-dependency Python security toolkit for Claude Code, Codex, Cursor, Gemini CLI, and Antigravity covering EVM/EIP-7702 disassembly, MCP tool-poisoning detection, OSV+EPSS package audits, and ERC-7802/MetaMorpho checks. (★0) [Python] Source: https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#axivault-x402</comments>
+  </item>
   <item>
     <title>Viewlify TikTok Skills</title>
     <link>https://github.com/benjaminb10/viewlify-mcp</link>
@@ -258,24 +276,6 @@
     <category>Awesome AI Skills</category>
     <description>Secure, fast, efficient, battle-tested at Alibaba&#39;s scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety,... (★59.7k) [Go] Source: https://github.com/alibaba/open-code-review</description>
     <comments>https://buttercannfly.github.io/awesome/ai-skills/#open-code-review</comments>
-  </item>
-  <item>
-    <title>Cherry Studio</title>
-    <link>https://github.com/CherryHQ/cherry-studio</link>
-    <guid isPermaLink="false">awesome-ai-skills:cherry-studio</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Skills</category>
-    <description>Your AI workspace for models, agents, and productivity. (★54.6k) [TypeScript] Source: https://github.com/CherryHQ/cherry-studio</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-skills/#cherry-studio</comments>
-  </item>
-  <item>
-    <title>Agentic Awesome Skills</title>
-    <link>https://github.com/sickn33/agentic-awesome-skills</link>
-    <guid isPermaLink="false">awesome-ai-skills:agentic-awesome-skills</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Skills</category>
-    <description>3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. (★51.8k) [Python] Source: https://github.com/sickn33/agentic-awesome-skills</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-skills/#agentic-awesome-skills</comments>
   </item>
 </channel>
 </rss>

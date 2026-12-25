@@ -5,8 +5,26 @@
   <link>https://buttercannfly.github.io/awesome/ai-agents/</link>
   <description>Live-verified directory of autonomous AI agents, browser-use runtimes &amp; multi-agent frameworks — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 24 Dec 2026 22:49:26 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 05:53:26 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-agents/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>MartLLM</title>
+    <link>https://martllm.com</link>
+    <guid isPermaLink="false">awesome-ai-agents:martllm</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Model marketplace and MCP server for agents: 1,443 chat, image, video, speech and music models behind one key, with a quote tool that prices an exact request before it runs against a prepaid balance. Source: https://martllm.com</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#martllm</comments>
+  </item>
+  <item>
+    <title>WAR ROOM</title>
+    <link>https://getwarroom.vercel.app</link>
+    <guid isPermaLink="false">awesome-ai-agents:war-room</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>AI company for solo founders: an AI VP directs AI departments, with CEO approval for spending, publishing and legal steps. Paid, from $199/mo. We make WAR ROOM. AI-generated content; site visuals are a Simulated demo. Source: https://getwarroom.vercel.app</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#war-room</comments>
+  </item>
   <item>
     <title>Orikite</title>
     <link>https://github.com/2092372408-pixel/Orikite</link>
@@ -258,24 +276,6 @@
     <category>Awesome AI Agents</category>
     <description>Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities. (★38.6k) [Python] Source: https://github.com/agentscope-ai/QwenPaw</description>
     <comments>https://buttercannfly.github.io/awesome/ai-agents/#qwenpaw</comments>
-  </item>
-  <item>
-    <title>freefall</title>
-    <link>https://github.com/walidboulanouar/freefall</link>
-    <guid isPermaLink="false">awesome-ai-agents:freefall</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Agents</category>
-    <description>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. (★37.5k) [Python] Source: https://github.com/walidboulanouar/freefall</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-agents/#freefall</comments>
-  </item>
-  <item>
-    <title>cua</title>
-    <link>https://github.com/trycua/cua</link>
-    <guid isPermaLink="false">awesome-ai-agents:cua</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Agents</category>
-    <description>Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation. (★36.6k) [Rust] Source: https://github.com/trycua/cua</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-agents/#cua</comments>
   </item>
 </channel>
 </rss>
