@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/ai-skills/</link>
   <description>Live-verified directory of cross-platform SKILL.md agent skills for Claude Code, Codex, Cursor &amp; Copilot — weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 25 Dec 2026 13:38:54 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 22:49:18 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-skills/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>Leadsets Agent Skills</title>
@@ -15,6 +15,15 @@
     <category>Awesome AI Skills</category>
     <description>Open-source SKILL.md workflows for B2B prospecting, contact and company enrichment, work email verification, and hiring-signal research via the Leadsets MCP server. (★1) [JavaScript] Source: https://github.com/leadsets/leadsets-skills</description>
     <comments>https://buttercannfly.github.io/awesome/ai-skills/#leadsets-agent-skills</comments>
+  </item>
+  <item>
+    <title>Anti-Slop Agent Skills</title>
+    <link>https://github.com/tehygh-hue/anti-slop-agent-skills</link>
+    <guid isPermaLink="false">awesome-ai-skills:anti-slop-agent-skills</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Two free Agent Skills that rewrite SaaS landing pages and Show HN posts to remove AI filler, fabricated claims and hype, adding real proof, prices and honest limits. (★0) [HTML] Source: https://github.com/tehygh-hue/anti-slop-agent-skills</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#anti-slop-agent-skills</comments>
   </item>
   <item>
     <title>AxiVault Web3 &amp; MCP Security Skill</title>
@@ -267,15 +276,6 @@
     <category>Awesome AI Skills</category>
     <description>Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry,... (★61.2k) [Python] Source: https://github.com/K-Dense-AI/scientific-agent-skills</description>
     <comments>https://buttercannfly.github.io/awesome/ai-skills/#scientific-agent-skills</comments>
-  </item>
-  <item>
-    <title>Open Code Review</title>
-    <link>https://github.com/alibaba/open-code-review</link>
-    <guid isPermaLink="false">awesome-ai-skills:open-code-review</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Skills</category>
-    <description>Secure, fast, efficient, battle-tested at Alibaba&#39;s scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety,... (★59.7k) [Go] Source: https://github.com/alibaba/open-code-review</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-skills/#open-code-review</comments>
   </item>
 </channel>
 </rss>

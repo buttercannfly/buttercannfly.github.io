@@ -5,8 +5,26 @@
   <link>https://buttercannfly.github.io/awesome/saas-directories/</link>
   <description>Live-verified directory of open-source SaaS alternatives, launch platforms &amp; indie maker tools — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 25 Dec 2026 13:38:54 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 22:49:18 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/saas-directories/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>AI Agency Search</title>
+    <link>https://aiagencysearch.com</link>
+    <guid isPermaLink="false">awesome-saas-directories:ai-agency-search</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>Directory of AI agencies searchable by service and city. Agencies add a free listing themselves at /submit, and paid listing upgrades are optional. Source: https://aiagencysearch.com</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#ai-agency-search</comments>
+  </item>
+  <item>
+    <title>TiorAI</title>
+    <link>https://tiorai.com/</link>
+    <guid isPermaLink="false">awesome-saas-directories:tiorai</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>English-language AI tools directory with side-by-side comparisons, a prompt library and a glossary. Submissions need an account and are reviewed by editors. Source: https://tiorai.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#tiorai</comments>
+  </item>
   <item>
     <title>AIHuntList</title>
     <link>https://aihuntlist.com/</link>
@@ -258,24 +276,6 @@
     <category>Awesome SaaS Directories</category>
     <description>Laverna is a JavaScript note taking application with Markdown editor and encryption support. Consider it like open source alternative to Evernote. (★9.2k) [JavaScript] Source: https://github.com/Laverna/laverna</description>
     <comments>https://buttercannfly.github.io/awesome/saas-directories/#laverna</comments>
-  </item>
-  <item>
-    <title>hanko</title>
-    <link>https://github.com/teamhanko/hanko</link>
-    <guid isPermaLink="false">awesome-saas-directories:hanko</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SaaS Directories</category>
-    <description>Modern authentication, on your terms. Open source alternative to Auth0, Clerk, WorkOS, Stytch. (★9.1k) [Go] Source: https://github.com/teamhanko/hanko</description>
-    <comments>https://buttercannfly.github.io/awesome/saas-directories/#hanko</comments>
-  </item>
-  <item>
-    <title>VoiceInk</title>
-    <link>https://github.com/Beingpax/VoiceInk</link>
-    <guid isPermaLink="false">awesome-saas-directories:voiceink</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SaaS Directories</category>
-    <description>The best open-source alternative to Superwhisper &amp; Wispr Flow. Voice-to-text app for macOS with no subscription (★7.4k) [Swift] Source: https://github.com/Beingpax/VoiceInk</description>
-    <comments>https://buttercannfly.github.io/awesome/saas-directories/#voiceink</comments>
   </item>
 </channel>
 </rss>

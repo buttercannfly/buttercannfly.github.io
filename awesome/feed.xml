@@ -5,8 +5,26 @@
   <link>https://buttercannfly.github.io/awesome/</link>
   <description>Daily live-verified open-source AI tools, MCP servers, Claude Code plugins, SEO tools &amp; games across 11 CI-curated directories.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 25 Dec 2026 13:38:54 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 22:49:18 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>ClickHouse Loom</title>
+    <link>https://github.com/ClickHouse/loom</link>
+    <guid isPermaLink="false">awesome-mcp-servers:clickhouse-loom</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Context plane for coding agents: shared self-hosted code index (SCIP + tree-sitter call graph) linked with team memory and docs on ClickHouse (Apache-2.0, also available via clickhouse-loom-lite). (★400) [Python] Source: https://github.com/ClickHouse/loom</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#clickhouse-loom</comments>
+  </item>
+  <item>
+    <title>Awesome AI Startups</title>
+    <link>https://github.com/nowork-studio/awesome-ai-startups</link>
+    <guid isPermaLink="false">awesome-ai-tools:awesome-ai-startups</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Curated list of indie-built AI startups focusing on bootstrapped, pre-seed, and angel-funded products. (★263) Source: https://github.com/nowork-studio/awesome-ai-startups</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#awesome-ai-startups</comments>
+  </item>
   <item>
     <title>SportScore MCP</title>
     <link>https://github.com/Backspace-me/sportscore-mcp</link>
@@ -15,6 +33,51 @@
     <category>Awesome MCP Servers</category>
     <description>Live scores, match details, team schedules, standings, top scorers, player stats and knockout brackets for football, basketball, cricket and tennis. No API key; runs via npx (stdio) or the hosted endpoint https://mcp.sportscore.com/mcp. (★16) [JavaScript] Source: https://github.com/Backspace-me/sportscore-mcp</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#sportscore-mcp</comments>
+  </item>
+  <item>
+    <title>Magic Hour MCP</title>
+    <link>https://mcp.magichour.ai/</link>
+    <guid isPermaLink="false">awesome-mcp-servers:magic-hour-mcp</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Official hosted MCP server for Magic Hour. Creates and edits videos, images and audio, including image to video, face swap, lip sync and dubbing. Streamable HTTP with OAuth sign-in or an API key; generation uses account credits. (★10) [Python] Source: https://mcp.magichour.ai/</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#magic-hour-mcp</comments>
+  </item>
+  <item>
+    <title>Health Vietnam</title>
+    <link>https://healthvietnam.com/</link>
+    <guid isPermaLink="false">awesome-vibe-coding:health-vietnam</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Vibe Coding</category>
+    <description>60 browser-private clinical calculators, 52 health quizzes across 28 specialties, 134,700+ Vietnam medical facilities, zero-auth Remote MCP (12 read-only tools), and 5 SKILL.md packs (educational reference only). (★7) Source: https://healthvietnam.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#health-vietnam</comments>
+  </item>
+  <item>
+    <title>GSC PAP</title>
+    <link>https://mcp.gscpap.com/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:gsc-pap</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP server for your own Google Search Console, GA4 and Bing Webmaster Tools data. Read-only Google and Bing scopes, OAuth sign-in, Streamable HTTP. Server is closed source; the plugin is MIT. (★2) Source: https://mcp.gscpap.com/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#gsc-pap</comments>
+  </item>
+  <item>
+    <title>GSC PAP</title>
+    <link>https://github.com/aliarifsoydas/gsc-pap-claude-plugin</link>
+    <guid isPermaLink="false">awesome-claude-code:gsc-pap</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Claude Code plugin with six SEO skills and a hosted MCP server for your own Search Console, GA4 and Bing data: weekly report, traffic drops, indexing audit. (★2) Source: https://github.com/aliarifsoydas/gsc-pap-claude-plugin</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#gsc-pap</comments>
+  </item>
+  <item>
+    <title>GSC PAP</title>
+    <link>https://gscpap.com/</link>
+    <guid isPermaLink="false">awesome-seo-tools:gsc-pap</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SEO Tools</category>
+    <description>Hosted MCP server and six SEO skills for your own Google Search Console, GA4 and Bing data, with history kept past 16 months. Hosted server is closed source; plugin and skills are MIT. (★2) Source: https://gscpap.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/seo-tools/#gsc-pap</comments>
   </item>
   <item>
     <title>Leadsets Agent Skills</title>
@@ -33,6 +96,33 @@
     <category>Awesome AI Agents</category>
     <description>Free, open-source autonomous AI agent for Android with persistent chats, a visible in-chat browser panel for tasks, encrypted backup to the user&#39;s own Google Drive, and a companion wallet capped at USD 5 per transaction and USD 20 per day. (★1) [Kotlin] Source: https://github.com/Townsvilledh/free-agent</description>
     <comments>https://buttercannfly.github.io/awesome/ai-agents/#lille</comments>
+  </item>
+  <item>
+    <title>Remembrance</title>
+    <link>https://remembrance.dev/docs/remembrancer#opt-plugin</link>
+    <guid isPermaLink="false">awesome-claude-code:remembrance</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>DreamArk&#39;s Claude Code plugin searches shared memory for reviewed skills. Try web-ui-ux-qa for a keyboard focus check. By default it sends prompt text for likely tasks to the hosted registry. REMEMBRANCE_AUTO_QUERY=0 disables automatic lookup. (★1) [JavaScript] Source: https://remembrance.dev/docs/remembrancer#opt-plugin</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#remembrance</comments>
+  </item>
+  <item>
+    <title>vimplement MCP Toolkit</title>
+    <link>https://vimplement-tools.pages.dev/x402/</link>
+    <guid isPermaLink="false">awesome-mcp-servers:vimplement-mcp-toolkit</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted Streamable HTTP MCP server (15 zero-auth tools) and 15 Base USDC x402 v2 endpoints for SEC EDGAR, Federal Register, OpenFDA, CISA KEV, OFAC SDN, SAM.gov, EU TED, Norway Brreg, ATS jobs, and Shopify catalogs. (★1) Source: https://vimplement-tools.pages.dev/x402/</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#vimplement-mcp-toolkit</comments>
+  </item>
+  <item>
+    <title>Anti-Slop Agent Skills</title>
+    <link>https://github.com/tehygh-hue/anti-slop-agent-skills</link>
+    <guid isPermaLink="false">awesome-ai-skills:anti-slop-agent-skills</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Two free Agent Skills that rewrite SaaS landing pages and Show HN posts to remove AI filler, fabricated claims and hype, adding real proof, prices and honest limits. (★0) [HTML] Source: https://github.com/tehygh-hue/anti-slop-agent-skills</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#anti-slop-agent-skills</comments>
   </item>
   <item>
     <title>Apify GTM &amp; RAG Workflows</title>
@@ -80,6 +170,15 @@
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#daftipul-gtm-rag-workflows</comments>
   </item>
   <item>
+    <title>Gradually AI Benchmarks</title>
+    <link>https://www.gradually.ai/</link>
+    <guid isPermaLink="false">awesome-mcp-servers:gradually-ai-benchmarks</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Read-only MCP server for comparing AI models by Gradually Meta-Score and GraduallyBench results. The public repository contains client configurations. Server code is private. (★0) [Python] Source: https://www.gradually.ai/</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#gradually-ai-benchmarks</comments>
+  </item>
+  <item>
     <title>Magent</title>
     <link>https://github.com/Marciola/magent-mcp</link>
     <guid isPermaLink="false">awesome-mcp-servers:magent</guid>
@@ -98,6 +197,33 @@
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#neomundi</comments>
   </item>
   <item>
+    <title>Pipedream to n8n Migration MCP</title>
+    <link>https://github.com/tehygh-hue/pipedream-n8n-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:pipedream-to-n8n-migration-mcp</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>MCP server that audits Pipedream workflow exports, converts them into importable n8n workflow JSON, and diffs the step mapping. (★0) [TypeScript] Source: https://github.com/tehygh-hue/pipedream-n8n-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#pipedream-to-n8n-migration-mcp</comments>
+  </item>
+  <item>
+    <title>Regulatory Recall MCP</title>
+    <link>https://github.com/tehygh-hue/regulatory-recall-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:regulatory-recall-mcp</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>MCP server that searches Federal Register documents, tracks RIN-level effective-date and comment-deadline changes, and searches FDA, CPSC and NHTSA recalls via keyless official APIs. (★0) [TypeScript] Source: https://github.com/tehygh-hue/regulatory-recall-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#regulatory-recall-mcp</comments>
+  </item>
+  <item>
+    <title>RunningCompass</title>
+    <link>https://www.runningcompass.com/</link>
+    <guid isPermaLink="false">awesome-mcp-servers:runningcompass</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP server for finding running events by location, date or distance and checking public race details and registration openings. (★0) Source: https://www.runningcompass.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#runningcompass</comments>
+  </item>
+  <item>
     <title>xswap.to</title>
     <link>https://xswap.to/developers/</link>
     <guid isPermaLink="false">awesome-mcp-servers:xswap-to</guid>
@@ -105,6 +231,24 @@
     <category>Awesome MCP Servers</category>
     <description>Hosted MCP server for crypto swaps across networks: search coins, get a floating-rate quote, create a swap, track the order and make payment links. No account or API key. (★0) [TypeScript] Source: https://xswap.to/developers/</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#xswap-to</comments>
+  </item>
+  <item>
+    <title>VIRO: Be the Outbreak</title>
+    <link>https://littledungeons.github.io/viro/</link>
+    <guid isPermaLink="false">awesome-games:viro-be-the-outbreak</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>3D swarm game in Rust and WebGPU: start with six infected and steer the crowd through a toy clay city before the cure is ready. The first city is free in the browser with no sign-up; the full game with five cities is a paid download. Source: https://littledungeons.github.io/viro/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#viro-be-the-outbreak</comments>
+  </item>
+  <item>
+    <title>AI Agency Search</title>
+    <link>https://aiagencysearch.com</link>
+    <guid isPermaLink="false">awesome-saas-directories:ai-agency-search</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>Directory of AI agencies searchable by service and city. Agencies add a free listing themselves at /submit, and paid listing upgrades are optional. Source: https://aiagencysearch.com</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#ai-agency-search</comments>
   </item>
   <item>
     <title>AIHuntList</title>
@@ -161,6 +305,15 @@
     <comments>https://buttercannfly.github.io/awesome/games/#chainlet</comments>
   </item>
   <item>
+    <title>Forbidden Peach</title>
+    <link>https://forbiddenpeach.adamland.net/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:forbidden-peach</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Free AI story videos. Source: https://forbiddenpeach.adamland.net/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#forbidden-peach</comments>
+  </item>
+  <item>
     <title>Kintsugi Sand</title>
     <link>https://sand.deepfundai.com/</link>
     <guid isPermaLink="false">awesome-games:kintsugi-sand</guid>
@@ -186,6 +339,15 @@
     <category>Awesome AI Tools</category>
     <description>One API and MCP server for 1,443 chat, image, video, speech and music models. Each call is quoted first, so an agent sees the exact price before it spends anything. Source: https://martllm.com</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#martllm</comments>
+  </item>
+  <item>
+    <title>OddiseusWire</title>
+    <link>https://oddiwire.com/docs.html</link>
+    <guid isPermaLink="false">awesome-mcp-servers:oddiseuswire</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted, read-only MCP server (https://oddiwire.com/mcp) for esports odds: live and pre-match prices with no-vig probabilities for League of Legends, CS2, Dota 2 and Valorant. Source: https://oddiwire.com/docs.html</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#oddiseuswire</comments>
   </item>
   <item>
     <title>OpeningsFirst</title>
@@ -233,6 +395,24 @@
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#screentell</comments>
   </item>
   <item>
+    <title>SynthPulse</title>
+    <link>https://synthpulseai.com</link>
+    <guid isPermaLink="false">awesome-ai-tools:synthpulse</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Browser AI music, image, and video studio with multi-scene audio-to-music-video workflow and free no-login lyrics and song title tools. Source: https://synthpulseai.com</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#synthpulse</comments>
+  </item>
+  <item>
+    <title>TiorAI</title>
+    <link>https://tiorai.com/</link>
+    <guid isPermaLink="false">awesome-saas-directories:tiorai</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>English-language AI tools directory with side-by-side comparisons, a prompt library and a glossary. Submissions need an account and are reviewed by editors. Source: https://tiorai.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#tiorai</comments>
+  </item>
+  <item>
     <title>TrioNine</title>
     <link>https://trionine.day/</link>
     <guid isPermaLink="false">awesome-games:trionine</guid>
@@ -276,186 +456,6 @@
     <category>Awesome MCP Servers</category>
     <description>DreamArk&#39;s MCP server lets coding agents find and reuse reviewed skills from a hosted registry. For example, the public web-ui-ux-qa skill can guide a keyboard focus check before and after adding a form field. Searches send a task description to the registry. (★1) [JavaScript] Source: https://remembrance.dev/docs/remembrancer#opt-mcp</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#remembrance</comments>
-  </item>
-  <item>
-    <title>BrowserGPT Agent by Nova (CIVAI)</title>
-    <link>https://nova.civai.co/agent/browsergpt-agent</link>
-    <guid isPermaLink="false">awesome-mcp-servers:browsergpt-agent-by-nova-civai</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server that hands a web task to a cloud browser agent, then tracks its progress and returns the session history. Tool calls need a Nova account. (★0) Source: https://nova.civai.co/agent/browsergpt-agent</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#browsergpt-agent-by-nova-civai</comments>
-  </item>
-  <item>
-    <title>CoreHu GPU Cloud</title>
-    <link>https://corehu.com/developers/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:corehu-gpu-cloud</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Remote MCP server to search live cloud GPU offers, compare hourly prices, estimate job cost and, with OAuth and user approval, rent and manage GPU machines. (★0) Source: https://corehu.com/developers/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#corehu-gpu-cloud</comments>
-  </item>
-  <item>
-    <title>Memory Cloud</title>
-    <link>https://github.com/DomiAi2026/memory-cloud</link>
-    <guid isPermaLink="false">awesome-mcp-servers:memory-cloud</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Stdio MCP server that gives AI Agents such as Claude Code, Codex and Cursor a shared cloud memory, so context saved in one Agent can be recalled in another. (★0) [TypeScript] Source: https://github.com/DomiAi2026/memory-cloud</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#memory-cloud</comments>
-  </item>
-  <item>
-    <title>Memory Cloud</title>
-    <link>https://github.com/DomiAi2026/memory-cloud</link>
-    <guid isPermaLink="false">awesome-ai-devtools:memory-cloud</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Cloud memory layer shared across AI Agents such as Claude Code, Codex and Cursor, through a stdio MCP server, CLI and host adapters, so context saved in one Agent can be recalled in another. (★0) [TypeScript] Source: https://github.com/DomiAi2026/memory-cloud</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#memory-cloud</comments>
-  </item>
-  <item>
-    <title>OpeningsFirst</title>
-    <link>https://github.com/arpitpatel25/openingsfirst-mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:openingsfirst</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted job search MCP server over 150,000+ company career pages in the US and India: search jobs, check H-1B filings, tailor a résumé, track applications. OAuth; one free run, then paid. (★0) Source: https://github.com/arpitpatel25/openingsfirst-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#openingsfirst</comments>
-  </item>
-  <item>
-    <title>PDF Agent by Nova (CIVAI)</title>
-    <link>https://nova.civai.co/agent/pdf-agent</link>
-    <guid isPermaLink="false">awesome-mcp-servers:pdf-agent-by-nova-civai</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server that turns markdown into a PDF: preview the document first, then generate a downloadable file. Tool calls need a Nova account. (★0) Source: https://nova.civai.co/agent/pdf-agent</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#pdf-agent-by-nova-civai</comments>
-  </item>
-  <item>
-    <title>Prism</title>
-    <link>https://thamaraiselvans2005.github.io/prism/</link>
-    <guid isPermaLink="false">awesome-vibe-coding:prism</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Vibe Coding</category>
-    <description>An AI-assisted open-source project for comparing translation JSON files and testing whether translated checkout labels fit at larger text sizes. (★0) [JavaScript] Source: https://thamaraiselvans2005.github.io/prism/</description>
-    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#prism</comments>
-  </item>
-  <item>
-    <title>SpideyData MCP Server</title>
-    <link>https://kieapi.com/mcp-server</link>
-    <guid isPermaLink="false">awesome-mcp-servers:spideydata-mcp-server</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Remote MCP server for Google/Bing SERP, web scraping, SEO intelligence, and Reddit/YouTube/Amazon/TikTok/X data extraction via Streamable HTTP. (★0) Source: https://kieapi.com/mcp-server</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#spideydata-mcp-server</comments>
-  </item>
-  <item>
-    <title>TxGuard</title>
-    <link>https://github.com/idioma/txguard</link>
-    <guid isPermaLink="false">awesome-mcp-servers:txguard</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Pre-sign Web3 security firewall for AI agents on 10 EVM chains and Solana, via remote MCP (15 tools), A2A and HTTP; simulates transactions, detects honeypots and checks EIP-712 signatures before signing. (★0) [JavaScript] Source: https://github.com/idioma/txguard</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#txguard</comments>
-  </item>
-  <item>
-    <title>AIHuntList</title>
-    <link>https://aihuntlist.com/</link>
-    <guid isPermaLink="false">awesome-saas-directories:aihuntlist</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SaaS Directories</category>
-    <description>AIHuntList is a free AI product discovery platform. Browse AI tools by category, tag and use case, with listings reviewed by editors for accuracy, category fit and pricing. Source: https://aihuntlist.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/saas-directories/#aihuntlist</comments>
-  </item>
-  <item>
-    <title>AITrustList</title>
-    <link>https://aitrustlist.com/</link>
-    <guid isPermaLink="false">awesome-saas-directories:aitrustlist</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SaaS Directories</category>
-    <description>A free, public AI software directory. Ranks AI tools by estimated monthly visits and traffic growth, indexes them by job to be done, and tracks lifetime software deals. No paywall, no registration, no pay-to-rank. Source: https://aitrustlist.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/saas-directories/#aitrustlist</comments>
-  </item>
-  <item>
-    <title>Bitpont MCP</title>
-    <link>https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/</link>
-    <guid isPermaLink="false">awesome-mcp-servers:bitpont-mcp</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server for comparing DeFi lending rates, modeling yield after costs and checking swap and bridge quotes, with separate tools for preparing and submitting signed transactions. Source: https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#bitpont-mcp</comments>
-  </item>
-  <item>
-    <title>CorpusIQ</title>
-    <link>https://www.corpusiq.io/</link>
-    <guid isPermaLink="false">awesome-mcp-servers:corpusiq-corpusiq</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted remote MCP server that reads live data from 40+ connected business systems such as QuickBooks, Shopify, HubSpot and Google Analytics and returns source-cited answers. Source: https://www.corpusiq.io/</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#corpusiq-corpusiq</comments>
-  </item>
-  <item>
-    <title>Enfect Redirect Checker</title>
-    <link>https://www.enfect.com/url-tools/redirect-detector</link>
-    <guid isPermaLink="false">awesome-seo-tools:enfect-redirect-checker</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SEO Tools</category>
-    <description>Traces HTTP redirects one hop at a time, shows the status code at each step, and flags loops before users open the destination. Source: https://www.enfect.com/url-tools/redirect-detector</description>
-    <comments>https://buttercannfly.github.io/awesome/seo-tools/#enfect-redirect-checker</comments>
-  </item>
-  <item>
-    <title>Enfect Sitemap Extractor</title>
-    <link>https://www.enfect.com/url-tools/sitemap-extractor</link>
-    <guid isPermaLink="false">awesome-seo-tools:enfect-sitemap-extractor</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SEO Tools</category>
-    <description>Extracts URLs from XML sitemaps and sitemap indexes, optionally checks their HTTP status codes, and exports the results as CSV. Source: https://www.enfect.com/url-tools/sitemap-extractor</description>
-    <comments>https://buttercannfly.github.io/awesome/seo-tools/#enfect-sitemap-extractor</comments>
-  </item>
-  <item>
-    <title>Ikar</title>
-    <link>https://ikar.xtrslab.com/</link>
-    <guid isPermaLink="false">awesome-games:ikar</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Free browser flight simulator over the whole Earth with 103 aircraft and helicopters, live weather and live air traffic that the player can take over. No download or account. Source: https://ikar.xtrslab.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#ikar</comments>
-  </item>
-  <item>
-    <title>Inbox eSIM</title>
-    <link>https://inboxesim.com/mcp-docs</link>
-    <guid isPermaLink="false">awesome-mcp-servers:inbox-esim</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted Streamable HTTP MCP server (https://inboxesim.com/mcp, no sign-in) to find travel eSIM data plans, compare dated eSIM prices across brands, check whether a phone takes an eSIM and look up an order. Source: https://inboxesim.com/mcp-docs</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#inbox-esim</comments>
-  </item>
-  <item>
-    <title>Little Game Hall</title>
-    <link>https://littlegamehall.com/</link>
-    <guid isPermaLink="false">awesome-games:little-game-hall</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Small browser games by indie makers: puzzle, arcade and board games. No download or sign-up, on phone or computer. Five languages, and every game page names its author. Source: https://littlegamehall.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#little-game-hall</comments>
-  </item>
-  <item>
-    <title>Smuk</title>
-    <link>https://smuk.xtrslab.com/?lang=en</link>
-    <guid isPermaLink="false">awesome-games:smuk</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Free browser ski game with 37 real ski areas in Slovenia and Austria, built on laser-scanned terrain with live weather and online play with friends. No download or account. Source: https://smuk.xtrslab.com/?lang=en</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#smuk</comments>
-  </item>
-  <item>
-    <title>Staila AI Visibility Checker</title>
-    <link>https://staila.app/ai-visibility-checker?utm_source=github-buttercannfly&amp;utm_medium=github&amp;utm_campaign=staila</link>
-    <guid isPermaLink="false">awesome-seo-tools:staila-ai-visibility-checker</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SEO Tools</category>
-    <description>Free check that asks ChatGPT, Gemini and Claude five buyer questions for a site&#39;s category and shows whether each names the brand and which companies it names instead. Asks for a work email. Source: https://staila.app/ai-visibility-checker?utm_source=github-buttercannfly&amp;utm_medium=github&amp;utm_campaign=staila</description>
-    <comments>https://buttercannfly.github.io/awesome/seo-tools/#staila-ai-visibility-checker</comments>
   </item>
 </channel>
 </rss>

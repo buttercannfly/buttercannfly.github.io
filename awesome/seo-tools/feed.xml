@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/seo-tools/</link>
   <description>Live-verified directory of open-source SEO, GEO/AI-search (llms.txt), analytics &amp; technical audit tools — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 25 Dec 2026 13:38:54 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 22:49:18 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/seo-tools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>GSC PAP</title>
+    <link>https://gscpap.com/</link>
+    <guid isPermaLink="false">awesome-seo-tools:gsc-pap</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SEO Tools</category>
+    <description>Hosted MCP server and six SEO skills for your own Google Search Console, GA4 and Bing data, with history kept past 16 months. Hosted server is closed source; plugin and skills are MIT. (★2) Source: https://gscpap.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/seo-tools/#gsc-pap</comments>
+  </item>
   <item>
     <title>Enfect Redirect Checker</title>
     <link>https://www.enfect.com/url-tools/redirect-detector</link>
@@ -267,15 +276,6 @@
     <category>Awesome SEO Tools</category>
     <description>Open-source CLI and web UI that crawls and scans entire websites with Google Lighthouse for technical SEO. (★5k) [TypeScript] Source: https://github.com/harlan-zw/unlighthouse</description>
     <comments>https://buttercannfly.github.io/awesome/seo-tools/#unlighthouse</comments>
-  </item>
-  <item>
-    <title>Notfair Plugin</title>
-    <link>https://github.com/nowork-studio/notfair-plugin</link>
-    <guid isPermaLink="false">awesome-seo-tools:notfair-plugin</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SEO Tools</category>
-    <description>Open-source SEO, GEO, and marketing skills for AI agents. (★4.4k) Source: https://github.com/nowork-studio/notfair-plugin</description>
-    <comments>https://buttercannfly.github.io/awesome/seo-tools/#notfair-plugin</comments>
   </item>
 </channel>
 </rss>

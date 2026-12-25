@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/ai-tools/</link>
   <description>Live-verified directory of open-source AI apps, automation platforms &amp; indie AI tools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 25 Dec 2026 13:38:54 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 22:49:18 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-tools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Awesome AI Startups</title>
+    <link>https://github.com/nowork-studio/awesome-ai-startups</link>
+    <guid isPermaLink="false">awesome-ai-tools:awesome-ai-startups</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Curated list of indie-built AI startups focusing on bootstrapped, pre-seed, and angel-funded products. (★263) Source: https://github.com/nowork-studio/awesome-ai-startups</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#awesome-ai-startups</comments>
+  </item>
   <item>
     <title>NeoMundi</title>
     <link>https://neomundi.io/</link>
@@ -96,6 +105,15 @@
     <category>Awesome AI Tools</category>
     <description>Browser-based screen recorder and video editor with focus zoom, 3D camera motion and vector annotations, running entirely client-side in the browser. Source: https://screentell.com/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#screentell</comments>
+  </item>
+  <item>
+    <title>SynthPulse</title>
+    <link>https://synthpulseai.com</link>
+    <guid isPermaLink="false">awesome-ai-tools:synthpulse</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Browser AI music, image, and video studio with multi-scene audio-to-music-video workflow and free no-login lyrics and song title tools. Source: https://synthpulseai.com</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#synthpulse</comments>
   </item>
   <item>
     <title>BulkPublish</title>
@@ -258,24 +276,6 @@
     <category>Awesome AI Tools</category>
     <description>AI sales development tool for cold email. Researches prospects, drafts personalised sequences, warms up mailboxes for 21 days and checks mailbox health every hour. Paid, with a $1 trial. Source: https://firstsales.io</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#firstsales</comments>
-  </item>
-  <item>
-    <title>Maestro B2B Ad Library</title>
-    <link>https://maestrogtm.com/b2b-ad-library/</link>
-    <guid isPermaLink="false">awesome-ai-tools:maestro-b2b-ad-library</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Search LinkedIn and Meta ads by advertiser or phrase in Claude or ChatGPT. Open the original ad to check its copy and compare the offer with the landing page. Source: https://maestrogtm.com/b2b-ad-library/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#maestro-b2b-ad-library</comments>
-  </item>
-  <item>
-    <title>Pixmint</title>
-    <link>https://pixmint.ai/image-to-image</link>
-    <guid isPermaLink="false">awesome-ai-tools:pixmint</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Use a portrait and a separate clothing reference to preview an outfit with text-guided photo editing. Sign-in and credits are required. Source: https://pixmint.ai/image-to-image</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#pixmint</comments>
   </item>
 </channel>
 </rss>

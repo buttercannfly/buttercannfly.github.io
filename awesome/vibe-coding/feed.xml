@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/vibe-coding/</link>
   <description>Live-verified directory of AI coding agents, app builders, IDE workflows &amp; vibe-coding templates — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 25 Dec 2026 13:38:54 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 22:49:18 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/vibe-coding/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Health Vietnam</title>
+    <link>https://healthvietnam.com/</link>
+    <guid isPermaLink="false">awesome-vibe-coding:health-vietnam</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Vibe Coding</category>
+    <description>60 browser-private clinical calculators, 52 health quizzes across 28 specialties, 134,700+ Vietnam medical facilities, zero-auth Remote MCP (12 read-only tools), and 5 SKILL.md packs (educational reference only). (★7) Source: https://healthvietnam.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#health-vietnam</comments>
+  </item>
   <item>
     <title>Prism</title>
     <link>https://thamaraiselvans2005.github.io/prism/</link>
@@ -267,15 +276,6 @@
     <category>Awesome Vibe Coding</category>
     <description>Manage multiple AI terminal agents like Claude Code, Codex, OpenCode, and Amp. (★9k) [Go] Source: https://github.com/smtg-ai/claude-squad</description>
     <comments>https://buttercannfly.github.io/awesome/vibe-coding/#claude-squad</comments>
-  </item>
-  <item>
-    <title>thinkrail</title>
-    <link>https://github.com/JetBrains/thinkrail</link>
-    <guid isPermaLink="false">awesome-vibe-coding:thinkrail</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Vibe Coding</category>
-    <description>ThinkRail is the agentic IDE that gets better every time you use it (★8.6k) [TypeScript] Source: https://github.com/JetBrains/thinkrail</description>
-    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#thinkrail</comments>
   </item>
 </channel>
 </rss>

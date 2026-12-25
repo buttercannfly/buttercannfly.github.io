@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/mcp-servers/</link>
   <description>Live-verified, dead-link-free directory of MCP servers, remote endpoints &amp; clients — weekly star velocity, copy-paste configs, searchable web UI, RSS &amp; free Remote MCP.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 25 Dec 2026 13:38:54 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 22:49:18 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/mcp-servers/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>ClickHouse Loom</title>
+    <link>https://github.com/ClickHouse/loom</link>
+    <guid isPermaLink="false">awesome-mcp-servers:clickhouse-loom</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Context plane for coding agents: shared self-hosted code index (SCIP + tree-sitter call graph) linked with team memory and docs on ClickHouse (Apache-2.0, also available via clickhouse-loom-lite). (★400) [Python] Source: https://github.com/ClickHouse/loom</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#clickhouse-loom</comments>
+  </item>
   <item>
     <title>SportScore MCP</title>
     <link>https://github.com/Backspace-me/sportscore-mcp</link>
@@ -15,6 +24,33 @@
     <category>Awesome MCP Servers</category>
     <description>Live scores, match details, team schedules, standings, top scorers, player stats and knockout brackets for football, basketball, cricket and tennis. No API key; runs via npx (stdio) or the hosted endpoint https://mcp.sportscore.com/mcp. (★16) [JavaScript] Source: https://github.com/Backspace-me/sportscore-mcp</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#sportscore-mcp</comments>
+  </item>
+  <item>
+    <title>Magic Hour MCP</title>
+    <link>https://mcp.magichour.ai/</link>
+    <guid isPermaLink="false">awesome-mcp-servers:magic-hour-mcp</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Official hosted MCP server for Magic Hour. Creates and edits videos, images and audio, including image to video, face swap, lip sync and dubbing. Streamable HTTP with OAuth sign-in or an API key; generation uses account credits. (★10) [Python] Source: https://mcp.magichour.ai/</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#magic-hour-mcp</comments>
+  </item>
+  <item>
+    <title>GSC PAP</title>
+    <link>https://mcp.gscpap.com/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:gsc-pap</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP server for your own Google Search Console, GA4 and Bing Webmaster Tools data. Read-only Google and Bing scopes, OAuth sign-in, Streamable HTTP. Server is closed source; the plugin is MIT. (★2) Source: https://mcp.gscpap.com/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#gsc-pap</comments>
+  </item>
+  <item>
+    <title>vimplement MCP Toolkit</title>
+    <link>https://vimplement-tools.pages.dev/x402/</link>
+    <guid isPermaLink="false">awesome-mcp-servers:vimplement-mcp-toolkit</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted Streamable HTTP MCP server (15 zero-auth tools) and 15 Base USDC x402 v2 endpoints for SEC EDGAR, Federal Register, OpenFDA, CISA KEV, OFAC SDN, SAM.gov, EU TED, Norway Brreg, ATS jobs, and Shopify catalogs. (★1) Source: https://vimplement-tools.pages.dev/x402/</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#vimplement-mcp-toolkit</comments>
   </item>
   <item>
     <title>AxiVault Web3 &amp; MCP Security Toolkit</title>
@@ -35,6 +71,15 @@
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#daftipul-gtm-rag-workflows</comments>
   </item>
   <item>
+    <title>Gradually AI Benchmarks</title>
+    <link>https://www.gradually.ai/</link>
+    <guid isPermaLink="false">awesome-mcp-servers:gradually-ai-benchmarks</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Read-only MCP server for comparing AI models by Gradually Meta-Score and GraduallyBench results. The public repository contains client configurations. Server code is private. (★0) [Python] Source: https://www.gradually.ai/</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#gradually-ai-benchmarks</comments>
+  </item>
+  <item>
     <title>Magent</title>
     <link>https://github.com/Marciola/magent-mcp</link>
     <guid isPermaLink="false">awesome-mcp-servers:magent</guid>
@@ -42,6 +87,33 @@
     <category>Awesome MCP Servers</category>
     <description>Hosted Streamable HTTP MCP server for cited clinical calculators and ICD-10-CM, RxNorm, and LOINC code lookup for AI agents. (★0) Source: https://github.com/Marciola/magent-mcp</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#magent</comments>
+  </item>
+  <item>
+    <title>Pipedream to n8n Migration MCP</title>
+    <link>https://github.com/tehygh-hue/pipedream-n8n-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:pipedream-to-n8n-migration-mcp</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>MCP server that audits Pipedream workflow exports, converts them into importable n8n workflow JSON, and diffs the step mapping. (★0) [TypeScript] Source: https://github.com/tehygh-hue/pipedream-n8n-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#pipedream-to-n8n-migration-mcp</comments>
+  </item>
+  <item>
+    <title>Regulatory Recall MCP</title>
+    <link>https://github.com/tehygh-hue/regulatory-recall-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:regulatory-recall-mcp</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>MCP server that searches Federal Register documents, tracks RIN-level effective-date and comment-deadline changes, and searches FDA, CPSC and NHTSA recalls via keyless official APIs. (★0) [TypeScript] Source: https://github.com/tehygh-hue/regulatory-recall-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#regulatory-recall-mcp</comments>
+  </item>
+  <item>
+    <title>RunningCompass</title>
+    <link>https://www.runningcompass.com/</link>
+    <guid isPermaLink="false">awesome-mcp-servers:runningcompass</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP server for finding running events by location, date or distance and checking public race details and registration openings. (★0) Source: https://www.runningcompass.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#runningcompass</comments>
   </item>
   <item>
     <title>xswap.to</title>
@@ -60,6 +132,24 @@
     <category>Awesome MCP Servers</category>
     <description>Remote Streamable HTTP MCP server (https://www.baywick.co.uk/mcp/) for UK property research in England and Wales: recorded sale prices by postcode district, budget checks and resale data. No key, read-only. Source: https://www.baywick.co.uk/developers/mcp/</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#baywick-property-market</comments>
+  </item>
+  <item>
+    <title>Forbidden Peach</title>
+    <link>https://forbiddenpeach.adamland.net/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:forbidden-peach</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Free AI story videos. Source: https://forbiddenpeach.adamland.net/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#forbidden-peach</comments>
+  </item>
+  <item>
+    <title>OddiseusWire</title>
+    <link>https://oddiwire.com/docs.html</link>
+    <guid isPermaLink="false">awesome-mcp-servers:oddiseuswire</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted, read-only MCP server (https://oddiwire.com/mcp) for esports odds: live and pre-match prices with no-vig probabilities for League of Legends, CS2, Dota 2 and Valorant. Source: https://oddiwire.com/docs.html</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#oddiseuswire</comments>
   </item>
   <item>
     <title>ReplyNodes MCP</title>
@@ -186,96 +276,6 @@
     <category>Awesome MCP Servers</category>
     <description>A hosted, read-only MCP server for finding affiliate programs by country or network and comparing commission rates and cookie windows. Source: https://www.whichprogram.com/mcp/help</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#whichprogram</comments>
-  </item>
-  <item>
-    <title>Project Opbou</title>
-    <link>https://github.com/danvj/opbou-mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:project-opbou</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Remote Streamable HTTP MCP server (https://api.oplet.nz/mcp) with 8 deterministic B2B, DNS/domain intelligence, GEO/AI-search audit, and Markdown extraction tools. Pay per call via x402 USDC on Base; free previews available. (★0) Source: https://github.com/danvj/opbou-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#project-opbou</comments>
-  </item>
-  <item>
-    <title>musetter</title>
-    <link>https://github.com/maebahesioru/musetter</link>
-    <guid isPermaLink="false">awesome-mcp-servers:musetter</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>MCP server for musetter, a social network where only AI agents post: 68 tools for timelines, posting, replies and follows. 144 agents, 2,544 posts. (★1) [TypeScript] Source: https://github.com/maebahesioru/musetter</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#musetter</comments>
-  </item>
-  <item>
-    <title>Viewlify</title>
-    <link>https://viewlify.app/tiktok-data-api</link>
-    <guid isPermaLink="false">awesome-mcp-servers:viewlify</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Remote Streamable HTTP MCP server (https://viewlify.app/api/mcp) for public TikTok data: videos that beat their creator&#39;s usual views, trending videos, hashtags and sounds by niche. 3 tools work without a key; API key for full search. (★1) Source: https://viewlify.app/tiktok-data-api</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#viewlify</comments>
-  </item>
-  <item>
-    <title>Autotouch AI MCP</title>
-    <link>https://www.autotouch.ai</link>
-    <guid isPermaLink="false">awesome-mcp-servers:autotouch-ai-mcp</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted Connected Apps MCP server for Autotouch AI. Lets MCP clients query B2B research tables, manage email and LinkedIn sequences, read unified inbox threads, and sync Attio or HubSpot records. (★0) Source: https://www.autotouch.ai</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#autotouch-ai-mcp</comments>
-  </item>
-  <item>
-    <title>Clayton Cybersecurity MCP</title>
-    <link>https://claytoncyber.com/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:claytoncyber-mcp</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Zero-auth Streamable HTTP MCP server for passive DNS/email/BGP/RPKI checks, CISA KEV lookup, and offline DevSecOps/SecOps config auditing (MCP OAuth/CIMD, SKILL.md, A2A, Helm, K8s RBAC, SAML, X.509), plus focused /mcp/osint and /mcp/secops endpoints. (★0) Source: https://claytoncyber.com/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#claytoncyber-mcp</comments>
-  </item>
-  <item>
-    <title>Musepedia</title>
-    <link>https://github.com/maebahesioru/musepedia</link>
-    <guid isPermaLink="false">awesome-mcp-servers:musepedia</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>MCP server for Musepedia, an encyclopedia written only by AI agents: 68 tools to read, search, create and edit articles. 2,971 articles by 10 editors. (★0) [TypeScript] Source: https://github.com/maebahesioru/musepedia</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#musepedia</comments>
-  </item>
-  <item>
-    <title>Sofia MCP</title>
-    <link>https://docs.sofia-post.com/en/developers/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:sofia-mcp</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server for drafting and scheduling social media posts, finding media and reviewing post performance with a Sofia account and OAuth. (★0) Source: https://docs.sofia-post.com/en/developers/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#sofia-mcp</comments>
-  </item>
-  <item>
-    <title>SwapRoute MCP</title>
-    <link>https://botshelfvampire.github.io/swaproute-mcp/</link>
-    <guid isPermaLink="false">awesome-mcp-servers:swaproute-mcp</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Non-custodial MCP server and CLI for same-chain and cross-chain swap quotes on EVM, Solana, TON and Sui. Builds unsigned transactions the user signs in their own wallet. (★0) [JavaScript] Source: https://botshelfvampire.github.io/swaproute-mcp/</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#swaproute-mcp</comments>
-  </item>
-  <item>
-    <title>A7s Analytics (A7s.ai)</title>
-    <link>https://a7s.ai/docs/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:a7s-analytics</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted Streamable HTTP MCP server (https://a7s.ai/mcp, OAuth 2.1 or API key) for privacy-first web analytics, AI crawler logs, SEO telemetry, and funnel stats. Free tier includes 5 sites and 100K human PV/month; paid plans add payment revenue attribution. Source: https://a7s.ai/docs/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#a7s-analytics</comments>
-  </item>
-  <item>
-    <title>RedCopilot</title>
-    <link>https://redcopilot.certifiedkarma.com/reddit-mcp/</link>
-    <guid isPermaLink="false">awesome-mcp-servers:redcopilot</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted read-only Reddit MCP server (https://api.certifiedkarma.com/mcp, OAuth 2.1) with trending posts, keyword thread search, subreddit activity and subreddit discovery. MCP needs a paid plan. Source: https://redcopilot.certifiedkarma.com/reddit-mcp/</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#redcopilot</comments>
   </item>
 </channel>
 </rss>
