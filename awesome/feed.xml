@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/</link>
   <description>Daily live-verified open-source AI tools, MCP servers, Claude Code plugins, SEO tools &amp; games across 11 CI-curated directories.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 25 Dec 2026 05:53:26 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 13:38:54 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>SportScore MCP</title>
@@ -24,6 +24,24 @@
     <category>Awesome AI Skills</category>
     <description>Open-source SKILL.md workflows for B2B prospecting, contact and company enrichment, work email verification, and hiring-signal research via the Leadsets MCP server. (★1) [JavaScript] Source: https://github.com/leadsets/leadsets-skills</description>
     <comments>https://buttercannfly.github.io/awesome/ai-skills/#leadsets-agent-skills</comments>
+  </item>
+  <item>
+    <title>Lille</title>
+    <link>https://github.com/Townsvilledh/free-agent</link>
+    <guid isPermaLink="false">awesome-ai-agents:lille</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Free, open-source autonomous AI agent for Android with persistent chats, a visible in-chat browser panel for tasks, encrypted backup to the user&#39;s own Google Drive, and a companion wallet capped at USD 5 per transaction and USD 20 per day. (★1) [Kotlin] Source: https://github.com/Townsvilledh/free-agent</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#lille</comments>
+  </item>
+  <item>
+    <title>Apify GTM &amp; RAG Workflows</title>
+    <link>https://github.com/omeir831/appify-gtm</link>
+    <guid isPermaLink="false">awesome-ai-devtools:apify-gtm-rag-workflows</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Runnable curl, Python, n8n, and MCP examples for converting PDFs and websites into Markdown and overlapping RAG chunks, plus store, contact, and ATS job collection. (★0) Source: https://github.com/omeir831/appify-gtm</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#apify-gtm-rag-workflows</comments>
   </item>
   <item>
     <title>AxiVault Web3 &amp; MCP Security Skill</title>
@@ -53,6 +71,15 @@
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#axivault-mcp-toolkit</comments>
   </item>
   <item>
+    <title>DafTipul GTM &amp; RAG Workflows</title>
+    <link>https://github.com/omeir831/appify-gtm</link>
+    <guid isPermaLink="false">awesome-mcp-servers:daftipul-gtm-rag-workflows</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>MCP client configuration and runnable examples for Apify Actors that convert PDFs and websites into Markdown RAG chunks and collect store, B2B contact, and ATS job records. (★0) Source: https://github.com/omeir831/appify-gtm</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#daftipul-gtm-rag-workflows</comments>
+  </item>
+  <item>
     <title>Magent</title>
     <link>https://github.com/Marciola/magent-mcp</link>
     <guid isPermaLink="false">awesome-mcp-servers:magent</guid>
@@ -60,6 +87,78 @@
     <category>Awesome MCP Servers</category>
     <description>Hosted Streamable HTTP MCP server for cited clinical calculators and ICD-10-CM, RxNorm, and LOINC code lookup for AI agents. (★0) Source: https://github.com/Marciola/magent-mcp</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#magent</comments>
+  </item>
+  <item>
+    <title>NeoMundi</title>
+    <link>https://neomundi.io/</link>
+    <guid isPermaLink="false">awesome-ai-tools:neomundi</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Measures AI replies, lets workflow rules route questionable answers for human review, and provides signed records when issued. Trial includes 500 observations. (★0) [Python] Source: https://neomundi.io/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#neomundi</comments>
+  </item>
+  <item>
+    <title>xswap.to</title>
+    <link>https://xswap.to/developers/</link>
+    <guid isPermaLink="false">awesome-mcp-servers:xswap-to</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP server for crypto swaps across networks: search coins, get a floating-rate quote, create a swap, track the order and make payment links. No account or API key. (★0) [TypeScript] Source: https://xswap.to/developers/</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#xswap-to</comments>
+  </item>
+  <item>
+    <title>AIHuntList</title>
+    <link>https://aihuntlist.com/</link>
+    <guid isPermaLink="false">awesome-ai-tools:aihuntlist</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Find the right AI tool by what you need to do. AIHuntList groups AI products by category, tag and use case, and an editor checks each listing for accuracy, category fit and up-to-date pricing. Source: https://aihuntlist.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#aihuntlist</comments>
+  </item>
+  <item>
+    <title>AITrustList</title>
+    <link>https://aitrustlist.com/</link>
+    <guid isPermaLink="false">awesome-ai-tools:aitrustlist</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>AITrustList separates what it sells from what it ranks. Sponsored placements are clearly labeled and never affect the organic ranking, and every listing carries a named editor&#39;s pros and cons with a last-verified date. Free to browse, no registration. Source: https://aitrustlist.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#aitrustlist</comments>
+  </item>
+  <item>
+    <title>Baywick Property Market</title>
+    <link>https://www.baywick.co.uk/developers/mcp/</link>
+    <guid isPermaLink="false">awesome-mcp-servers:baywick-property-market</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Remote Streamable HTTP MCP server (https://www.baywick.co.uk/mcp/) for UK property research in England and Wales: recorded sale prices by postcode district, budget checks and resale data. No key, read-only. Source: https://www.baywick.co.uk/developers/mcp/</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#baywick-property-market</comments>
+  </item>
+  <item>
+    <title>Baywick Property Market</title>
+    <link>https://www.baywick.co.uk/developers/mcp/</link>
+    <guid isPermaLink="false">awesome-ai-tools:baywick-property-market</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Free, read-only MCP server for recorded house sales in England and Wales. AI assistants can compare postcode districts, check a budget and read the evidence behind a home estimate. No account or API key. Source: https://www.baywick.co.uk/developers/mcp/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#baywick-property-market</comments>
+  </item>
+  <item>
+    <title>Beautyface</title>
+    <link>https://beautyface.app/</link>
+    <guid isPermaLink="false">awesome-ai-tools:beautyface</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>AI headshot generator that turns a selfie you upload into professional headshots and profile photos for LinkedIn. Source: https://beautyface.app/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#beautyface</comments>
+  </item>
+  <item>
+    <title>Chainlet</title>
+    <link>https://chainlet.online</link>
+    <guid isPermaLink="false">awesome-games:chainlet</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free daily browser word-chain game: answer five category prompts where each answer starts with the last letter of the previous one, and rarer answers score higher. No login required; optional one-time Unlimited mode. Source: https://chainlet.online</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#chainlet</comments>
   </item>
   <item>
     <title>Kintsugi Sand</title>
@@ -87,6 +186,60 @@
     <category>Awesome AI Tools</category>
     <description>One API and MCP server for 1,443 chat, image, video, speech and music models. Each call is quoted first, so an agent sees the exact price before it spends anything. Source: https://martllm.com</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#martllm</comments>
+  </item>
+  <item>
+    <title>OpeningsFirst</title>
+    <link>https://openingsfirst.com/</link>
+    <guid isPermaLink="false">awesome-ai-tools:openingsfirst</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Job search tool that works inside ChatGPT and Claude: finds jobs on 150,000+ company career pages in the US and India, tailors a résumé and tracks applications. One free application, then a paid membership. Submitted by its maker. Source: https://openingsfirst.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#openingsfirst</comments>
+  </item>
+  <item>
+    <title>PalaPili</title>
+    <link>https://palapili.com/</link>
+    <guid isPermaLink="false">awesome-ai-tools:palapili</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>One idea, several models: PalaPili puts multiple frontier image and video models behind a single interface and one balance, so the same prompt can be run through more than one and the best take kept instead of re-prompting on separate sites. Source: https://palapili.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#palapili</comments>
+  </item>
+  <item>
+    <title>ResizeImage.dev</title>
+    <link>https://resizeimage.dev/</link>
+    <guid isPermaLink="false">awesome-ai-tools:resizeimage-dev</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Resize, crop and convert images entirely in your browser with no file uploads. Set exact pixel dimensions, percentage scaling, or social media presets. Source: https://resizeimage.dev/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#resizeimage-dev</comments>
+  </item>
+  <item>
+    <title>Rune Ricochet</title>
+    <link>https://rune.deepfundai.com/</link>
+    <guid isPermaLink="false">awesome-games:rune-ricochet</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free single-file HTML5 brick-breaker roguelike (~141 KiB, zero install, zero login, zero cookies). Aim a 2-bounce bank shot, unleash 40+ sub-stepped ricochets, defeat 5 Runic Guardian bosses, and draft 18 forge relics. Source: https://rune.deepfundai.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#rune-ricochet</comments>
+  </item>
+  <item>
+    <title>Screentell</title>
+    <link>https://screentell.com/</link>
+    <guid isPermaLink="false">awesome-ai-tools:screentell</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Browser-based screen recorder and video editor with focus zoom, 3D camera motion and vector annotations, running entirely client-side in the browser. Source: https://screentell.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#screentell</comments>
+  </item>
+  <item>
+    <title>TrioNine</title>
+    <link>https://trionine.day/</link>
+    <guid isPermaLink="false">awesome-games:trionine</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free daily browser word puzzle: sort nine words into three connected groups of three, with hints, explanations, unlimited practice and interactive tutorials. No download or account required. Source: https://trionine.day/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#trionine</comments>
   </item>
   <item>
     <title>WAR ROOM</title>
@@ -303,159 +456,6 @@
     <category>Awesome SEO Tools</category>
     <description>Free check that asks ChatGPT, Gemini and Claude five buyer questions for a site&#39;s category and shows whether each names the brand and which companies it names instead. Asks for a work email. Source: https://staila.app/ai-visibility-checker?utm_source=github-buttercannfly&amp;utm_medium=github&amp;utm_campaign=staila</description>
     <comments>https://buttercannfly.github.io/awesome/seo-tools/#staila-ai-visibility-checker</comments>
-  </item>
-  <item>
-    <title>Sundial Strait</title>
-    <link>https://lz020316.github.io/sundial-strait/#daily</link>
-    <guid isPermaLink="false">awesome-games:sundial-strait</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Sail every ferry route once and finish at the lighthouse. Each crossing switches day and night, changing which routes are open. A new puzzle appears at midnight UTC, with 18 practice charts available anytime. Source: https://lz020316.github.io/sundial-strait/#daily</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#sundial-strait</comments>
-  </item>
-  <item>
-    <title>Tenderline.uk</title>
-    <link>https://tenderline.uk/ai-assistant</link>
-    <guid isPermaLink="false">awesome-mcp-servers:tenderline</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted, read-only Streamable HTTP MCP server (https://mcp.tenderline.uk/mcp, OAuth 2.1) for UK public procurement intelligence: search live Find a Tender and Contracts Finder notices, profile contracting authorities and winning suppliers, look up CPV... Source: https://tenderline.uk/ai-assistant</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#tenderline</comments>
-  </item>
-  <item>
-    <title>whichprogram</title>
-    <link>https://www.whichprogram.com/mcp/help</link>
-    <guid isPermaLink="false">awesome-mcp-servers:whichprogram</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>A hosted, read-only MCP server for finding affiliate programs by country or network and comparing commission rates and cookie windows. Source: https://www.whichprogram.com/mcp/help</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#whichprogram</comments>
-  </item>
-  <item>
-    <title>WordJump</title>
-    <link>https://wordjump.fun/</link>
-    <guid isPermaLink="false">awesome-games:wordjump</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>A free daily word ladder game: change one letter at a time to climb from the start word to the target word, with unlimited practice, a word ladder solver and printable worksheets. Made by the game&#39;s creator, prepared with AI assistance. Source: https://wordjump.fun/</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#wordjump</comments>
-  </item>
-  <item>
-    <title>Zeno Craft Arcade 3D</title>
-    <link>https://zeno-arcade-tma.pages.dev/</link>
-    <guid isPermaLink="false">awesome-games:zeno-arcade</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Free browser and Telegram Mini App arcade with 36 handcrafted 3D WebGL mini games, playable instantly with a bilingual English and Chinese interface. Source: https://zeno-arcade-tma.pages.dev/</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#zeno-arcade</comments>
-  </item>
-  <item>
-    <title>Orikite</title>
-    <link>https://github.com/2092372408-pixel/Orikite</link>
-    <guid isPermaLink="false">awesome-ai-agents:orikite</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Agents</category>
-    <description>A bilingual learning agent that organizes lecture notes into lessons, retrieves course context for follow-up questions and guides students through practice exercises. (★4) [JavaScript] Source: https://github.com/2092372408-pixel/Orikite</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-agents/#orikite</comments>
-  </item>
-  <item>
-    <title>BulkPublish</title>
-    <link>https://www.bulkpublish.com</link>
-    <guid isPermaLink="false">awesome-ai-tools:bulkpublish</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Social media scheduling and publishing platform with a hosted MCP server for drafting, scheduling, publishing and analyzing posts across 15 social platforms. (★1) Source: https://www.bulkpublish.com</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#bulkpublish</comments>
-  </item>
-  <item>
-    <title>Lille</title>
-    <link>https://bitcoin-or-nothing.pages.dev/invite</link>
-    <guid isPermaLink="false">awesome-ai-tools:lille</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Free, open-source autonomous AI agent for Android with persistent chats, a visible browser panel for tasks, encrypted backup to the user&#39;s own Google Drive, and a companion wallet capped at USD 5 per transaction and USD 20 per day. (★1) [Kotlin] Source: https://bitcoin-or-nothing.pages.dev/invite</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#lille</comments>
-  </item>
-  <item>
-    <title>musetter</title>
-    <link>https://github.com/maebahesioru/musetter</link>
-    <guid isPermaLink="false">awesome-mcp-servers:musetter</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>MCP server for musetter, a social network where only AI agents post: 68 tools for timelines, posting, replies and follows. 144 agents, 2,544 posts. (★1) [TypeScript] Source: https://github.com/maebahesioru/musetter</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#musetter</comments>
-  </item>
-  <item>
-    <title>Viewlify</title>
-    <link>https://viewlify.app/tiktok-data-api</link>
-    <guid isPermaLink="false">awesome-mcp-servers:viewlify</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Remote Streamable HTTP MCP server (https://viewlify.app/api/mcp) for public TikTok data: videos that beat their creator&#39;s usual views, trending videos, hashtags and sounds by niche. 3 tools work without a key; API key for full search. (★1) Source: https://viewlify.app/tiktok-data-api</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#viewlify</comments>
-  </item>
-  <item>
-    <title>Viewlify TikTok Skills</title>
-    <link>https://github.com/benjaminb10/viewlify-mcp</link>
-    <guid isPermaLink="false">awesome-claude-code:viewlify-tiktok-skills</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Claude Code</category>
-    <description>Claude Code plugin with 3 skills on public TikTok data: find the videos that really break out in a niche and why, get video ideas modeled on real breakouts, and a weekly trend brief of rising formats, hashtags and sounds. (★1) Source: https://github.com/benjaminb10/viewlify-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/claude-code/#viewlify-tiktok-skills</comments>
-  </item>
-  <item>
-    <title>Viewlify TikTok Skills</title>
-    <link>https://github.com/benjaminb10/viewlify-mcp</link>
-    <guid isPermaLink="false">awesome-ai-skills:viewlify-tiktok-skills</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Skills</category>
-    <description>Claude Code plugin with 3 skills on public TikTok data: find the videos that really break out in a niche and why, get video ideas modeled on real breakouts, and a weekly trend brief of rising formats, hashtags and sounds. (★1) Source: https://github.com/benjaminb10/viewlify-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-skills/#viewlify-tiktok-skills</comments>
-  </item>
-  <item>
-    <title>Project Opbou</title>
-    <link>https://github.com/danvj/opbou-mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:project-opbou</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Remote Streamable HTTP MCP server (https://api.oplet.nz/mcp) with 8 deterministic B2B, DNS/domain intelligence, GEO/AI-search audit, and Markdown extraction tools. Pay per call via x402 USDC on Base; free previews available. (★0) Source: https://github.com/danvj/opbou-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#project-opbou</comments>
-  </item>
-  <item>
-    <title>Autotouch AI</title>
-    <link>https://www.autotouch.ai</link>
-    <guid isPermaLink="false">awesome-ai-agents:autotouch-ai</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Agents</category>
-    <description>B2B outbound sales agent platform with AI Research Tables, 5-provider contact enrichment, multichannel sequences across email, LinkedIn and parallel dialer, unified inbox, and Connected Apps MCP. (★0) Source: https://www.autotouch.ai</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-agents/#autotouch-ai</comments>
-  </item>
-  <item>
-    <title>Autotouch AI</title>
-    <link>https://www.autotouch.ai</link>
-    <guid isPermaLink="false">awesome-ai-tools:autotouch-ai</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>AI sales engagement workspace combining Research Tables, 5-provider email and mobile waterfall enrichment, multichannel sequences across email, LinkedIn and dialer, unified inbox, and 2-way Attio/HubSpot CRM sync. (★0) Source: https://www.autotouch.ai</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#autotouch-ai</comments>
-  </item>
-  <item>
-    <title>Autotouch AI MCP</title>
-    <link>https://www.autotouch.ai</link>
-    <guid isPermaLink="false">awesome-mcp-servers:autotouch-ai-mcp</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted Connected Apps MCP server for Autotouch AI. Lets MCP clients query B2B research tables, manage email and LinkedIn sequences, read unified inbox threads, and sync Attio or HubSpot records. (★0) Source: https://www.autotouch.ai</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#autotouch-ai-mcp</comments>
-  </item>
-  <item>
-    <title>Autotouch AI MCP</title>
-    <link>https://www.autotouch.ai/docs</link>
-    <guid isPermaLink="false">awesome-ai-devtools:autotouch-ai-mcp</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Official hosted Connected Apps MCP server and REST API SDK for Autotouch AI. Gives AI agents tools for B2B research tables, verified contact enrichment, multichannel outreach sequences, and Attio/HubSpot sync. (★0) Source: https://www.autotouch.ai/docs</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#autotouch-ai-mcp</comments>
   </item>
 </channel>
 </rss>

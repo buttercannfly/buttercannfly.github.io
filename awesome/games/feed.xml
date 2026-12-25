@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/games/</link>
   <description>Live-verified directory of open-source browser games, HTML5 puzzles, indie builds &amp; game engines — dead-link-free, searchable web UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 25 Dec 2026 05:53:26 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 13:38:54 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/games/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Chainlet</title>
+    <link>https://chainlet.online</link>
+    <guid isPermaLink="false">awesome-games:chainlet</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free daily browser word-chain game: answer five category prompts where each answer starts with the last letter of the previous one, and rarer answers score higher. No login required; optional one-time Unlimited mode. Source: https://chainlet.online</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#chainlet</comments>
+  </item>
   <item>
     <title>Kintsugi Sand</title>
     <link>https://sand.deepfundai.com/</link>
@@ -15,6 +24,24 @@
     <category>Awesome Games</category>
     <description>Free browser HTML5 falling-sand block puzzle on a 96x144 grid (~131 KiB single file, zero install, zero login, zero cookies). Drop blocks into mineral sand grains and bridge wall-to-wall for Golden Seam clears. Endless and Daily Sand UTC modes. Source: https://sand.deepfundai.com/</description>
     <comments>https://buttercannfly.github.io/awesome/games/#kintsugi-sand</comments>
+  </item>
+  <item>
+    <title>Rune Ricochet</title>
+    <link>https://rune.deepfundai.com/</link>
+    <guid isPermaLink="false">awesome-games:rune-ricochet</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free single-file HTML5 brick-breaker roguelike (~141 KiB, zero install, zero login, zero cookies). Aim a 2-bounce bank shot, unleash 40+ sub-stepped ricochets, defeat 5 Runic Guardian bosses, and draft 18 forge relics. Source: https://rune.deepfundai.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#rune-ricochet</comments>
+  </item>
+  <item>
+    <title>TrioNine</title>
+    <link>https://trionine.day/</link>
+    <guid isPermaLink="false">awesome-games:trionine</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free daily browser word puzzle: sort nine words into three connected groups of three, with hints, explanations, unlimited practice and interactive tutorials. No download or account required. Source: https://trionine.day/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#trionine</comments>
   </item>
   <item>
     <title>Ikar</title>
@@ -249,33 +276,6 @@
     <category>Awesome Games</category>
     <description>Egret is a brand new open mobile game and application engine which allows you to quickly build mobile games and apps on Android,iOS and Windows. (★4k) [JavaScript] Source: https://github.com/egret-labs/egret-core</description>
     <comments>https://buttercannfly.github.io/awesome/games/#egret-core</comments>
-  </item>
-  <item>
-    <title>OpenFrontIO</title>
-    <link>https://github.com/openfrontio/OpenFrontIO</link>
-    <guid isPermaLink="false">awesome-games:openfrontio</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Online browser-based RTS game (★3k) [TypeScript] Source: https://github.com/openfrontio/OpenFrontIO</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#openfrontio</comments>
-  </item>
-  <item>
-    <title>Biomes Game</title>
-    <link>https://github.com/ill-inc/biomes-game</link>
-    <guid isPermaLink="false">awesome-games:biomes-game</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Biomes is an open source sandbox MMORPG built for the web using web technologies such as Next.js, Typescript, React and WebAssembly. (★2.7k) [TypeScript] Source: https://github.com/ill-inc/biomes-game</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#biomes-game</comments>
-  </item>
-  <item>
-    <title>Hextris</title>
-    <link>https://github.com/Hextris/hextris</link>
-    <guid isPermaLink="false">awesome-games:hextris</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Fast-paced open-source HTML5 puzzle game inspired by Tetris where players rotate a hexagon to match falling blocks. (★2.5k) [JavaScript] Source: https://github.com/Hextris/hextris</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#hextris</comments>
   </item>
 </channel>
 </rss>

@@ -5,8 +5,53 @@
   <link>https://buttercannfly.github.io/awesome/ai-tools/</link>
   <description>Live-verified directory of open-source AI apps, automation platforms &amp; indie AI tools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 25 Dec 2026 05:53:26 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 13:38:54 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-tools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>NeoMundi</title>
+    <link>https://neomundi.io/</link>
+    <guid isPermaLink="false">awesome-ai-tools:neomundi</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Measures AI replies, lets workflow rules route questionable answers for human review, and provides signed records when issued. Trial includes 500 observations. (★0) [Python] Source: https://neomundi.io/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#neomundi</comments>
+  </item>
+  <item>
+    <title>AIHuntList</title>
+    <link>https://aihuntlist.com/</link>
+    <guid isPermaLink="false">awesome-ai-tools:aihuntlist</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Find the right AI tool by what you need to do. AIHuntList groups AI products by category, tag and use case, and an editor checks each listing for accuracy, category fit and up-to-date pricing. Source: https://aihuntlist.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#aihuntlist</comments>
+  </item>
+  <item>
+    <title>AITrustList</title>
+    <link>https://aitrustlist.com/</link>
+    <guid isPermaLink="false">awesome-ai-tools:aitrustlist</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>AITrustList separates what it sells from what it ranks. Sponsored placements are clearly labeled and never affect the organic ranking, and every listing carries a named editor&#39;s pros and cons with a last-verified date. Free to browse, no registration. Source: https://aitrustlist.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#aitrustlist</comments>
+  </item>
+  <item>
+    <title>Baywick Property Market</title>
+    <link>https://www.baywick.co.uk/developers/mcp/</link>
+    <guid isPermaLink="false">awesome-ai-tools:baywick-property-market</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Free, read-only MCP server for recorded house sales in England and Wales. AI assistants can compare postcode districts, check a budget and read the evidence behind a home estimate. No account or API key. Source: https://www.baywick.co.uk/developers/mcp/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#baywick-property-market</comments>
+  </item>
+  <item>
+    <title>Beautyface</title>
+    <link>https://beautyface.app/</link>
+    <guid isPermaLink="false">awesome-ai-tools:beautyface</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>AI headshot generator that turns a selfie you upload into professional headshots and profile photos for LinkedIn. Source: https://beautyface.app/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#beautyface</comments>
+  </item>
   <item>
     <title>MartLLM</title>
     <link>https://martllm.com</link>
@@ -15,6 +60,42 @@
     <category>Awesome AI Tools</category>
     <description>One API and MCP server for 1,443 chat, image, video, speech and music models. Each call is quoted first, so an agent sees the exact price before it spends anything. Source: https://martllm.com</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#martllm</comments>
+  </item>
+  <item>
+    <title>OpeningsFirst</title>
+    <link>https://openingsfirst.com/</link>
+    <guid isPermaLink="false">awesome-ai-tools:openingsfirst</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Job search tool that works inside ChatGPT and Claude: finds jobs on 150,000+ company career pages in the US and India, tailors a résumé and tracks applications. One free application, then a paid membership. Submitted by its maker. Source: https://openingsfirst.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#openingsfirst</comments>
+  </item>
+  <item>
+    <title>PalaPili</title>
+    <link>https://palapili.com/</link>
+    <guid isPermaLink="false">awesome-ai-tools:palapili</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>One idea, several models: PalaPili puts multiple frontier image and video models behind a single interface and one balance, so the same prompt can be run through more than one and the best take kept instead of re-prompting on separate sites. Source: https://palapili.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#palapili</comments>
+  </item>
+  <item>
+    <title>ResizeImage.dev</title>
+    <link>https://resizeimage.dev/</link>
+    <guid isPermaLink="false">awesome-ai-tools:resizeimage-dev</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Resize, crop and convert images entirely in your browser with no file uploads. Set exact pixel dimensions, percentage scaling, or social media presets. Source: https://resizeimage.dev/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#resizeimage-dev</comments>
+  </item>
+  <item>
+    <title>Screentell</title>
+    <link>https://screentell.com/</link>
+    <guid isPermaLink="false">awesome-ai-tools:screentell</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Browser-based screen recorder and video editor with focus zoom, 3D camera motion and vector annotations, running entirely client-side in the browser. Source: https://screentell.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#screentell</comments>
   </item>
   <item>
     <title>BulkPublish</title>
@@ -195,87 +276,6 @@
     <category>Awesome AI Tools</category>
     <description>Use a portrait and a separate clothing reference to preview an outfit with text-guided photo editing. Sign-in and credits are required. Source: https://pixmint.ai/image-to-image</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#pixmint</comments>
-  </item>
-  <item>
-    <title>PTALK</title>
-    <link>https://en.ptalkai.com/</link>
-    <guid isPermaLink="false">awesome-ai-tools:ptalk</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>AI voice hardware OEM/ODM platform and consumer smart devices across nine languages, including interactive AI toys, cultural-tourism audio guides, the Wi-Fi PTALKALLRUN AI Photo Frame, and the Yibobo 4G AI Pocket Translator. Source: https://en.ptalkai.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#ptalk</comments>
-  </item>
-  <item>
-    <title>Quarry MCP</title>
-    <link>https://thestoryshack.com/writer/ai-assisted-writing/</link>
-    <guid isPermaLink="false">awesome-ai-tools:quarry-mcp</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Connect an external AI assistant to check manuscript scenes against linked character notes with the writer’s permission. Source: https://thestoryshack.com/writer/ai-assisted-writing/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#quarry-mcp</comments>
-  </item>
-  <item>
-    <title>SpokesX</title>
-    <link>https://www.spokesx.com</link>
-    <guid isPermaLink="false">awesome-ai-tools:spokesx</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Multi-brand AI spokesperson video studio with reusable AI actors, review workflows, /llms.txt specs, and 18 free zero-upload browser video tools at /tools. Source: https://www.spokesx.com</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#spokesx</comments>
-  </item>
-  <item>
-    <title>Nexior</title>
-    <link>https://github.com/AceDataCloud/Nexior</link>
-    <guid isPermaLink="false">awesome-ai-tools:nexior</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Self-hostable web and desktop workspace for reference-image editing and video drafts. The MIT-licensed app uses an Ace Data Cloud API key for metered media generation. (★404) [Vue] Source: https://github.com/AceDataCloud/Nexior</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#nexior</comments>
-  </item>
-  <item>
-    <title>ai-panel</title>
-    <link>https://github.com/ai-dashboad/ai-panel</link>
-    <guid isPermaLink="false">awesome-ai-tools:ai-panel</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>MIT-licensed self-hosted AI API gateway and token relay in Go and React, with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing. (★57) [Go] Source: https://github.com/ai-dashboad/ai-panel</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#ai-panel</comments>
-  </item>
-  <item>
-    <title>AI K-Stock Data</title>
-    <link>https://aikstockdata.com</link>
-    <guid isPermaLink="false">awesome-ai-tools:ai-k-stock-data</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Free Korean stock and DART disclosure data for AI agents, with a keyless remote MCP server and daily confirmed closes. (★6) [JavaScript] Source: https://aikstockdata.com</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#ai-k-stock-data</comments>
-  </item>
-  <item>
-    <title>Health Vietnam</title>
-    <link>https://github.com/healthvietnam/healthvietnam.com</link>
-    <guid isPermaLink="false">awesome-ai-tools:health-vietnam</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>16 free client-side clinical and WHO Asia-Pacific nutrition calculators plus a 15-language health directory, OpenAPI 3.1 spec, /llms.txt, and zero-auth Remote MCP (https://healthvietnam.com/mcp). (★6) Source: https://github.com/healthvietnam/healthvietnam.com</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#health-vietnam</comments>
-  </item>
-  <item>
-    <title>Virtual AI Factory</title>
-    <link>https://github.com/alebgl77/ai-factory</link>
-    <guid isPermaLink="false">awesome-ai-tools:virtual-ai-factory</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Test an AI agent’s recovery after an ERP timeout. With Python 3.11+, run pip install ./api then python examples/adaptive_workbench.py from the repo root. The simulated ERP held one draft after restart. Live writes require an ERP adapter. (★1) [Python] Source: https://github.com/alebgl77/ai-factory</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#virtual-ai-factory</comments>
-  </item>
-  <item>
-    <title>Adspy</title>
-    <link>https://www.adspy.sh</link>
-    <guid isPermaLink="false">awesome-ai-tools:adspy</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Adspy is an MCP server for ad research: ask Claude, ChatGPT, Claude Code or Codex about a brand&#39;s public Meta and Google ads and its organic TikTok and YouTube posts (Instagram in Claude or Codex). Answers carry counts and dates, never spend or ROAS. Source: https://www.adspy.sh</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#adspy</comments>
   </item>
 </channel>
 </rss>

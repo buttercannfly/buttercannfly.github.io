@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/mcp-servers/</link>
   <description>Live-verified, dead-link-free directory of MCP servers, remote endpoints &amp; clients — weekly star velocity, copy-paste configs, searchable web UI, RSS &amp; free Remote MCP.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 25 Dec 2026 05:53:26 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 13:38:54 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/mcp-servers/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>SportScore MCP</title>
@@ -26,6 +26,15 @@
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#axivault-mcp-toolkit</comments>
   </item>
   <item>
+    <title>DafTipul GTM &amp; RAG Workflows</title>
+    <link>https://github.com/omeir831/appify-gtm</link>
+    <guid isPermaLink="false">awesome-mcp-servers:daftipul-gtm-rag-workflows</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>MCP client configuration and runnable examples for Apify Actors that convert PDFs and websites into Markdown RAG chunks and collect store, B2B contact, and ATS job records. (★0) Source: https://github.com/omeir831/appify-gtm</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#daftipul-gtm-rag-workflows</comments>
+  </item>
+  <item>
     <title>Magent</title>
     <link>https://github.com/Marciola/magent-mcp</link>
     <guid isPermaLink="false">awesome-mcp-servers:magent</guid>
@@ -33,6 +42,24 @@
     <category>Awesome MCP Servers</category>
     <description>Hosted Streamable HTTP MCP server for cited clinical calculators and ICD-10-CM, RxNorm, and LOINC code lookup for AI agents. (★0) Source: https://github.com/Marciola/magent-mcp</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#magent</comments>
+  </item>
+  <item>
+    <title>xswap.to</title>
+    <link>https://xswap.to/developers/</link>
+    <guid isPermaLink="false">awesome-mcp-servers:xswap-to</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP server for crypto swaps across networks: search coins, get a floating-rate quote, create a swap, track the order and make payment links. No account or API key. (★0) [TypeScript] Source: https://xswap.to/developers/</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#xswap-to</comments>
+  </item>
+  <item>
+    <title>Baywick Property Market</title>
+    <link>https://www.baywick.co.uk/developers/mcp/</link>
+    <guid isPermaLink="false">awesome-mcp-servers:baywick-property-market</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Remote Streamable HTTP MCP server (https://www.baywick.co.uk/mcp/) for UK property research in England and Wales: recorded sale prices by postcode district, budget checks and resale data. No key, read-only. Source: https://www.baywick.co.uk/developers/mcp/</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#baywick-property-market</comments>
   </item>
   <item>
     <title>ReplyNodes MCP</title>
@@ -249,33 +276,6 @@
     <category>Awesome MCP Servers</category>
     <description>Hosted read-only Reddit MCP server (https://api.certifiedkarma.com/mcp, OAuth 2.1) with trending posts, keyword thread search, subreddit activity and subreddit discovery. MCP needs a paid plan. Source: https://redcopilot.certifiedkarma.com/reddit-mcp/</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#redcopilot</comments>
-  </item>
-  <item>
-    <title>ArchLang MCP</title>
-    <link>https://github.com/ChanMeng666/archlang</link>
-    <guid isPermaLink="false">awesome-mcp-servers:archlang</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Open-source (MIT) floor-plan-as-code compiler and MCP server (hosted and stdio) that compiles plain-text .arch plans to dimensioned SVG and runs deterministic layout checks. (★457) [TypeScript] Source: https://github.com/ChanMeng666/archlang</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#archlang</comments>
-  </item>
-  <item>
-    <title>MikroTik MCP</title>
-    <link>https://github.com/mikrotik-mcp/mikrotik-mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:mikrotik-mcp</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Test RouterOS firewall rules against an offline export, compare configuration snapshots and manage MikroTik routers over SSH from an MCP client. (★40) [TypeScript] Source: https://github.com/mikrotik-mcp/mikrotik-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#mikrotik-mcp</comments>
-  </item>
-  <item>
-    <title>Firmowid</title>
-    <link>https://github.com/Alergeek-Ventures/firmowid</link>
-    <guid isPermaLink="false">awesome-mcp-servers:firmowid</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server (OAuth) for small companies in Poland: invoices in KSeF, the national e-invoicing system, bank transactions matched to invoices, time tracking and leave. (★39) [Elixir] Source: https://github.com/Alergeek-Ventures/firmowid</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#firmowid</comments>
   </item>
 </channel>
 </rss>

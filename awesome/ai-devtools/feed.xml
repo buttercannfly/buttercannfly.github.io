@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/ai-devtools/</link>
   <description>Live-verified directory of CLI coding agents, local LLM runtimes, SDKs &amp; RAG devtools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 25 Dec 2026 05:53:26 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 13:38:54 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-devtools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Apify GTM &amp; RAG Workflows</title>
+    <link>https://github.com/omeir831/appify-gtm</link>
+    <guid isPermaLink="false">awesome-ai-devtools:apify-gtm-rag-workflows</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Runnable curl, Python, n8n, and MCP examples for converting PDFs and websites into Markdown and overlapping RAG chunks, plus store, contact, and ATS job collection. (★0) Source: https://github.com/omeir831/appify-gtm</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#apify-gtm-rag-workflows</comments>
+  </item>
   <item>
     <title>AxiVault Web3 &amp; MCP Security Toolkit</title>
     <link>https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit</link>
@@ -267,15 +276,6 @@
     <category>Awesome AI DevTools</category>
     <description>Open Source workflow engine for building your own software factory. (★10.6k) [Go] Source: https://github.com/superplanehq/superplane</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#superplane</comments>
-  </item>
-  <item>
-    <title>Gentle Ai</title>
-    <link>https://github.com/Gentleman-Programming/gentle-ai</link>
-    <guid isPermaLink="false">awesome-ai-devtools:gentle-ai</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, personas, and optional... (★10.1k) [Go] Source: https://github.com/Gentleman-Programming/gentle-ai</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#gentle-ai</comments>
   </item>
 </channel>
 </rss>
