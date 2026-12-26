@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/ai-agents/</link>
   <description>Live-verified directory of autonomous AI agents, browser-use runtimes &amp; multi-agent frameworks — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 25 Dec 2026 22:49:18 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 05:46:29 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-agents/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>Lille</title>
@@ -15,6 +15,15 @@
     <category>Awesome AI Agents</category>
     <description>Free, open-source autonomous AI agent for Android with persistent chats, a visible in-chat browser panel for tasks, encrypted backup to the user&#39;s own Google Drive, and a companion wallet capped at USD 5 per transaction and USD 20 per day. (★1) [Kotlin] Source: https://github.com/Townsvilledh/free-agent</description>
     <comments>https://buttercannfly.github.io/awesome/ai-agents/#lille</comments>
+  </item>
+  <item>
+    <title>Improvado AI Agent</title>
+    <link>https://improvado.io/products/ai-agent</link>
+    <guid isPermaLink="false">awesome-ai-agents:improvado-ai-agent</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Hosted AI agent for enterprise marketing teams and agencies to query connected campaign data, compare performance across channels, and create reports. Source: https://improvado.io/products/ai-agent</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#improvado-ai-agent</comments>
   </item>
   <item>
     <title>MartLLM</title>
@@ -267,15 +276,6 @@
     <category>Awesome AI Agents</category>
     <description>&quot;Vibe-Trading: Your Personal Trading Agent&quot; (★40.3k) [Python] Source: https://github.com/HKUDS/Vibe-Trading</description>
     <comments>https://buttercannfly.github.io/awesome/ai-agents/#vibe-trading</comments>
-  </item>
-  <item>
-    <title>CopilotKit</title>
-    <link>https://github.com/CopilotKit/CopilotKit</link>
-    <guid isPermaLink="false">awesome-ai-agents:copilotkit</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Agents</category>
-    <description>The Frontend Stack for Agents &amp; Generative UI. React, Angular, Mobile, Slack, and more. Makers of the AG-UI Protocol (★39.4k) [TypeScript] Source: https://github.com/CopilotKit/CopilotKit</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-agents/#copilotkit</comments>
   </item>
 </channel>
 </rss>

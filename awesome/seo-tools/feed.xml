@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/seo-tools/</link>
   <description>Live-verified directory of open-source SEO, GEO/AI-search (llms.txt), analytics &amp; technical audit tools — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 25 Dec 2026 22:49:18 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 05:46:29 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/seo-tools/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>GSC PAP</title>
@@ -15,6 +15,24 @@
     <category>Awesome SEO Tools</category>
     <description>Hosted MCP server and six SEO skills for your own Google Search Console, GA4 and Bing data, with history kept past 16 months. Hosted server is closed source; plugin and skills are MIT. (★2) Source: https://gscpap.com/</description>
     <comments>https://buttercannfly.github.io/awesome/seo-tools/#gsc-pap</comments>
+  </item>
+  <item>
+    <title>AIHuntList</title>
+    <link>https://aihuntlist.com/</link>
+    <guid isPermaLink="false">awesome-seo-tools:aihuntlist</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SEO Tools</category>
+    <description>AIHuntList is a free AI product discovery platform for browsing tools by category, tag and use case. Every listing is checked by an editor for accuracy, category fit and pricing before it is published. Source: https://aihuntlist.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/seo-tools/#aihuntlist</comments>
+  </item>
+  <item>
+    <title>AITrustList</title>
+    <link>https://aitrustlist.com/</link>
+    <guid isPermaLink="false">awesome-seo-tools:aitrustlist</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SEO Tools</category>
+    <description>AITrustList is a free, public AI software directory that ranks tools by estimated monthly visits and growth instead of upvotes, with named-editor reviews and a last-verified date on every listing. Source: https://aitrustlist.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/seo-tools/#aitrustlist</comments>
   </item>
   <item>
     <title>Enfect Redirect Checker</title>
@@ -258,24 +276,6 @@
     <category>Awesome SEO Tools</category>
     <description>Integrated online shop based on Laravel and the Aimeos e-commerce framework for ultra-fast online shops, scalable marketplaces, complex B2B applications and #gigacommerce (★5.5k) [JavaScript] Source: https://github.com/aimeos/aimeos</description>
     <comments>https://buttercannfly.github.io/awesome/seo-tools/#aimeos</comments>
-  </item>
-  <item>
-    <title>Astro Paper</title>
-    <link>https://github.com/satnaing/astro-paper</link>
-    <guid isPermaLink="false">awesome-seo-tools:astro-paper</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SEO Tools</category>
-    <description>A minimal, accessible and SEO-friendly Astro blog theme. (★5.3k) [Astro] Source: https://github.com/satnaing/astro-paper</description>
-    <comments>https://buttercannfly.github.io/awesome/seo-tools/#astro-paper</comments>
-  </item>
-  <item>
-    <title>Unlighthouse</title>
-    <link>https://github.com/harlan-zw/unlighthouse</link>
-    <guid isPermaLink="false">awesome-seo-tools:unlighthouse</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SEO Tools</category>
-    <description>Open-source CLI and web UI that crawls and scans entire websites with Google Lighthouse for technical SEO. (★5k) [TypeScript] Source: https://github.com/harlan-zw/unlighthouse</description>
-    <comments>https://buttercannfly.github.io/awesome/seo-tools/#unlighthouse</comments>
   </item>
 </channel>
 </rss>

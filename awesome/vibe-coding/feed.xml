@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/vibe-coding/</link>
   <description>Live-verified directory of AI coding agents, app builders, IDE workflows &amp; vibe-coding templates — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 25 Dec 2026 22:49:18 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 05:46:29 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/vibe-coding/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>Health Vietnam</title>
@@ -15,6 +15,33 @@
     <category>Awesome Vibe Coding</category>
     <description>60 browser-private clinical calculators, 52 health quizzes across 28 specialties, 134,700+ Vietnam medical facilities, zero-auth Remote MCP (12 read-only tools), and 5 SKILL.md packs (educational reference only). (★7) Source: https://healthvietnam.com/</description>
     <comments>https://buttercannfly.github.io/awesome/vibe-coding/#health-vietnam</comments>
+  </item>
+  <item>
+    <title>PalaPili</title>
+    <link>https://palapili.com/</link>
+    <guid isPermaLink="false">awesome-vibe-coding:palapili</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Vibe Coding</category>
+    <description>One idea, several models: PalaPili puts multiple frontier image and video models behind a single interface and one balance, so the same prompt can be run through more than one and the best take kept instead of re-prompting on separate sites. Source: https://palapili.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#palapili</comments>
+  </item>
+  <item>
+    <title>ResizeImage.dev</title>
+    <link>https://resizeimage.dev/</link>
+    <guid isPermaLink="false">awesome-vibe-coding:resizeimage-dev</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Vibe Coding</category>
+    <description>Resize images by exact pixels, percentage or social media preset in your browser, with crop and live zoom preview, and no file uploads. Source: https://resizeimage.dev/</description>
+    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#resizeimage-dev</comments>
+  </item>
+  <item>
+    <title>Screentell</title>
+    <link>https://screentell.com/</link>
+    <guid isPermaLink="false">awesome-vibe-coding:screentell</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Vibe Coding</category>
+    <description>Browser-based screen recorder and video editor with focus zoom, 3D camera motion and vector annotations, running entirely client-side in the browser. Source: https://screentell.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#screentell</comments>
   </item>
   <item>
     <title>Prism</title>
@@ -249,33 +276,6 @@
     <category>Awesome Vibe Coding</category>
     <description>Sketch Material 3 Expressive screens in the browser and turn them into vibe-coding prompts. (★11.3k) [TypeScript] Source: https://github.com/lnkiai/m3e-canvas</description>
     <comments>https://buttercannfly.github.io/awesome/vibe-coding/#m3e-canvas</comments>
-  </item>
-  <item>
-    <title>DesktopCommanderMCP</title>
-    <link>https://github.com/wonderwhy-er/DesktopCommanderMCP</link>
-    <guid isPermaLink="false">awesome-vibe-coding:desktopcommandermcp</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Vibe Coding</category>
-    <description>This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities (★10.7k) [JavaScript] Source: https://github.com/wonderwhy-er/DesktopCommanderMCP</description>
-    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#desktopcommandermcp</comments>
-  </item>
-  <item>
-    <title>codefather</title>
-    <link>https://github.com/liyupi/codefather</link>
-    <guid isPermaLink="false">awesome-vibe-coding:codefather</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Vibe Coding</category>
-    <description>程序员鱼皮的编程宝典 ️ 2026年最全编程学习路线图！包含Java学习路线、前端学习路线、Python学习路线、C++学习路线、算法学习路线、计算机基础学习路线、AI应用开发学习路线、AI... (★9.3k) [TypeScript] Source: https://github.com/liyupi/codefather</description>
-    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#codefather</comments>
-  </item>
-  <item>
-    <title>Claude Squad</title>
-    <link>https://github.com/smtg-ai/claude-squad</link>
-    <guid isPermaLink="false">awesome-vibe-coding:claude-squad</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Vibe Coding</category>
-    <description>Manage multiple AI terminal agents like Claude Code, Codex, OpenCode, and Amp. (★9k) [Go] Source: https://github.com/smtg-ai/claude-squad</description>
-    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#claude-squad</comments>
   </item>
 </channel>
 </rss>

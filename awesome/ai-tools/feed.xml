@@ -5,8 +5,62 @@
   <link>https://buttercannfly.github.io/awesome/ai-tools/</link>
   <description>Live-verified directory of open-source AI apps, automation platforms &amp; indie AI tools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 25 Dec 2026 22:49:18 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 05:46:29 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-tools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>claude-kk</title>
+    <link>https://github.com/kk43994/claude-kk</link>
+    <guid isPermaLink="false">awesome-ai-tools:claude-kk</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>One-click desktop setup client for Claude Code: install, sign in, start building. (★0) Source: https://github.com/kk43994/claude-kk</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#claude-kk</comments>
+  </item>
+  <item>
+    <title>Agentkit</title>
+    <link>https://agentkit.ai</link>
+    <guid isPermaLink="false">awesome-ai-tools:agentkit</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Customer support teams can build a website chatbot that answers visitor questions from help articles, documents and FAQs. Source: https://agentkit.ai</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#agentkit</comments>
+  </item>
+  <item>
+    <title>LinkedCamp</title>
+    <link>https://www.linkedcamp.com</link>
+    <guid isPermaLink="false">awesome-ai-tools:linkedcamp</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>LinkedIn and email outreach platform with a remote MCP server, so campaigns, replies and reports can be run from ChatGPT, Claude or Cursor. Paid plans only. Source: https://www.linkedcamp.com</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#linkedcamp</comments>
+  </item>
+  <item>
+    <title>MixAI</title>
+    <link>https://imixai.xyz/</link>
+    <guid isPermaLink="false">awesome-ai-tools:mixai</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>A paid API for using chat and image generation models. Developers can compare route prices and check supported request formats in the public model catalog. Source: https://imixai.xyz/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#mixai</comments>
+  </item>
+  <item>
+    <title>Take Dictation</title>
+    <link>https://takedictation.com/</link>
+    <guid isPermaLink="false">awesome-ai-tools:take-dictation</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Paid Mac app for on-device English dictation at the cursor. Transcription and cleanup run locally on Apple silicon with macOS 26 or later. Includes a 14-day trial without a credit card. Source: https://takedictation.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#take-dictation</comments>
+  </item>
+  <item>
+    <title>TokenFind</title>
+    <link>https://tokenfind.cn</link>
+    <guid isPermaLink="false">awesome-ai-tools:tokenfind</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Chinese directory comparing free quotas and API pricing across 330+ AI model providers, linked to official pricing pages. Source: https://tokenfind.cn</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#tokenfind</comments>
+  </item>
   <item>
     <title>Awesome AI Startups</title>
     <link>https://github.com/nowork-studio/awesome-ai-startups</link>
@@ -222,60 +276,6 @@
     <category>Awesome AI Tools</category>
     <description>Crypto news board that ranks stories by AI market-impact score, with a daily blog, RSS feeds and a free read-only MCP server for AI agents. (★0) Source: https://www.mooncatcherwire.com/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#moon-catcher-wire</comments>
-  </item>
-  <item>
-    <title>Veselo AI</title>
-    <link>https://veselo.ai</link>
-    <guid isPermaLink="false">awesome-ai-tools:veselo-ai</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Multimodal AI platform with an OpenAI and Anthropic-compatible API across 205 models, OAuth 2.1 remote MCP server, studio for video/image/voice/music, and 83 free online tools. (★0) [JavaScript] Source: https://veselo.ai</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#veselo-ai</comments>
-  </item>
-  <item>
-    <title>60db</title>
-    <link>https://60db.ai</link>
-    <guid isPermaLink="false">awesome-ai-tools:60db</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Voice AI platform with text to speech in 30 languages, speech to text with speaker labels, voice cloning, dubbing and voice agents. Free plan with monthly credits. Source: https://60db.ai</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#60db</comments>
-  </item>
-  <item>
-    <title>Adun</title>
-    <link>https://adun.dev/</link>
-    <guid isPermaLink="false">awesome-ai-tools:adun</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Adun is an AI tutor that checks your reasoning and gives you a new problem to try. Source: https://adun.dev/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#adun</comments>
-  </item>
-  <item>
-    <title>ALL AI FORMS</title>
-    <link>https://allaiforms.com</link>
-    <guid isPermaLink="false">awesome-ai-tools:all-ai-forms</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Catalog of 7,727 blank U.S. government and court forms, contract templates and guides with official source links, searchable through a free read-only API and remote MCP server. Source: https://allaiforms.com</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#all-ai-forms</comments>
-  </item>
-  <item>
-    <title>AllAITools.app</title>
-    <link>https://allaitools.app/</link>
-    <guid isPermaLink="false">awesome-ai-tools:allaitools-app</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Source-verified directory of 107 AI tools across 18 categories with side-by-side pricing comparison, browser-local AI stacks, and Markdown endpoints. Source: https://allaitools.app/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#allaitools-app</comments>
-  </item>
-  <item>
-    <title>FirstSales</title>
-    <link>https://firstsales.io</link>
-    <guid isPermaLink="false">awesome-ai-tools:firstsales</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>AI sales development tool for cold email. Researches prospects, drafts personalised sequences, warms up mailboxes for 21 days and checks mailbox health every hour. Paid, with a $1 trial. Source: https://firstsales.io</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#firstsales</comments>
   </item>
 </channel>
 </rss>

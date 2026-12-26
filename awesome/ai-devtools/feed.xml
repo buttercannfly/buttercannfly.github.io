@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/ai-devtools/</link>
   <description>Live-verified directory of CLI coding agents, local LLM runtimes, SDKs &amp; RAG devtools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 25 Dec 2026 22:49:18 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 05:46:29 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-devtools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Remembrance for Codex</title>
+    <link>https://remembrance.dev/docs/remembrancer#opt-plugin-codex</link>
+    <guid isPermaLink="false">awesome-ai-devtools:remembrance-for-codex</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>DreamArk’s Codex CLI plugin finds reviewed skills in shared memory. Ask web-ui-ux-qa how to recheck Tab order after adding a field. By default it sends prompt text for likely tasks to the hosted registry. REMEMBRANCE_AUTO_QUERY=0 disables automatic lookup. (★1) [JavaScript] Source: https://remembrance.dev/docs/remembrancer#opt-plugin-codex</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#remembrance-for-codex</comments>
+  </item>
   <item>
     <title>Apify GTM &amp; RAG Workflows</title>
     <link>https://github.com/omeir831/appify-gtm</link>
@@ -267,15 +276,6 @@
     <category>Awesome AI DevTools</category>
     <description>Practical patterns, starters &amp; CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (inspired by Addy Osmani and Boris Cherny). Includes loop-audit, loop-init,... (★11.9k) [TypeScript] Source: https://github.com/cobusgreyling/loop-engineering</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#loop-engineering</comments>
-  </item>
-  <item>
-    <title>superplane</title>
-    <link>https://github.com/superplanehq/superplane</link>
-    <guid isPermaLink="false">awesome-ai-devtools:superplane</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Open Source workflow engine for building your own software factory. (★10.6k) [Go] Source: https://github.com/superplanehq/superplane</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#superplane</comments>
   </item>
 </channel>
 </rss>

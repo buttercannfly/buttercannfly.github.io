@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/claude-code/</link>
   <description>Live-verified directory of Claude Code skills, subagents, hooks, plugins &amp; workflows — essential starter picks, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 25 Dec 2026 22:49:18 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 05:46:29 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/claude-code/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Overdrive Lab for Claude Code</title>
+    <link>https://github.com/shifteddevlabs/overdrive-lab-agents/blob/main/skills/claude-code/overdrive-lab/SKILL.md</link>
+    <guid isPermaLink="false">awesome-claude-code:overdrive-lab-for-claude-code</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>MIT-licensed Claude Code skill for drafting, reviewing and scheduling social posts and reading available results for authorized brand accounts. Requires the separate paid Overdrive Lab Agent service and OAuth. (★0) [JavaScript] Source: https://github.com/shifteddevlabs/overdrive-lab-agents/blob/main/skills/claude-code/overdrive-lab/SKILL.md</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#overdrive-lab-for-claude-code</comments>
+  </item>
   <item>
     <title>GSC PAP</title>
     <link>https://github.com/aliarifsoydas/gsc-pap-claude-plugin</link>
@@ -267,15 +276,6 @@
     <category>Awesome Claude Code</category>
     <description>The open-source app everyone uses to manage agents at work (★123k) [TypeScript] Source: https://github.com/paperclipai/paperclip</description>
     <comments>https://buttercannfly.github.io/awesome/claude-code/#paperclip</comments>
-  </item>
-  <item>
-    <title>Agent Reach</title>
-    <link>https://github.com/Panniantong/Agent-Reach</link>
-    <guid isPermaLink="false">awesome-claude-code:agent-reach</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Claude Code</category>
-    <description>Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. (★123k) [Python] Source: https://github.com/Panniantong/Agent-Reach</description>
-    <comments>https://buttercannfly.github.io/awesome/claude-code/#agent-reach</comments>
   </item>
 </channel>
 </rss>

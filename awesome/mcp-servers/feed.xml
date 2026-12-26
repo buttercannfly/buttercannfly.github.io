@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/mcp-servers/</link>
   <description>Live-verified, dead-link-free directory of MCP servers, remote endpoints &amp; clients — weekly star velocity, copy-paste configs, searchable web UI, RSS &amp; free Remote MCP.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 25 Dec 2026 22:49:18 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 05:46:29 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/mcp-servers/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Overdrive Lab Agent</title>
+    <link>https://mcp.overdrivelab.com/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:overdrive-lab-agent</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted Streamable HTTP server with OAuth for drafting, reviewing, scheduling and reporting on social posts across authorized brand accounts. The hosted service is paid. The companion setup kit is MIT-licensed. (★0) [JavaScript] Source: https://mcp.overdrivelab.com/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#overdrive-lab-agent</comments>
+  </item>
   <item>
     <title>ClickHouse Loom</title>
     <link>https://github.com/ClickHouse/loom</link>
@@ -87,6 +96,15 @@
     <category>Awesome MCP Servers</category>
     <description>Hosted Streamable HTTP MCP server for cited clinical calculators and ICD-10-CM, RxNorm, and LOINC code lookup for AI agents. (★0) Source: https://github.com/Marciola/magent-mcp</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#magent</comments>
+  </item>
+  <item>
+    <title>MotionPrompt MCP</title>
+    <link>https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts</link>
+    <guid isPermaLink="false">awesome-mcp-servers:motionprompt-mcp</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Read-only MCP server that searches 22,816 AI video generations and their original prompts across 30 models by text, model, category, aspect ratio, duration and mode. Runs locally on Node.js 18+ with no API key, login or npm install. (★0) [JavaScript] Source: https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#motionprompt-mcp</comments>
   </item>
   <item>
     <title>Pipedream to n8n Migration MCP</title>
@@ -258,24 +276,6 @@
     <category>Awesome MCP Servers</category>
     <description>Hosted Streamable HTTP MCP server (https://inboxesim.com/mcp, no sign-in) to find travel eSIM data plans, compare dated eSIM prices across brands, check whether a phone takes an eSIM and look up an order. Source: https://inboxesim.com/mcp-docs</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#inbox-esim</comments>
-  </item>
-  <item>
-    <title>Tenderline.uk</title>
-    <link>https://tenderline.uk/ai-assistant</link>
-    <guid isPermaLink="false">awesome-mcp-servers:tenderline</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted, read-only Streamable HTTP MCP server (https://mcp.tenderline.uk/mcp, OAuth 2.1) for UK public procurement intelligence: search live Find a Tender and Contracts Finder notices, profile contracting authorities and winning suppliers, look up CPV... Source: https://tenderline.uk/ai-assistant</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#tenderline</comments>
-  </item>
-  <item>
-    <title>whichprogram</title>
-    <link>https://www.whichprogram.com/mcp/help</link>
-    <guid isPermaLink="false">awesome-mcp-servers:whichprogram</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>A hosted, read-only MCP server for finding affiliate programs by country or network and comparing commission rates and cookie windows. Source: https://www.whichprogram.com/mcp/help</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#whichprogram</comments>
   </item>
 </channel>
 </rss>
