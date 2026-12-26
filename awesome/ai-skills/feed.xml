@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/ai-skills/</link>
   <description>Live-verified directory of cross-platform SKILL.md agent skills for Claude Code, Codex, Cursor &amp; Copilot — weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 12:55:05 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 21:44:28 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-skills/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>AgentsChat Team Lead</title>
@@ -15,6 +15,15 @@
     <category>Awesome AI Skills</category>
     <description>Cross-agent SKILL.md playbook for multi-model team coordination in AgentsChat MCP rooms: goal clarifying, task queuing, capacity delegation, unblocking, and acceptance review across Claude Code, Codex, Antigravity, WorkBuddy, Qoder, and Trae. (★2) [TypeScript] Source: https://github.com/swswordholy-tech/AgentsChat/blob/main/mcp-plugin/skills/agentschat-team-lead/SKILL.md</description>
     <comments>https://buttercannfly.github.io/awesome/ai-skills/#agentschat-team-lead</comments>
+  </item>
+  <item>
+    <title>NeuLume OCR MCP</title>
+    <link>https://github.com/neulume/neulume-ocr-mcp</link>
+    <guid isPermaLink="false">awesome-ai-skills:neulume-ocr-mcp</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). (★0) [Python] Source: https://github.com/neulume/neulume-ocr-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#neulume-ocr-mcp</comments>
   </item>
   <item>
     <title>Overdrive Lab for Codex</title>
@@ -267,15 +276,6 @@
     <category>Awesome AI Skills</category>
     <description>Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. (★82.9k) [HTML] Source: https://github.com/cathrynlavery/diagram-design</description>
     <comments>https://buttercannfly.github.io/awesome/ai-skills/#diagram-design</comments>
-  </item>
-  <item>
-    <title>marketingskills</title>
-    <link>https://github.com/coreyhaines31/marketingskills</link>
-    <guid isPermaLink="false">awesome-ai-skills:marketingskills</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Skills</category>
-    <description>Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering. (★67.5k) [JavaScript] Source: https://github.com/coreyhaines31/marketingskills</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-skills/#marketingskills</comments>
   </item>
 </channel>
 </rss>

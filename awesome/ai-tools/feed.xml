@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/ai-tools/</link>
   <description>Live-verified directory of open-source AI apps, automation platforms &amp; indie AI tools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 12:55:05 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 21:44:28 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-tools/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>Aident Loadout</title>
@@ -33,6 +33,15 @@
     <category>Awesome AI Tools</category>
     <description>One-click desktop setup client for Claude Code: install, sign in, start building. (★0) Source: https://github.com/kk43994/claude-kk</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#claude-kk</comments>
+  </item>
+  <item>
+    <title>NeuLume OCR</title>
+    <link>https://ocr.neulume.ai/en/</link>
+    <guid isPermaLink="false">awesome-ai-tools:neulume-ocr</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). (★0) [Python] Source: https://ocr.neulume.ai/en/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#neulume-ocr</comments>
   </item>
   <item>
     <title>Shuka Planet</title>
@@ -267,15 +276,6 @@
     <category>Awesome AI Tools</category>
     <description>AI app builder for vibe coding: describe an idea in plain English, then build, edit and deploy a full-stack web app. Free plan with daily credits. Source: https://www.greta.sh/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#greta-sh</comments>
-  </item>
-  <item>
-    <title>RedCopilot</title>
-    <link>https://redcopilot.certifiedkarma.com/</link>
-    <guid isPermaLink="false">awesome-ai-tools:redcopilot</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>AI chat over recent Reddit data for market research: what people in a niche discuss, trending posts per subreddit and threads by keyword, with links to the source threads. Also a hosted read-only MCP server. Source: https://redcopilot.certifiedkarma.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#redcopilot</comments>
   </item>
 </channel>
 </rss>

@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/games/</link>
   <description>Live-verified directory of open-source browser games, HTML5 puzzles, indie builds &amp; game engines — dead-link-free, searchable web UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 12:55:05 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 21:44:28 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/games/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>DraftBlind</title>
@@ -24,6 +24,33 @@
     <category>Awesome Games</category>
     <description>A daily book trivia game with seven timed prompts. Name a book or character in 25 seconds and earn more points for rarer answers. Includes unlimited practice. Source: https://bookillion.app/</description>
     <comments>https://buttercannfly.github.io/awesome/games/#bookillion</comments>
+  </item>
+  <item>
+    <title>Lucid Dream Hero</title>
+    <link>https://play.google.com/store/apps/details?id=com.isleestudio.luciddreamhero</link>
+    <guid isPermaLink="false">awesome-games:lucid-dream-hero</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free offline action RPG for Android made in Unity by a solo developer with AI tools. Fight 50 bosses such as Monday Morning. Contains ads and in-app purchases. Source: https://play.google.com/store/apps/details?id=com.isleestudio.luciddreamhero</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#lucid-dream-hero</comments>
+  </item>
+  <item>
+    <title>Name That Nightmare</title>
+    <link>https://dldlstjq1212-spec.itch.io/name-that-nightmare</link>
+    <guid isPermaLink="false">awesome-games:name-that-nightmare</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Daily browser guessing game: a monster is built shape by shape and you name it before it is finished. Same seven puzzles for everyone each day, 9 languages, no sign-up. Source: https://dldlstjq1212-spec.itch.io/name-that-nightmare</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#name-that-nightmare</comments>
+  </item>
+  <item>
+    <title>Sleep Till 7</title>
+    <link>https://dldlstjq1212-spec.itch.io/sleep-till-7</link>
+    <guid isPermaLink="false">awesome-games:sleep-till-7</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Browser survival game: dodge everyday nightmares from 11 PM to 7 AM, with a new boss every hour. Plays with one finger on phones, no install. Source: https://dldlstjq1212-spec.itch.io/sleep-till-7</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#sleep-till-7</comments>
   </item>
   <item>
     <title>VIRO: Be the Outbreak</title>
@@ -249,33 +276,6 @@
     <category>Awesome Games</category>
     <description>An idle RPG for desktop and mobile browsers. Aim a ball to catch creatures, then put a creature and its evolution on the same team. Play as a guest for free. Beta progress resets at launch. Source: https://i18n.koudaiclick.com/</description>
     <comments>https://buttercannfly.github.io/awesome/games/#wonderlings</comments>
-  </item>
-  <item>
-    <title>World Mog Battle</title>
-    <link>https://worldmogbattle.pages.dev/</link>
-    <guid isPermaLink="false">awesome-games:world-mog-battle</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Browser game where every country competes with its players&#39; selfies, rated on-device. Every 12 hours the weakest country falls and is annexed by a neighbour. Source: https://worldmogbattle.pages.dev/</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#world-mog-battle</comments>
-  </item>
-  <item>
-    <title>Godot Engine</title>
-    <link>https://github.com/godotengine/godot</link>
-    <guid isPermaLink="false">awesome-games:godot</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Feature-packed, cross-platform, MIT-licensed 2D and 3D open-source game engine supporting Web/HTML5 export. (★122k) [C++] Source: https://github.com/godotengine/godot</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#godot</comments>
-  </item>
-  <item>
-    <title>Mindustry</title>
-    <link>https://github.com/Anuken/Mindustry</link>
-    <guid isPermaLink="false">awesome-games:mindustry</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Open-source cross-platform automation tower-defense and sandbox factory-building game with multiplayer and mods. (★30.2k) [Java] Source: https://github.com/Anuken/Mindustry</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#mindustry</comments>
   </item>
 </channel>
 </rss>

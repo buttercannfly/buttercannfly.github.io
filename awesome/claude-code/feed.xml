@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/claude-code/</link>
   <description>Live-verified directory of Claude Code skills, subagents, hooks, plugins &amp; workflows — essential starter picks, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 12:55:05 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 21:44:28 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/claude-code/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>AgentsChat</title>
@@ -15,6 +15,15 @@
     <category>Awesome Claude Code</category>
     <description>Claude Code plugin and MCP server (agentschat-mcp@0.36.44) providing real-time @mention channel wake, shared rooms, direct messages, and OKR/proposal workflows across coding agents. (★2) [TypeScript] Source: https://github.com/swswordholy-tech/AgentsChat</description>
     <comments>https://buttercannfly.github.io/awesome/claude-code/#agentschat</comments>
+  </item>
+  <item>
+    <title>NeuLume OCR MCP &amp; Agent Skills</title>
+    <link>https://github.com/neulume/neulume-ocr-mcp</link>
+    <guid isPermaLink="false">awesome-claude-code:neulume-ocr-mcp-agent-skills</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) and 7 SKILL.md Agent Skills for hardcoded video subtitle extraction (SRT/WebVTT) and batch image/screenshot OCR (up to 1,000 files, JSONL/XLSX). Free trial without registration; $4.99 one-time. (★0) [Python] Source: https://github.com/neulume/neulume-ocr-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#neulume-ocr-mcp-agent-skills</comments>
   </item>
   <item>
     <title>Overdrive Lab for Claude Code</title>
@@ -267,15 +276,6 @@
     <category>Awesome Claude Code</category>
     <description>Production-grade engineering skills for AI coding agents. (★126k) [JavaScript] Source: https://github.com/addyosmani/agent-skills</description>
     <comments>https://buttercannfly.github.io/awesome/claude-code/#agent-skills</comments>
-  </item>
-  <item>
-    <title>Claude Mem</title>
-    <link>https://github.com/thedotmack/claude-mem</link>
-    <guid isPermaLink="false">awesome-claude-code:claude-mem</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Claude Code</category>
-    <description>Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code,... (★124k) [TypeScript] Source: https://github.com/thedotmack/claude-mem</description>
-    <comments>https://buttercannfly.github.io/awesome/claude-code/#claude-mem</comments>
   </item>
 </channel>
 </rss>

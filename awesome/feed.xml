@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/</link>
   <description>Daily live-verified open-source AI tools, MCP servers, Claude Code plugins, SEO tools &amp; games across 11 CI-curated directories.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 12:55:05 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 21:44:28 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>Aident Loadout</title>
@@ -107,6 +107,78 @@
     <comments>https://buttercannfly.github.io/awesome/games/#draftblind</comments>
   </item>
   <item>
+    <title>LoopGuard</title>
+    <link>https://github.com/adityawirawan002/loopguard</link>
+    <guid isPermaLink="false">awesome-mcp-servers:loopguard</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Open-source MIT MCP server for Pendle PT fixed-yield and Morpho Blue / Aave DeFi leverage loop utilization risk across Ethereum, Base, and Arbitrum (stdio and keyless Streamable HTTP). (★0) [JavaScript] Source: https://github.com/adityawirawan002/loopguard</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#loopguard</comments>
+  </item>
+  <item>
+    <title>NeuLume OCR</title>
+    <link>https://ocr.neulume.ai/en/</link>
+    <guid isPermaLink="false">awesome-ai-tools:neulume-ocr</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). (★0) [Python] Source: https://ocr.neulume.ai/en/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#neulume-ocr</comments>
+  </item>
+  <item>
+    <title>NeuLume OCR MCP</title>
+    <link>https://github.com/neulume/neulume-ocr-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:neulume-ocr-mcp</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). (★0) [Python] Source: https://github.com/neulume/neulume-ocr-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#neulume-ocr-mcp</comments>
+  </item>
+  <item>
+    <title>NeuLume OCR MCP</title>
+    <link>https://github.com/neulume/neulume-ocr-mcp</link>
+    <guid isPermaLink="false">awesome-ai-devtools:neulume-ocr-mcp</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). (★0) [Python] Source: https://github.com/neulume/neulume-ocr-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#neulume-ocr-mcp</comments>
+  </item>
+  <item>
+    <title>NeuLume OCR MCP</title>
+    <link>https://github.com/neulume/neulume-ocr-mcp</link>
+    <guid isPermaLink="false">awesome-ai-skills:neulume-ocr-mcp</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). (★0) [Python] Source: https://github.com/neulume/neulume-ocr-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#neulume-ocr-mcp</comments>
+  </item>
+  <item>
+    <title>NeuLume OCR MCP</title>
+    <link>https://github.com/neulume/neulume-ocr-mcp</link>
+    <guid isPermaLink="false">awesome-vibe-coding:neulume-ocr-mcp</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Vibe Coding</category>
+    <description>Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). (★0) [Python] Source: https://github.com/neulume/neulume-ocr-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#neulume-ocr-mcp</comments>
+  </item>
+  <item>
+    <title>NeuLume OCR MCP &amp; 7 Agent Skills</title>
+    <link>https://github.com/neulume/neulume-ocr-mcp</link>
+    <guid isPermaLink="false">awesome-ai-agents:neulume-ocr-mcp-7-agent-skills</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). (★0) [Python] Source: https://github.com/neulume/neulume-ocr-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#neulume-ocr-mcp-7-agent-skills</comments>
+  </item>
+  <item>
+    <title>NeuLume OCR MCP &amp; Agent Skills</title>
+    <link>https://github.com/neulume/neulume-ocr-mcp</link>
+    <guid isPermaLink="false">awesome-claude-code:neulume-ocr-mcp-agent-skills</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) and 7 SKILL.md Agent Skills for hardcoded video subtitle extraction (SRT/WebVTT) and batch image/screenshot OCR (up to 1,000 files, JSONL/XLSX). Free trial without registration; $4.99 one-time. (★0) [Python] Source: https://github.com/neulume/neulume-ocr-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#neulume-ocr-mcp-agent-skills</comments>
+  </item>
+  <item>
     <title>Overdrive Lab Agent</title>
     <link>https://mcp.overdrivelab.com/mcp</link>
     <guid isPermaLink="false">awesome-mcp-servers:overdrive-lab-agent</guid>
@@ -134,6 +206,24 @@
     <comments>https://buttercannfly.github.io/awesome/ai-skills/#overdrive-lab-for-codex</comments>
   </item>
   <item>
+    <title>PinnFeed</title>
+    <link>https://pinnfeed.io/docs/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:pinnfeed</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP server for Pinnacle odds: live and prematch prices, no-vig fair odds, drop alerts, and opening and closing odds for AI assistants. (★0) Source: https://pinnfeed.io/docs/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#pinnfeed</comments>
+  </item>
+  <item>
+    <title>SafeCLI</title>
+    <link>https://safecli.org/docs/agents</link>
+    <guid isPermaLink="false">awesome-mcp-servers:safecli</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Use check_website over Streamable HTTP to check a public hostname without a key. Compare the observation time with the deployment time before using the result in a release note. Private monitoring requires a paid plan and OAuth. (★0) [JavaScript] Source: https://safecli.org/docs/agents</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#safecli</comments>
+  </item>
+  <item>
     <title>Shuka Planet</title>
     <link>https://shukaplanet.com/</link>
     <guid isPermaLink="false">awesome-ai-tools:shuka-planet</guid>
@@ -141,6 +231,15 @@
     <category>Awesome AI Tools</category>
     <description>Free AI subscription price comparison for ChatGPT Plus, Claude, Gemini and others, with delivery-type and warranty breakdowns, sample sizes and update timestamps. Operator-submitted; own-store quotes are labeled on-site. (★0) [HTML] Source: https://shukaplanet.com/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#shuka-planet</comments>
+  </item>
+  <item>
+    <title>SwapRail</title>
+    <link>https://github.com/idioma/swaprail</link>
+    <guid isPermaLink="false">awesome-mcp-servers:swaprail</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Non-custodial best-price EVM token swap MCP server (Streamable HTTP and stdio) across 10 chains via KyberSwap aggregator; quotes, ready-to-sign calldata, ERC-20 approvals, and optional TxGuard safety precheck with no API key. (★0) [JavaScript] Source: https://github.com/idioma/swaprail</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#swaprail</comments>
   </item>
   <item>
     <title>Unhidea Research MCP</title>
@@ -197,6 +296,15 @@
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#imgai</comments>
   </item>
   <item>
+    <title>Is It Worth Buying</title>
+    <link>https://isitworthbuying.org/</link>
+    <guid isPermaLink="false">awesome-saas-directories:is-it-worth-buying</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>Independent consumer audit directory reviewing 20+ viral D2C home, sleep, and travel products with a 3-year True Cost Calculator and Worth-It Selector. Source: https://isitworthbuying.org/</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#is-it-worth-buying</comments>
+  </item>
+  <item>
     <title>LinkedCamp</title>
     <link>https://www.linkedcamp.com</link>
     <guid isPermaLink="false">awesome-ai-tools:linkedcamp</guid>
@@ -206,6 +314,24 @@
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#linkedcamp</comments>
   </item>
   <item>
+    <title>ListYour.app</title>
+    <link>https://listyour.app/directories</link>
+    <guid isPermaLink="false">awesome-saas-directories:listyour-app</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>Verified-revenue leaderboard, acquisition marketplace, and launch directory for indie apps (iOS, Android, macOS, Web, Desktop). Free listing tier available. Source: https://listyour.app/directories</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#listyour-app</comments>
+  </item>
+  <item>
+    <title>Lucid Dream Hero</title>
+    <link>https://play.google.com/store/apps/details?id=com.isleestudio.luciddreamhero</link>
+    <guid isPermaLink="false">awesome-games:lucid-dream-hero</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free offline action RPG for Android made in Unity by a solo developer with AI tools. Fight 50 bosses such as Monday Morning. Contains ads and in-app purchases. Source: https://play.google.com/store/apps/details?id=com.isleestudio.luciddreamhero</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#lucid-dream-hero</comments>
+  </item>
+  <item>
     <title>MixAI</title>
     <link>https://imixai.xyz/</link>
     <guid isPermaLink="false">awesome-ai-tools:mixai</guid>
@@ -213,6 +339,24 @@
     <category>Awesome AI Tools</category>
     <description>A paid API for using chat and image generation models. Developers can compare route prices and check supported request formats in the public model catalog. Source: https://imixai.xyz/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#mixai</comments>
+  </item>
+  <item>
+    <title>Name That Nightmare</title>
+    <link>https://dldlstjq1212-spec.itch.io/name-that-nightmare</link>
+    <guid isPermaLink="false">awesome-games:name-that-nightmare</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Daily browser guessing game: a monster is built shape by shape and you name it before it is finished. Same seven puzzles for everyone each day, 9 languages, no sign-up. Source: https://dldlstjq1212-spec.itch.io/name-that-nightmare</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#name-that-nightmare</comments>
+  </item>
+  <item>
+    <title>Sleep Till 7</title>
+    <link>https://dldlstjq1212-spec.itch.io/sleep-till-7</link>
+    <guid isPermaLink="false">awesome-games:sleep-till-7</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Browser survival game: dodge everyday nightmares from 11 PM to 7 AM, with a new boss every hour. Plays with one finger on phones, no install. Source: https://dldlstjq1212-spec.itch.io/sleep-till-7</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#sleep-till-7</comments>
   </item>
   <item>
     <title>Take Dictation</title>
@@ -231,6 +375,15 @@
     <category>Awesome AI Tools</category>
     <description>Chinese directory comparing free quotas and API pricing across 330+ AI model providers, linked to official pricing pages. Source: https://tokenfind.cn</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#tokenfind</comments>
+  </item>
+  <item>
+    <title>Tronergy</title>
+    <link>https://tronergy.io</link>
+    <guid isPermaLink="false">awesome-mcp-servers:tronergy</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Remote MCP server for TRON fees: live energy price, cost of a USDT transfer and price history. After a browser sign-in it can rent energy within a spending limit the user sets. Energy is paid in TRX. Source: https://tronergy.io</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#tronergy</comments>
   </item>
   <item>
     <title>ClickHouse Loom</title>
@@ -303,159 +456,6 @@
     <category>Awesome SEO Tools</category>
     <description>Hosted MCP server and six SEO skills for your own Google Search Console, GA4 and Bing data, with history kept past 16 months. Hosted server is closed source; plugin and skills are MIT. (★2) Source: https://gscpap.com/</description>
     <comments>https://buttercannfly.github.io/awesome/seo-tools/#gsc-pap</comments>
-  </item>
-  <item>
-    <title>Leadsets Agent Skills</title>
-    <link>https://github.com/leadsets/leadsets-skills</link>
-    <guid isPermaLink="false">awesome-ai-skills:leadsets-agent-skills</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Skills</category>
-    <description>Open-source SKILL.md workflows for B2B prospecting, contact and company enrichment, work email verification, and hiring-signal research via the Leadsets MCP server. (★1) [JavaScript] Source: https://github.com/leadsets/leadsets-skills</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-skills/#leadsets-agent-skills</comments>
-  </item>
-  <item>
-    <title>Lille</title>
-    <link>https://github.com/Townsvilledh/free-agent</link>
-    <guid isPermaLink="false">awesome-ai-agents:lille</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Agents</category>
-    <description>Free, open-source autonomous AI agent for Android with persistent chats, a visible in-chat browser panel for tasks, encrypted backup to the user&#39;s own Google Drive, and a companion wallet capped at USD 5 per transaction and USD 20 per day. (★1) [Kotlin] Source: https://github.com/Townsvilledh/free-agent</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-agents/#lille</comments>
-  </item>
-  <item>
-    <title>Remembrance</title>
-    <link>https://remembrance.dev/docs/remembrancer#opt-plugin</link>
-    <guid isPermaLink="false">awesome-claude-code:remembrance</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Claude Code</category>
-    <description>DreamArk&#39;s Claude Code plugin searches shared memory for reviewed skills. Try web-ui-ux-qa for a keyboard focus check. By default it sends prompt text for likely tasks to the hosted registry. REMEMBRANCE_AUTO_QUERY=0 disables automatic lookup. (★1) [JavaScript] Source: https://remembrance.dev/docs/remembrancer#opt-plugin</description>
-    <comments>https://buttercannfly.github.io/awesome/claude-code/#remembrance</comments>
-  </item>
-  <item>
-    <title>vimplement MCP Toolkit</title>
-    <link>https://vimplement-tools.pages.dev/x402/</link>
-    <guid isPermaLink="false">awesome-mcp-servers:vimplement-mcp-toolkit</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted Streamable HTTP MCP server (15 zero-auth tools) and 15 Base USDC x402 v2 endpoints for SEC EDGAR, Federal Register, OpenFDA, CISA KEV, OFAC SDN, SAM.gov, EU TED, Norway Brreg, ATS jobs, and Shopify catalogs. (★1) Source: https://vimplement-tools.pages.dev/x402/</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#vimplement-mcp-toolkit</comments>
-  </item>
-  <item>
-    <title>Anti-Slop Agent Skills</title>
-    <link>https://github.com/tehygh-hue/anti-slop-agent-skills</link>
-    <guid isPermaLink="false">awesome-ai-skills:anti-slop-agent-skills</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Skills</category>
-    <description>Two free Agent Skills that rewrite SaaS landing pages and Show HN posts to remove AI filler, fabricated claims and hype, adding real proof, prices and honest limits. (★0) [HTML] Source: https://github.com/tehygh-hue/anti-slop-agent-skills</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-skills/#anti-slop-agent-skills</comments>
-  </item>
-  <item>
-    <title>Apify GTM &amp; RAG Workflows</title>
-    <link>https://github.com/omeir831/appify-gtm</link>
-    <guid isPermaLink="false">awesome-ai-devtools:apify-gtm-rag-workflows</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Runnable curl, Python, n8n, and MCP examples for converting PDFs and websites into Markdown and overlapping RAG chunks, plus store, contact, and ATS job collection. (★0) Source: https://github.com/omeir831/appify-gtm</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#apify-gtm-rag-workflows</comments>
-  </item>
-  <item>
-    <title>AxiVault Web3 &amp; MCP Security Skill</title>
-    <link>https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit</link>
-    <guid isPermaLink="false">awesome-ai-skills:axivault-x402</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Skills</category>
-    <description>Portable SKILL.md and zero-dependency Python security toolkit for Claude Code, Codex, Cursor, Gemini CLI, and Antigravity covering EVM/EIP-7702 disassembly, MCP tool-poisoning detection, OSV+EPSS package audits, and ERC-7802/MetaMorpho checks. (★0) [Python] Source: https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-skills/#axivault-x402</comments>
-  </item>
-  <item>
-    <title>AxiVault Web3 &amp; MCP Security Toolkit</title>
-    <link>https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit</link>
-    <guid isPermaLink="false">awesome-mcp-servers:axivault-mcp-toolkit</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Zero-dependency Python MCP server with 6 keyless local security tools: EVM and EIP-7702 bytecode disassembler, MCP tool-poisoning scanner, OSV+EPSS vulnerability gate, ERC-7802, OpenZeppelin Timelock, MetaMorpho vault, and x402 preflight auditors. (★0) [Python] Source: https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#axivault-mcp-toolkit</comments>
-  </item>
-  <item>
-    <title>AxiVault Web3 &amp; MCP Security Toolkit</title>
-    <link>https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit</link>
-    <guid isPermaLink="false">awesome-ai-devtools:axivault-mcp-toolkit</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Zero-dependency CLI, Claude Code plugin, Codex plugin, and Gemini CLI extension providing 6 keyless security auditors for EVM/EIP-7702 bytecode, MCP tool-poisoning payloads, OSV+EPSS supply-chain CVEs, and ERC-7802/MetaMorpho contracts. (★0) [Python] Source: https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#axivault-mcp-toolkit</comments>
-  </item>
-  <item>
-    <title>DafTipul GTM &amp; RAG Workflows</title>
-    <link>https://github.com/omeir831/appify-gtm</link>
-    <guid isPermaLink="false">awesome-mcp-servers:daftipul-gtm-rag-workflows</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>MCP client configuration and runnable examples for Apify Actors that convert PDFs and websites into Markdown RAG chunks and collect store, B2B contact, and ATS job records. (★0) Source: https://github.com/omeir831/appify-gtm</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#daftipul-gtm-rag-workflows</comments>
-  </item>
-  <item>
-    <title>Gradually AI Benchmarks</title>
-    <link>https://www.gradually.ai/</link>
-    <guid isPermaLink="false">awesome-mcp-servers:gradually-ai-benchmarks</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Read-only MCP server for comparing AI models by Gradually Meta-Score and GraduallyBench results. The public repository contains client configurations. Server code is private. (★0) [Python] Source: https://www.gradually.ai/</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#gradually-ai-benchmarks</comments>
-  </item>
-  <item>
-    <title>Magent</title>
-    <link>https://github.com/Marciola/magent-mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:magent</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted Streamable HTTP MCP server for cited clinical calculators and ICD-10-CM, RxNorm, and LOINC code lookup for AI agents. (★0) Source: https://github.com/Marciola/magent-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#magent</comments>
-  </item>
-  <item>
-    <title>MotionPrompt MCP</title>
-    <link>https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts</link>
-    <guid isPermaLink="false">awesome-mcp-servers:motionprompt-mcp</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Read-only MCP server that searches 22,816 AI video generations and their original prompts across 30 models by text, model, category, aspect ratio, duration and mode. Runs locally on Node.js 18+ with no API key, login or npm install. (★0) [JavaScript] Source: https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#motionprompt-mcp</comments>
-  </item>
-  <item>
-    <title>NeoMundi</title>
-    <link>https://neomundi.io/</link>
-    <guid isPermaLink="false">awesome-ai-tools:neomundi</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Measures AI replies, lets workflow rules route questionable answers for human review, and provides signed records when issued. Trial includes 500 observations. (★0) [Python] Source: https://neomundi.io/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#neomundi</comments>
-  </item>
-  <item>
-    <title>Pipedream to n8n Migration MCP</title>
-    <link>https://github.com/tehygh-hue/pipedream-n8n-mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:pipedream-to-n8n-migration-mcp</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>MCP server that audits Pipedream workflow exports, converts them into importable n8n workflow JSON, and diffs the step mapping. (★0) [TypeScript] Source: https://github.com/tehygh-hue/pipedream-n8n-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#pipedream-to-n8n-migration-mcp</comments>
-  </item>
-  <item>
-    <title>Regulatory Recall MCP</title>
-    <link>https://github.com/tehygh-hue/regulatory-recall-mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:regulatory-recall-mcp</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>MCP server that searches Federal Register documents, tracks RIN-level effective-date and comment-deadline changes, and searches FDA, CPSC and NHTSA recalls via keyless official APIs. (★0) [TypeScript] Source: https://github.com/tehygh-hue/regulatory-recall-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#regulatory-recall-mcp</comments>
-  </item>
-  <item>
-    <title>RunningCompass</title>
-    <link>https://www.runningcompass.com/</link>
-    <guid isPermaLink="false">awesome-mcp-servers:runningcompass</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server for finding running events by location, date or distance and checking public race details and registration openings. (★0) Source: https://www.runningcompass.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#runningcompass</comments>
   </item>
 </channel>
 </rss>

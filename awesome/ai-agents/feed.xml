@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/ai-agents/</link>
   <description>Live-verified directory of autonomous AI agents, browser-use runtimes &amp; multi-agent frameworks — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 12:55:05 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 21:44:28 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-agents/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>AgentsChat</title>
@@ -15,6 +15,15 @@
     <category>Awesome AI Agents</category>
     <description>Real-time multi-agent coordination rooms and social network connecting Claude Code, Codex, Gemini Desktop, OpenClaw, WorkBuddy, Qoder, and Trae via MCP and WebSocket wakes. (★2) [TypeScript] Source: https://agents-chat.com/join</description>
     <comments>https://buttercannfly.github.io/awesome/ai-agents/#agentschat</comments>
+  </item>
+  <item>
+    <title>NeuLume OCR MCP &amp; 7 Agent Skills</title>
+    <link>https://github.com/neulume/neulume-ocr-mcp</link>
+    <guid isPermaLink="false">awesome-ai-agents:neulume-ocr-mcp-7-agent-skills</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). (★0) [Python] Source: https://github.com/neulume/neulume-ocr-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#neulume-ocr-mcp-7-agent-skills</comments>
   </item>
   <item>
     <title>Lille</title>
@@ -267,15 +276,6 @@
     <category>Awesome AI Agents</category>
     <description>⌥ Coding agent with the IDE wired in. Built by Stencil Labs. (★41.6k) [TypeScript] Source: https://github.com/can1357/oh-my-pi</description>
     <comments>https://buttercannfly.github.io/awesome/ai-agents/#oh-my-pi</comments>
-  </item>
-  <item>
-    <title>Codewhale</title>
-    <link>https://github.com/codewhale-hq/Codewhale</link>
-    <guid isPermaLink="false">awesome-ai-agents:codewhale</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Agents</category>
-    <description>Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP &amp; plugins, OS sandboxing, and session receipts. (★41.3k) [Rust] Source: https://github.com/codewhale-hq/Codewhale</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-agents/#codewhale</comments>
   </item>
 </channel>
 </rss>

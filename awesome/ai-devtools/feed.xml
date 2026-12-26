@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/ai-devtools/</link>
   <description>Live-verified directory of CLI coding agents, local LLM runtimes, SDKs &amp; RAG devtools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 12:55:05 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 21:44:28 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-devtools/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>AgentsChat</title>
@@ -24,6 +24,15 @@
     <category>Awesome AI DevTools</category>
     <description>DreamArk’s Codex CLI plugin finds reviewed skills in shared memory. Ask web-ui-ux-qa how to recheck Tab order after adding a field. By default it sends prompt text for likely tasks to the hosted registry. REMEMBRANCE_AUTO_QUERY=0 disables automatic lookup. (★1) [JavaScript] Source: https://remembrance.dev/docs/remembrancer#opt-plugin-codex</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#remembrance-for-codex</comments>
+  </item>
+  <item>
+    <title>NeuLume OCR MCP</title>
+    <link>https://github.com/neulume/neulume-ocr-mcp</link>
+    <guid isPermaLink="false">awesome-ai-devtools:neulume-ocr-mcp</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). (★0) [Python] Source: https://github.com/neulume/neulume-ocr-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#neulume-ocr-mcp</comments>
   </item>
   <item>
     <title>Apify GTM &amp; RAG Workflows</title>
@@ -267,15 +276,6 @@
     <category>Awesome AI DevTools</category>
     <description>Code search MCP for Claude Code. Make entire codebase the context for any coding agent. (★12.8k) [TypeScript] Source: https://github.com/zilliztech/claude-context</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#claude-context</comments>
-  </item>
-  <item>
-    <title>codeburn</title>
-    <link>https://github.com/getagentseal/codeburn</link>
-    <guid isPermaLink="false">awesome-ai-devtools:codeburn</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn (★12.2k) [TypeScript] Source: https://github.com/getagentseal/codeburn</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#codeburn</comments>
   </item>
 </channel>
 </rss>

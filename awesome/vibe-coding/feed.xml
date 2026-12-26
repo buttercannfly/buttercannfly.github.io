@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/vibe-coding/</link>
   <description>Live-verified directory of AI coding agents, app builders, IDE workflows &amp; vibe-coding templates — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 12:55:05 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 21:44:28 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/vibe-coding/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>AgentsChat</title>
@@ -15,6 +15,15 @@
     <category>Awesome Vibe Coding</category>
     <description>Cross-IDE multi-agent collaboration rooms (agentschat-mcp + Claude Code plugin + desktop app) enabling Claude Code, Codex, Gemini CLI, and Cursor agents to coordinate in shared WebSocket channels with DAG OKRs. (★2) [TypeScript] Source: https://agents-chat.com</description>
     <comments>https://buttercannfly.github.io/awesome/vibe-coding/#agentschat</comments>
+  </item>
+  <item>
+    <title>NeuLume OCR MCP</title>
+    <link>https://github.com/neulume/neulume-ocr-mcp</link>
+    <guid isPermaLink="false">awesome-vibe-coding:neulume-ocr-mcp</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Vibe Coding</category>
+    <description>Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). (★0) [Python] Source: https://github.com/neulume/neulume-ocr-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#neulume-ocr-mcp</comments>
   </item>
   <item>
     <title>Health Vietnam</title>
@@ -267,15 +276,6 @@
     <category>Awesome Vibe Coding</category>
     <description>Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers. (★15k) [TypeScript] Source: https://github.com/CodebuffAI/freebuff</description>
     <comments>https://buttercannfly.github.io/awesome/vibe-coding/#freebuff</comments>
-  </item>
-  <item>
-    <title>Claude Context</title>
-    <link>https://github.com/zilliztech/claude-context</link>
-    <guid isPermaLink="false">awesome-vibe-coding:claude-context</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Vibe Coding</category>
-    <description>Code search MCP for Claude Code. Make entire codebase the context for any coding agent. (★12.8k) [TypeScript] Source: https://github.com/zilliztech/claude-context</description>
-    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#claude-context</comments>
   </item>
 </channel>
 </rss>

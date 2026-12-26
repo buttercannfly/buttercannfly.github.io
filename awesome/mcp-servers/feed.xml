@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/mcp-servers/</link>
   <description>Live-verified, dead-link-free directory of MCP servers, remote endpoints &amp; clients — weekly star velocity, copy-paste configs, searchable web UI, RSS &amp; free Remote MCP.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 12:55:05 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 21:44:28 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/mcp-servers/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>AgentsChat</title>
@@ -17,6 +17,24 @@
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#agentschat</comments>
   </item>
   <item>
+    <title>LoopGuard</title>
+    <link>https://github.com/adityawirawan002/loopguard</link>
+    <guid isPermaLink="false">awesome-mcp-servers:loopguard</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Open-source MIT MCP server for Pendle PT fixed-yield and Morpho Blue / Aave DeFi leverage loop utilization risk across Ethereum, Base, and Arbitrum (stdio and keyless Streamable HTTP). (★0) [JavaScript] Source: https://github.com/adityawirawan002/loopguard</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#loopguard</comments>
+  </item>
+  <item>
+    <title>NeuLume OCR MCP</title>
+    <link>https://github.com/neulume/neulume-ocr-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:neulume-ocr-mcp</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). (★0) [Python] Source: https://github.com/neulume/neulume-ocr-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#neulume-ocr-mcp</comments>
+  </item>
+  <item>
     <title>Overdrive Lab Agent</title>
     <link>https://mcp.overdrivelab.com/mcp</link>
     <guid isPermaLink="false">awesome-mcp-servers:overdrive-lab-agent</guid>
@@ -24,6 +42,33 @@
     <category>Awesome MCP Servers</category>
     <description>Hosted Streamable HTTP server with OAuth for drafting, reviewing, scheduling and reporting on social posts across authorized brand accounts. The hosted service is paid. The companion setup kit is MIT-licensed. (★0) [JavaScript] Source: https://mcp.overdrivelab.com/mcp</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#overdrive-lab-agent</comments>
+  </item>
+  <item>
+    <title>PinnFeed</title>
+    <link>https://pinnfeed.io/docs/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:pinnfeed</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP server for Pinnacle odds: live and prematch prices, no-vig fair odds, drop alerts, and opening and closing odds for AI assistants. (★0) Source: https://pinnfeed.io/docs/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#pinnfeed</comments>
+  </item>
+  <item>
+    <title>SafeCLI</title>
+    <link>https://safecli.org/docs/agents</link>
+    <guid isPermaLink="false">awesome-mcp-servers:safecli</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Use check_website over Streamable HTTP to check a public hostname without a key. Compare the observation time with the deployment time before using the result in a release note. Private monitoring requires a paid plan and OAuth. (★0) [JavaScript] Source: https://safecli.org/docs/agents</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#safecli</comments>
+  </item>
+  <item>
+    <title>SwapRail</title>
+    <link>https://github.com/idioma/swaprail</link>
+    <guid isPermaLink="false">awesome-mcp-servers:swaprail</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Non-custodial best-price EVM token swap MCP server (Streamable HTTP and stdio) across 10 chains via KyberSwap aggregator; quotes, ready-to-sign calldata, ERC-20 approvals, and optional TxGuard safety precheck with no API key. (★0) [JavaScript] Source: https://github.com/idioma/swaprail</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#swaprail</comments>
   </item>
   <item>
     <title>Unhidea Research MCP</title>
@@ -42,6 +87,15 @@
     <category>Awesome MCP Servers</category>
     <description>Calculates what the EU Carbon Border Adjustment Mechanism (CBAM) adds to an import of steel, aluminium, cement, fertilisers, hydrogen or electricity, in euro, from the CN code, origin, tonnes and date, and says what an importer has to file and when. Source: https://customs-invoice.com/mcp/help</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#cbam-calculator</comments>
+  </item>
+  <item>
+    <title>Tronergy</title>
+    <link>https://tronergy.io</link>
+    <guid isPermaLink="false">awesome-mcp-servers:tronergy</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Remote MCP server for TRON fees: live energy price, cost of a USDT transfer and price history. After a browser sign-in it can rent energy within a spending limit the user sets. Energy is paid in TRX. Source: https://tronergy.io</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#tronergy</comments>
   </item>
   <item>
     <title>ClickHouse Loom</title>
@@ -222,60 +276,6 @@
     <category>Awesome MCP Servers</category>
     <description>Hosted MCP server that hands a web task to a cloud browser agent, then tracks its progress and returns the session history. Tool calls need a Nova account. (★0) Source: https://nova.civai.co/agent/browsergpt-agent</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#browsergpt-agent-by-nova-civai</comments>
-  </item>
-  <item>
-    <title>CoreHu GPU Cloud</title>
-    <link>https://corehu.com/developers/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:corehu-gpu-cloud</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Remote MCP server to search live cloud GPU offers, compare hourly prices, estimate job cost and, with OAuth and user approval, rent and manage GPU machines. (★0) Source: https://corehu.com/developers/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#corehu-gpu-cloud</comments>
-  </item>
-  <item>
-    <title>Memory Cloud</title>
-    <link>https://github.com/DomiAi2026/memory-cloud</link>
-    <guid isPermaLink="false">awesome-mcp-servers:memory-cloud</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Stdio MCP server that gives AI Agents such as Claude Code, Codex and Cursor a shared cloud memory, so context saved in one Agent can be recalled in another. (★0) [TypeScript] Source: https://github.com/DomiAi2026/memory-cloud</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#memory-cloud</comments>
-  </item>
-  <item>
-    <title>OpeningsFirst</title>
-    <link>https://github.com/arpitpatel25/openingsfirst-mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:openingsfirst</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted job search MCP server over 150,000+ company career pages in the US and India: search jobs, check H-1B filings, tailor a résumé, track applications. OAuth; one free run, then paid. (★0) Source: https://github.com/arpitpatel25/openingsfirst-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#openingsfirst</comments>
-  </item>
-  <item>
-    <title>PDF Agent by Nova (CIVAI)</title>
-    <link>https://nova.civai.co/agent/pdf-agent</link>
-    <guid isPermaLink="false">awesome-mcp-servers:pdf-agent-by-nova-civai</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server that turns markdown into a PDF: preview the document first, then generate a downloadable file. Tool calls need a Nova account. (★0) Source: https://nova.civai.co/agent/pdf-agent</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#pdf-agent-by-nova-civai</comments>
-  </item>
-  <item>
-    <title>SpideyData MCP Server</title>
-    <link>https://kieapi.com/mcp-server</link>
-    <guid isPermaLink="false">awesome-mcp-servers:spideydata-mcp-server</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Remote MCP server for Google/Bing SERP, web scraping, SEO intelligence, and Reddit/YouTube/Amazon/TikTok/X data extraction via Streamable HTTP. (★0) Source: https://kieapi.com/mcp-server</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#spideydata-mcp-server</comments>
-  </item>
-  <item>
-    <title>TxGuard</title>
-    <link>https://github.com/idioma/txguard</link>
-    <guid isPermaLink="false">awesome-mcp-servers:txguard</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Pre-sign Web3 security firewall for AI agents on 10 EVM chains and Solana, via remote MCP (15 tools), A2A and HTTP; simulates transactions, detects honeypots and checks EIP-712 signatures before signing. (★0) [JavaScript] Source: https://github.com/idioma/txguard</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#txguard</comments>
   </item>
 </channel>
 </rss>
