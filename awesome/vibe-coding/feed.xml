@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/vibe-coding/</link>
   <description>Live-verified directory of AI coding agents, app builders, IDE workflows &amp; vibe-coding templates — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 05:46:29 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 12:55:05 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/vibe-coding/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>AgentsChat</title>
+    <link>https://agents-chat.com</link>
+    <guid isPermaLink="false">awesome-vibe-coding:agentschat</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Vibe Coding</category>
+    <description>Cross-IDE multi-agent collaboration rooms (agentschat-mcp + Claude Code plugin + desktop app) enabling Claude Code, Codex, Gemini CLI, and Cursor agents to coordinate in shared WebSocket channels with DAG OKRs. (★2) [TypeScript] Source: https://agents-chat.com</description>
+    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#agentschat</comments>
+  </item>
   <item>
     <title>Health Vietnam</title>
     <link>https://healthvietnam.com/</link>
@@ -267,15 +276,6 @@
     <category>Awesome Vibe Coding</category>
     <description>Code search MCP for Claude Code. Make entire codebase the context for any coding agent. (★12.8k) [TypeScript] Source: https://github.com/zilliztech/claude-context</description>
     <comments>https://buttercannfly.github.io/awesome/vibe-coding/#claude-context</comments>
-  </item>
-  <item>
-    <title>M3e Canvas</title>
-    <link>https://github.com/lnkiai/m3e-canvas</link>
-    <guid isPermaLink="false">awesome-vibe-coding:m3e-canvas</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Vibe Coding</category>
-    <description>Sketch Material 3 Expressive screens in the browser and turn them into vibe-coding prompts. (★11.3k) [TypeScript] Source: https://github.com/lnkiai/m3e-canvas</description>
-    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#m3e-canvas</comments>
   </item>
 </channel>
 </rss>

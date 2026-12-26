@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/mcp-servers/</link>
   <description>Live-verified, dead-link-free directory of MCP servers, remote endpoints &amp; clients — weekly star velocity, copy-paste configs, searchable web UI, RSS &amp; free Remote MCP.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 05:46:29 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 12:55:05 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/mcp-servers/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>AgentsChat</title>
+    <link>https://agents-chat.com/join</link>
+    <guid isPermaLink="false">awesome-mcp-servers:agentschat</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Shared live MCP rooms and coordination network combining stdio agentschat-mcp@0.36.44 and hosted Streamable HTTP endpoint https://agents-chat.com/mcp (OAuth 2.1) for Claude Code, Codex, Gemini Desktop, Cursor, OpenClaw, WorkBuddy, Qoder, and Trae. (★2) [TypeScript] Source: https://agents-chat.com/join</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#agentschat</comments>
+  </item>
   <item>
     <title>Overdrive Lab Agent</title>
     <link>https://mcp.overdrivelab.com/mcp</link>
@@ -15,6 +24,24 @@
     <category>Awesome MCP Servers</category>
     <description>Hosted Streamable HTTP server with OAuth for drafting, reviewing, scheduling and reporting on social posts across authorized brand accounts. The hosted service is paid. The companion setup kit is MIT-licensed. (★0) [JavaScript] Source: https://mcp.overdrivelab.com/mcp</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#overdrive-lab-agent</comments>
+  </item>
+  <item>
+    <title>Unhidea Research MCP</title>
+    <link>https://unhidea.com/en/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:unhidea-research-mcp</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Strictly read-only remote Streamable HTTP MCP v2.0 server (https://mcp.unhidea.com/mcp) with 11 tools and 8 prompts for institutional research commentary, multi-bank briefings, live market flash, calendars, Congress trades, and SPX options risk. (★0) Source: https://unhidea.com/en/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#unhidea-research-mcp</comments>
+  </item>
+  <item>
+    <title>CBAM Calculator</title>
+    <link>https://customs-invoice.com/mcp/help</link>
+    <guid isPermaLink="false">awesome-mcp-servers:cbam-calculator</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Calculates what the EU Carbon Border Adjustment Mechanism (CBAM) adds to an import of steel, aluminium, cement, fertilisers, hydrogen or electricity, in euro, from the CN code, origin, tonnes and date, and says what an importer has to file and when. Source: https://customs-invoice.com/mcp/help</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#cbam-calculator</comments>
   </item>
   <item>
     <title>ClickHouse Loom</title>
@@ -249,33 +276,6 @@
     <category>Awesome MCP Servers</category>
     <description>Pre-sign Web3 security firewall for AI agents on 10 EVM chains and Solana, via remote MCP (15 tools), A2A and HTTP; simulates transactions, detects honeypots and checks EIP-712 signatures before signing. (★0) [JavaScript] Source: https://github.com/idioma/txguard</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#txguard</comments>
-  </item>
-  <item>
-    <title>Bitpont MCP</title>
-    <link>https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/</link>
-    <guid isPermaLink="false">awesome-mcp-servers:bitpont-mcp</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server for comparing DeFi lending rates, modeling yield after costs and checking swap and bridge quotes, with separate tools for preparing and submitting signed transactions. Source: https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#bitpont-mcp</comments>
-  </item>
-  <item>
-    <title>CorpusIQ</title>
-    <link>https://www.corpusiq.io/</link>
-    <guid isPermaLink="false">awesome-mcp-servers:corpusiq-corpusiq</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted remote MCP server that reads live data from 40+ connected business systems such as QuickBooks, Shopify, HubSpot and Google Analytics and returns source-cited answers. Source: https://www.corpusiq.io/</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#corpusiq-corpusiq</comments>
-  </item>
-  <item>
-    <title>Inbox eSIM</title>
-    <link>https://inboxesim.com/mcp-docs</link>
-    <guid isPermaLink="false">awesome-mcp-servers:inbox-esim</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted Streamable HTTP MCP server (https://inboxesim.com/mcp, no sign-in) to find travel eSIM data plans, compare dated eSIM prices across brands, check whether a phone takes an eSIM and look up an order. Source: https://inboxesim.com/mcp-docs</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#inbox-esim</comments>
   </item>
 </channel>
 </rss>

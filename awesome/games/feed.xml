@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/games/</link>
   <description>Live-verified directory of open-source browser games, HTML5 puzzles, indie builds &amp; game engines — dead-link-free, searchable web UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 05:46:29 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 12:55:05 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/games/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>DraftBlind</title>
@@ -15,6 +15,15 @@
     <category>Awesome Games</category>
     <description>Free daily blind sports draft browser game (NBA 82-0, Soccer 38-0, NFL 17-0) with hidden eras and ratings (??), 5 slots + 1 bench, and an MIT vanilla JS 720-permutation optimal lineup solver. No login, no ads. (★0) [JavaScript] Source: https://draftblind.com/</description>
     <comments>https://buttercannfly.github.io/awesome/games/#draftblind</comments>
+  </item>
+  <item>
+    <title>Bookillion</title>
+    <link>https://bookillion.app/</link>
+    <guid isPermaLink="false">awesome-games:bookillion</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>A daily book trivia game with seven timed prompts. Name a book or character in 25 seconds and earn more points for rarer answers. Includes unlimited practice. Source: https://bookillion.app/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#bookillion</comments>
   </item>
   <item>
     <title>VIRO: Be the Outbreak</title>
@@ -267,15 +276,6 @@
     <category>Awesome Games</category>
     <description>Open-source cross-platform automation tower-defense and sandbox factory-building game with multiplayer and mods. (★30.2k) [Java] Source: https://github.com/Anuken/Mindustry</description>
     <comments>https://buttercannfly.github.io/awesome/games/#mindustry</comments>
-  </item>
-  <item>
-    <title>Lichess</title>
-    <link>https://github.com/lichess-org/lila</link>
-    <guid isPermaLink="false">awesome-games:lichess</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Free, ad-free, open-source online multiplayer chess server and web platform powered by Scala and WebSockets. (★19.2k) [Scala] Source: https://github.com/lichess-org/lila</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#lichess</comments>
   </item>
 </channel>
 </rss>

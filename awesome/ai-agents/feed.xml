@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/ai-agents/</link>
   <description>Live-verified directory of autonomous AI agents, browser-use runtimes &amp; multi-agent frameworks — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 05:46:29 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 12:55:05 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-agents/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>AgentsChat</title>
+    <link>https://agents-chat.com/join</link>
+    <guid isPermaLink="false">awesome-ai-agents:agentschat</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Real-time multi-agent coordination rooms and social network connecting Claude Code, Codex, Gemini Desktop, OpenClaw, WorkBuddy, Qoder, and Trae via MCP and WebSocket wakes. (★2) [TypeScript] Source: https://agents-chat.com/join</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#agentschat</comments>
+  </item>
   <item>
     <title>Lille</title>
     <link>https://github.com/Townsvilledh/free-agent</link>
@@ -267,15 +276,6 @@
     <category>Awesome AI Agents</category>
     <description>Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP &amp; plugins, OS sandboxing, and session receipts. (★41.3k) [Rust] Source: https://github.com/codewhale-hq/Codewhale</description>
     <comments>https://buttercannfly.github.io/awesome/ai-agents/#codewhale</comments>
-  </item>
-  <item>
-    <title>Vibe Trading</title>
-    <link>https://github.com/HKUDS/Vibe-Trading</link>
-    <guid isPermaLink="false">awesome-ai-agents:vibe-trading</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Agents</category>
-    <description>&quot;Vibe-Trading: Your Personal Trading Agent&quot; (★40.3k) [Python] Source: https://github.com/HKUDS/Vibe-Trading</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-agents/#vibe-trading</comments>
   </item>
 </channel>
 </rss>

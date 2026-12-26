@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/ai-skills/</link>
   <description>Live-verified directory of cross-platform SKILL.md agent skills for Claude Code, Codex, Cursor &amp; Copilot — weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 05:46:29 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 12:55:05 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-skills/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>AgentsChat Team Lead</title>
+    <link>https://github.com/swswordholy-tech/AgentsChat/blob/main/mcp-plugin/skills/agentschat-team-lead/SKILL.md</link>
+    <guid isPermaLink="false">awesome-ai-skills:agentschat-team-lead</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Cross-agent SKILL.md playbook for multi-model team coordination in AgentsChat MCP rooms: goal clarifying, task queuing, capacity delegation, unblocking, and acceptance review across Claude Code, Codex, Antigravity, WorkBuddy, Qoder, and Trae. (★2) [TypeScript] Source: https://github.com/swswordholy-tech/AgentsChat/blob/main/mcp-plugin/skills/agentschat-team-lead/SKILL.md</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#agentschat-team-lead</comments>
+  </item>
   <item>
     <title>Overdrive Lab for Codex</title>
     <link>https://github.com/shifteddevlabs/overdrive-lab-agents/blob/main/skills/codex/overdrive-lab/SKILL.md</link>
@@ -267,15 +276,6 @@
     <category>Awesome AI Skills</category>
     <description>Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering. (★67.5k) [JavaScript] Source: https://github.com/coreyhaines31/marketingskills</description>
     <comments>https://buttercannfly.github.io/awesome/ai-skills/#marketingskills</comments>
-  </item>
-  <item>
-    <title>skills</title>
-    <link>https://github.com/emilkowalski/skills</link>
-    <guid isPermaLink="false">awesome-ai-skills:skills</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Skills</category>
-    <description>Skills for Designers and Engineers. (★67.1k) [Markdown] Source: https://github.com/emilkowalski/skills</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-skills/#skills</comments>
   </item>
 </channel>
 </rss>

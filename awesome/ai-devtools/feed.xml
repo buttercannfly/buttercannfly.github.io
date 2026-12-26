@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/ai-devtools/</link>
   <description>Live-verified directory of CLI coding agents, local LLM runtimes, SDKs &amp; RAG devtools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 05:46:29 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 12:55:05 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-devtools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>AgentsChat</title>
+    <link>https://agents-chat.com</link>
+    <guid isPermaLink="false">awesome-ai-devtools:agentschat</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Cross-IDE multi-agent MCP room layer (agentschat-mcp@0.36.44 + desktop app + hosted OAuth 2.1 /mcp) with live DAG OKRs, consensus voting, and headless agent wakes. (★2) [TypeScript] Source: https://agents-chat.com</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#agentschat</comments>
+  </item>
   <item>
     <title>Remembrance for Codex</title>
     <link>https://remembrance.dev/docs/remembrancer#opt-plugin-codex</link>
@@ -267,15 +276,6 @@
     <category>Awesome AI DevTools</category>
     <description>Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn (★12.2k) [TypeScript] Source: https://github.com/getagentseal/codeburn</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#codeburn</comments>
-  </item>
-  <item>
-    <title>Loop Engineering</title>
-    <link>https://github.com/cobusgreyling/loop-engineering</link>
-    <guid isPermaLink="false">awesome-ai-devtools:loop-engineering</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Practical patterns, starters &amp; CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (inspired by Addy Osmani and Boris Cherny). Includes loop-audit, loop-init,... (★11.9k) [TypeScript] Source: https://github.com/cobusgreyling/loop-engineering</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#loop-engineering</comments>
   </item>
 </channel>
 </rss>

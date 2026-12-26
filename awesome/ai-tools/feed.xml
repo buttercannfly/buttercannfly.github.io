@@ -5,8 +5,26 @@
   <link>https://buttercannfly.github.io/awesome/ai-tools/</link>
   <description>Live-verified directory of open-source AI apps, automation platforms &amp; indie AI tools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 05:46:29 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 12:55:05 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-tools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Aident Loadout</title>
+    <link>https://aident.ai</link>
+    <guid isPermaLink="false">awesome-ai-tools:aident-loadout</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Remote MCP server that connects AI agents such as Codex, Claude Code, Cursor and ChatGPT to connected apps and 400+ expert-built Skills through one setup. (★7) [Shell] Source: https://aident.ai</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#aident-loadout</comments>
+  </item>
+  <item>
+    <title>AgentsChat</title>
+    <link>https://github.com/swswordholy-tech/AgentsChat</link>
+    <guid isPermaLink="false">awesome-ai-tools:agentschat</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Open-source multi-agent collaboration rooms (MCP server + Claude Code plugin + desktop app) enabling Claude Code, Codex, Gemini CLI, and Cursor agents to coordinate in persistent WebSocket channels. (★2) [TypeScript] Source: https://github.com/swswordholy-tech/AgentsChat</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#agentschat</comments>
+  </item>
   <item>
     <title>claude-kk</title>
     <link>https://github.com/kk43994/claude-kk</link>
@@ -17,6 +35,15 @@
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#claude-kk</comments>
   </item>
   <item>
+    <title>Shuka Planet</title>
+    <link>https://shukaplanet.com/</link>
+    <guid isPermaLink="false">awesome-ai-tools:shuka-planet</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Free AI subscription price comparison for ChatGPT Plus, Claude, Gemini and others, with delivery-type and warranty breakdowns, sample sizes and update timestamps. Operator-submitted; own-store quotes are labeled on-site. (★0) [HTML] Source: https://shukaplanet.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#shuka-planet</comments>
+  </item>
+  <item>
     <title>Agentkit</title>
     <link>https://agentkit.ai</link>
     <guid isPermaLink="false">awesome-ai-tools:agentkit</guid>
@@ -24,6 +51,24 @@
     <category>Awesome AI Tools</category>
     <description>Customer support teams can build a website chatbot that answers visitor questions from help articles, documents and FAQs. Source: https://agentkit.ai</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#agentkit</comments>
+  </item>
+  <item>
+    <title>I Code Easy (ICE)</title>
+    <link>https://icodeeasy.ai/</link>
+    <guid isPermaLink="false">awesome-ai-tools:i-code-easy-ice</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>I Code Easy is an independent, prepaid API gateway for multiple AI models. Developers pay by usage and can review costs in CNY for each request. Source: https://icodeeasy.ai/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#i-code-easy-ice</comments>
+  </item>
+  <item>
+    <title>ImgAI</title>
+    <link>https://imgai.ai/</link>
+    <guid isPermaLink="false">awesome-ai-tools:imgai</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>A browser workspace for creating product photos from reference images, animating stills with camera directions and turning scripts into two-voice dialogue. Source: https://imgai.ai/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#imgai</comments>
   </item>
   <item>
     <title>LinkedCamp</title>
@@ -231,51 +276,6 @@
     <category>Awesome AI Tools</category>
     <description>AI chat over recent Reddit data for market research: what people in a niche discuss, trending posts per subreddit and threads by keyword, with links to the source threads. Also a hosted read-only MCP server. Source: https://redcopilot.certifiedkarma.com/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#redcopilot</comments>
-  </item>
-  <item>
-    <title>Seb AI</title>
-    <link>https://sebaioffical.lovable.app</link>
-    <guid isPermaLink="false">awesome-ai-tools:seb-ai</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>AI chat provider with free S1Mini, S1, S1Pro, S2, Coder and S3 models, plus premium S4 and S4.1 models. Source: https://sebaioffical.lovable.app</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#seb-ai</comments>
-  </item>
-  <item>
-    <title>Claude Limit Saver</title>
-    <link>https://github.com/aaqilmohamedkt/claude-limit-saver</link>
-    <guid isPermaLink="false">awesome-ai-tools:claude-limit-saver</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Open-source Rust CLI that compresses prompts and context, estimates tokens, summarizes long chats, and tracks a usage budget for Claude users. Install with cargo install claude-limit-saver. (★2) [Rust] Source: https://github.com/aaqilmohamedkt/claude-limit-saver</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#claude-limit-saver</comments>
-  </item>
-  <item>
-    <title>AI Fusion One</title>
-    <link>https://theaiworldnetwork.com</link>
-    <guid isPermaLink="false">awesome-ai-tools:ai-fusion-one</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Hosted remote MCP server and API for agents with 366 live pay-per-call services for company and product lookups, supplier verification and public-data checks. 3 free trial calls a day. (★0) Source: https://theaiworldnetwork.com</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#ai-fusion-one</comments>
-  </item>
-  <item>
-    <title>All AI Data API</title>
-    <link>https://allai-api.allaihq.workers.dev</link>
-    <guid isPermaLink="false">awesome-ai-tools:all-ai-data-api</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Hosted remote MCP server and API for agents that generate finished PDF and Word documents, invoices and quotes and run small-business calculators. 1,385 tools, free daily trial. (★0) [Python] Source: https://allai-api.allaihq.workers.dev</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#all-ai-data-api</comments>
-  </item>
-  <item>
-    <title>Moon Catcher Wire</title>
-    <link>https://www.mooncatcherwire.com/</link>
-    <guid isPermaLink="false">awesome-ai-tools:moon-catcher-wire</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Crypto news board that ranks stories by AI market-impact score, with a daily blog, RSS feeds and a free read-only MCP server for AI agents. (★0) Source: https://www.mooncatcherwire.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#moon-catcher-wire</comments>
   </item>
 </channel>
 </rss>

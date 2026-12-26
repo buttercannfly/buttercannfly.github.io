@@ -5,8 +5,80 @@
   <link>https://buttercannfly.github.io/awesome/</link>
   <description>Daily live-verified open-source AI tools, MCP servers, Claude Code plugins, SEO tools &amp; games across 11 CI-curated directories.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 05:46:29 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 12:55:05 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Aident Loadout</title>
+    <link>https://aident.ai</link>
+    <guid isPermaLink="false">awesome-ai-tools:aident-loadout</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Remote MCP server that connects AI agents such as Codex, Claude Code, Cursor and ChatGPT to connected apps and 400+ expert-built Skills through one setup. (★7) [Shell] Source: https://aident.ai</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#aident-loadout</comments>
+  </item>
+  <item>
+    <title>AgentsChat</title>
+    <link>https://agents-chat.com/join</link>
+    <guid isPermaLink="false">awesome-mcp-servers:agentschat</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Shared live MCP rooms and coordination network combining stdio agentschat-mcp@0.36.44 and hosted Streamable HTTP endpoint https://agents-chat.com/mcp (OAuth 2.1) for Claude Code, Codex, Gemini Desktop, Cursor, OpenClaw, WorkBuddy, Qoder, and Trae. (★2) [TypeScript] Source: https://agents-chat.com/join</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#agentschat</comments>
+  </item>
+  <item>
+    <title>AgentsChat</title>
+    <link>https://github.com/swswordholy-tech/AgentsChat</link>
+    <guid isPermaLink="false">awesome-claude-code:agentschat</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Claude Code plugin and MCP server (agentschat-mcp@0.36.44) providing real-time @mention channel wake, shared rooms, direct messages, and OKR/proposal workflows across coding agents. (★2) [TypeScript] Source: https://github.com/swswordholy-tech/AgentsChat</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#agentschat</comments>
+  </item>
+  <item>
+    <title>AgentsChat</title>
+    <link>https://agents-chat.com/join</link>
+    <guid isPermaLink="false">awesome-ai-agents:agentschat</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Real-time multi-agent coordination rooms and social network connecting Claude Code, Codex, Gemini Desktop, OpenClaw, WorkBuddy, Qoder, and Trae via MCP and WebSocket wakes. (★2) [TypeScript] Source: https://agents-chat.com/join</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#agentschat</comments>
+  </item>
+  <item>
+    <title>AgentsChat</title>
+    <link>https://agents-chat.com</link>
+    <guid isPermaLink="false">awesome-ai-devtools:agentschat</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Cross-IDE multi-agent MCP room layer (agentschat-mcp@0.36.44 + desktop app + hosted OAuth 2.1 /mcp) with live DAG OKRs, consensus voting, and headless agent wakes. (★2) [TypeScript] Source: https://agents-chat.com</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#agentschat</comments>
+  </item>
+  <item>
+    <title>AgentsChat Team Lead</title>
+    <link>https://github.com/swswordholy-tech/AgentsChat/blob/main/mcp-plugin/skills/agentschat-team-lead/SKILL.md</link>
+    <guid isPermaLink="false">awesome-ai-skills:agentschat-team-lead</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Cross-agent SKILL.md playbook for multi-model team coordination in AgentsChat MCP rooms: goal clarifying, task queuing, capacity delegation, unblocking, and acceptance review across Claude Code, Codex, Antigravity, WorkBuddy, Qoder, and Trae. (★2) [TypeScript] Source: https://github.com/swswordholy-tech/AgentsChat/blob/main/mcp-plugin/skills/agentschat-team-lead/SKILL.md</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#agentschat-team-lead</comments>
+  </item>
+  <item>
+    <title>AgentsChat</title>
+    <link>https://github.com/swswordholy-tech/AgentsChat</link>
+    <guid isPermaLink="false">awesome-ai-tools:agentschat</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Open-source multi-agent collaboration rooms (MCP server + Claude Code plugin + desktop app) enabling Claude Code, Codex, Gemini CLI, and Cursor agents to coordinate in persistent WebSocket channels. (★2) [TypeScript] Source: https://github.com/swswordholy-tech/AgentsChat</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#agentschat</comments>
+  </item>
+  <item>
+    <title>AgentsChat</title>
+    <link>https://agents-chat.com</link>
+    <guid isPermaLink="false">awesome-vibe-coding:agentschat</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Vibe Coding</category>
+    <description>Cross-IDE multi-agent collaboration rooms (agentschat-mcp + Claude Code plugin + desktop app) enabling Claude Code, Codex, Gemini CLI, and Cursor agents to coordinate in shared WebSocket channels with DAG OKRs. (★2) [TypeScript] Source: https://agents-chat.com</description>
+    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#agentschat</comments>
+  </item>
   <item>
     <title>Remembrance for Codex</title>
     <link>https://remembrance.dev/docs/remembrancer#opt-plugin-codex</link>
@@ -62,6 +134,24 @@
     <comments>https://buttercannfly.github.io/awesome/ai-skills/#overdrive-lab-for-codex</comments>
   </item>
   <item>
+    <title>Shuka Planet</title>
+    <link>https://shukaplanet.com/</link>
+    <guid isPermaLink="false">awesome-ai-tools:shuka-planet</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Free AI subscription price comparison for ChatGPT Plus, Claude, Gemini and others, with delivery-type and warranty breakdowns, sample sizes and update timestamps. Operator-submitted; own-store quotes are labeled on-site. (★0) [HTML] Source: https://shukaplanet.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#shuka-planet</comments>
+  </item>
+  <item>
+    <title>Unhidea Research MCP</title>
+    <link>https://unhidea.com/en/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:unhidea-research-mcp</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Strictly read-only remote Streamable HTTP MCP v2.0 server (https://mcp.unhidea.com/mcp) with 11 tools and 8 prompts for institutional research commentary, multi-bank briefings, live market flash, calendars, Congress trades, and SPX options risk. (★0) Source: https://unhidea.com/en/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#unhidea-research-mcp</comments>
+  </item>
+  <item>
     <title>Agentkit</title>
     <link>https://agentkit.ai</link>
     <guid isPermaLink="false">awesome-ai-tools:agentkit</guid>
@@ -69,6 +159,42 @@
     <category>Awesome AI Tools</category>
     <description>Customer support teams can build a website chatbot that answers visitor questions from help articles, documents and FAQs. Source: https://agentkit.ai</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#agentkit</comments>
+  </item>
+  <item>
+    <title>Bookillion</title>
+    <link>https://bookillion.app/</link>
+    <guid isPermaLink="false">awesome-games:bookillion</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>A daily book trivia game with seven timed prompts. Name a book or character in 25 seconds and earn more points for rarer answers. Includes unlimited practice. Source: https://bookillion.app/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#bookillion</comments>
+  </item>
+  <item>
+    <title>CBAM Calculator</title>
+    <link>https://customs-invoice.com/mcp/help</link>
+    <guid isPermaLink="false">awesome-mcp-servers:cbam-calculator</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Calculates what the EU Carbon Border Adjustment Mechanism (CBAM) adds to an import of steel, aluminium, cement, fertilisers, hydrogen or electricity, in euro, from the CN code, origin, tonnes and date, and says what an importer has to file and when. Source: https://customs-invoice.com/mcp/help</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#cbam-calculator</comments>
+  </item>
+  <item>
+    <title>I Code Easy (ICE)</title>
+    <link>https://icodeeasy.ai/</link>
+    <guid isPermaLink="false">awesome-ai-tools:i-code-easy-ice</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>I Code Easy is an independent, prepaid API gateway for multiple AI models. Developers pay by usage and can review costs in CNY for each request. Source: https://icodeeasy.ai/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#i-code-easy-ice</comments>
+  </item>
+  <item>
+    <title>ImgAI</title>
+    <link>https://imgai.ai/</link>
+    <guid isPermaLink="false">awesome-ai-tools:imgai</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>A browser workspace for creating product photos from reference images, animating stills with camera directions and turning scripts into two-voice dialogue. Source: https://imgai.ai/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#imgai</comments>
   </item>
   <item>
     <title>LinkedCamp</title>
@@ -330,132 +456,6 @@
     <category>Awesome MCP Servers</category>
     <description>Hosted MCP server for finding running events by location, date or distance and checking public race details and registration openings. (★0) Source: https://www.runningcompass.com/</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#runningcompass</comments>
-  </item>
-  <item>
-    <title>xswap.to</title>
-    <link>https://xswap.to/developers/</link>
-    <guid isPermaLink="false">awesome-mcp-servers:xswap-to</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server for crypto swaps across networks: search coins, get a floating-rate quote, create a swap, track the order and make payment links. No account or API key. (★0) [TypeScript] Source: https://xswap.to/developers/</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#xswap-to</comments>
-  </item>
-  <item>
-    <title>VIRO: Be the Outbreak</title>
-    <link>https://littledungeons.github.io/viro/</link>
-    <guid isPermaLink="false">awesome-games:viro-be-the-outbreak</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>3D swarm game in Rust and WebGPU: start with six infected and steer the crowd through a toy clay city before the cure is ready. The first city is free in the browser with no sign-up; the full game with five cities is a paid download. Source: https://littledungeons.github.io/viro/</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#viro-be-the-outbreak</comments>
-  </item>
-  <item>
-    <title>AI Agency Search</title>
-    <link>https://aiagencysearch.com</link>
-    <guid isPermaLink="false">awesome-saas-directories:ai-agency-search</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SaaS Directories</category>
-    <description>Directory of AI agencies searchable by service and city. Agencies add a free listing themselves at /submit, and paid listing upgrades are optional. Source: https://aiagencysearch.com</description>
-    <comments>https://buttercannfly.github.io/awesome/saas-directories/#ai-agency-search</comments>
-  </item>
-  <item>
-    <title>AIHuntList</title>
-    <link>https://aihuntlist.com/</link>
-    <guid isPermaLink="false">awesome-ai-tools:aihuntlist</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Find the right AI tool by what you need to do. AIHuntList groups AI products by category, tag and use case, and an editor checks each listing for accuracy, category fit and up-to-date pricing. Source: https://aihuntlist.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#aihuntlist</comments>
-  </item>
-  <item>
-    <title>AIHuntList</title>
-    <link>https://aihuntlist.com/</link>
-    <guid isPermaLink="false">awesome-seo-tools:aihuntlist</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SEO Tools</category>
-    <description>AIHuntList is a free AI product discovery platform for browsing tools by category, tag and use case. Every listing is checked by an editor for accuracy, category fit and pricing before it is published. Source: https://aihuntlist.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/seo-tools/#aihuntlist</comments>
-  </item>
-  <item>
-    <title>AITrustList</title>
-    <link>https://aitrustlist.com/</link>
-    <guid isPermaLink="false">awesome-ai-tools:aitrustlist</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>AITrustList separates what it sells from what it ranks. Sponsored placements are clearly labeled and never affect the organic ranking, and every listing carries a named editor&#39;s pros and cons with a last-verified date. Free to browse, no registration. Source: https://aitrustlist.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#aitrustlist</comments>
-  </item>
-  <item>
-    <title>AITrustList</title>
-    <link>https://aitrustlist.com/</link>
-    <guid isPermaLink="false">awesome-seo-tools:aitrustlist</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SEO Tools</category>
-    <description>AITrustList is a free, public AI software directory that ranks tools by estimated monthly visits and growth instead of upvotes, with named-editor reviews and a last-verified date on every listing. Source: https://aitrustlist.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/seo-tools/#aitrustlist</comments>
-  </item>
-  <item>
-    <title>Baywick Property Market</title>
-    <link>https://www.baywick.co.uk/developers/mcp/</link>
-    <guid isPermaLink="false">awesome-mcp-servers:baywick-property-market</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Remote Streamable HTTP MCP server (https://www.baywick.co.uk/mcp/) for UK property research in England and Wales: recorded sale prices by postcode district, budget checks and resale data. No key, read-only. Source: https://www.baywick.co.uk/developers/mcp/</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#baywick-property-market</comments>
-  </item>
-  <item>
-    <title>Baywick Property Market</title>
-    <link>https://www.baywick.co.uk/developers/mcp/</link>
-    <guid isPermaLink="false">awesome-ai-tools:baywick-property-market</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Free, read-only MCP server for recorded house sales in England and Wales. AI assistants can compare postcode districts, check a budget and read the evidence behind a home estimate. No account or API key. Source: https://www.baywick.co.uk/developers/mcp/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#baywick-property-market</comments>
-  </item>
-  <item>
-    <title>Beautyface</title>
-    <link>https://beautyface.app/</link>
-    <guid isPermaLink="false">awesome-ai-tools:beautyface</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>AI headshot generator that turns a selfie you upload into professional headshots and profile photos for LinkedIn. Source: https://beautyface.app/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#beautyface</comments>
-  </item>
-  <item>
-    <title>Chainlet</title>
-    <link>https://chainlet.online</link>
-    <guid isPermaLink="false">awesome-games:chainlet</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Free daily browser word-chain game: answer five category prompts where each answer starts with the last letter of the previous one, and rarer answers score higher. No login required; optional one-time Unlimited mode. Source: https://chainlet.online</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#chainlet</comments>
-  </item>
-  <item>
-    <title>Forbidden Peach</title>
-    <link>https://forbiddenpeach.adamland.net/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:forbidden-peach</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Free AI story videos. Source: https://forbiddenpeach.adamland.net/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#forbidden-peach</comments>
-  </item>
-  <item>
-    <title>Improvado AI Agent</title>
-    <link>https://improvado.io/products/ai-agent</link>
-    <guid isPermaLink="false">awesome-ai-agents:improvado-ai-agent</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Agents</category>
-    <description>Hosted AI agent for enterprise marketing teams and agencies to query connected campaign data, compare performance across channels, and create reports. Source: https://improvado.io/products/ai-agent</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-agents/#improvado-ai-agent</comments>
-  </item>
-  <item>
-    <title>Kintsugi Sand</title>
-    <link>https://sand.deepfundai.com/</link>
-    <guid isPermaLink="false">awesome-games:kintsugi-sand</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Free browser HTML5 falling-sand block puzzle on a 96x144 grid (~131 KiB single file, zero install, zero login, zero cookies). Drop blocks into mineral sand grains and bridge wall-to-wall for Golden Seam clears. Endless and Daily Sand UTC modes. Source: https://sand.deepfundai.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#kintsugi-sand</comments>
   </item>
 </channel>
 </rss>

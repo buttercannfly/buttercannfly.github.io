@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/claude-code/</link>
   <description>Live-verified directory of Claude Code skills, subagents, hooks, plugins &amp; workflows — essential starter picks, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 05:46:29 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 12:55:05 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/claude-code/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>AgentsChat</title>
+    <link>https://github.com/swswordholy-tech/AgentsChat</link>
+    <guid isPermaLink="false">awesome-claude-code:agentschat</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Claude Code plugin and MCP server (agentschat-mcp@0.36.44) providing real-time @mention channel wake, shared rooms, direct messages, and OKR/proposal workflows across coding agents. (★2) [TypeScript] Source: https://github.com/swswordholy-tech/AgentsChat</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#agentschat</comments>
+  </item>
   <item>
     <title>Overdrive Lab for Claude Code</title>
     <link>https://github.com/shifteddevlabs/overdrive-lab-agents/blob/main/skills/claude-code/overdrive-lab/SKILL.md</link>
@@ -267,15 +276,6 @@
     <category>Awesome Claude Code</category>
     <description>Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code,... (★124k) [TypeScript] Source: https://github.com/thedotmack/claude-mem</description>
     <comments>https://buttercannfly.github.io/awesome/claude-code/#claude-mem</comments>
-  </item>
-  <item>
-    <title>paperclip</title>
-    <link>https://github.com/paperclipai/paperclip</link>
-    <guid isPermaLink="false">awesome-claude-code:paperclip</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Claude Code</category>
-    <description>The open-source app everyone uses to manage agents at work (★123k) [TypeScript] Source: https://github.com/paperclipai/paperclip</description>
-    <comments>https://buttercannfly.github.io/awesome/claude-code/#paperclip</comments>
   </item>
 </channel>
 </rss>
