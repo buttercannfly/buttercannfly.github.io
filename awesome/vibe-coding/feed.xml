@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/vibe-coding/</link>
   <description>Live-verified directory of AI coding agents, app builders, IDE workflows &amp; vibe-coding templates — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 21:44:28 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 05:37:23 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/vibe-coding/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>LobbyClip</title>
+    <link>https://www.lobbyclip.com/</link>
+    <guid isPermaLink="false">awesome-vibe-coding:lobbyclip</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Vibe Coding</category>
+    <description>Independently developed web app, built mostly with Codex-assisted AI code, that turns two photos into short duo videos for friends, couples and pets. Paid generation with a limited conditional trial. Source: https://www.lobbyclip.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#lobbyclip</comments>
+  </item>
   <item>
     <title>AgentsChat</title>
     <link>https://agents-chat.com</link>
@@ -267,15 +276,6 @@
     <category>Awesome Vibe Coding</category>
     <description>Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships.... (★19.2k) [Rust] Source: https://github.com/windmill-labs/windmill</description>
     <comments>https://buttercannfly.github.io/awesome/vibe-coding/#windmill</comments>
-  </item>
-  <item>
-    <title>freebuff</title>
-    <link>https://github.com/CodebuffAI/freebuff</link>
-    <guid isPermaLink="false">awesome-vibe-coding:freebuff</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Vibe Coding</category>
-    <description>Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers. (★15k) [TypeScript] Source: https://github.com/CodebuffAI/freebuff</description>
-    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#freebuff</comments>
   </item>
 </channel>
 </rss>

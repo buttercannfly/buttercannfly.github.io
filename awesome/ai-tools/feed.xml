@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/ai-tools/</link>
   <description>Live-verified directory of open-source AI apps, automation platforms &amp; indie AI tools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 21:44:28 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 05:37:23 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-tools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>LobbyClip</title>
+    <link>https://www.lobbyclip.com/</link>
+    <guid isPermaLink="false">awesome-ai-tools:lobbyclip</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Browser-based AI tool that turns two photos into short duo videos for friends, couples and pets. Paid one-time generation with a limited conditional trial. Source: https://www.lobbyclip.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#lobbyclip</comments>
+  </item>
   <item>
     <title>Aident Loadout</title>
     <link>https://aident.ai</link>
@@ -60,6 +69,15 @@
     <category>Awesome AI Tools</category>
     <description>Customer support teams can build a website chatbot that answers visitor questions from help articles, documents and FAQs. Source: https://agentkit.ai</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#agentkit</comments>
+  </item>
+  <item>
+    <title>HearYou Voice</title>
+    <link>https://gethearyou.com</link>
+    <guid isPermaLink="false">awesome-ai-tools:hearyou-voice</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Offline voice dictation app for Windows 10/11 that types spoken English or Hebrew at the cursor in any app. Source: https://gethearyou.com</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#hearyou-voice</comments>
   </item>
   <item>
     <title>I Code Easy (ICE)</title>
@@ -258,24 +276,6 @@
     <category>Awesome AI Tools</category>
     <description>Free AI image tool: generate 2K glowing gradient aura wallpapers from a prompt, or upload a photo to add a glowing aura outline (1 free image/day, no sign-up to browse). Source: https://auraeffects.com/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#aura-effects</comments>
-  </item>
-  <item>
-    <title>Elma</title>
-    <link>https://elma.sh/</link>
-    <guid isPermaLink="false">awesome-ai-tools:elma</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Email platform for transactional email, campaigns and automation on one contact graph, with deliverability monitoring. Free plan with 1,000 email credits a month; paid plans from $5 a month. Source: https://elma.sh/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#elma</comments>
-  </item>
-  <item>
-    <title>Greta.sh</title>
-    <link>https://www.greta.sh/</link>
-    <guid isPermaLink="false">awesome-ai-tools:greta-sh</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>AI app builder for vibe coding: describe an idea in plain English, then build, edit and deploy a full-stack web app. Free plan with daily credits. Source: https://www.greta.sh/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#greta-sh</comments>
   </item>
 </channel>
 </rss>

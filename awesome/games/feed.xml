@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/games/</link>
   <description>Live-verified directory of open-source browser games, HTML5 puzzles, indie builds &amp; game engines — dead-link-free, searchable web UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 21:44:28 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 05:37:23 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/games/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>3Pick2</title>
+    <link>https://3pick2.com</link>
+    <guid isPermaLink="false">awesome-games:3pick2</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free no-login daily Pick 2, drop 1 dilemma game with hidden twists, witty roasts, and 1-link friend guessing challenges (#join=) in 5 languages. Source: https://3pick2.com</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#3pick2</comments>
+  </item>
   <item>
     <title>DraftBlind</title>
     <link>https://draftblind.com/</link>
@@ -267,15 +276,6 @@
     <category>Awesome Games</category>
     <description>24 free deterministic browser logic, number, and word puzzles including Nonogram, Hashi, Suguru, Nurikabe, and Slitherlink, plus a line-logic solver. Source: https://puzzlefern.com</description>
     <comments>https://buttercannfly.github.io/awesome/games/#puzzle-fern</comments>
-  </item>
-  <item>
-    <title>Wonderlings</title>
-    <link>https://i18n.koudaiclick.com/</link>
-    <guid isPermaLink="false">awesome-games:wonderlings</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>An idle RPG for desktop and mobile browsers. Aim a ball to catch creatures, then put a creature and its evolution on the same team. Play as a guest for free. Beta progress resets at launch. Source: https://i18n.koudaiclick.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#wonderlings</comments>
   </item>
 </channel>
 </rss>

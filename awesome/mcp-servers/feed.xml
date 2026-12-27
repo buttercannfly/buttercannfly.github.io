@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/mcp-servers/</link>
   <description>Live-verified, dead-link-free directory of MCP servers, remote endpoints &amp; clients — weekly star velocity, copy-paste configs, searchable web UI, RSS &amp; free Remote MCP.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 21:44:28 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 05:37:23 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/mcp-servers/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>AgentsChat</title>
@@ -15,6 +15,15 @@
     <category>Awesome MCP Servers</category>
     <description>Shared live MCP rooms and coordination network combining stdio agentschat-mcp@0.36.44 and hosted Streamable HTTP endpoint https://agents-chat.com/mcp (OAuth 2.1) for Claude Code, Codex, Gemini Desktop, Cursor, OpenClaw, WorkBuddy, Qoder, and Trae. (★2) [TypeScript] Source: https://agents-chat.com/join</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#agentschat</comments>
+  </item>
+  <item>
+    <title>Stepthrough SaaS Directory MCP</title>
+    <link>https://github.com/rbreen983/stepthrough-saas-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:stepthrough-saas-directory-mcp</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Remote MCP server (Streamable HTTP, no key) to submit a SaaS product to a free, hand-reviewed SaaS directory, check whether it is listed, and get the category names. (★1) [TypeScript] Source: https://github.com/rbreen983/stepthrough-saas-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#stepthrough-saas-directory-mcp</comments>
   </item>
   <item>
     <title>LoopGuard</title>
@@ -54,12 +63,21 @@
   </item>
   <item>
     <title>SafeCLI</title>
-    <link>https://safecli.org/docs/agents</link>
+    <link>https://safecli.org/mcp</link>
     <guid isPermaLink="false">awesome-mcp-servers:safecli</guid>
     <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome MCP Servers</category>
-    <description>Use check_website over Streamable HTTP to check a public hostname without a key. Compare the observation time with the deployment time before using the result in a release note. Private monitoring requires a paid plan and OAuth. (★0) [JavaScript] Source: https://safecli.org/docs/agents</description>
+    <description>Call check_website over Streamable HTTP for a public hostname without a key. Compare the observation time with deployment. Private monitoring requires a paid plan and OAuth. Setup guide at safecli.org/docs/agents. (★0) [JavaScript] Source: https://safecli.org/mcp</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#safecli</comments>
+  </item>
+  <item>
+    <title>Stepthrough AI Tools Directory MCP</title>
+    <link>https://github.com/rbreen983/stepthrough-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:stepthrough-ai-tools-directory-mcp</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Remote MCP server (Streamable HTTP, no key) to submit an AI tool to a free, hand-reviewed directory, check listing status, and find launch directories, grants and listing copy for makers. (★0) [TypeScript] Source: https://github.com/rbreen983/stepthrough-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#stepthrough-ai-tools-directory-mcp</comments>
   </item>
   <item>
     <title>SwapRail</title>
@@ -258,24 +276,6 @@
     <category>Awesome MCP Servers</category>
     <description>Hosted remote MCP server (https://mcp.replynodes.com/mcp) for AI agents: web search, Markdown extraction, crawling, URL maps, brand profiles, and public Reddit, YouTube, App Store, Google Play and Hacker News research. (★4) [JavaScript] Source: https://mcp.replynodes.com/mcp</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#replynodes-mcp</comments>
-  </item>
-  <item>
-    <title>Remembrance</title>
-    <link>https://remembrance.dev/docs/remembrancer#opt-mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:remembrance</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>DreamArk&#39;s MCP server lets coding agents find and reuse reviewed skills from a hosted registry. For example, the public web-ui-ux-qa skill can guide a keyboard focus check before and after adding a form field. Searches send a task description to the registry. (★1) [JavaScript] Source: https://remembrance.dev/docs/remembrancer#opt-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#remembrance</comments>
-  </item>
-  <item>
-    <title>BrowserGPT Agent by Nova (CIVAI)</title>
-    <link>https://nova.civai.co/agent/browsergpt-agent</link>
-    <guid isPermaLink="false">awesome-mcp-servers:browsergpt-agent-by-nova-civai</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server that hands a web task to a cloud browser agent, then tracks its progress and returns the session history. Tool calls need a Nova account. (★0) Source: https://nova.civai.co/agent/browsergpt-agent</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#browsergpt-agent-by-nova-civai</comments>
   </item>
 </channel>
 </rss>
