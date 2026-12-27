@@ -5,8 +5,26 @@
   <link>https://buttercannfly.github.io/awesome/</link>
   <description>Daily live-verified open-source AI tools, MCP servers, Claude Code plugins, SEO tools &amp; games across 11 CI-curated directories.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 27 Dec 2026 05:37:23 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 13:06:33 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>AgentGuard Alpha402</title>
+    <link>https://api.windleaf.eu.cc</link>
+    <guid isPermaLink="false">awesome-mcp-servers:agentguard-alpha402</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Remote MCP and x402 v2 pay-per-call API on Base USDC and BSC USDT: live multi-chain token safety checks, Polymarket probability spread radar, Net EV Kelly audit, and HWM drawdown guard. (★0) [Python] Source: https://api.windleaf.eu.cc</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#agentguard-alpha402</comments>
+  </item>
+  <item>
+    <title>FieldGrid</title>
+    <link>https://fieldgrid-mcp.pages.dev</link>
+    <guid isPermaLink="false">awesome-mcp-servers:fieldgrid</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Key-free remote Streamable HTTP MCP server with 18 live read-only public web data tools (App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, HN, Bluesky). (★0) [JavaScript] Source: https://fieldgrid-mcp.pages.dev</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#fieldgrid</comments>
+  </item>
   <item>
     <title>3Pick2</title>
     <link>https://3pick2.com</link>
@@ -15,6 +33,15 @@
     <category>Awesome Games</category>
     <description>Free no-login daily Pick 2, drop 1 dilemma game with hidden twists, witty roasts, and 1-link friend guessing challenges (#join=) in 5 languages. Source: https://3pick2.com</description>
     <comments>https://buttercannfly.github.io/awesome/games/#3pick2</comments>
+  </item>
+  <item>
+    <title>AI Agent Approval Policy Builder</title>
+    <link>https://agentsfinance.io/free-tools/ai-agent-approval-policy/</link>
+    <guid isPermaLink="false">awesome-ai-tools:ai-agent-approval-policy-builder</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Free browser tool for finance teams that builds an AI agent permission matrix and approval policy: what the agent may do alone, what needs human approval, amount limits and segregation of duties, plus instructions for Claude, ChatGPT or Copilot. No sign-up. Source: https://agentsfinance.io/free-tools/ai-agent-approval-policy/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#ai-agent-approval-policy-builder</comments>
   </item>
   <item>
     <title>LobbyClip</title>
@@ -33,6 +60,15 @@
     <category>Awesome Vibe Coding</category>
     <description>Independently developed web app, built mostly with Codex-assisted AI code, that turns two photos into short duo videos for friends, couples and pets. Paid generation with a limited conditional trial. Source: https://www.lobbyclip.com/</description>
     <comments>https://buttercannfly.github.io/awesome/vibe-coding/#lobbyclip</comments>
+  </item>
+  <item>
+    <title>Telo Health by BlynkAI</title>
+    <link>https://telo.blynkai.app/apple-health-mcp/</link>
+    <guid isPermaLink="false">awesome-mcp-servers:telo-health-by-blynkai</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Remote MCP server for querying sleep, HRV and workouts synced from Apple Health on iPhone. Uses Streamable HTTP with OAuth and supports revoking access in Telo. Source: https://telo.blynkai.app/apple-health-mcp/</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#telo-health-by-blynkai</comments>
   </item>
   <item>
     <title>Aident Loadout</title>
@@ -420,42 +456,6 @@
     <category>Awesome AI Tools</category>
     <description>Paid Mac app for on-device English dictation at the cursor. Transcription and cleanup run locally on Apple silicon with macOS 26 or later. Includes a 14-day trial without a credit card. Source: https://takedictation.com/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#take-dictation</comments>
-  </item>
-  <item>
-    <title>TokenFind</title>
-    <link>https://tokenfind.cn</link>
-    <guid isPermaLink="false">awesome-ai-tools:tokenfind</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Chinese directory comparing free quotas and API pricing across 330+ AI model providers, linked to official pricing pages. Source: https://tokenfind.cn</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#tokenfind</comments>
-  </item>
-  <item>
-    <title>Tronergy</title>
-    <link>https://tronergy.io</link>
-    <guid isPermaLink="false">awesome-mcp-servers:tronergy</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Remote MCP server for TRON fees: live energy price, cost of a USDT transfer and price history. After a browser sign-in it can rent energy within a spending limit the user sets. Energy is paid in TRX. Source: https://tronergy.io</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#tronergy</comments>
-  </item>
-  <item>
-    <title>ClickHouse Loom</title>
-    <link>https://github.com/ClickHouse/loom</link>
-    <guid isPermaLink="false">awesome-mcp-servers:clickhouse-loom</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Context plane for coding agents: shared self-hosted code index (SCIP + tree-sitter call graph) linked with team memory and docs on ClickHouse (Apache-2.0, also available via clickhouse-loom-lite). (★400) [Python] Source: https://github.com/ClickHouse/loom</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#clickhouse-loom</comments>
-  </item>
-  <item>
-    <title>Awesome AI Startups</title>
-    <link>https://github.com/nowork-studio/awesome-ai-startups</link>
-    <guid isPermaLink="false">awesome-ai-tools:awesome-ai-startups</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Curated list of indie-built AI startups focusing on bootstrapped, pre-seed, and angel-funded products. (★263) Source: https://github.com/nowork-studio/awesome-ai-startups</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#awesome-ai-startups</comments>
   </item>
 </channel>
 </rss>

@@ -8,7 +8,7 @@
   "submitter_skill": "https://github.com/buttercannfly/awesome-submitter-skill",
   "updated_at": "2026-12-27",
   "directory_count": 11,
-  "total_entries": 1401,
+  "total_entries": 1405,
   "directories": [
     {
       "repo": "awesome-mcp-servers",
@@ -48,7 +48,7 @@
       ],
       "max_inactive_days": 180,
       "require_mcp_signal": true,
-      "entry_count": 240,
+      "entry_count": 243,
       "github_url": "https://github.com/buttercannfly/awesome-mcp-servers",
       "web_url": "https://buttercannfly.github.io/awesome/mcp-servers/",
       "feed_url": "https://buttercannfly.github.io/awesome/mcp-servers/feed.xml",
@@ -285,7 +285,7 @@
       ],
       "max_inactive_days": 180,
       "require_mcp_signal": false,
-      "entry_count": 143,
+      "entry_count": 144,
       "github_url": "https://github.com/buttercannfly/awesome-ai-tools",
       "web_url": "https://buttercannfly.github.io/awesome/ai-tools/",
       "feed_url": "https://buttercannfly.github.io/awesome/ai-tools/feed.xml",
@@ -30745,6 +30745,33 @@
       "verified_badge": false
     },
     {
+      "directory": "awesome-mcp-servers",
+      "short_slug": "mcp-servers",
+      "directory_title": "Awesome MCP Servers",
+      "slug": "agentguard-alpha402",
+      "name": "AgentGuard Alpha402",
+      "url": "https://api.windleaf.eu.cc",
+      "description": "Remote MCP and x402 v2 pay-per-call API on Base USDC and BSC USDT: live multi-chain token safety checks, Polymarket probability spread radar, Net EV Kelly audit, and HWM drawdown guard.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote-mcp",
+        "x402",
+        "defi",
+        "prediction-markets"
+      ],
+      "github": "https://github.com/cjc-0/alpha402-agent",
+      "license": null,
+      "stars": 0,
+      "stars_delta_7d": 0,
+      "language": "Python",
+      "pushed_at": "2026-12-27",
+      "added_at": "2026-12-27",
+      "checked_at": null,
+      "submitted_by": "cjc-0",
+      "verified_badge": false
+    },
+    {
       "directory": "awesome-ai-tools",
       "short_slug": "ai-tools",
       "directory_title": "Awesome AI Tools",
@@ -31404,6 +31431,33 @@
       "added_at": "2026-12-22",
       "checked_at": null,
       "submitted_by": "konstantinbozukov",
+      "verified_badge": false
+    },
+    {
+      "directory": "awesome-mcp-servers",
+      "short_slug": "mcp-servers",
+      "directory_title": "Awesome MCP Servers",
+      "slug": "fieldgrid",
+      "name": "FieldGrid",
+      "url": "https://fieldgrid-mcp.pages.dev",
+      "description": "Key-free remote Streamable HTTP MCP server with 18 live read-only public web data tools (App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, HN, Bluesky).",
+      "category": "browser-web",
+      "tags": [
+        "mcp",
+        "remote-mcp",
+        "web-data",
+        "app-store",
+        "shopify"
+      ],
+      "github": "https://github.com/fieldgridapi/fieldgrid-mcp",
+      "license": "MIT",
+      "stars": 0,
+      "stars_delta_7d": 0,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-27",
+      "added_at": "2026-12-27",
+      "checked_at": null,
+      "submitted_by": "viewcourier",
       "verified_badge": false
     },
     {
@@ -32911,6 +32965,33 @@
       "added_at": "2026-12-25",
       "checked_at": null,
       "submitted_by": "seanaherndrexel",
+      "verified_badge": false
+    },
+    {
+      "directory": "awesome-ai-tools",
+      "short_slug": "ai-tools",
+      "directory_title": "Awesome AI Tools",
+      "slug": "ai-agent-approval-policy-builder",
+      "name": "AI Agent Approval Policy Builder",
+      "url": "https://agentsfinance.io/free-tools/ai-agent-approval-policy/",
+      "description": "Free browser tool for finance teams that builds an AI agent permission matrix and approval policy: what the agent may do alone, what needs human approval, amount limits and segregation of duties, plus instructions for Claude, ChatGPT or Copilot. No sign-up.",
+      "category": "automation-workflows",
+      "tags": [
+        "finance",
+        "ai-agents",
+        "governance",
+        "approval",
+        "free"
+      ],
+      "github": null,
+      "license": null,
+      "stars": null,
+      "stars_delta_7d": 0,
+      "language": null,
+      "pushed_at": null,
+      "added_at": "2026-12-27",
+      "checked_at": null,
+      "submitted_by": "dapehe94",
       "verified_badge": false
     },
     {
@@ -36461,6 +36542,31 @@
       "added_at": "2026-12-19",
       "checked_at": null,
       "submitted_by": "buttercannfly",
+      "verified_badge": false
+    },
+    {
+      "directory": "awesome-mcp-servers",
+      "short_slug": "mcp-servers",
+      "directory_title": "Awesome MCP Servers",
+      "slug": "telo-health-by-blynkai",
+      "name": "Telo Health by BlynkAI",
+      "url": "https://telo.blynkai.app/apple-health-mcp/",
+      "description": "Remote MCP server for querying sleep, HRV and workouts synced from Apple Health on iPhone. Uses Streamable HTTP with OAuth and supports revoking access in Telo.",
+      "category": "remote-mcp",
+      "tags": [
+        "apple-health",
+        "mcp",
+        "oauth"
+      ],
+      "github": null,
+      "license": null,
+      "stars": null,
+      "stars_delta_7d": 0,
+      "language": null,
+      "pushed_at": null,
+      "added_at": "2026-12-27",
+      "checked_at": null,
+      "submitted_by": "weiweiwang",
       "verified_badge": false
     },
     {

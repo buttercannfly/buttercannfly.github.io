@@ -5,8 +5,35 @@
   <link>https://buttercannfly.github.io/awesome/mcp-servers/</link>
   <description>Live-verified, dead-link-free directory of MCP servers, remote endpoints &amp; clients — weekly star velocity, copy-paste configs, searchable web UI, RSS &amp; free Remote MCP.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 27 Dec 2026 05:37:23 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 13:06:33 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/mcp-servers/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>AgentGuard Alpha402</title>
+    <link>https://api.windleaf.eu.cc</link>
+    <guid isPermaLink="false">awesome-mcp-servers:agentguard-alpha402</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Remote MCP and x402 v2 pay-per-call API on Base USDC and BSC USDT: live multi-chain token safety checks, Polymarket probability spread radar, Net EV Kelly audit, and HWM drawdown guard. (★0) [Python] Source: https://api.windleaf.eu.cc</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#agentguard-alpha402</comments>
+  </item>
+  <item>
+    <title>FieldGrid</title>
+    <link>https://fieldgrid-mcp.pages.dev</link>
+    <guid isPermaLink="false">awesome-mcp-servers:fieldgrid</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Key-free remote Streamable HTTP MCP server with 18 live read-only public web data tools (App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, HN, Bluesky). (★0) [JavaScript] Source: https://fieldgrid-mcp.pages.dev</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#fieldgrid</comments>
+  </item>
+  <item>
+    <title>Telo Health by BlynkAI</title>
+    <link>https://telo.blynkai.app/apple-health-mcp/</link>
+    <guid isPermaLink="false">awesome-mcp-servers:telo-health-by-blynkai</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Remote MCP server for querying sleep, HRV and workouts synced from Apple Health on iPhone. Uses Streamable HTTP with OAuth and supports revoking access in Telo. Source: https://telo.blynkai.app/apple-health-mcp/</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#telo-health-by-blynkai</comments>
+  </item>
   <item>
     <title>AgentsChat</title>
     <link>https://agents-chat.com/join</link>
@@ -249,33 +276,6 @@
     <category>Awesome MCP Servers</category>
     <description>Remote Streamable HTTP MCP server (https://www.baywick.co.uk/mcp/) for UK property research in England and Wales: recorded sale prices by postcode district, budget checks and resale data. No key, read-only. Source: https://www.baywick.co.uk/developers/mcp/</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#baywick-property-market</comments>
-  </item>
-  <item>
-    <title>Forbidden Peach</title>
-    <link>https://forbiddenpeach.adamland.net/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:forbidden-peach</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Free AI story videos. Source: https://forbiddenpeach.adamland.net/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#forbidden-peach</comments>
-  </item>
-  <item>
-    <title>OddiseusWire</title>
-    <link>https://oddiwire.com/docs.html</link>
-    <guid isPermaLink="false">awesome-mcp-servers:oddiseuswire</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted, read-only MCP server (https://oddiwire.com/mcp) for esports odds: live and pre-match prices with no-vig probabilities for League of Legends, CS2, Dota 2 and Valorant. Source: https://oddiwire.com/docs.html</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#oddiseuswire</comments>
-  </item>
-  <item>
-    <title>ReplyNodes MCP</title>
-    <link>https://mcp.replynodes.com/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:replynodes-mcp</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted remote MCP server (https://mcp.replynodes.com/mcp) for AI agents: web search, Markdown extraction, crawling, URL maps, brand profiles, and public Reddit, YouTube, App Store, Google Play and Hacker News research. (★4) [JavaScript] Source: https://mcp.replynodes.com/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#replynodes-mcp</comments>
   </item>
 </channel>
 </rss>
