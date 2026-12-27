@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/ai-tools/</link>
   <description>Live-verified directory of open-source AI apps, automation platforms &amp; indie AI tools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 27 Dec 2026 13:06:33 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 22:11:34 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-tools/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>AI Agent Approval Policy Builder</title>
@@ -17,6 +17,24 @@
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#ai-agent-approval-policy-builder</comments>
   </item>
   <item>
+    <title>Apidly Cloud</title>
+    <link>https://apidly.com/</link>
+    <guid isPermaLink="false">awesome-ai-tools:apidly-cloud</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>GPU servers and serverless inference endpoints for AI workloads, billed per second, with an API, CLI and MCP server. Source: https://apidly.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#apidly-cloud</comments>
+  </item>
+  <item>
+    <title>IPtorch</title>
+    <link>https://iptorch.com/</link>
+    <guid isPermaLink="false">awesome-ai-tools:iptorch</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Mechanical patent prior-art search and element-by-element DOCX/XLSX/PDF claim charts across 7.2M+ US utility grants (1976+) and EP publications (Dec 1978+), with a free public remote MCP connector. Source: https://iptorch.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#iptorch</comments>
+  </item>
+  <item>
     <title>LobbyClip</title>
     <link>https://www.lobbyclip.com/</link>
     <guid isPermaLink="false">awesome-ai-tools:lobbyclip</guid>
@@ -24,6 +42,15 @@
     <category>Awesome AI Tools</category>
     <description>Browser-based AI tool that turns two photos into short duo videos for friends, couples and pets. Paid one-time generation with a limited conditional trial. Source: https://www.lobbyclip.com/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#lobbyclip</comments>
+  </item>
+  <item>
+    <title>Sofia</title>
+    <link>https://www.sofia-post.com/en</link>
+    <guid isPermaLink="false">awesome-ai-tools:sofia</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Drafts social captions from photos and lets small businesses review and schedule posts through WhatsApp. Source: https://www.sofia-post.com/en</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#sofia</comments>
   </item>
   <item>
     <title>Aident Loadout</title>
@@ -249,33 +276,6 @@
     <category>Awesome AI Tools</category>
     <description>Browser AI music, image, and video studio with multi-scene audio-to-music-video workflow and free no-login lyrics and song title tools. Source: https://synthpulseai.com</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#synthpulse</comments>
-  </item>
-  <item>
-    <title>BulkPublish</title>
-    <link>https://www.bulkpublish.com</link>
-    <guid isPermaLink="false">awesome-ai-tools:bulkpublish</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Social media scheduling and publishing platform with a hosted MCP server for drafting, scheduling, publishing and analyzing posts across 15 social platforms. (★1) Source: https://www.bulkpublish.com</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#bulkpublish</comments>
-  </item>
-  <item>
-    <title>Lille</title>
-    <link>https://bitcoin-or-nothing.pages.dev/invite</link>
-    <guid isPermaLink="false">awesome-ai-tools:lille</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Free, open-source autonomous AI agent for Android with persistent chats, a visible browser panel for tasks, encrypted backup to the user&#39;s own Google Drive, and a companion wallet capped at USD 5 per transaction and USD 20 per day. (★1) [Kotlin] Source: https://bitcoin-or-nothing.pages.dev/invite</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#lille</comments>
-  </item>
-  <item>
-    <title>Autotouch AI</title>
-    <link>https://www.autotouch.ai</link>
-    <guid isPermaLink="false">awesome-ai-tools:autotouch-ai</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>AI sales engagement workspace combining Research Tables, 5-provider email and mobile waterfall enrichment, multichannel sequences across email, LinkedIn and dialer, unified inbox, and 2-way Attio/HubSpot CRM sync. (★0) Source: https://www.autotouch.ai</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#autotouch-ai</comments>
   </item>
 </channel>
 </rss>

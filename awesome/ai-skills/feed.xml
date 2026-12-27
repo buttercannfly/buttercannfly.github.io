@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/ai-skills/</link>
   <description>Live-verified directory of cross-platform SKILL.md agent skills for Claude Code, Codex, Cursor &amp; Copilot — weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 27 Dec 2026 13:06:33 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 22:11:34 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-skills/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Remembrancer for Pi</title>
+    <link>https://remembrance.dev/docs/remembrancer#opt-plugin-pi</link>
+    <guid isPermaLink="false">awesome-ai-skills:remembrancer-for-pi</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>DreamArk’s Pi extension bundles the Remembrancer skill for shared memory. By default it sends prompt text for likely tasks to the hosted registry; REMEMBRANCE_AUTO_QUERY=0 stops this. Ask web-ui-ux-qa to check Tab order, then repeat after adding a form field. (★1) [JavaScript] Source: https://remembrance.dev/docs/remembrancer#opt-plugin-pi</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#remembrancer-for-pi</comments>
+  </item>
   <item>
     <title>AgentsChat Team Lead</title>
     <link>https://github.com/swswordholy-tech/AgentsChat/blob/main/mcp-plugin/skills/agentschat-team-lead/SKILL.md</link>
@@ -267,15 +276,6 @@
     <category>Awesome AI Skills</category>
     <description>Agent skill that removes signs of AI-generated writing from text (★83.1k) [Python] Source: https://github.com/blader/humanizer</description>
     <comments>https://buttercannfly.github.io/awesome/ai-skills/#humanizer</comments>
-  </item>
-  <item>
-    <title>Diagram Design</title>
-    <link>https://github.com/cathrynlavery/diagram-design</link>
-    <guid isPermaLink="false">awesome-ai-skills:diagram-design</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Skills</category>
-    <description>Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. (★82.9k) [HTML] Source: https://github.com/cathrynlavery/diagram-design</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-skills/#diagram-design</comments>
   </item>
 </channel>
 </rss>

@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/games/</link>
   <description>Live-verified directory of open-source browser games, HTML5 puzzles, indie builds &amp; game engines — dead-link-free, searchable web UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 27 Dec 2026 13:06:33 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 22:11:34 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/games/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>3Pick2</title>
@@ -15,6 +15,42 @@
     <category>Awesome Games</category>
     <description>Free no-login daily Pick 2, drop 1 dilemma game with hidden twists, witty roasts, and 1-link friend guessing challenges (#join=) in 5 languages. Source: https://3pick2.com</description>
     <comments>https://buttercannfly.github.io/awesome/games/#3pick2</comments>
+  </item>
+  <item>
+    <title>Coaster Clash</title>
+    <link>https://looparcade.app/play/coaster-clash/</link>
+    <guid isPermaLink="false">awesome-games:coaster-clash</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>A tabletop game about flicking bottle caps onto a coaster. Two players can share a device in Local Duel. Ranked Daily gives each player three shots at the same table, which resets at midnight UTC. Source: https://looparcade.app/play/coaster-clash/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#coaster-clash</comments>
+  </item>
+  <item>
+    <title>Last One Lit</title>
+    <link>https://ultimoaceso.com.br/en</link>
+    <guid isPermaLink="false">awesome-games:last-one-lit</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free browser game: 64 matches enter, and the worse half goes out after each quick test of timing, eye or memory until one stays lit. Daily room and pass-the-phone party mode. The other 63 are simulated. No sign-up. Source: https://ultimoaceso.com.br/en</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#last-one-lit</comments>
+  </item>
+  <item>
+    <title>ORBIDRAFT</title>
+    <link>https://treemiddle.github.io/orbidraft/?utm_source=awesome_games&amp;utm_medium=directory&amp;utm_campaign=launch</link>
+    <guid isPermaLink="false">awesome-games:orbidraft</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free 2D physics drop-merge arcade puzzle with 16 stackable roguelike relics, Hold/Zap/Shake tactics, and a UTC Daily Seed. Instant desktop and mobile browser play with no login, ads, or install. Source: https://treemiddle.github.io/orbidraft/?utm_source=awesome_games&amp;utm_medium=directory&amp;utm_campaign=launch</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#orbidraft</comments>
+  </item>
+  <item>
+    <title>Second Crown</title>
+    <link>https://looparcade.app/play/second-crown/</link>
+    <guid isPermaLink="false">awesome-games:second-crown</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Real-time browser strategy game where players send fleets between planets against three rival empires. Hold five planets for ten seconds to win the opening mission. Includes 12 campaign chapters and quick matches. Source: https://looparcade.app/play/second-crown/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#second-crown</comments>
   </item>
   <item>
     <title>DraftBlind</title>
@@ -240,42 +276,6 @@
     <category>Awesome Games</category>
     <description>Free no-login browser puzzle hub featuring Krillion Unlimited, Spotle Movie, Dcdle, and instant-play daily games with spoiler-free friend challenge links. Source: https://playdlegames.com/krillion-unlimited</description>
     <comments>https://buttercannfly.github.io/awesome/games/#play-dle-games</comments>
-  </item>
-  <item>
-    <title>SameRound</title>
-    <link>https://sameroundgames.com/</link>
-    <guid isPermaLink="false">awesome-games:sameround</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Curated directory of 30 instant-play browser games to play with friends across shared daily challenges, shareable score grids, and live rooms. Source: https://sameroundgames.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#sameround</comments>
-  </item>
-  <item>
-    <title>SORTBOT</title>
-    <link>https://sortbot.finnstergram.com/?from=site-bcanfly</link>
-    <guid isPermaLink="false">awesome-games:sortbot</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Daily sorting puzzle: five trays of jumbled robot parts, one kind to end up in each. Every board has a proven shortest solution to match. Free, no sign-up, works on phone, tablet and laptop. Source: https://sortbot.finnstergram.com/?from=site-bcanfly</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#sortbot</comments>
-  </item>
-  <item>
-    <title>SpinWheelSocial</title>
-    <link>https://spinwheelsocial.com/</link>
-    <guid isPermaLink="false">awesome-games:spinwheelsocial</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Interactive 3D brass random picker wheel using Web Crypto rejection sampling, procedural Web Audio ratchets, classroom projector mode, and OBS transparency. Source: https://spinwheelsocial.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#spinwheelsocial</comments>
-  </item>
-  <item>
-    <title>Puzzle Fern</title>
-    <link>https://puzzlefern.com</link>
-    <guid isPermaLink="false">awesome-games:puzzle-fern</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>24 free deterministic browser logic, number, and word puzzles including Nonogram, Hashi, Suguru, Nurikabe, and Slitherlink, plus a line-logic solver. Source: https://puzzlefern.com</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#puzzle-fern</comments>
   </item>
 </channel>
 </rss>

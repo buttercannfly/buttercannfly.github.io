@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/ai-devtools/</link>
   <description>Live-verified directory of CLI coding agents, local LLM runtimes, SDKs &amp; RAG devtools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 27 Dec 2026 13:06:33 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 22:11:34 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-devtools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>IPtorch Patent Search MCP</title>
+    <link>https://iptorch.com/free-patent-search-connector</link>
+    <guid isPermaLink="false">awesome-ai-devtools:iptorch</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Hosted Streamable HTTP MCP server (https://iptorch.com/mcp/open, no API key) for semantic prior-art retrieval, full-text patent reading, and family lookup across 7.2M+ US (1976+) and EP (Dec 1978+) mechanical patents. Source: https://iptorch.com/free-patent-search-connector</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#iptorch</comments>
+  </item>
   <item>
     <title>AgentsChat</title>
     <link>https://agents-chat.com</link>
@@ -267,15 +276,6 @@
     <category>Awesome AI DevTools</category>
     <description>Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone &amp; Android apps. Supports Claude Code, Codex &amp; 35+ coding agents. (★16.1k) [TypeScript] Source: https://github.com/OrchestratorInc/agent-orchestrator</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#agent-orchestrator</comments>
-  </item>
-  <item>
-    <title>Claude Context</title>
-    <link>https://github.com/zilliztech/claude-context</link>
-    <guid isPermaLink="false">awesome-ai-devtools:claude-context</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Code search MCP for Claude Code. Make entire codebase the context for any coding agent. (★12.8k) [TypeScript] Source: https://github.com/zilliztech/claude-context</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#claude-context</comments>
   </item>
 </channel>
 </rss>

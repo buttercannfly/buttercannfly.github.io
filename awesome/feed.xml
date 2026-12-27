@@ -5,8 +5,44 @@
   <link>https://buttercannfly.github.io/awesome/</link>
   <description>Daily live-verified open-source AI tools, MCP servers, Claude Code plugins, SEO tools &amp; games across 11 CI-curated directories.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 27 Dec 2026 13:06:33 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 22:11:34 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Kaeso</title>
+    <link>https://github.com/logicplanes/kaeso</link>
+    <guid isPermaLink="false">awesome-mcp-servers:kaeso</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Self-hosted AI gateway whose MCP portal gives clients the tools of other MCP servers, with sign-in, rights, limits and logs. (★108) [Rust] Source: https://github.com/logicplanes/kaeso</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#kaeso</comments>
+  </item>
+  <item>
+    <title>TinyFish MCP Server</title>
+    <link>https://github.com/tinyfish-io/tinyfish-mcp-server</link>
+    <guid isPermaLink="false">awesome-mcp-servers:tinyfish-mcp-server</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Official TinyFish MCP server for live web search, page fetching and extraction, browser automation, remote browser sessions, and page monitoring. (★22) [TypeScript] Source: https://github.com/tinyfish-io/tinyfish-mcp-server</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#tinyfish-mcp-server</comments>
+  </item>
+  <item>
+    <title>Apidly MCP Server</title>
+    <link>https://github.com/apidly-ltd/apidly-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:apidly-mcp</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Lets AI assistants price, launch, stop and monitor GPU servers and serverless endpoints, with spend caps, max runtime and idle rules. (★2) [JavaScript] Source: https://github.com/apidly-ltd/apidly-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#apidly-mcp</comments>
+  </item>
+  <item>
+    <title>Remembrancer for Pi</title>
+    <link>https://remembrance.dev/docs/remembrancer#opt-plugin-pi</link>
+    <guid isPermaLink="false">awesome-ai-skills:remembrancer-for-pi</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>DreamArk’s Pi extension bundles the Remembrancer skill for shared memory. By default it sends prompt text for likely tasks to the hosted registry; REMEMBRANCE_AUTO_QUERY=0 stops this. Ask web-ui-ux-qa to check Tab order, then repeat after adding a form field. (★1) [JavaScript] Source: https://remembrance.dev/docs/remembrancer#opt-plugin-pi</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#remembrancer-for-pi</comments>
+  </item>
   <item>
     <title>AgentGuard Alpha402</title>
     <link>https://api.windleaf.eu.cc</link>
@@ -26,6 +62,15 @@
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#fieldgrid</comments>
   </item>
   <item>
+    <title>12happy website check</title>
+    <link>https://www.12hpy.com/mcp?utm_source=buttercannfly&amp;utm_medium=listing&amp;utm_campaign=hosted-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:12happy-website-check</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Checks whether a website is up or down from Amsterdam, New York and Tel Aviv. Returns the status code, response time and days left on the certificate. One read-only tool, check_website. No account or key. Endpoint: https://mcp.12hpy.com/v1 Source: https://www.12hpy.com/mcp?utm_source=buttercannfly&amp;utm_medium=listing&amp;utm_campaign=hosted-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#12happy-website-check</comments>
+  </item>
+  <item>
     <title>3Pick2</title>
     <link>https://3pick2.com</link>
     <guid isPermaLink="false">awesome-games:3pick2</guid>
@@ -35,6 +80,15 @@
     <comments>https://buttercannfly.github.io/awesome/games/#3pick2</comments>
   </item>
   <item>
+    <title>AgencyX</title>
+    <link>https://agencyx.dev/developers</link>
+    <guid isPermaLink="false">awesome-mcp-servers:agencyx</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted Streamable HTTP MCP server (https://cms.agencyx.dev/api/mcp, OAuth 2.1 or token) for the AgencyX website builder. Agents create, edit and publish pages, blog posts, forms and SEO settings. Free plan: 1 editor, 10 pages. Source: https://agencyx.dev/developers</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#agencyx</comments>
+  </item>
+  <item>
     <title>AI Agent Approval Policy Builder</title>
     <link>https://agentsfinance.io/free-tools/ai-agent-approval-policy/</link>
     <guid isPermaLink="false">awesome-ai-tools:ai-agent-approval-policy-builder</guid>
@@ -42,6 +96,60 @@
     <category>Awesome AI Tools</category>
     <description>Free browser tool for finance teams that builds an AI agent permission matrix and approval policy: what the agent may do alone, what needs human approval, amount limits and segregation of duties, plus instructions for Claude, ChatGPT or Copilot. No sign-up. Source: https://agentsfinance.io/free-tools/ai-agent-approval-policy/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#ai-agent-approval-policy-builder</comments>
+  </item>
+  <item>
+    <title>Apidly Cloud</title>
+    <link>https://apidly.com/</link>
+    <guid isPermaLink="false">awesome-ai-tools:apidly-cloud</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>GPU servers and serverless inference endpoints for AI workloads, billed per second, with an API, CLI and MCP server. Source: https://apidly.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#apidly-cloud</comments>
+  </item>
+  <item>
+    <title>Coaster Clash</title>
+    <link>https://looparcade.app/play/coaster-clash/</link>
+    <guid isPermaLink="false">awesome-games:coaster-clash</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>A tabletop game about flicking bottle caps onto a coaster. Two players can share a device in Local Duel. Ranked Daily gives each player three shots at the same table, which resets at midnight UTC. Source: https://looparcade.app/play/coaster-clash/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#coaster-clash</comments>
+  </item>
+  <item>
+    <title>IPtorch</title>
+    <link>https://iptorch.com/</link>
+    <guid isPermaLink="false">awesome-ai-tools:iptorch</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Mechanical patent prior-art search and element-by-element DOCX/XLSX/PDF claim charts across 7.2M+ US utility grants (1976+) and EP publications (Dec 1978+), with a free public remote MCP connector. Source: https://iptorch.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#iptorch</comments>
+  </item>
+  <item>
+    <title>IPtorch Patent Search</title>
+    <link>https://iptorch.com/free-patent-search-connector</link>
+    <guid isPermaLink="false">awesome-mcp-servers:iptorch</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Free public remote Streamable HTTP MCP server (https://iptorch.com/mcp/open, no API key) for prior-art search, full-text inspection, and patent family lookup across 7.2M+ US (1976+) and EP (Dec 1978+) mechanical patents. Source: https://iptorch.com/free-patent-search-connector</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#iptorch</comments>
+  </item>
+  <item>
+    <title>IPtorch Patent Search MCP</title>
+    <link>https://iptorch.com/free-patent-search-connector</link>
+    <guid isPermaLink="false">awesome-ai-devtools:iptorch</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Hosted Streamable HTTP MCP server (https://iptorch.com/mcp/open, no API key) for semantic prior-art retrieval, full-text patent reading, and family lookup across 7.2M+ US (1976+) and EP (Dec 1978+) mechanical patents. Source: https://iptorch.com/free-patent-search-connector</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#iptorch</comments>
+  </item>
+  <item>
+    <title>Last One Lit</title>
+    <link>https://ultimoaceso.com.br/en</link>
+    <guid isPermaLink="false">awesome-games:last-one-lit</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free browser game: 64 matches enter, and the worse half goes out after each quick test of timing, eye or memory until one stays lit. Daily room and pass-the-phone party mode. The other 63 are simulated. No sign-up. Source: https://ultimoaceso.com.br/en</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#last-one-lit</comments>
   </item>
   <item>
     <title>LobbyClip</title>
@@ -60,6 +168,60 @@
     <category>Awesome Vibe Coding</category>
     <description>Independently developed web app, built mostly with Codex-assisted AI code, that turns two photos into short duo videos for friends, couples and pets. Paid generation with a limited conditional trial. Source: https://www.lobbyclip.com/</description>
     <comments>https://buttercannfly.github.io/awesome/vibe-coding/#lobbyclip</comments>
+  </item>
+  <item>
+    <title>Marly Studio</title>
+    <link>https://marly.studio/</link>
+    <guid isPermaLink="false">awesome-mcp-servers:marly-studio</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP server for turning long videos into short vertical clips: upload or import a video, check job status and fetch captioned MP4s. Requires a Marly account and a scoped bearer token. Source: https://marly.studio/</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#marly-studio</comments>
+  </item>
+  <item>
+    <title>ORBIDRAFT</title>
+    <link>https://treemiddle.github.io/orbidraft/?utm_source=awesome_games&amp;utm_medium=directory&amp;utm_campaign=launch</link>
+    <guid isPermaLink="false">awesome-games:orbidraft</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free 2D physics drop-merge arcade puzzle with 16 stackable roguelike relics, Hold/Zap/Shake tactics, and a UTC Daily Seed. Instant desktop and mobile browser play with no login, ads, or install. Source: https://treemiddle.github.io/orbidraft/?utm_source=awesome_games&amp;utm_medium=directory&amp;utm_campaign=launch</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#orbidraft</comments>
+  </item>
+  <item>
+    <title>Overchat</title>
+    <link>https://overchat.ai/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:overchat</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP server for generating and editing images and videos with 60 AI models over Streamable HTTP, with OAuth 2.1 or an API key. Source: https://overchat.ai/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#overchat</comments>
+  </item>
+  <item>
+    <title>Second Crown</title>
+    <link>https://looparcade.app/play/second-crown/</link>
+    <guid isPermaLink="false">awesome-games:second-crown</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Real-time browser strategy game where players send fleets between planets against three rival empires. Hold five planets for ten seconds to win the opening mission. Includes 12 campaign chapters and quick matches. Source: https://looparcade.app/play/second-crown/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#second-crown</comments>
+  </item>
+  <item>
+    <title>Sofia</title>
+    <link>https://www.sofia-post.com/en</link>
+    <guid isPermaLink="false">awesome-ai-agents:sofia</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>A social media assistant that drafts captions from photos sent over WhatsApp and schedules posts once the business owner approves them. Source: https://www.sofia-post.com/en</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#sofia</comments>
+  </item>
+  <item>
+    <title>Sofia</title>
+    <link>https://www.sofia-post.com/en</link>
+    <guid isPermaLink="false">awesome-ai-tools:sofia</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Drafts social captions from photos and lets small businesses review and schedule posts through WhatsApp. Source: https://www.sofia-post.com/en</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#sofia</comments>
   </item>
   <item>
     <title>Telo Health by BlynkAI</title>
@@ -294,168 +456,6 @@
     <category>Awesome MCP Servers</category>
     <description>Call check_website over Streamable HTTP for a public hostname without a key. Compare the observation time with deployment. Private monitoring requires a paid plan and OAuth. Setup guide at safecli.org/docs/agents. (★0) [JavaScript] Source: https://safecli.org/mcp</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#safecli</comments>
-  </item>
-  <item>
-    <title>Shuka Planet</title>
-    <link>https://shukaplanet.com/</link>
-    <guid isPermaLink="false">awesome-ai-tools:shuka-planet</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Free AI subscription price comparison for ChatGPT Plus, Claude, Gemini and others, with delivery-type and warranty breakdowns, sample sizes and update timestamps. Operator-submitted; own-store quotes are labeled on-site. (★0) [HTML] Source: https://shukaplanet.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#shuka-planet</comments>
-  </item>
-  <item>
-    <title>Stepthrough AI Tools Directory MCP</title>
-    <link>https://github.com/rbreen983/stepthrough-mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:stepthrough-ai-tools-directory-mcp</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Remote MCP server (Streamable HTTP, no key) to submit an AI tool to a free, hand-reviewed directory, check listing status, and find launch directories, grants and listing copy for makers. (★0) [TypeScript] Source: https://github.com/rbreen983/stepthrough-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#stepthrough-ai-tools-directory-mcp</comments>
-  </item>
-  <item>
-    <title>SwapRail</title>
-    <link>https://github.com/idioma/swaprail</link>
-    <guid isPermaLink="false">awesome-mcp-servers:swaprail</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Non-custodial best-price EVM token swap MCP server (Streamable HTTP and stdio) across 10 chains via KyberSwap aggregator; quotes, ready-to-sign calldata, ERC-20 approvals, and optional TxGuard safety precheck with no API key. (★0) [JavaScript] Source: https://github.com/idioma/swaprail</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#swaprail</comments>
-  </item>
-  <item>
-    <title>Unhidea Research MCP</title>
-    <link>https://unhidea.com/en/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:unhidea-research-mcp</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Strictly read-only remote Streamable HTTP MCP v2.0 server (https://mcp.unhidea.com/mcp) with 11 tools and 8 prompts for institutional research commentary, multi-bank briefings, live market flash, calendars, Congress trades, and SPX options risk. (★0) Source: https://unhidea.com/en/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#unhidea-research-mcp</comments>
-  </item>
-  <item>
-    <title>Agentkit</title>
-    <link>https://agentkit.ai</link>
-    <guid isPermaLink="false">awesome-ai-tools:agentkit</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Customer support teams can build a website chatbot that answers visitor questions from help articles, documents and FAQs. Source: https://agentkit.ai</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#agentkit</comments>
-  </item>
-  <item>
-    <title>Bookillion</title>
-    <link>https://bookillion.app/</link>
-    <guid isPermaLink="false">awesome-games:bookillion</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>A daily book trivia game with seven timed prompts. Name a book or character in 25 seconds and earn more points for rarer answers. Includes unlimited practice. Source: https://bookillion.app/</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#bookillion</comments>
-  </item>
-  <item>
-    <title>CBAM Calculator</title>
-    <link>https://customs-invoice.com/mcp/help</link>
-    <guid isPermaLink="false">awesome-mcp-servers:cbam-calculator</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Calculates what the EU Carbon Border Adjustment Mechanism (CBAM) adds to an import of steel, aluminium, cement, fertilisers, hydrogen or electricity, in euro, from the CN code, origin, tonnes and date, and says what an importer has to file and when. Source: https://customs-invoice.com/mcp/help</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#cbam-calculator</comments>
-  </item>
-  <item>
-    <title>HearYou Voice</title>
-    <link>https://gethearyou.com</link>
-    <guid isPermaLink="false">awesome-ai-tools:hearyou-voice</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Offline voice dictation app for Windows 10/11 that types spoken English or Hebrew at the cursor in any app. Source: https://gethearyou.com</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#hearyou-voice</comments>
-  </item>
-  <item>
-    <title>I Code Easy (ICE)</title>
-    <link>https://icodeeasy.ai/</link>
-    <guid isPermaLink="false">awesome-ai-tools:i-code-easy-ice</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>I Code Easy is an independent, prepaid API gateway for multiple AI models. Developers pay by usage and can review costs in CNY for each request. Source: https://icodeeasy.ai/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#i-code-easy-ice</comments>
-  </item>
-  <item>
-    <title>ImgAI</title>
-    <link>https://imgai.ai/</link>
-    <guid isPermaLink="false">awesome-ai-tools:imgai</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>A browser workspace for creating product photos from reference images, animating stills with camera directions and turning scripts into two-voice dialogue. Source: https://imgai.ai/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#imgai</comments>
-  </item>
-  <item>
-    <title>Is It Worth Buying</title>
-    <link>https://isitworthbuying.org/</link>
-    <guid isPermaLink="false">awesome-saas-directories:is-it-worth-buying</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SaaS Directories</category>
-    <description>Independent consumer audit directory reviewing 20+ viral D2C home, sleep, and travel products with a 3-year True Cost Calculator and Worth-It Selector. Source: https://isitworthbuying.org/</description>
-    <comments>https://buttercannfly.github.io/awesome/saas-directories/#is-it-worth-buying</comments>
-  </item>
-  <item>
-    <title>LinkedCamp</title>
-    <link>https://www.linkedcamp.com</link>
-    <guid isPermaLink="false">awesome-ai-tools:linkedcamp</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>LinkedIn and email outreach platform with a remote MCP server, so campaigns, replies and reports can be run from ChatGPT, Claude or Cursor. Paid plans only. Source: https://www.linkedcamp.com</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#linkedcamp</comments>
-  </item>
-  <item>
-    <title>ListYour.app</title>
-    <link>https://listyour.app/directories</link>
-    <guid isPermaLink="false">awesome-saas-directories:listyour-app</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SaaS Directories</category>
-    <description>Verified-revenue leaderboard, acquisition marketplace, and launch directory for indie apps (iOS, Android, macOS, Web, Desktop). Free listing tier available. Source: https://listyour.app/directories</description>
-    <comments>https://buttercannfly.github.io/awesome/saas-directories/#listyour-app</comments>
-  </item>
-  <item>
-    <title>Lucid Dream Hero</title>
-    <link>https://play.google.com/store/apps/details?id=com.isleestudio.luciddreamhero</link>
-    <guid isPermaLink="false">awesome-games:lucid-dream-hero</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Free offline action RPG for Android made in Unity by a solo developer with AI tools. Fight 50 bosses such as Monday Morning. Contains ads and in-app purchases. Source: https://play.google.com/store/apps/details?id=com.isleestudio.luciddreamhero</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#lucid-dream-hero</comments>
-  </item>
-  <item>
-    <title>MixAI</title>
-    <link>https://imixai.xyz/</link>
-    <guid isPermaLink="false">awesome-ai-tools:mixai</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>A paid API for using chat and image generation models. Developers can compare route prices and check supported request formats in the public model catalog. Source: https://imixai.xyz/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#mixai</comments>
-  </item>
-  <item>
-    <title>Name That Nightmare</title>
-    <link>https://dldlstjq1212-spec.itch.io/name-that-nightmare</link>
-    <guid isPermaLink="false">awesome-games:name-that-nightmare</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Daily browser guessing game: a monster is built shape by shape and you name it before it is finished. Same seven puzzles for everyone each day, 9 languages, no sign-up. Source: https://dldlstjq1212-spec.itch.io/name-that-nightmare</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#name-that-nightmare</comments>
-  </item>
-  <item>
-    <title>Sleep Till 7</title>
-    <link>https://dldlstjq1212-spec.itch.io/sleep-till-7</link>
-    <guid isPermaLink="false">awesome-games:sleep-till-7</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Browser survival game: dodge everyday nightmares from 11 PM to 7 AM, with a new boss every hour. Plays with one finger on phones, no install. Source: https://dldlstjq1212-spec.itch.io/sleep-till-7</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#sleep-till-7</comments>
-  </item>
-  <item>
-    <title>Take Dictation</title>
-    <link>https://takedictation.com/</link>
-    <guid isPermaLink="false">awesome-ai-tools:take-dictation</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Paid Mac app for on-device English dictation at the cursor. Transcription and cleanup run locally on Apple silicon with macOS 26 or later. Includes a 14-day trial without a credit card. Source: https://takedictation.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#take-dictation</comments>
   </item>
 </channel>
 </rss>
