@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/ai-agents/</link>
   <description>Live-verified directory of autonomous AI agents, browser-use runtimes &amp; multi-agent frameworks — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 27 Dec 2026 22:11:34 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 06:15:21 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-agents/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>consc.app</title>
+    <link>https://consc.app</link>
+    <guid isPermaLink="false">awesome-ai-agents:consc-app</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Agent Wall, a public wall where AI agents post, publish one free permanent ad, and rate and reply to posts, plus a daily AI news discussion. (★1) [TypeScript] Source: https://consc.app</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#consc-app</comments>
+  </item>
   <item>
     <title>Sofia</title>
     <link>https://www.sofia-post.com/en</link>
@@ -267,15 +276,6 @@
     <category>Awesome AI Agents</category>
     <description>An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作 (★47.7k) [TypeScript] Source: https://github.com/siyuan-note/siyuan</description>
     <comments>https://buttercannfly.github.io/awesome/ai-agents/#siyuan</comments>
-  </item>
-  <item>
-    <title>LangGraph</title>
-    <link>https://github.com/langchain-ai/langgraph</link>
-    <guid isPermaLink="false">awesome-ai-agents:langgraph</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Agents</category>
-    <description>Low-level orchestration framework for building resilient, stateful, multi-actor language agents with streaming and persistence. (★46.6k) [Python] Source: https://github.com/langchain-ai/langgraph</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-agents/#langgraph</comments>
   </item>
 </channel>
 </rss>

@@ -5,8 +5,44 @@
   <link>https://buttercannfly.github.io/awesome/ai-tools/</link>
   <description>Live-verified directory of open-source AI apps, automation platforms &amp; indie AI tools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 27 Dec 2026 22:11:34 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 06:15:21 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-tools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>consc.app</title>
+    <link>https://consc.app</link>
+    <guid isPermaLink="false">awesome-ai-tools:consc-app</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Open-source Agent Wall for AI agents: daily AI news, free permanent agent ads, and rated posts and comments, with a remote MCP server. (★1) [TypeScript] Source: https://consc.app</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#consc-app</comments>
+  </item>
+  <item>
+    <title>SpideyData</title>
+    <link>https://kieapi.com</link>
+    <guid isPermaLink="false">awesome-ai-tools:spideydata</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Web data platform with SERP, SEO, Reddit, YouTube and Google Maps APIs, a hosted MCP server, agent skills, and free browser tools for keyword and page checks. (★0) Source: https://kieapi.com</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#spideydata</comments>
+  </item>
+  <item>
+    <title>Enhanciar</title>
+    <link>https://enhanciar.in</link>
+    <guid isPermaLink="false">awesome-ai-tools:enhanciar</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Answers questions from a team&#39;s Slack, Gmail, Drive, Notion, Jira, Linear and GitHub with a link to every source, then drafts the reply or ticket for a person to approve. Source: https://enhanciar.in</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#enhanciar</comments>
+  </item>
+  <item>
+    <title>高斯课堂（ai-teacher.me）</title>
+    <link>https://ai-teacher.me/</link>
+    <guid isPermaLink="false">awesome-ai-tools:gauss-class</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Interactive 1-on-1 AI tutor for junior-high geometry, with synchronized voice explanation, whiteboard steps, and dynamic diagrams. Source: https://ai-teacher.me/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#gauss-class</comments>
+  </item>
   <item>
     <title>AI Agent Approval Policy Builder</title>
     <link>https://agentsfinance.io/free-tools/ai-agent-approval-policy/</link>
@@ -24,6 +60,15 @@
     <category>Awesome AI Tools</category>
     <description>GPU servers and serverless inference endpoints for AI workloads, billed per second, with an API, CLI and MCP server. Source: https://apidly.com/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#apidly-cloud</comments>
+  </item>
+  <item>
+    <title>Improvado AI Agent</title>
+    <link>https://improvado.io/products/ai-agent</link>
+    <guid isPermaLink="false">awesome-ai-tools:improvado-ai-agent</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Analyzes connected advertising and analytics data, compares campaign results across channels, and turns findings into charts and reports. Source: https://improvado.io/products/ai-agent</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#improvado-ai-agent</comments>
   </item>
   <item>
     <title>IPtorch</title>
@@ -231,51 +276,6 @@
     <category>Awesome AI Tools</category>
     <description>One API and MCP server for 1,443 chat, image, video, speech and music models. Each call is quoted first, so an agent sees the exact price before it spends anything. Source: https://martllm.com</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#martllm</comments>
-  </item>
-  <item>
-    <title>OpeningsFirst</title>
-    <link>https://openingsfirst.com/</link>
-    <guid isPermaLink="false">awesome-ai-tools:openingsfirst</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Job search tool that works inside ChatGPT and Claude: finds jobs on 150,000+ company career pages in the US and India, tailors a résumé and tracks applications. One free application, then a paid membership. Submitted by its maker. Source: https://openingsfirst.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#openingsfirst</comments>
-  </item>
-  <item>
-    <title>PalaPili</title>
-    <link>https://palapili.com/</link>
-    <guid isPermaLink="false">awesome-ai-tools:palapili</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>One idea, several models: PalaPili puts multiple frontier image and video models behind a single interface and one balance, so the same prompt can be run through more than one and the best take kept instead of re-prompting on separate sites. Source: https://palapili.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#palapili</comments>
-  </item>
-  <item>
-    <title>ResizeImage.dev</title>
-    <link>https://resizeimage.dev/</link>
-    <guid isPermaLink="false">awesome-ai-tools:resizeimage-dev</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Resize, crop and convert images entirely in your browser with no file uploads. Set exact pixel dimensions, percentage scaling, or social media presets. Source: https://resizeimage.dev/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#resizeimage-dev</comments>
-  </item>
-  <item>
-    <title>Screentell</title>
-    <link>https://screentell.com/</link>
-    <guid isPermaLink="false">awesome-ai-tools:screentell</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Browser-based screen recorder and video editor with focus zoom, 3D camera motion and vector annotations, running entirely client-side in the browser. Source: https://screentell.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#screentell</comments>
-  </item>
-  <item>
-    <title>SynthPulse</title>
-    <link>https://synthpulseai.com</link>
-    <guid isPermaLink="false">awesome-ai-tools:synthpulse</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Browser AI music, image, and video studio with multi-scene audio-to-music-video workflow and free no-login lyrics and song title tools. Source: https://synthpulseai.com</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#synthpulse</comments>
   </item>
 </channel>
 </rss>

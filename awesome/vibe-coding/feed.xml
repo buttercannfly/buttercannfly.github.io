@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/vibe-coding/</link>
   <description>Live-verified directory of AI coding agents, app builders, IDE workflows &amp; vibe-coding templates — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 27 Dec 2026 22:11:34 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 06:15:21 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/vibe-coding/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Beautyface</title>
+    <link>https://beautyface.app/</link>
+    <guid isPermaLink="false">awesome-vibe-coding:beautyface</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Vibe Coding</category>
+    <description>AI photo editor that replaces backgrounds and relights your photo, turning a selfie into a studio-lit portrait. Source: https://beautyface.app/</description>
+    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#beautyface</comments>
+  </item>
   <item>
     <title>LobbyClip</title>
     <link>https://www.lobbyclip.com/</link>
@@ -267,15 +276,6 @@
     <category>Awesome Vibe Coding</category>
     <description>Open-source full-stack AI web app builder letting developers prompt, run, edit, and deploy apps with any LLM. (★20.2k) [TypeScript] Source: https://github.com/stackblitz-labs/bolt.diy</description>
     <comments>https://buttercannfly.github.io/awesome/vibe-coding/#bolt-diy</comments>
-  </item>
-  <item>
-    <title>windmill</title>
-    <link>https://github.com/windmill-labs/windmill</link>
-    <guid isPermaLink="false">awesome-vibe-coding:windmill</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Vibe Coding</category>
-    <description>Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships.... (★19.2k) [Rust] Source: https://github.com/windmill-labs/windmill</description>
-    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#windmill</comments>
   </item>
 </channel>
 </rss>

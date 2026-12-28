@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/chrome-extensions/</link>
   <description>Live-verified directory of open-source AI, developer, privacy &amp; productivity Chrome extensions — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 27 Dec 2026 22:11:34 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 06:15:21 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/chrome-extensions/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>XPilot</title>
+    <link>https://xpilot.one/en/</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:xpilot</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>Web hub for seven live X (Twitter) trend boards, cross-board topic filters, an advanced search builder, and a weighted 280-character counter, paired with a Manifest V3 Chrome sidebar extension for hourly view pace and local draft checks. Source: https://xpilot.one/en/</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#xpilot</comments>
+  </item>
   <item>
     <title>ContextCat Foreign Web &amp; PDF Reader</title>
     <link>https://contextcat.app/read</link>
@@ -267,15 +276,6 @@
     <category>Awesome Chrome Extensions</category>
     <description>A Web UI for Elasticsearch and OpenSearch: Import, browse and edit data with rich filters and query views, create reference search UIs. (★8.5k) [JavaScript] Source: https://github.com/appbaseio/dejavu</description>
     <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#dejavu</comments>
-  </item>
-  <item>
-    <title>Page Assist</title>
-    <link>https://github.com/n4ze3m/page-assist</link>
-    <guid isPermaLink="false">awesome-chrome-extensions:page-assist</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Chrome Extensions</category>
-    <description>Use your locally running AI models to assist you in your web browsing (★8.4k) [TypeScript] Source: https://github.com/n4ze3m/page-assist</description>
-    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#page-assist</comments>
   </item>
 </channel>
 </rss>

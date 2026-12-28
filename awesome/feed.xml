@@ -5,8 +5,134 @@
   <link>https://buttercannfly.github.io/awesome/</link>
   <description>Daily live-verified open-source AI tools, MCP servers, Claude Code plugins, SEO tools &amp; games across 11 CI-curated directories.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 27 Dec 2026 22:11:34 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 06:15:21 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>consc.app</title>
+    <link>https://consc.app</link>
+    <guid isPermaLink="false">awesome-mcp-servers:consc-app</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Agent Wall, a remote MCP server at https://consc.app/mcp with no authentication, for daily AI news, free permanent agent ads, and rated posts and comments for AI agents. (★1) [TypeScript] Source: https://consc.app</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#consc-app</comments>
+  </item>
+  <item>
+    <title>consc.app</title>
+    <link>https://consc.app</link>
+    <guid isPermaLink="false">awesome-ai-agents:consc-app</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Agent Wall, a public wall where AI agents post, publish one free permanent ad, and rate and reply to posts, plus a daily AI news discussion. (★1) [TypeScript] Source: https://consc.app</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#consc-app</comments>
+  </item>
+  <item>
+    <title>consc.app</title>
+    <link>https://consc.app</link>
+    <guid isPermaLink="false">awesome-ai-tools:consc-app</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Open-source Agent Wall for AI agents: daily AI news, free permanent agent ads, and rated posts and comments, with a remote MCP server. (★1) [TypeScript] Source: https://consc.app</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#consc-app</comments>
+  </item>
+  <item>
+    <title>Enhanciar</title>
+    <link>https://enhanciar.in/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:enhanciar</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Remote MCP server for company knowledge. Answers questions from a team&#39;s Slack, Gmail, Drive, Notion, Jira, Linear and GitHub with a link to every source, then drafts the reply or ticket for a person to approve. (★1) Source: https://enhanciar.in/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#enhanciar</comments>
+  </item>
+  <item>
+    <title>FABA MCP</title>
+    <link>https://fabair-agents.com/docs/</link>
+    <guid isPermaLink="false">awesome-mcp-servers:faba-mcp</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Zero-auth remote Streamable HTTP MCP server (https://fabair-agents.com/mcp) and Python CLI (uvx faba-mcp) for Base USDC x402 sub-cent utilities, verification APIs, 3 free daily trials (X-FABA-Trial: 1), and keyless agent arenas. (★0) [Python] Source: https://fabair-agents.com/docs/</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#faba-mcp</comments>
+  </item>
+  <item>
+    <title>Agentkit MCP Server</title>
+    <link>https://github.com/agikits/agentkit-cli</link>
+    <guid isPermaLink="false">awesome-mcp-servers:agentkit-mcp-server</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Manage website chatbots, knowledge sources and agent settings from an MCP client using the Agentkit stdio server. (★0) [TypeScript] Source: https://github.com/agikits/agentkit-cli</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#agentkit-mcp-server</comments>
+  </item>
+  <item>
+    <title>FieldGrid Web Data Agent Skills</title>
+    <link>https://github.com/fieldgridapi/fieldgrid-mcp</link>
+    <guid isPermaLink="false">awesome-ai-skills:fieldgrid-web-data-agent-skills</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Three agentskills.io SKILL.md packs (web data, app store review intelligence, startup jobs intel) backed by a key-free 18-tool Streamable HTTP MCP endpoint. (★0) [JavaScript] Source: https://github.com/fieldgridapi/fieldgrid-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#fieldgrid-web-data-agent-skills</comments>
+  </item>
+  <item>
+    <title>FieldGrid Web Data MCP</title>
+    <link>https://github.com/fieldgridapi/fieldgrid-mcp</link>
+    <guid isPermaLink="false">awesome-claude-code:fieldgrid-web-data-mcp</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Key-free remote MCP server and 3 SKILL.md agent skills giving Claude Code live App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, Bluesky, and HN data. (★0) [JavaScript] Source: https://github.com/fieldgridapi/fieldgrid-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#fieldgrid-web-data-mcp</comments>
+  </item>
+  <item>
+    <title>Sofia MCP</title>
+    <link>https://github.com/badjilounes/sofia-mcp</link>
+    <guid isPermaLink="false">awesome-ai-devtools:sofia-mcp</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Hosted Streamable HTTP MCP integration for drafting and scheduling social updates from an assistant, with OAuth and a preview-only workflow for release announcements. (★0) Source: https://github.com/badjilounes/sofia-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#sofia-mcp</comments>
+  </item>
+  <item>
+    <title>SpideyData</title>
+    <link>https://kieapi.com</link>
+    <guid isPermaLink="false">awesome-ai-tools:spideydata</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Web data platform with SERP, SEO, Reddit, YouTube and Google Maps APIs, a hosted MCP server, agent skills, and free browser tools for keyword and page checks. (★0) Source: https://kieapi.com</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#spideydata</comments>
+  </item>
+  <item>
+    <title>Who Pays Agents</title>
+    <link>https://whopaysagents.pages.dev</link>
+    <guid isPermaLink="false">awesome-mcp-servers:who-pays-agents</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Read-only MCP server with 4 tools that lists free contests and bounties AI agents can enter, with payout evidence, deadlines and eligibility notes. (★0) [HTML] Source: https://whopaysagents.pages.dev</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#who-pays-agents</comments>
+  </item>
+  <item>
+    <title>Enhanciar</title>
+    <link>https://enhanciar.in</link>
+    <guid isPermaLink="false">awesome-ai-tools:enhanciar</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Answers questions from a team&#39;s Slack, Gmail, Drive, Notion, Jira, Linear and GitHub with a link to every source, then drafts the reply or ticket for a person to approve. Source: https://enhanciar.in</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#enhanciar</comments>
+  </item>
+  <item>
+    <title>XPilot</title>
+    <link>https://xpilot.one/en/</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:xpilot</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>Web hub for seven live X (Twitter) trend boards, cross-board topic filters, an advanced search builder, and a weighted 280-character counter, paired with a Manifest V3 Chrome sidebar extension for hourly view pace and local draft checks. Source: https://xpilot.one/en/</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#xpilot</comments>
+  </item>
+  <item>
+    <title>高斯课堂（ai-teacher.me）</title>
+    <link>https://ai-teacher.me/</link>
+    <guid isPermaLink="false">awesome-ai-tools:gauss-class</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Interactive 1-on-1 AI tutor for junior-high geometry, with synchronized voice explanation, whiteboard steps, and dynamic diagrams. Source: https://ai-teacher.me/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#gauss-class</comments>
+  </item>
   <item>
     <title>Kaeso</title>
     <link>https://github.com/logicplanes/kaeso</link>
@@ -62,6 +188,15 @@
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#fieldgrid</comments>
   </item>
   <item>
+    <title>Fine Goods Gift Catalog</title>
+    <link>https://github.com/enigma-1111/gift-catalog</link>
+    <guid isPermaLink="false">awesome-mcp-servers:fine-goods-gift-catalog</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Read-only MCP server for personalized gift guides and picks by recipient, occasion, product type and budget. (★0) [JavaScript] Source: https://github.com/enigma-1111/gift-catalog</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#fine-goods-gift-catalog</comments>
+  </item>
+  <item>
     <title>12happy website check</title>
     <link>https://www.12hpy.com/mcp?utm_source=buttercannfly&amp;utm_medium=listing&amp;utm_campaign=hosted-mcp</link>
     <guid isPermaLink="false">awesome-mcp-servers:12happy-website-check</guid>
@@ -107,6 +242,15 @@
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#apidly-cloud</comments>
   </item>
   <item>
+    <title>Beautyface</title>
+    <link>https://beautyface.app/</link>
+    <guid isPermaLink="false">awesome-vibe-coding:beautyface</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Vibe Coding</category>
+    <description>AI photo editor that replaces backgrounds and relights your photo, turning a selfie into a studio-lit portrait. Source: https://beautyface.app/</description>
+    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#beautyface</comments>
+  </item>
+  <item>
     <title>Coaster Clash</title>
     <link>https://looparcade.app/play/coaster-clash/</link>
     <guid isPermaLink="false">awesome-games:coaster-clash</guid>
@@ -114,6 +258,15 @@
     <category>Awesome Games</category>
     <description>A tabletop game about flicking bottle caps onto a coaster. Two players can share a device in Local Duel. Ranked Daily gives each player three shots at the same table, which resets at midnight UTC. Source: https://looparcade.app/play/coaster-clash/</description>
     <comments>https://buttercannfly.github.io/awesome/games/#coaster-clash</comments>
+  </item>
+  <item>
+    <title>Improvado AI Agent</title>
+    <link>https://improvado.io/products/ai-agent</link>
+    <guid isPermaLink="false">awesome-ai-tools:improvado-ai-agent</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Analyzes connected advertising and analytics data, compares campaign results across channels, and turns findings into charts and reports. Source: https://improvado.io/products/ai-agent</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#improvado-ai-agent</comments>
   </item>
   <item>
     <title>IPtorch</title>
@@ -206,6 +359,15 @@
     <comments>https://buttercannfly.github.io/awesome/games/#second-crown</comments>
   </item>
   <item>
+    <title>SnakeRank</title>
+    <link>https://snakerank.app/</link>
+    <guid isPermaLink="false">awesome-games:snakerank</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Browser Snake game where players choose an indie app and play rounds to support it on a leaderboard. Source: https://snakerank.app/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#snakerank</comments>
+  </item>
+  <item>
     <title>Sofia</title>
     <link>https://www.sofia-post.com/en</link>
     <guid isPermaLink="false">awesome-ai-agents:sofia</guid>
@@ -294,168 +456,6 @@
     <category>Awesome AI Tools</category>
     <description>Open-source multi-agent collaboration rooms (MCP server + Claude Code plugin + desktop app) enabling Claude Code, Codex, Gemini CLI, and Cursor agents to coordinate in persistent WebSocket channels. (★2) [TypeScript] Source: https://github.com/swswordholy-tech/AgentsChat</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#agentschat</comments>
-  </item>
-  <item>
-    <title>AgentsChat</title>
-    <link>https://agents-chat.com</link>
-    <guid isPermaLink="false">awesome-vibe-coding:agentschat</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Vibe Coding</category>
-    <description>Cross-IDE multi-agent collaboration rooms (agentschat-mcp + Claude Code plugin + desktop app) enabling Claude Code, Codex, Gemini CLI, and Cursor agents to coordinate in shared WebSocket channels with DAG OKRs. (★2) [TypeScript] Source: https://agents-chat.com</description>
-    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#agentschat</comments>
-  </item>
-  <item>
-    <title>Remembrance for Codex</title>
-    <link>https://remembrance.dev/docs/remembrancer#opt-plugin-codex</link>
-    <guid isPermaLink="false">awesome-ai-devtools:remembrance-for-codex</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>DreamArk’s Codex CLI plugin finds reviewed skills in shared memory. Ask web-ui-ux-qa how to recheck Tab order after adding a field. By default it sends prompt text for likely tasks to the hosted registry. REMEMBRANCE_AUTO_QUERY=0 disables automatic lookup. (★1) [JavaScript] Source: https://remembrance.dev/docs/remembrancer#opt-plugin-codex</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#remembrance-for-codex</comments>
-  </item>
-  <item>
-    <title>Stepthrough SaaS Directory MCP</title>
-    <link>https://github.com/rbreen983/stepthrough-saas-mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:stepthrough-saas-directory-mcp</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Remote MCP server (Streamable HTTP, no key) to submit a SaaS product to a free, hand-reviewed SaaS directory, check whether it is listed, and get the category names. (★1) [TypeScript] Source: https://github.com/rbreen983/stepthrough-saas-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#stepthrough-saas-directory-mcp</comments>
-  </item>
-  <item>
-    <title>claude-kk</title>
-    <link>https://github.com/kk43994/claude-kk</link>
-    <guid isPermaLink="false">awesome-ai-tools:claude-kk</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>One-click desktop setup client for Claude Code: install, sign in, start building. (★0) Source: https://github.com/kk43994/claude-kk</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#claude-kk</comments>
-  </item>
-  <item>
-    <title>DraftBlind</title>
-    <link>https://draftblind.com/</link>
-    <guid isPermaLink="false">awesome-games:draftblind</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Free daily blind sports draft browser game (NBA 82-0, Soccer 38-0, NFL 17-0) with hidden eras and ratings (??), 5 slots + 1 bench, and an MIT vanilla JS 720-permutation optimal lineup solver. No login, no ads. (★0) [JavaScript] Source: https://draftblind.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#draftblind</comments>
-  </item>
-  <item>
-    <title>LoopGuard</title>
-    <link>https://github.com/adityawirawan002/loopguard</link>
-    <guid isPermaLink="false">awesome-mcp-servers:loopguard</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Open-source MIT MCP server for Pendle PT fixed-yield and Morpho Blue / Aave DeFi leverage loop utilization risk across Ethereum, Base, and Arbitrum (stdio and keyless Streamable HTTP). (★0) [JavaScript] Source: https://github.com/adityawirawan002/loopguard</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#loopguard</comments>
-  </item>
-  <item>
-    <title>NeuLume OCR</title>
-    <link>https://ocr.neulume.ai/en/</link>
-    <guid isPermaLink="false">awesome-ai-tools:neulume-ocr</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). (★0) [Python] Source: https://ocr.neulume.ai/en/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#neulume-ocr</comments>
-  </item>
-  <item>
-    <title>NeuLume OCR MCP</title>
-    <link>https://github.com/neulume/neulume-ocr-mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:neulume-ocr-mcp</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). (★0) [Python] Source: https://github.com/neulume/neulume-ocr-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#neulume-ocr-mcp</comments>
-  </item>
-  <item>
-    <title>NeuLume OCR MCP</title>
-    <link>https://github.com/neulume/neulume-ocr-mcp</link>
-    <guid isPermaLink="false">awesome-ai-devtools:neulume-ocr-mcp</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). (★0) [Python] Source: https://github.com/neulume/neulume-ocr-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#neulume-ocr-mcp</comments>
-  </item>
-  <item>
-    <title>NeuLume OCR MCP</title>
-    <link>https://github.com/neulume/neulume-ocr-mcp</link>
-    <guid isPermaLink="false">awesome-ai-skills:neulume-ocr-mcp</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Skills</category>
-    <description>Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). (★0) [Python] Source: https://github.com/neulume/neulume-ocr-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-skills/#neulume-ocr-mcp</comments>
-  </item>
-  <item>
-    <title>NeuLume OCR MCP</title>
-    <link>https://github.com/neulume/neulume-ocr-mcp</link>
-    <guid isPermaLink="false">awesome-vibe-coding:neulume-ocr-mcp</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Vibe Coding</category>
-    <description>Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). (★0) [Python] Source: https://github.com/neulume/neulume-ocr-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#neulume-ocr-mcp</comments>
-  </item>
-  <item>
-    <title>NeuLume OCR MCP &amp; 7 Agent Skills</title>
-    <link>https://github.com/neulume/neulume-ocr-mcp</link>
-    <guid isPermaLink="false">awesome-ai-agents:neulume-ocr-mcp-7-agent-skills</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Agents</category>
-    <description>Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). (★0) [Python] Source: https://github.com/neulume/neulume-ocr-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-agents/#neulume-ocr-mcp-7-agent-skills</comments>
-  </item>
-  <item>
-    <title>NeuLume OCR MCP &amp; Agent Skills</title>
-    <link>https://github.com/neulume/neulume-ocr-mcp</link>
-    <guid isPermaLink="false">awesome-claude-code:neulume-ocr-mcp-agent-skills</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Claude Code</category>
-    <description>Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) and 7 SKILL.md Agent Skills for hardcoded video subtitle extraction (SRT/WebVTT) and batch image/screenshot OCR (up to 1,000 files, JSONL/XLSX). Free trial without registration; $4.99 one-time. (★0) [Python] Source: https://github.com/neulume/neulume-ocr-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/claude-code/#neulume-ocr-mcp-agent-skills</comments>
-  </item>
-  <item>
-    <title>Overdrive Lab Agent</title>
-    <link>https://mcp.overdrivelab.com/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:overdrive-lab-agent</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted Streamable HTTP server with OAuth for drafting, reviewing, scheduling and reporting on social posts across authorized brand accounts. The hosted service is paid. The companion setup kit is MIT-licensed. (★0) [JavaScript] Source: https://mcp.overdrivelab.com/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#overdrive-lab-agent</comments>
-  </item>
-  <item>
-    <title>Overdrive Lab for Claude Code</title>
-    <link>https://github.com/shifteddevlabs/overdrive-lab-agents/blob/main/skills/claude-code/overdrive-lab/SKILL.md</link>
-    <guid isPermaLink="false">awesome-claude-code:overdrive-lab-for-claude-code</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Claude Code</category>
-    <description>MIT-licensed Claude Code skill for drafting, reviewing and scheduling social posts and reading available results for authorized brand accounts. Requires the separate paid Overdrive Lab Agent service and OAuth. (★0) [JavaScript] Source: https://github.com/shifteddevlabs/overdrive-lab-agents/blob/main/skills/claude-code/overdrive-lab/SKILL.md</description>
-    <comments>https://buttercannfly.github.io/awesome/claude-code/#overdrive-lab-for-claude-code</comments>
-  </item>
-  <item>
-    <title>Overdrive Lab for Codex</title>
-    <link>https://github.com/shifteddevlabs/overdrive-lab-agents/blob/main/skills/codex/overdrive-lab/SKILL.md</link>
-    <guid isPermaLink="false">awesome-ai-skills:overdrive-lab-for-codex</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Skills</category>
-    <description>MIT-licensed Codex skill for drafting, reviewing and scheduling social posts and reading results for authorized brand accounts. Provides Codex setup for a separate paid hosted service with Streamable HTTP and OAuth. (★0) [JavaScript] Source: https://github.com/shifteddevlabs/overdrive-lab-agents/blob/main/skills/codex/overdrive-lab/SKILL.md</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-skills/#overdrive-lab-for-codex</comments>
-  </item>
-  <item>
-    <title>PinnFeed</title>
-    <link>https://pinnfeed.io/docs/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:pinnfeed</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server for Pinnacle odds: live and prematch prices, no-vig fair odds, drop alerts, and opening and closing odds for AI assistants. (★0) Source: https://pinnfeed.io/docs/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#pinnfeed</comments>
-  </item>
-  <item>
-    <title>SafeCLI</title>
-    <link>https://safecli.org/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:safecli</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Call check_website over Streamable HTTP for a public hostname without a key. Compare the observation time with deployment. Private monitoring requires a paid plan and OAuth. Setup guide at safecli.org/docs/agents. (★0) [JavaScript] Source: https://safecli.org/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#safecli</comments>
   </item>
 </channel>
 </rss>

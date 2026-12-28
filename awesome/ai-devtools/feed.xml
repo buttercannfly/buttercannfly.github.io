@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/ai-devtools/</link>
   <description>Live-verified directory of CLI coding agents, local LLM runtimes, SDKs &amp; RAG devtools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 27 Dec 2026 22:11:34 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 06:15:21 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-devtools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Sofia MCP</title>
+    <link>https://github.com/badjilounes/sofia-mcp</link>
+    <guid isPermaLink="false">awesome-ai-devtools:sofia-mcp</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Hosted Streamable HTTP MCP integration for drafting and scheduling social updates from an assistant, with OAuth and a preview-only workflow for release announcements. (★0) Source: https://github.com/badjilounes/sofia-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#sofia-mcp</comments>
+  </item>
   <item>
     <title>IPtorch Patent Search MCP</title>
     <link>https://iptorch.com/free-patent-search-connector</link>
@@ -267,15 +276,6 @@
     <category>Awesome AI DevTools</category>
     <description>Paradev is an open-source Codex App and Conductor alternative. Orchestrate an army coding agents in parallel with your own subscriptions. (★17.6k) [TypeScript] Source: https://github.com/ParadevAI/Paradev</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#paradev</comments>
-  </item>
-  <item>
-    <title>Agent Orchestrator</title>
-    <link>https://github.com/OrchestratorInc/agent-orchestrator</link>
-    <guid isPermaLink="false">awesome-ai-devtools:agent-orchestrator</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone &amp; Android apps. Supports Claude Code, Codex &amp; 35+ coding agents. (★16.1k) [TypeScript] Source: https://github.com/OrchestratorInc/agent-orchestrator</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#agent-orchestrator</comments>
   </item>
 </channel>
 </rss>

@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/games/</link>
   <description>Live-verified directory of open-source browser games, HTML5 puzzles, indie builds &amp; game engines — dead-link-free, searchable web UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 27 Dec 2026 22:11:34 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 06:15:21 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/games/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>3Pick2</title>
@@ -51,6 +51,15 @@
     <category>Awesome Games</category>
     <description>Real-time browser strategy game where players send fleets between planets against three rival empires. Hold five planets for ten seconds to win the opening mission. Includes 12 campaign chapters and quick matches. Source: https://looparcade.app/play/second-crown/</description>
     <comments>https://buttercannfly.github.io/awesome/games/#second-crown</comments>
+  </item>
+  <item>
+    <title>SnakeRank</title>
+    <link>https://snakerank.app/</link>
+    <guid isPermaLink="false">awesome-games:snakerank</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Browser Snake game where players choose an indie app and play rounds to support it on a leaderboard. Source: https://snakerank.app/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#snakerank</comments>
   </item>
   <item>
     <title>DraftBlind</title>
@@ -267,15 +276,6 @@
     <category>Awesome Games</category>
     <description>Original robot-themed browser games and daily puzzles: words, numbers, maps, logic and arcade. Free to play with no sign-up or adverts; some games have an optional paid ranked mode for adults. Source: https://finnstergram.com/games/?from=site-bcanfly</description>
     <comments>https://buttercannfly.github.io/awesome/games/#finnbots-games</comments>
-  </item>
-  <item>
-    <title>Play Dle Games</title>
-    <link>https://playdlegames.com/krillion-unlimited</link>
-    <guid isPermaLink="false">awesome-games:play-dle-games</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Free no-login browser puzzle hub featuring Krillion Unlimited, Spotle Movie, Dcdle, and instant-play daily games with spoiler-free friend challenge links. Source: https://playdlegames.com/krillion-unlimited</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#play-dle-games</comments>
   </item>
 </channel>
 </rss>

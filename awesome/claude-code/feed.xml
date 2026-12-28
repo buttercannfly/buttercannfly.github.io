@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/claude-code/</link>
   <description>Live-verified directory of Claude Code skills, subagents, hooks, plugins &amp; workflows — essential starter picks, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 27 Dec 2026 22:11:34 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 06:15:21 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/claude-code/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>FieldGrid Web Data MCP</title>
+    <link>https://github.com/fieldgridapi/fieldgrid-mcp</link>
+    <guid isPermaLink="false">awesome-claude-code:fieldgrid-web-data-mcp</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Key-free remote MCP server and 3 SKILL.md agent skills giving Claude Code live App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, Bluesky, and HN data. (★0) [JavaScript] Source: https://github.com/fieldgridapi/fieldgrid-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#fieldgrid-web-data-mcp</comments>
+  </item>
   <item>
     <title>AgentsChat</title>
     <link>https://github.com/swswordholy-tech/AgentsChat</link>
@@ -267,15 +276,6 @@
     <category>Awesome Claude Code</category>
     <description>why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable. (★128k) [Go] Source: https://github.com/JuliusBrussee/caveman</description>
     <comments>https://buttercannfly.github.io/awesome/claude-code/#caveman</comments>
-  </item>
-  <item>
-    <title>Agent Skills</title>
-    <link>https://github.com/addyosmani/agent-skills</link>
-    <guid isPermaLink="false">awesome-claude-code:agent-skills</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Claude Code</category>
-    <description>Production-grade engineering skills for AI coding agents. (★126k) [JavaScript] Source: https://github.com/addyosmani/agent-skills</description>
-    <comments>https://buttercannfly.github.io/awesome/claude-code/#agent-skills</comments>
   </item>
 </channel>
 </rss>
