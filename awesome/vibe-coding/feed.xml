@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/vibe-coding/</link>
   <description>Live-verified directory of AI coding agents, app builders, IDE workflows &amp; vibe-coding templates — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 28 Dec 2026 07:38:47 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 16:41:49 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/vibe-coding/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>Beautyface</title>
@@ -121,17 +121,8 @@
     <guid isPermaLink="false">awesome-vibe-coding:opencode</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome Vibe Coding</category>
-    <description>Open-source terminal-native AI coding agent with LSP support, multi-provider models, and fast interactive editing. (★235k) [Rust] Source: https://github.com/anomalyco/opencode</description>
+    <description>Open-source terminal-native AI coding agent with LSP support, multi-provider models, and fast interactive editing. (★237k) [Rust] Source: https://github.com/anomalyco/opencode</description>
     <comments>https://buttercannfly.github.io/awesome/vibe-coding/#opencode</comments>
-  </item>
-  <item>
-    <title>Open Design</title>
-    <link>https://github.com/nexu-io/open-design</link>
-    <guid isPermaLink="false">awesome-vibe-coding:open-design</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Vibe Coding</category>
-    <description>The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work,... (★113k) [TypeScript] Source: https://github.com/nexu-io/open-design</description>
-    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#open-design</comments>
   </item>
   <item>
     <title>t3code</title>
@@ -139,8 +130,17 @@
     <guid isPermaLink="false">awesome-vibe-coding:t3code</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome Vibe Coding</category>
-    <description>The best way to control Claude Code, Codex and more from any computer or phone (★107k) [TypeScript] Source: https://github.com/pingdotgg/t3code</description>
+    <description>The best way to control Claude Code, Codex and more from any computer or phone (★115k) [TypeScript] Source: https://github.com/pingdotgg/t3code</description>
     <comments>https://buttercannfly.github.io/awesome/vibe-coding/#t3code</comments>
+  </item>
+  <item>
+    <title>Open Design</title>
+    <link>https://github.com/nexu-io/open-design</link>
+    <guid isPermaLink="false">awesome-vibe-coding:open-design</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Vibe Coding</category>
+    <description>The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work,... (★114k) [TypeScript] Source: https://github.com/nexu-io/open-design</description>
+    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#open-design</comments>
   </item>
   <item>
     <title>Understand Anything</title>
@@ -148,7 +148,7 @@
     <guid isPermaLink="false">awesome-vibe-coding:understand-anything</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome Vibe Coding</category>
-    <description>Graphs that teach &gt; graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more. (★97.2k) [TypeScript] Source: https://github.com/KnowifyLab/Understand-Anything</description>
+    <description>Graphs that teach &gt; graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more. (★98k) [TypeScript] Source: https://github.com/KnowifyLab/Understand-Anything</description>
     <comments>https://buttercannfly.github.io/awesome/vibe-coding/#understand-anything</comments>
   </item>
   <item>
@@ -157,7 +157,7 @@
     <guid isPermaLink="false">awesome-vibe-coding:claude-code-best-practice</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome Vibe Coding</category>
-    <description>from vibe coding to agentic engineering - practice makes claude perfect (★74.6k) [HTML] Source: https://github.com/shanraisshan/claude-code-best-practice</description>
+    <description>from vibe coding to agentic engineering - practice makes claude perfect (★76.6k) [HTML] Source: https://github.com/shanraisshan/claude-code-best-practice</description>
     <comments>https://buttercannfly.github.io/awesome/vibe-coding/#claude-code-best-practice</comments>
   </item>
   <item>
@@ -166,17 +166,8 @@
     <guid isPermaLink="false">awesome-vibe-coding:cline</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome Vibe Coding</category>
-    <description>Autonomous coding agent right in your IDE capable of creating/editing files, running commands, and using MCP tools. (★72.3k) [TypeScript] Source: https://github.com/cline/cline</description>
+    <description>Autonomous coding agent right in your IDE capable of creating/editing files, running commands, and using MCP tools. (★72.4k) [TypeScript] Source: https://github.com/cline/cline</description>
     <comments>https://buttercannfly.github.io/awesome/vibe-coding/#cline</comments>
-  </item>
-  <item>
-    <title>context7</title>
-    <link>https://github.com/upstash/context7</link>
-    <guid isPermaLink="false">awesome-vibe-coding:context7</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Vibe Coding</category>
-    <description>Context7 Platform -- Up-to-date docs for AI agents (★66.8k) [TypeScript] Source: https://github.com/upstash/context7</description>
-    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#context7</comments>
   </item>
   <item>
     <title>cleanyourtv</title>
@@ -184,8 +175,17 @@
     <guid isPermaLink="false">awesome-vibe-coding:cleanyourtv</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome Vibe Coding</category>
-    <description>Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home. (★65.8k) [Python] Source: https://github.com/Gathin23/cleanyourtv</description>
+    <description>Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home. (★67.2k) [Python] Source: https://github.com/Gathin23/cleanyourtv</description>
     <comments>https://buttercannfly.github.io/awesome/vibe-coding/#cleanyourtv</comments>
+  </item>
+  <item>
+    <title>context7</title>
+    <link>https://github.com/upstash/context7</link>
+    <guid isPermaLink="false">awesome-vibe-coding:context7</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Vibe Coding</category>
+    <description>Context7 Platform -- Up-to-date docs for AI agents (★67.1k) [TypeScript] Source: https://github.com/upstash/context7</description>
+    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#context7</comments>
   </item>
   <item>
     <title>Oh My Claudecode</title>
@@ -193,7 +193,7 @@
     <guid isPermaLink="false">awesome-vibe-coding:oh-my-claudecode</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome Vibe Coding</category>
-    <description>Teams-first Multi-agent orchestration for Claude Code (★41.4k) [TypeScript] Source: https://github.com/Yeachan-Heo/oh-my-claudecode</description>
+    <description>Teams-first Multi-agent orchestration for Claude Code (★41.5k) [JavaScript] Source: https://github.com/Yeachan-Heo/oh-my-claudecode</description>
     <comments>https://buttercannfly.github.io/awesome/vibe-coding/#oh-my-claudecode</comments>
   </item>
   <item>
@@ -202,7 +202,7 @@
     <guid isPermaLink="false">awesome-vibe-coding:frontend-slides</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome Vibe Coding</category>
-    <description>Create beautiful slides on the web using a coding agent&#39;s frontend skills (★34.9k) [JavaScript] Source: https://github.com/zarazhangrui/frontend-slides</description>
+    <description>Create beautiful slides on the web using a coding agent&#39;s frontend skills (★35.2k) [JavaScript] Source: https://github.com/zarazhangrui/frontend-slides</description>
     <comments>https://buttercannfly.github.io/awesome/vibe-coding/#frontend-slides</comments>
   </item>
   <item>
@@ -211,7 +211,7 @@
     <guid isPermaLink="false">awesome-vibe-coding:gdevelop</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome Vibe Coding</category>
-    <description>Open-source, cross-platform 2D/3D/multiplayer game engine designed for everyone. (★30.3k) [JavaScript] Source: https://github.com/4ian/GDevelop</description>
+    <description>Open-source, cross-platform 2D/3D/multiplayer game engine designed for everyone. (★30.7k) [JavaScript] Source: https://github.com/4ian/GDevelop</description>
     <comments>https://buttercannfly.github.io/awesome/vibe-coding/#gdevelop</comments>
   </item>
   <item>
@@ -220,7 +220,7 @@
     <guid isPermaLink="false">awesome-vibe-coding:onlook</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome Vibe Coding</category>
-    <description>The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World&#39;s best, top-most agent recommended #1 Developer tool for Designers and Visual... (★28.4k) [TypeScript] Source: https://github.com/onlook-dev/onlook</description>
+    <description>The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World&#39;s best, top-most agent recommended #1 Developer tool for Designers and Visual... (★28.8k) [TypeScript] Source: https://github.com/onlook-dev/onlook</description>
     <comments>https://buttercannfly.github.io/awesome/vibe-coding/#onlook</comments>
   </item>
   <item>
@@ -229,7 +229,7 @@
     <guid isPermaLink="false">awesome-vibe-coding:nocobase</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome Vibe Coding</category>
-    <description>NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the foundation and governance, and people make the decisions. (★25.3k) [TypeScript] Source: https://github.com/nocobase/nocobase</description>
+    <description>NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the foundation and governance, and people make the decisions. (★25.4k) [TypeScript] Source: https://github.com/nocobase/nocobase</description>
     <comments>https://buttercannfly.github.io/awesome/vibe-coding/#nocobase</comments>
   </item>
   <item>
@@ -238,7 +238,7 @@
     <guid isPermaLink="false">awesome-vibe-coding:khazix-skills</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome Vibe Coding</category>
-    <description>数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents (★24.4k) [Python] Source: https://github.com/KKKKhazix/khazix-skills</description>
+    <description>数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents (★24.9k) [Python] Source: https://github.com/KKKKhazix/khazix-skills</description>
     <comments>https://buttercannfly.github.io/awesome/vibe-coding/#khazix-skills</comments>
   </item>
   <item>
@@ -256,7 +256,7 @@
     <guid isPermaLink="false">awesome-vibe-coding:ai-guide</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome Vibe Coding</category>
-    <description>程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Prompt 提示词大全、AI 知识百科（Agent Skills / RAG / MCP / A2A）、AI 编程教程（Harness Engineering）、AI 工具用法（Cursor / Claude... (★23.1k) [JavaScript] Source: https://github.com/liyupi/ai-guide</description>
+    <description>程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Prompt 提示词大全、AI 知识百科（Agent Skills / RAG / MCP / A2A）、AI 编程教程（Harness Engineering）、AI 工具用法（Cursor / Claude... (★23.3k) [JavaScript] Source: https://github.com/liyupi/ai-guide</description>
     <comments>https://buttercannfly.github.io/awesome/vibe-coding/#ai-guide</comments>
   </item>
   <item>
@@ -265,7 +265,7 @@
     <guid isPermaLink="false">awesome-vibe-coding:easy-vibe</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome Vibe Coding</category>
-    <description>Vibe Coding 101｜Your First Course For AI Product Builders. (★20.7k) [JavaScript] Source: https://github.com/datawhalechina/easy-vibe</description>
+    <description>Vibe Coding 101｜Your First Course For AI Product Builders. (★20.8k) [JavaScript] Source: https://github.com/datawhalechina/easy-vibe</description>
     <comments>https://buttercannfly.github.io/awesome/vibe-coding/#easy-vibe</comments>
   </item>
   <item>

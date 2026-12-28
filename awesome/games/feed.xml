@@ -5,8 +5,35 @@
   <link>https://buttercannfly.github.io/awesome/games/</link>
   <description>Live-verified directory of open-source browser games, HTML5 puzzles, indie builds &amp; game engines — dead-link-free, searchable web UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 28 Dec 2026 07:38:47 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 16:41:49 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/games/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>WindPark</title>
+    <link>https://windparksim.com/</link>
+    <guid isPermaLink="false">awesome-games:windpark</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Windows 10/11 standalone deep-technical simulation game of a utility-scale wind power plant. (★0) [C#] Source: https://windparksim.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#windpark</comments>
+  </item>
+  <item>
+    <title>Blackhead Removal Game</title>
+    <link>https://playblackheadremovalgame.com/</link>
+    <guid isPermaLink="false">awesome-games:blackhead-removal-game</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Cartoon arcade game in the browser: clear a nose in 60 seconds with a needle, tweezers, hot towel and suction. A daily challenge gives everyone the same nose to compare scores. No blood, no sign-up, works on phones. Source: https://playblackheadremovalgame.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#blackhead-removal-game</comments>
+  </item>
+  <item>
+    <title>Block Puzzle Torture Jelly</title>
+    <link>https://blockpuzzletorturejelly.com/</link>
+    <guid isPermaLink="false">awesome-games:block-puzzle-torture-jelly</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Browser puzzle about packing jelly blocks into a tray and choosing where to cut the one that does not fit. 30 solver-checked levels, free hints, no sign-up. Independent game inspired by Block Puzzle by Hyeomgyu. Source: https://blockpuzzletorturejelly.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#block-puzzle-torture-jelly</comments>
+  </item>
   <item>
     <title>Died Here: The Shifting Hall</title>
     <link>https://diedhere-ak6.pages.dev/play</link>
@@ -15,6 +42,24 @@
     <category>Awesome Games</category>
     <description>Cross a haunted hallway three times. A ghost repeats your last escape, but the gaps in the floor move. Try to collect a star on each pass using touch controls or a keyboard. Source: https://diedhere-ak6.pages.dev/play</description>
     <comments>https://buttercannfly.github.io/awesome/games/#died-here-the-shifting-hall</comments>
+  </item>
+  <item>
+    <title>Magestican Studios: Games for Kids by Age</title>
+    <link>https://magesticanstudios.com/games-for-kids.html</link>
+    <guid isPermaLink="false">awesome-games:magestican-studios-games-for-kids-by-age</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free browser games for kids, sorted by age: 3 to 5, 6 to 8 and 9 to 12. No ads, no sign-up, nothing to download. Made for my own family. Source: https://magesticanstudios.com/games-for-kids.html</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#magestican-studios-games-for-kids-by-age</comments>
+  </item>
+  <item>
+    <title>Pass the Fire: Chaharshanbe Suri</title>
+    <link>https://haftseentable.com/chaharshanbe-suri</link>
+    <guid isPermaLink="false">awesome-games:pass-the-fire-chaharshanbe-suri</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free browser game about the Persian fire-jumping night: write a worry, burn it, leap over the flames, then pass your fire to friends by link. Your fire changes as the chain grows. English and Persian, no sign-up. Source: https://haftseentable.com/chaharshanbe-suri</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#pass-the-fire-chaharshanbe-suri</comments>
   </item>
   <item>
     <title>3Pick2</title>
@@ -116,15 +161,6 @@
     <comments>https://buttercannfly.github.io/awesome/games/#sleep-till-7</comments>
   </item>
   <item>
-    <title>VIRO: Be the Outbreak</title>
-    <link>https://littledungeons.github.io/viro/</link>
-    <guid isPermaLink="false">awesome-games:viro-be-the-outbreak</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>3D swarm game in Rust and WebGPU: start with six infected and steer the crowd through a toy clay city before the cure is ready. The first city is free in the browser with no sign-up; the full game with five cities is a paid download. Source: https://littledungeons.github.io/viro/</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#viro-be-the-outbreak</comments>
-  </item>
-  <item>
     <title>Chainlet</title>
     <link>https://chainlet.online</link>
     <guid isPermaLink="false">awesome-games:chainlet</guid>
@@ -159,6 +195,15 @@
     <category>Awesome Games</category>
     <description>Free daily browser word puzzle: sort nine words into three connected groups of three, with hints, explanations, unlimited practice and interactive tutorials. No download or account required. Source: https://trionine.day/</description>
     <comments>https://buttercannfly.github.io/awesome/games/#trionine</comments>
+  </item>
+  <item>
+    <title>VIRO: Be the Outbreak</title>
+    <link>https://littledungeons.github.io/viro/</link>
+    <guid isPermaLink="false">awesome-games:viro-be-the-outbreak</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>3D swarm game in Rust and WebGPU: start with six infected and steer the crowd through a toy clay city before the cure is ready. The first city is free in the browser with no sign-up; the full game with five cities is a paid download. Source: https://littledungeons.github.io/viro/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#viro-be-the-outbreak</comments>
   </item>
   <item>
     <title>Ikar</title>
@@ -231,51 +276,6 @@
     <category>Awesome Games</category>
     <description>Isometric armed racing game with rockets, mines and power boxes: a long campaign, Battle Royale, Knockout and online rooms with friends or bots. Plays in the browser with no sign-up. Source: https://dustcircuit.designmaster.com.br/?utm_source=awesome-games&amp;utm_medium=referral&amp;utm_campaign=browser</description>
     <comments>https://buttercannfly.github.io/awesome/games/#dust-circuit</comments>
-  </item>
-  <item>
-    <title>Nabendu Games</title>
-    <link>https://www.nabendu.org/games</link>
-    <guid isPermaLink="false">awesome-games:nabendu-games</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Ten 3D browser games on one site, including a castle siege, air combat, rally racing and a zombie shooter. No install or sign-up to play. Source: https://www.nabendu.org/games</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#nabendu-games</comments>
-  </item>
-  <item>
-    <title>PlayFind</title>
-    <link>https://findasmallgametoplay.com/</link>
-    <guid isPermaLink="false">awesome-games:playfind</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Curated collection of free small browser games, playable instantly with no download or sign-up, grouped by categories such as puzzles, relaxing, mouse-only and touch-friendly games. Source: https://findasmallgametoplay.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#playfind</comments>
-  </item>
-  <item>
-    <title>ZoomyGames</title>
-    <link>https://zoomygames.com</link>
-    <guid isPermaLink="false">awesome-games:zoomygames</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>More than 70 original browser games made by one small team: 3D simulators, typing races, tycoons, driving, puzzles and escape rooms. They run on phones, Chromebooks and computers with no install or sign-up. Source: https://zoomygames.com</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#zoomygames</comments>
-  </item>
-  <item>
-    <title>Bopbop</title>
-    <link>https://www.bopbop.toys/</link>
-    <guid isPermaLink="false">awesome-games:bopbop</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>A collection of browser toys where players pop bubbles, scrub rugs and hatch chicks using taps or drags, with sound effects for each action. Source: https://www.bopbop.toys/</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#bopbop</comments>
-  </item>
-  <item>
-    <title>DleCentral Original Daily Games</title>
-    <link>https://dlecentral.com/play</link>
-    <guid isPermaLink="false">awesome-games:dlecentral-original-daily-games</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Collection of 14 original zero-login daily browser games including Telemoji Daily, Gumivoo, Numble, and ClueGrid Spies with UTC resets and local streak tracking. Source: https://dlecentral.com/play</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#dlecentral-original-daily-games</comments>
   </item>
 </channel>
 </rss>

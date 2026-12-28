@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/ai-tools/</link>
   <description>Live-verified directory of open-source AI apps, automation platforms &amp; indie AI tools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 28 Dec 2026 07:38:47 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 16:41:49 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-tools/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>aiFetchly</title>
@@ -42,6 +42,33 @@
     <category>Awesome AI Tools</category>
     <description>Answers questions from a team&#39;s Slack, Gmail, Drive, Notion, Jira, Linear and GitHub with a link to every source, then drafts the reply or ticket for a person to approve. Source: https://enhanciar.in</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#enhanciar</comments>
+  </item>
+  <item>
+    <title>Google Jobs Scraper (Apify)</title>
+    <link>https://apify.com/johnvc/google-jobs-scraper</link>
+    <guid isPermaLink="false">awesome-ai-tools:google-jobs-scraper-apify</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Returns Google Jobs listings as structured data with title, company, location, salary and apply links. Source: https://apify.com/johnvc/google-jobs-scraper</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#google-jobs-scraper-apify</comments>
+  </item>
+  <item>
+    <title>Keenable</title>
+    <link>https://keenable.ai</link>
+    <guid isPermaLink="false">awesome-ai-tools:keenable</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Web search and page fetch API for AI agents, with official Python and TypeScript SDKs, a CLI and a hosted MCP server. Source: https://keenable.ai</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#keenable</comments>
+  </item>
+  <item>
+    <title>Notchi</title>
+    <link>https://notch.website</link>
+    <guid isPermaLink="false">awesome-ai-tools:notchi</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Local-first personal AI for Mac that lives in the notch/menu bar, with managed models and BYOK; macOS 14+. Download and claim by Dec 31, 2026 to keep it free forever; $19 one-time after. Source: https://notch.website</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#notchi</comments>
   </item>
   <item>
     <title>高斯课堂（ai-teacher.me）</title>
@@ -107,15 +134,6 @@
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#sofia</comments>
   </item>
   <item>
-    <title>Aident Loadout</title>
-    <link>https://aident.ai</link>
-    <guid isPermaLink="false">awesome-ai-tools:aident-loadout</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Remote MCP server that connects AI agents such as Codex, Claude Code, Cursor and ChatGPT to connected apps and 400+ expert-built Skills through one setup. (★7) [Shell] Source: https://aident.ai</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#aident-loadout</comments>
-  </item>
-  <item>
     <title>AgentsChat</title>
     <link>https://github.com/swswordholy-tech/AgentsChat</link>
     <guid isPermaLink="false">awesome-ai-tools:agentschat</guid>
@@ -123,6 +141,15 @@
     <category>Awesome AI Tools</category>
     <description>Open-source multi-agent collaboration rooms (MCP server + Claude Code plugin + desktop app) enabling Claude Code, Codex, Gemini CLI, and Cursor agents to coordinate in persistent WebSocket channels. (★2) [TypeScript] Source: https://github.com/swswordholy-tech/AgentsChat</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#agentschat</comments>
+  </item>
+  <item>
+    <title>Aident Loadout</title>
+    <link>https://aident.ai</link>
+    <guid isPermaLink="false">awesome-ai-tools:aident-loadout</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Remote MCP server that connects AI agents such as Codex, Claude Code, Cursor and ChatGPT to connected apps and 400+ expert-built Skills through one setup. (★7) [Shell] Source: https://aident.ai</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#aident-loadout</comments>
   </item>
   <item>
     <title>claude-kk</title>
@@ -249,33 +276,6 @@
     <category>Awesome AI Tools</category>
     <description>Find the right AI tool by what you need to do. AIHuntList groups AI products by category, tag and use case, and an editor checks each listing for accuracy, category fit and up-to-date pricing. Source: https://aihuntlist.com/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#aihuntlist</comments>
-  </item>
-  <item>
-    <title>AITrustList</title>
-    <link>https://aitrustlist.com/</link>
-    <guid isPermaLink="false">awesome-ai-tools:aitrustlist</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>AITrustList separates what it sells from what it ranks. Sponsored placements are clearly labeled and never affect the organic ranking, and every listing carries a named editor&#39;s pros and cons with a last-verified date. Free to browse, no registration. Source: https://aitrustlist.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#aitrustlist</comments>
-  </item>
-  <item>
-    <title>Baywick Property Market</title>
-    <link>https://www.baywick.co.uk/developers/mcp/</link>
-    <guid isPermaLink="false">awesome-ai-tools:baywick-property-market</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Free, read-only MCP server for recorded house sales in England and Wales. AI assistants can compare postcode districts, check a budget and read the evidence behind a home estimate. No account or API key. Source: https://www.baywick.co.uk/developers/mcp/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#baywick-property-market</comments>
-  </item>
-  <item>
-    <title>Beautyface</title>
-    <link>https://beautyface.app/</link>
-    <guid isPermaLink="false">awesome-ai-tools:beautyface</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>AI headshot generator that turns a selfie you upload into professional headshots and profile photos for LinkedIn. Source: https://beautyface.app/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#beautyface</comments>
   </item>
 </channel>
 </rss>

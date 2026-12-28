@@ -5,8 +5,26 @@
   <link>https://buttercannfly.github.io/awesome/ai-devtools/</link>
   <description>Live-verified directory of CLI coding agents, local LLM runtimes, SDKs &amp; RAG devtools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 28 Dec 2026 07:38:47 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 16:41:49 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-devtools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Keenable CLI</title>
+    <link>https://github.com/keenableai/keenable-cli</link>
+    <guid isPermaLink="false">awesome-ai-devtools:keenable-cli</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Command-line client for Keenable web search: search the web, fetch pages as markdown, manage API keys and configure the Keenable MCP server in coding agents. (★14) [Rust] Source: https://github.com/keenableai/keenable-cli</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#keenable-cli</comments>
+  </item>
+  <item>
+    <title>FieldGrid MCP &amp; Agent Skills</title>
+    <link>https://fieldgrid-mcp.pages.dev</link>
+    <guid isPermaLink="false">awesome-ai-devtools:fieldgrid-mcp-agent-skills</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Key-free remote MCP server and 3 cross-agent skills providing 18 live public web data tools (App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, HN, Bluesky). (★0) [JavaScript] Source: https://fieldgrid-mcp.pages.dev</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#fieldgrid-mcp-agent-skills</comments>
+  </item>
   <item>
     <title>Sofia MCP</title>
     <link>https://github.com/badjilounes/sofia-mcp</link>
@@ -112,7 +130,7 @@
     <guid isPermaLink="false">awesome-ai-devtools:ai-panel</guid>
     <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome AI DevTools</category>
-    <description>MIT-licensed self-hosted AI API gateway in Go with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing. (★60) [Go] Source: https://github.com/ai-dashboad/ai-panel</description>
+    <description>MIT-licensed self-hosted AI API gateway in Go with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing. (★67) [Go] Source: https://github.com/ai-dashboad/ai-panel</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#ai-panel</comments>
   </item>
   <item>
@@ -139,7 +157,7 @@
     <guid isPermaLink="false">awesome-ai-devtools:health-vietnam</guid>
     <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome AI DevTools</category>
-    <description>Installable clinical and nutrition SKILL.md agent skills (npx skills add healthvietnam/healthvietnam.com), zero-auth Streamable HTTP Remote MCP with 12 read-only tools, 60 WHO Asia-Pacific calculators, and 52 quizzes. (★6) Source: https://github.com/healthvietnam/healthvietnam.com</description>
+    <description>Installable clinical and nutrition SKILL.md agent skills (npx skills add healthvietnam/healthvietnam.com), zero-auth Streamable HTTP Remote MCP with 12 read-only tools, 60 WHO Asia-Pacific calculators, and 52 quizzes. (★7) Source: https://github.com/healthvietnam/healthvietnam.com</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#health-vietnam</comments>
   </item>
   <item>
@@ -148,7 +166,7 @@
     <guid isPermaLink="false">awesome-ai-devtools:lamsa-agent</guid>
     <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome AI DevTools</category>
-    <description>Open-source Android mobile coding workspace and AI assistant with Plan (read-only analysis) and Build (local workspace edits with checkpoints) modes, BYOK multi-model support, MCP connectors, and Arabic RTL/English UI. (★1) [Kotlin] Source: https://github.com/atr7a/Lamsa</description>
+    <description>Open-source Android mobile coding workspace and AI assistant with Plan (read-only analysis) and Build (local workspace edits with checkpoints) modes, BYOK multi-model support, MCP connectors, and Arabic RTL/English UI. (★2) [Kotlin] Source: https://github.com/atr7a/Lamsa</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#lamsa-agent</comments>
   </item>
   <item>
@@ -184,7 +202,7 @@
     <guid isPermaLink="false">awesome-ai-devtools:rtk</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome AI DevTools</category>
-    <description>CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies (★90.6k) [Rust] Source: https://github.com/rtk-ai/rtk</description>
+    <description>CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies (★91.5k) [Rust] Source: https://github.com/rtk-ai/rtk</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#rtk</comments>
   </item>
   <item>
@@ -193,7 +211,7 @@
     <guid isPermaLink="false">awesome-ai-devtools:agentic-awesome-skills</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome AI DevTools</category>
-    <description>3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. (★53.2k) [Python] Source: https://github.com/sickn33/agentic-awesome-skills</description>
+    <description>3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. (★55.6k) [Python] Source: https://github.com/sickn33/agentic-awesome-skills</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#agentic-awesome-skills</comments>
   </item>
   <item>
@@ -220,7 +238,7 @@
     <guid isPermaLink="false">awesome-ai-devtools:medusa</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome AI DevTools</category>
-    <description>The world&#39;s most flexible commerce platform for agents and developers (★37.8k) [TypeScript] Source: https://github.com/medusajs/medusa</description>
+    <description>The world&#39;s most flexible commerce platform for agents and developers (★37.9k) [TypeScript] Source: https://github.com/medusajs/medusa</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#medusa</comments>
   </item>
   <item>
@@ -229,7 +247,7 @@
     <guid isPermaLink="false">awesome-ai-devtools:code-review-graph</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome AI DevTools</category>
-    <description>Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows. (★33.2k) [Python] Source: https://github.com/tirth8205/code-review-graph</description>
+    <description>Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows. (★33.3k) [Python] Source: https://github.com/tirth8205/code-review-graph</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#code-review-graph</comments>
   </item>
   <item>
@@ -238,7 +256,7 @@
     <guid isPermaLink="false">awesome-ai-devtools:serena</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome AI DevTools</category>
-    <description>A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent (★32.4k) [Python] Source: https://github.com/oraios/serena</description>
+    <description>A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent (★32.6k) [Python] Source: https://github.com/oraios/serena</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#serena</comments>
   </item>
   <item>
@@ -247,7 +265,7 @@
     <guid isPermaLink="false">awesome-ai-devtools:qwen-code</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome AI DevTools</category>
-    <description>Open-source AI coding agent for terminal, IDE, desktop, browser &amp; chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) &amp; SDK. (★31.5k) [TypeScript] Source: https://github.com/QwenLM/qwen-code</description>
+    <description>Open-source AI coding agent for terminal, IDE, desktop, browser &amp; chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) &amp; SDK. (★31.6k) [TypeScript] Source: https://github.com/QwenLM/qwen-code</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#qwen-code</comments>
   </item>
   <item>
@@ -258,24 +276,6 @@
     <category>Awesome AI DevTools</category>
     <description>Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent. (★28.4k) [TypeScript] Source: https://github.com/Kilo-Org/kilocode</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#kilocode</comments>
-  </item>
-  <item>
-    <title>phonebox</title>
-    <link>https://github.com/ersinkoc/phonebox</link>
-    <guid isPermaLink="false">awesome-ai-devtools:phonebox</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25... (★18.3k) [JavaScript] Source: https://github.com/ersinkoc/phonebox</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#phonebox</comments>
-  </item>
-  <item>
-    <title>Paradev</title>
-    <link>https://github.com/ParadevAI/Paradev</link>
-    <guid isPermaLink="false">awesome-ai-devtools:paradev</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Paradev is an open-source Codex App and Conductor alternative. Orchestrate an army coding agents in parallel with your own subscriptions. (★17.6k) [TypeScript] Source: https://github.com/ParadevAI/Paradev</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#paradev</comments>
   </item>
 </channel>
 </rss>

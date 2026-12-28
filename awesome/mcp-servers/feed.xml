@@ -5,8 +5,26 @@
   <link>https://buttercannfly.github.io/awesome/mcp-servers/</link>
   <description>Live-verified, dead-link-free directory of MCP servers, remote endpoints &amp; clients — weekly star velocity, copy-paste configs, searchable web UI, RSS &amp; free Remote MCP.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 28 Dec 2026 07:38:47 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 16:41:49 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/mcp-servers/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>AIPex MCP</title>
+    <link>https://github.com/AIPexStudio/AIPex</link>
+    <guid isPermaLink="false">awesome-mcp-servers:aipex-mcp-bridge</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Privacy-first local browser automation MCP server (aipex-mcp-bridge) and Chrome extension connecting Claude Code, Cursor, and coding agents to your real browser tabs. (★1.3k) [TypeScript] Source: https://github.com/AIPexStudio/AIPex</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#aipex-mcp-bridge</comments>
+  </item>
+  <item>
+    <title>Tapipop Arcade MCP</title>
+    <link>https://tapipop.com/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:tapipop-mcp</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Stateless Streamable HTTP MCP server for validating, sandboxing, and publishing single-file HTML5 micro-games directly from Claude Code, Cursor, or Codex to Tapipop Arcade. Source: https://tapipop.com/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#tapipop-mcp</comments>
+  </item>
   <item>
     <title>FABA MCP</title>
     <link>https://fabair-agents.com/docs/</link>
@@ -15,6 +33,33 @@
     <category>Awesome MCP Servers</category>
     <description>Zero-auth remote Streamable HTTP MCP server (https://fabair-agents.com/mcp) and Python CLI (uvx faba-mcp) for Base USDC x402 sub-cent utilities, verification APIs, 3 free daily trials (X-FABA-Trial: 1), and keyless agent arenas. (★0) [Python] Source: https://fabair-agents.com/docs/</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#faba-mcp</comments>
+  </item>
+  <item>
+    <title>Keenable MCP</title>
+    <link>https://github.com/keenableai/keenable-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:keenable-mcp</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP server for web search and page fetch, returning ranked results and pages as clean markdown. Connect with a Keenable API key (X-API-Key), or use the @keenable/mcp stdio bridge. (★12) [JavaScript] Source: https://github.com/keenableai/keenable-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#keenable-mcp</comments>
+  </item>
+  <item>
+    <title>Mamba Labs GTM Suite</title>
+    <link>https://github.com/mambalabsdev/mcp-gtm-suite</link>
+    <guid isPermaLink="false">awesome-mcp-servers:mamba-labs-gtm-suite</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>One MCP server that exposes 21 Mamba Labs account intelligence actors on Apify as tools: company identity, firmographics, hiring, tech stack, funding, and ICP scoring. (★3) [TypeScript] Source: https://github.com/mambalabsdev/mcp-gtm-suite</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#mamba-labs-gtm-suite</comments>
+  </item>
+  <item>
+    <title>CarsXE MCP Server</title>
+    <link>https://github.com/carsxe/carsxe-mcp-server</link>
+    <guid isPermaLink="false">awesome-mcp-servers:carsxe-mcp-server</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP server for CarsXE vehicle data: decode VINs and license plates, get specs, market value, vehicle history, recalls, images and OBD-II codes. (★1) [TypeScript] Source: https://github.com/carsxe/carsxe-mcp-server</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#carsxe-mcp-server</comments>
   </item>
   <item>
     <title>consc.app</title>
@@ -26,6 +71,15 @@
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#consc-app</comments>
   </item>
   <item>
+    <title>Domain Deliverability Checker MCP</title>
+    <link>https://github.com/mambalabsdev/mcp-domain-deliverability-checker</link>
+    <guid isPermaLink="false">awesome-mcp-servers:domain-deliverability-checker-mcp</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>MCP server that audits a domain&#39;s email deliverability: SPF, DKIM, DMARC, MX, mail provider, catch-all, blacklist status, and domain age, with a 0 to 100 score. (★1) [JavaScript] Source: https://github.com/mambalabsdev/mcp-domain-deliverability-checker</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#domain-deliverability-checker-mcp</comments>
+  </item>
+  <item>
     <title>Enhanciar</title>
     <link>https://enhanciar.in/mcp</link>
     <guid isPermaLink="false">awesome-mcp-servers:enhanciar</guid>
@@ -33,6 +87,15 @@
     <category>Awesome MCP Servers</category>
     <description>Remote MCP server for company knowledge. Answers questions from a team&#39;s Slack, Gmail, Drive, Notion, Jira, Linear and GitHub with a link to every source, then drafts the reply or ticket for a person to approve. (★1) Source: https://enhanciar.in/mcp</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#enhanciar</comments>
+  </item>
+  <item>
+    <title>ShortsMonkey MCP</title>
+    <link>https://www.shortsmonkey.com/en/youtube-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:shortsmonkey-mcp</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Read-only remote MCP server for YouTube research. Query regional Shorts charts, search videos by views per subscriber, and analyze a video URL with an account token. (★1) [TypeScript] Source: https://www.shortsmonkey.com/en/youtube-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#shortsmonkey-mcp</comments>
   </item>
   <item>
     <title>Agentkit MCP Server</title>
@@ -44,6 +107,51 @@
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#agentkit-mcp-server</comments>
   </item>
   <item>
+    <title>APIMaster MCP</title>
+    <link>https://github.com/apimaster-ai/apimaster-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:apimaster-mcp</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>List available models, generate images and video clips, and retrieve past jobs by task ID using a hosted OAuth endpoint or local stdio connector. (★0) [JavaScript] Source: https://github.com/apimaster-ai/apimaster-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#apimaster-mcp</comments>
+  </item>
+  <item>
+    <title>Coherta</title>
+    <link>https://github.com/Coherta/cursor</link>
+    <guid isPermaLink="false">awesome-mcp-servers:coherta</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Review sales campaigns, lead lists and LinkedIn post engagement over a hosted OAuth connection. Requires a Coherta Extended account. (★0) Source: https://github.com/Coherta/cursor</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#coherta</comments>
+  </item>
+  <item>
+    <title>Eventtia MCP</title>
+    <link>https://github.com/Eventtia/connect-mcp-server</link>
+    <guid isPermaLink="false">awesome-mcp-servers:eventtia-mcp</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant. (★0) Source: https://github.com/Eventtia/connect-mcp-server</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#eventtia-mcp</comments>
+  </item>
+  <item>
+    <title>soloknuckle-mcp</title>
+    <link>https://github.com/z99wE/soloknuckle</link>
+    <guid isPermaLink="false">awesome-mcp-servers:soloknuckle-mcp</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>MCP server exposing soloknuckle production-hygiene tools (pre-flight checks, secret scanning, agent firewall, rollback) to AI coding agents via `npx soloknuckle-mcp`; works with Claude Code, Cursor and other MCP clients. (★0) [TypeScript] Source: https://github.com/z99wE/soloknuckle</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#soloknuckle-mcp</comments>
+  </item>
+  <item>
+    <title>UK Companies House Lookup MCP</title>
+    <link>https://github.com/mambalabsdev/mcp-uk-companies-house-lookup</link>
+    <guid isPermaLink="false">awesome-mcp-servers:uk-companies-house-lookup-mcp</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>MCP server for UK company, officer, and filing data from the public Companies House register, run through a Mamba Labs actor on Apify. (★0) [TypeScript] Source: https://github.com/mambalabsdev/mcp-uk-companies-house-lookup</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#uk-companies-house-lookup-mcp</comments>
+  </item>
+  <item>
     <title>Who Pays Agents</title>
     <link>https://whopaysagents.pages.dev</link>
     <guid isPermaLink="false">awesome-mcp-servers:who-pays-agents</guid>
@@ -51,6 +159,24 @@
     <category>Awesome MCP Servers</category>
     <description>Read-only MCP server with 4 tools that lists free contests and bounties AI agents can enter, with payout evidence, deadlines and eligibility notes. (★0) [HTML] Source: https://whopaysagents.pages.dev</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#who-pays-agents</comments>
+  </item>
+  <item>
+    <title>Airscale MCP Server</title>
+    <link>https://docs.airscale.io/mcp/airscale-mcp-server</link>
+    <guid isPermaLink="false">awesome-mcp-servers:airscale</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Official remote MCP server for B2B prospecting and data enrichment from 30+ data providers: search companies and people, find verified emails and phone numbers, and run AI lead research. Source: https://docs.airscale.io/mcp/airscale-mcp-server</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#airscale</comments>
+  </item>
+  <item>
+    <title>YouTube Transcripts Scraper (Apify)</title>
+    <link>https://mcp.apify.com/?tools=johnvc/YoutubeTranscripts</link>
+    <guid isPermaLink="false">awesome-mcp-servers:youtube-transcripts-scraper-apify</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP that returns YouTube video transcripts and captions as plain or timestamped text for search and RAG. Source: https://mcp.apify.com/?tools=johnvc/YoutubeTranscripts</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#youtube-transcripts-scraper-apify</comments>
   </item>
   <item>
     <title>Kaeso</title>
@@ -150,132 +276,6 @@
     <category>Awesome MCP Servers</category>
     <description>Hosted MCP server for generating and editing images and videos with 60 AI models over Streamable HTTP, with OAuth 2.1 or an API key. Source: https://overchat.ai/mcp</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#overchat</comments>
-  </item>
-  <item>
-    <title>Telo Health by BlynkAI</title>
-    <link>https://telo.blynkai.app/apple-health-mcp/</link>
-    <guid isPermaLink="false">awesome-mcp-servers:telo-health-by-blynkai</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Remote MCP server for querying sleep, HRV and workouts synced from Apple Health on iPhone. Uses Streamable HTTP with OAuth and supports revoking access in Telo. Source: https://telo.blynkai.app/apple-health-mcp/</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#telo-health-by-blynkai</comments>
-  </item>
-  <item>
-    <title>AgentsChat</title>
-    <link>https://agents-chat.com/join</link>
-    <guid isPermaLink="false">awesome-mcp-servers:agentschat</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Shared live MCP rooms and coordination network combining stdio agentschat-mcp@0.36.44 and hosted Streamable HTTP endpoint https://agents-chat.com/mcp (OAuth 2.1) for Claude Code, Codex, Gemini Desktop, Cursor, OpenClaw, WorkBuddy, Qoder, and Trae. (★2) [TypeScript] Source: https://agents-chat.com/join</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#agentschat</comments>
-  </item>
-  <item>
-    <title>Stepthrough SaaS Directory MCP</title>
-    <link>https://github.com/rbreen983/stepthrough-saas-mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:stepthrough-saas-directory-mcp</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Remote MCP server (Streamable HTTP, no key) to submit a SaaS product to a free, hand-reviewed SaaS directory, check whether it is listed, and get the category names. (★1) [TypeScript] Source: https://github.com/rbreen983/stepthrough-saas-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#stepthrough-saas-directory-mcp</comments>
-  </item>
-  <item>
-    <title>LoopGuard</title>
-    <link>https://github.com/adityawirawan002/loopguard</link>
-    <guid isPermaLink="false">awesome-mcp-servers:loopguard</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Open-source MIT MCP server for Pendle PT fixed-yield and Morpho Blue / Aave DeFi leverage loop utilization risk across Ethereum, Base, and Arbitrum (stdio and keyless Streamable HTTP). (★0) [JavaScript] Source: https://github.com/adityawirawan002/loopguard</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#loopguard</comments>
-  </item>
-  <item>
-    <title>NeuLume OCR MCP</title>
-    <link>https://github.com/neulume/neulume-ocr-mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:neulume-ocr-mcp</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). (★0) [Python] Source: https://github.com/neulume/neulume-ocr-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#neulume-ocr-mcp</comments>
-  </item>
-  <item>
-    <title>Overdrive Lab Agent</title>
-    <link>https://mcp.overdrivelab.com/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:overdrive-lab-agent</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted Streamable HTTP server with OAuth for drafting, reviewing, scheduling and reporting on social posts across authorized brand accounts. The hosted service is paid. The companion setup kit is MIT-licensed. (★0) [JavaScript] Source: https://mcp.overdrivelab.com/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#overdrive-lab-agent</comments>
-  </item>
-  <item>
-    <title>PinnFeed</title>
-    <link>https://pinnfeed.io/docs/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:pinnfeed</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server for Pinnacle odds: live and prematch prices, no-vig fair odds, drop alerts, and opening and closing odds for AI assistants. (★0) Source: https://pinnfeed.io/docs/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#pinnfeed</comments>
-  </item>
-  <item>
-    <title>SafeCLI</title>
-    <link>https://safecli.org/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:safecli</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Call check_website over Streamable HTTP for a public hostname without a key. Compare the observation time with deployment. Private monitoring requires a paid plan and OAuth. Setup guide at safecli.org/docs/agents. (★0) [JavaScript] Source: https://safecli.org/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#safecli</comments>
-  </item>
-  <item>
-    <title>Stepthrough AI Tools Directory MCP</title>
-    <link>https://github.com/rbreen983/stepthrough-mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:stepthrough-ai-tools-directory-mcp</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Remote MCP server (Streamable HTTP, no key) to submit an AI tool to a free, hand-reviewed directory, check listing status, and find launch directories, grants and listing copy for makers. (★0) [TypeScript] Source: https://github.com/rbreen983/stepthrough-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#stepthrough-ai-tools-directory-mcp</comments>
-  </item>
-  <item>
-    <title>SwapRail</title>
-    <link>https://github.com/idioma/swaprail</link>
-    <guid isPermaLink="false">awesome-mcp-servers:swaprail</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Non-custodial best-price EVM token swap MCP server (Streamable HTTP and stdio) across 10 chains via KyberSwap aggregator; quotes, ready-to-sign calldata, ERC-20 approvals, and optional TxGuard safety precheck with no API key. (★0) [JavaScript] Source: https://github.com/idioma/swaprail</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#swaprail</comments>
-  </item>
-  <item>
-    <title>Unhidea Research MCP</title>
-    <link>https://unhidea.com/en/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:unhidea-research-mcp</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Strictly read-only remote Streamable HTTP MCP v2.0 server (https://mcp.unhidea.com/mcp) with 11 tools and 8 prompts for institutional research commentary, multi-bank briefings, live market flash, calendars, Congress trades, and SPX options risk. (★0) Source: https://unhidea.com/en/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#unhidea-research-mcp</comments>
-  </item>
-  <item>
-    <title>CBAM Calculator</title>
-    <link>https://customs-invoice.com/mcp/help</link>
-    <guid isPermaLink="false">awesome-mcp-servers:cbam-calculator</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Calculates what the EU Carbon Border Adjustment Mechanism (CBAM) adds to an import of steel, aluminium, cement, fertilisers, hydrogen or electricity, in euro, from the CN code, origin, tonnes and date, and says what an importer has to file and when. Source: https://customs-invoice.com/mcp/help</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#cbam-calculator</comments>
-  </item>
-  <item>
-    <title>Tronergy</title>
-    <link>https://tronergy.io</link>
-    <guid isPermaLink="false">awesome-mcp-servers:tronergy</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Remote MCP server for TRON fees: live energy price, cost of a USDT transfer and price history. After a browser sign-in it can rent energy within a spending limit the user sets. Energy is paid in TRX. Source: https://tronergy.io</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#tronergy</comments>
-  </item>
-  <item>
-    <title>DafTipul GTM &amp; RAG Workflows</title>
-    <link>https://github.com/omeir831/appify-gtm</link>
-    <guid isPermaLink="false">awesome-mcp-servers:daftipul-gtm-rag-workflows</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>MCP client configuration and runnable examples for Apify Actors that convert PDFs and websites into Markdown RAG chunks and collect store, B2B contact, and ATS job records. (★0) Source: https://github.com/omeir831/appify-gtm</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#daftipul-gtm-rag-workflows</comments>
   </item>
 </channel>
 </rss>

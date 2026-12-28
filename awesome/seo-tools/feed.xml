@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/seo-tools/</link>
   <description>Live-verified directory of open-source SEO, GEO/AI-search (llms.txt), analytics &amp; technical audit tools — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 28 Dec 2026 07:38:47 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 16:41:49 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/seo-tools/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>GSC PAP</title>
@@ -139,8 +139,17 @@
     <guid isPermaLink="false">awesome-seo-tools:claude-seo</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome SEO Tools</category>
-    <description>Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce,... (★36.3k) [Python] Source: https://github.com/AgriciDaniel/claude-seo</description>
+    <description>Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce,... (★37.1k) [Python] Source: https://github.com/AgriciDaniel/claude-seo</description>
     <comments>https://buttercannfly.github.io/awesome/seo-tools/#claude-seo</comments>
+  </item>
+  <item>
+    <title>Open Seo</title>
+    <link>https://github.com/every-app/open-seo</link>
+    <guid isPermaLink="false">awesome-seo-tools:open-seo</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SEO Tools</category>
+    <description>Open source alternative to Semrush and Ahrefs (★31.6k) [TypeScript] Source: https://github.com/every-app/open-seo</description>
+    <comments>https://buttercannfly.github.io/awesome/seo-tools/#open-seo</comments>
   </item>
   <item>
     <title>Google Lighthouse</title>
@@ -150,15 +159,6 @@
     <category>Awesome SEO Tools</category>
     <description>Automated auditing tool for web page performance, accessibility, best practices, and technical SEO checks. (★31.4k) [JavaScript] Source: https://github.com/GoogleChrome/lighthouse</description>
     <comments>https://buttercannfly.github.io/awesome/seo-tools/#google-lighthouse</comments>
-  </item>
-  <item>
-    <title>Open Seo</title>
-    <link>https://github.com/every-app/open-seo</link>
-    <guid isPermaLink="false">awesome-seo-tools:open-seo</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SEO Tools</category>
-    <description>Open source alternative to Semrush and Ahrefs (★31.1k) [TypeScript] Source: https://github.com/every-app/open-seo</description>
-    <comments>https://buttercannfly.github.io/awesome/seo-tools/#open-seo</comments>
   </item>
   <item>
     <title>HEAD</title>
@@ -175,7 +175,7 @@
     <guid isPermaLink="false">awesome-seo-tools:open-seo-mcp-claude-skills</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome SEO Tools</category>
-    <description>Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector. (★13.1k) [Shell] Source: https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills</description>
+    <description>Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector. (★13.2k) [Shell] Source: https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills</description>
     <comments>https://buttercannfly.github.io/awesome/seo-tools/#open-seo-mcp-claude-skills</comments>
   </item>
   <item>
@@ -193,7 +193,7 @@
     <guid isPermaLink="false">awesome-seo-tools:marketing-engineering-skills</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome SEO Tools</category>
-    <description>Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai (Google Ads, Meta Ads, SEO, AI visibility) + the Ryze Google Ads MCP / Meta Ads MCP: claude mcp add ryze --transport http... (★10.1k) Source: https://github.com/Ryze-AI-Adgent/marketing-engineering-skills</description>
+    <description>Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai (Google Ads, Meta Ads, SEO, AI visibility) + the Ryze Google Ads MCP / Meta Ads MCP: claude mcp add ryze --transport http... (★10.2k) [JavaScript] Source: https://github.com/Ryze-AI-Adgent/marketing-engineering-skills</description>
     <comments>https://buttercannfly.github.io/awesome/seo-tools/#marketing-engineering-skills</comments>
   </item>
   <item>
@@ -202,7 +202,7 @@
     <guid isPermaLink="false">awesome-seo-tools:google-ads-meta-ads-mcp</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome SEO Tools</category>
-    <description>Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + Google Analytics MCP (GA4) + Search Console in one hosted remote MCP for Claude, ChatGPT, Cursor &amp; n8n: OAuth login, no API keys, approval-gated writes, 7-day... (★9.8k) Source: https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp</description>
+    <description>Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + Google Analytics MCP (GA4) + Search Console in one hosted remote MCP for Claude, ChatGPT, Cursor &amp; n8n: OAuth login, no API keys, approval-gated writes, 7-day... (★9.9k) Source: https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp</description>
     <comments>https://buttercannfly.github.io/awesome/seo-tools/#google-ads-meta-ads-mcp</comments>
   </item>
   <item>
@@ -211,7 +211,7 @@
     <guid isPermaLink="false">awesome-seo-tools:next-seo</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome SEO Tools</category>
-    <description>Next SEO is a plug in that makes managing your SEO easier in Next.js projects. (★8.5k) [TypeScript] Source: https://github.com/garmeeh/next-seo</description>
+    <description>Next SEO is a plug in that makes managing your SEO easier in Next.js projects. (★8.6k) [TypeScript] Source: https://github.com/garmeeh/next-seo</description>
     <comments>https://buttercannfly.github.io/awesome/seo-tools/#next-seo</comments>
   </item>
   <item>
@@ -238,7 +238,7 @@
     <guid isPermaLink="false">awesome-seo-tools:next-enterprise</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome SEO Tools</category>
-    <description>An enterprise-grade Next.js boilerplate for high-performance, maintainable apps. Packed with features like Tailwind CSS, TypeScript, ESLint, Prettier, testing tools, and more to accelerate your development. (★7.5k) [TypeScript] Source: https://github.com/Blazity/next-enterprise</description>
+    <description>An enterprise-grade Next.js boilerplate for high-performance, maintainable apps. Packed with features like Tailwind CSS, TypeScript, ESLint, Prettier, testing tools, and more to accelerate your development. (★7.5k) [JavaScript] Source: https://github.com/Blazity/next-enterprise</description>
     <comments>https://buttercannfly.github.io/awesome/seo-tools/#next-enterprise</comments>
   </item>
   <item>
@@ -247,7 +247,7 @@
     <guid isPermaLink="false">awesome-seo-tools:publii</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome SEO Tools</category>
-    <description>The most intuitive Static Site CMS designed for SEO-optimized and privacy-focused websites. (★7.4k) [HTML] Source: https://github.com/GetPublii/Publii</description>
+    <description>The most intuitive Static Site CMS designed for SEO-optimized and privacy-focused websites. (★7.5k) [HTML] Source: https://github.com/GetPublii/Publii</description>
     <comments>https://buttercannfly.github.io/awesome/seo-tools/#publii</comments>
   </item>
   <item>
@@ -265,7 +265,7 @@
     <guid isPermaLink="false">awesome-seo-tools:youtube-automation-agent</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome SEO Tools</category>
-    <description>Open-source, self-hosted AI agent that runs a YouTube channel end to end: researches topics, writes scripts, generates narration, visuals and video, optimizes SEO, and publishes after your approval, then learns from... (★5.7k) [JavaScript] Source: https://github.com/darkzOGx/youtube-automation-agent</description>
+    <description>Open-source, self-hosted AI agent that runs a YouTube channel end to end: researches topics, writes scripts, generates narration, visuals and video, optimizes SEO, and publishes after your approval, then learns from... (★5.9k) [JavaScript] Source: https://github.com/darkzOGx/youtube-automation-agent</description>
     <comments>https://buttercannfly.github.io/awesome/seo-tools/#youtube-automation-agent</comments>
   </item>
   <item>

@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/ai-skills/</link>
   <description>Live-verified directory of cross-platform SKILL.md agent skills for Claude Code, Codex, Cursor &amp; Copilot — weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 28 Dec 2026 07:38:47 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 16:41:49 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-skills/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>FieldGrid Web Data Agent Skills</title>
@@ -94,7 +94,7 @@
     <guid isPermaLink="false">awesome-ai-skills:orkasvideostudio-composition-design-review</guid>
     <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome AI Skills</category>
-    <description>An OrkasVideoStudio agent skill for reviewing video drafts and previews. Inspect the snapshot frame index, open flagged frames at full size and return actionable repair notes. (★740) [TypeScript] Source: https://github.com/Orkas-AI/Orkas-VideoStudio/tree/main/packages/skills/composition-design-review</description>
+    <description>An OrkasVideoStudio agent skill for reviewing video drafts and previews. Inspect the snapshot frame index, open flagged frames at full size and return actionable repair notes. (★854) [TypeScript] Source: https://github.com/Orkas-AI/Orkas-VideoStudio/tree/main/packages/skills/composition-design-review</description>
     <comments>https://buttercannfly.github.io/awesome/ai-skills/#orkasvideostudio-composition-design-review</comments>
   </item>
   <item>
@@ -103,7 +103,7 @@
     <guid isPermaLink="false">awesome-ai-skills:bereach-linkedin-prospecting-skills</guid>
     <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome AI Skills</category>
-    <description>6 Claude skills for LinkedIn prospecting and cold email: find the right people, sort them into personas, learn your voice, write invitations, first messages and follow-ups, measure acceptance and replies at 7 days. (★9) Source: https://github.com/bereach-ai/linkedin-prospecting-skills</description>
+    <description>6 Claude skills for LinkedIn prospecting and cold email: find the right people, sort them into personas, learn your voice, write invitations, first messages and follow-ups, measure acceptance and replies at 7 days. (★10) Source: https://github.com/bereach-ai/linkedin-prospecting-skills</description>
     <comments>https://buttercannfly.github.io/awesome/ai-skills/#bereach-linkedin-prospecting-skills</comments>
   </item>
   <item>
@@ -157,7 +157,7 @@
     <guid isPermaLink="false">awesome-ai-skills:obra-superpowers</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome AI Skills</category>
-    <description>Agentic skills framework and disciplined software development workflow methodology for AI coding assistants. (★341k) [Shell] Source: https://github.com/obra/superpowers</description>
+    <description>Agentic skills framework and disciplined software development workflow methodology for AI coding assistants. (★345k) [Shell] Source: https://github.com/obra/superpowers</description>
     <comments>https://buttercannfly.github.io/awesome/ai-skills/#obra-superpowers</comments>
   </item>
   <item>
@@ -166,7 +166,7 @@
     <guid isPermaLink="false">awesome-ai-skills:ponytail</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome AI Skills</category>
-    <description>Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. (★217k) [JavaScript] Source: https://github.com/DietrichGebert/ponytail</description>
+    <description>Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. (★221k) [JavaScript] Source: https://github.com/DietrichGebert/ponytail</description>
     <comments>https://buttercannfly.github.io/awesome/ai-skills/#ponytail</comments>
   </item>
   <item>
@@ -175,7 +175,7 @@
     <guid isPermaLink="false">awesome-ai-skills:anthropics-skills</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome AI Skills</category>
-    <description>Official public repository of reusable Agent Skills (SKILL.md) showing how to package workflows for AI coding agents. (★210k) [Python] Source: https://github.com/anthropics/skills</description>
+    <description>Official public repository of reusable Agent Skills (SKILL.md) showing how to package workflows for AI coding agents. (★213k) [Python] Source: https://github.com/anthropics/skills</description>
     <comments>https://buttercannfly.github.io/awesome/ai-skills/#anthropics-skills</comments>
   </item>
   <item>
@@ -251,6 +251,15 @@
     <comments>https://buttercannfly.github.io/awesome/ai-skills/#hyperframes</comments>
   </item>
   <item>
+    <title>Security Audit Skill</title>
+    <link>https://github.com/cloudflare/security-audit-skill</link>
+    <guid isPermaLink="false">awesome-ai-skills:security-audit-skill</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings (★90.7k) [JavaScript] Source: https://github.com/cloudflare/security-audit-skill</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#security-audit-skill</comments>
+  </item>
+  <item>
     <title>Career Ops</title>
     <link>https://github.com/career-ops-hq/career-ops</link>
     <guid isPermaLink="false">awesome-ai-skills:career-ops</guid>
@@ -258,15 +267,6 @@
     <category>Awesome AI Skills</category>
     <description>Open-source AI job search agent and job finder with a shared map of who&#39;s hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and... (★89.4k) [JavaScript] Source: https://github.com/career-ops-hq/career-ops</description>
     <comments>https://buttercannfly.github.io/awesome/ai-skills/#career-ops</comments>
-  </item>
-  <item>
-    <title>Security Audit Skill</title>
-    <link>https://github.com/cloudflare/security-audit-skill</link>
-    <guid isPermaLink="false">awesome-ai-skills:security-audit-skill</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Skills</category>
-    <description>A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings (★89.3k) [JavaScript] Source: https://github.com/cloudflare/security-audit-skill</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-skills/#security-audit-skill</comments>
   </item>
   <item>
     <title>Last30days Skill</title>

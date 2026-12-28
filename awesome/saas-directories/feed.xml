@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/saas-directories/</link>
   <description>Live-verified directory of open-source SaaS alternatives, launch platforms &amp; indie maker tools — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 28 Dec 2026 07:38:47 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 16:41:49 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/saas-directories/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>Is It Worth Buying</title>
@@ -112,8 +112,17 @@
     <guid isPermaLink="false">awesome-saas-directories:jan</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome SaaS Directories</category>
-    <description>Jan is an open source alternative to ChatGPT that runs 100% offline on your computer. (★46.8k) [Rust] Source: https://github.com/janhq/jan</description>
+    <description>Jan is an open source alternative to ChatGPT that runs 100% offline on your computer. (★46.9k) [Rust] Source: https://github.com/janhq/jan</description>
     <comments>https://buttercannfly.github.io/awesome/saas-directories/#jan</comments>
+  </item>
+  <item>
+    <title>freefall</title>
+    <link>https://github.com/walidboulanouar/freefall</link>
+    <guid isPermaLink="false">awesome-saas-directories:freefall</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. (★45.9k) [Python] Source: https://github.com/walidboulanouar/freefall</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#freefall</comments>
   </item>
   <item>
     <title>dokploy</title>
@@ -125,21 +134,12 @@
     <comments>https://buttercannfly.github.io/awesome/saas-directories/#dokploy</comments>
   </item>
   <item>
-    <title>freefall</title>
-    <link>https://github.com/walidboulanouar/freefall</link>
-    <guid isPermaLink="false">awesome-saas-directories:freefall</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SaaS Directories</category>
-    <description>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. (★37.4k) [Python] Source: https://github.com/walidboulanouar/freefall</description>
-    <comments>https://buttercannfly.github.io/awesome/saas-directories/#freefall</comments>
-  </item>
-  <item>
     <title>meetily</title>
     <link>https://github.com/Zackriya-Solutions/meetily</link>
     <guid isPermaLink="false">awesome-saas-directories:meetily</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome SaaS Directories</category>
-    <description>Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter... (★33.6k) [Rust] Source: https://github.com/Zackriya-Solutions/meetily</description>
+    <description>Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter... (★33.8k) [Rust] Source: https://github.com/Zackriya-Solutions/meetily</description>
     <comments>https://buttercannfly.github.io/awesome/saas-directories/#meetily</comments>
   </item>
   <item>
@@ -148,7 +148,7 @@
     <guid isPermaLink="false">awesome-saas-directories:open-seo</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome SaaS Directories</category>
-    <description>Open source alternative to Semrush and Ahrefs (★31.1k) [TypeScript] Source: https://github.com/every-app/open-seo</description>
+    <description>Open source alternative to Semrush and Ahrefs (★31.6k) [TypeScript] Source: https://github.com/every-app/open-seo</description>
     <comments>https://buttercannfly.github.io/awesome/saas-directories/#open-seo</comments>
   </item>
   <item>
@@ -166,7 +166,7 @@
     <guid isPermaLink="false">awesome-saas-directories:openwork</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome SaaS Directories</category>
-    <description>The open-source alternative to Claude Cowork (powered by opencode) (★24.8k) [TypeScript] Source: https://github.com/different-ai/openwork</description>
+    <description>The open-source alternative to Claude Cowork (powered by opencode) (★24.9k) [TypeScript] Source: https://github.com/different-ai/openwork</description>
     <comments>https://buttercannfly.github.io/awesome/saas-directories/#openwork</comments>
   </item>
   <item>
@@ -175,7 +175,7 @@
     <guid isPermaLink="false">awesome-saas-directories:docmost</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome SaaS Directories</category>
-    <description>Docmost is an open-source collaborative wiki and documentation software. It is an open-source alternative to Confluence and Notion. (★22.7k) [TypeScript] Source: https://github.com/docmost/docmost</description>
+    <description>Docmost is an open-source collaborative wiki and documentation software. It is an open-source alternative to Confluence and Notion. (★22.8k) [TypeScript] Source: https://github.com/docmost/docmost</description>
     <comments>https://buttercannfly.github.io/awesome/saas-directories/#docmost</comments>
   </item>
   <item>
@@ -184,7 +184,7 @@
     <guid isPermaLink="false">awesome-saas-directories:openstock</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome SaaS Directories</category>
-    <description>OpenStock is an open-source alternative to expensive market platforms. Track real-time prices, set personalized alerts, and explore detailed company insights — built openly, for everyone, forever free. (★22.6k) [TypeScript] Source: https://github.com/Open-Dev-Society/OpenStock</description>
+    <description>OpenStock is an open-source alternative to expensive market platforms. Track real-time prices, set personalized alerts, and explore detailed company insights — built openly, for everyone, forever free. (★22.7k) [TypeScript] Source: https://github.com/Open-Dev-Society/OpenStock</description>
     <comments>https://buttercannfly.github.io/awesome/saas-directories/#openstock</comments>
   </item>
   <item>
@@ -211,7 +211,7 @@
     <guid isPermaLink="false">awesome-saas-directories:windmill</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome SaaS Directories</category>
-    <description>Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships.... (★19.2k) [Rust] Source: https://github.com/windmill-labs/windmill</description>
+    <description>Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships.... (★19.3k) [Rust] Source: https://github.com/windmill-labs/windmill</description>
     <comments>https://buttercannfly.github.io/awesome/saas-directories/#windmill</comments>
   </item>
   <item>
@@ -256,7 +256,7 @@
     <guid isPermaLink="false">awesome-saas-directories:finetune</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome SaaS Directories</category>
-    <description>FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource. (★10.5k) [Swift] Source: https://github.com/ronitsingh10/FineTune</description>
+    <description>FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource. (★10.6k) [Swift] Source: https://github.com/ronitsingh10/FineTune</description>
     <comments>https://buttercannfly.github.io/awesome/saas-directories/#finetune</comments>
   </item>
   <item>
@@ -269,13 +269,13 @@
     <comments>https://buttercannfly.github.io/awesome/saas-directories/#internvl</comments>
   </item>
   <item>
-    <title>Instatic</title>
-    <link>https://github.com/CoreBunch/Instatic</link>
-    <guid isPermaLink="false">awesome-saas-directories:instatic</guid>
+    <title>opensky</title>
+    <link>https://github.com/saadkamal/opensky</link>
+    <guid isPermaLink="false">awesome-saas-directories:opensky</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome SaaS Directories</category>
-    <description>The open-source alternative to Webflow, Framer and WordPress. Agentic self-hosted visual CMS outputting clean static pages. Users, roles, plugins, content, database, it&#39;s all there. (★9.2k) [TypeScript] Source: https://github.com/CoreBunch/Instatic</description>
-    <comments>https://buttercannfly.github.io/awesome/saas-directories/#instatic</comments>
+    <description>The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. (★9.4k) [JavaScript] Source: https://github.com/saadkamal/opensky</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#opensky</comments>
   </item>
 </channel>
 </rss>
