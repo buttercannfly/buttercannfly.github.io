@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Privacy Policy - AIPex</title>
+    <title>AIPex Chrome Extension Privacy Policy</title>
     <style>
       :root {
-        --primary-color: #1a73e8;
+        --primary-color: #1554ad;
         --text-color: #202124;
         --background-color: #ffffff;
         --secondary-bg: #f8f9fa;
@@ -106,119 +106,155 @@
           padding: 15px;
         }
       }
+      a { color: #144e9b; overflow-wrap: anywhere; }
+      p, li { max-width: 75ch; }
+      h1, h2, h3 { line-height: 1.25; }
+      h2, .contact-info h2 { margin-top: 0; }
+      .last-updated { color: white; }
     </style>
   </head>
   <body>
     <header>
       <div class="container">
-        <h1>Privacy Policy</h1>
-        <div class="last-updated">Last updated: 2024-10-06</div>
+        <h1>AIPex Chrome Extension Privacy Policy</h1>
+        <p class="last-updated">Updated <time datetime="2026-12-28">December 28, 2026</time></p>
       </div>
     </header>
-
     <main class="container">
+      <p>
+        This policy covers the <a href="https://chromewebstore.google.com/detail/aipex/iglkpadagfelcpmiidndgjgafpdifnke">AIPex browser extension</a>
+        and the AIPex services it uses to answer questions and carry out browser tasks.
+        Your browser stores a local chat history. When you send a request, the model you use
+        receives the conversation and relevant task context. The route depends on your model settings.
+      </p>
+
       <section class="section">
-        <h2>1. Introduction</h2>
+        <h2>What AIPex collects and how it uses the data</h2>
+        <h3>Browser context and actions</h3>
         <p>
-          This Privacy Policy describes how AIpex collects, uses, and discloses
-          your information when you use our Chrome extension.
+          The side panel reads the current page, open tab titles and URLs, and bookmark names and URLs
+          locally to show available context. While AIPex works on a task, it can read page and frame
+          content, selected text, links, form values and layout, capture screenshots, and identify
+          elements to click, type into or scroll. It can also list, open, switch and close tabs.
+          A task involving multiple tabs can include the titles and URLs of other open tabs.
+          Older versions with history access could also look up recently visited pages.
+        </p>
+        <p>
+          AIPex uses browser scripting, navigation events and the Chrome debugger to locate controls,
+          perform requested actions and check the result. Relevant page data, screenshots and action
+          results can become part of a model request. Content from a signed-in page may include
+          private communications or other sensitive information. Review the pages and files you use
+          and avoid including credentials or confidential material in your task.
+        </p>
+        <h3>Messages, files and downloads</h3>
+        <p>
+          AIPex processes your prompts, replies, conversation history, attached files or images,
+          selected context and tool inputs and outputs to plan and complete the task. When you
+          request a form submission or file upload, the destination website receives the submitted
+          data under its own privacy policy. Requested downloads are saved using your browser.
+        </p>
+        <h3>Sign-in and service requests</h3>
+        <p>
+          If you use an AIPex account, the extension checks AIPex website session cookies to verify
+          your sign-in and authorize hosted features. It can cache your account ID, name, email,
+          avatar and sign-in provider. AIPex uses account information to manage access, credits,
+          requests and support. The extension can also check the available models and software version.
+          Network services receive connection information such as IP address, request time and
+          technical error details for delivery, security and troubleshooting.
         </p>
       </section>
 
       <section class="section">
-        <h2>2. Information We Collect</h2>
-
-        <h3>2.1 Information You Provide</h3>
-        <ul>
-          <li>Tabs</li>
-          <li>Histories</li>
-          <li>BookMarks</li>
-        </ul>
-
-        <h3>2.2 Information Automatically Collected</h3>
-        <ul>
-          <li>Tabs</li>
-          <li>Histories</li>
-          <li>BookMarks</li>
-        </ul>
-      </section>
-
-      <section class="section">
-        <h2>3. How We Use Your Information</h2>
-        <p>We use the collected information for:</p>
-        <ul>
-          <li>Use the title of tabs, to switch between them</li>
-          <li>Use the latest history, to quickly switch back to it</li>
-          <li>Use the bookmarks, to quickly find the website</li>
-        </ul>
-      </section>
-
-      <section class="section">
-        <h2>4. Data Storage and Security</h2>
-        <ul>
-          <li>
-            All collected data is stored securely using industry-standard
-            encryption.
-          </li>
-          <li>
-            We implement appropriate technical and organizational security
-            measures.
-          </li>
-          <li>
-            Data is retained only for as long as necessary to provide our
-            services.
-          </li>
-        </ul>
-      </section>
-
-      <section class="section">
-        <h2>5. Your Rights and Choices</h2>
-        <p>You have the following rights regarding your personal data:</p>
-        <ul>
-          <li>Right to access your personal data</li>
-          <li>Right to request deletion of your data</li>
-          <li>Right to opt-out of data collection</li>
-          <li>Right to data portability</li>
-        </ul>
-      </section>
-
-      <section class="section">
-        <h2>6. Updates to This Policy</h2>
+        <h2>Where requests go and who receives them</h2>
+        <h3>Hosted model</h3>
         <p>
-          We may update this Privacy Policy from time to time. We will notify
-          you of any changes by posting the new Privacy Policy on this page and
-          updating the "Last updated" date at the top of this policy.
+          The extension sends the model request to AIPex at <a href="https://www.claudechrome.com/">www.claudechrome.com</a>.
+          AIPex forwards it to the AI provider serving your selected model and returns the response.
+          Hosted usage and billing records can include your account ID, the latest user prompt,
+          model, token counts, cost and time. Local chat deletion does not erase those records.
+        </p>
+        <h3>Bring your own key (BYOK)</h3>
+        <p>
+          The browser sends model requests and the API key directly to the endpoint you configure,
+          without routing those requests through the AIPex model proxy. Testing the connection sends
+          a short test prompt to that endpoint. If you use a gateway, it may forward requests to
+          an upstream provider. Check the address, retention and data-use terms of the provider you
+          choose. Separate requests for sign-in, model lists and updates may still contact AIPex.
+        </p>
+        <h3>Optional features</h3>
+        <ul>
+          <li><strong>Voice input.</strong> With microphone access, voice mode detects speech locally.
+            It sends speech segments to ElevenLabs for transcription through the AIPex speech
+            service or directly with your own ElevenLabs key. Transcripts become chat messages.
+            Hosted usage records can include audio filename, duration and charge. Switch to text
+            to stop voice input or revoke microphone access in Chrome.</li>
+          <li><strong>Public sharing.</strong> Creating a share link uploads the conversation to
+            AIPex. Anyone with the link can read the shared material, which may include messages,
+            file names and links, page context, model reasoning, tool inputs and outputs, and
+            metadata. Check for private details before sharing. Removing the share cannot recall
+            copies other people have made.</li>
+          <li><strong>Skills and local connections.</strong> Skills you run can process files,
+            use browser tools and send data to services specified by the skill. Connecting the
+            optional MCP bridge allows a client on your computer to issue browser commands and
+            receive results, including page data and screenshots. A saved connection may reconnect
+            on startup. Disconnect in Settings to stop it. Only use trusted skills and clients.</li>
+        </ul>
+        <p>
+          AIPex uses service providers for hosting, storage, authentication and the features above.
+          Information is shared as needed to provide the requested service, protect against abuse
+          or comply with legal obligations. Third-party providers and destination websites have their
+          own retention and privacy practices.
         </p>
       </section>
 
       <section class="section">
-        <h2>7. Compliance</h2>
-        <p>This extension complies with:</p>
+        <h2>Storage, retention and deletion</h2>
         <ul>
-          <li>Chrome Web Store Developer Program Policies</li>
-          <li>Google's Privacy Requirements</li>
-          <li>General Data Protection Regulation (GDPR)</li>
-          <li>California Consumer Privacy Act (CCPA)</li>
+          <li><strong>On your device.</strong> Chrome extension storage and IndexedDB hold settings,
+            model profiles and keys, local sign-in details, conversation and session data, cached
+            screenshots, skills, files and connection preferences. These remain until deleted,
+            replaced, evicted by the cache or cleared with the extension's local data. The screenshot
+            cache is separate from chat history. Protect access to your Chrome profile.</li>
+          <li><strong>Local controls.</strong> Remove a conversation from the history menu. Delete
+            a model profile and save settings to remove its key. Switching off BYOK retains saved
+            profiles. Clear the separate speech key in Settings. Sign out to remove the local account
+            cache. Removing the extension clears its local data. Files already downloaded to your
+            computer must be removed separately.</li>
+          <li><strong>On AIPex servers.</strong> Hosted account data supports your account while it is
+            active. Shared conversations remain available until removed. Usage, billing and security
+            records may remain after account closure for billing reconciliation, abuse prevention,
+            dispute resolution or legal obligations. Retention depends on those purposes. You may
+            request removal of a shared conversation, your account or associated records using the
+            contact below.</li>
+          <li><strong>Other services.</strong> Deleting local data or uninstalling AIPex does not
+            delete hosted records, public shares or copies held by providers and websites. Use
+            those services' controls or contact them for deletion of their copies.</li>
         </ul>
+      </section>
+
+      <section class="section">
+        <h2>Limits on use</h2>
+        <p>
+          AIPex follows the <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Chrome Web Store User Data Policy and its Limited Use requirements</a>
+          for information received from Google APIs and the Chrome extension. AIPex uses that
+          information to provide or improve the user-facing features described here. AIPex does
+          not sell user data or use it for advertising, credit scoring or lending.
+          Human access to private user data is limited to cases with your specific permission,
+          necessary security investigations, compliance with law, or aggregated and anonymized
+          information for internal operations.
+        </p>
       </section>
 
       <section class="contact-info">
-        <h2>8. Contact Us</h2>
+        <h2>Questions, privacy requests and changes</h2>
         <p>
-          If you have any questions about this Privacy Policy, please contact us
-          at:
+          Email <a href="mailto:buttercanbentley@gmail.com">buttercanbentley@gmail.com</a> to
+          request access, a copy, correction or deletion of your data, or to ask about retention.
+          Include your account email and any relevant share link. Never send a password or API key.
+          We may need to verify your identity before acting on a request.
         </p>
-        <ul>
-          <li>Email: buttercanbentley@gmail.com</li>
-          <li>Website: https://aijustworks.com</li>
-        </ul>
+        <p>We publish changes on this page and update the date at the top.</p>
       </section>
     </main>
-
-    <footer>
-      <div class="container">
-        <p>&copy; 2024 AIPex. All rights reserved.</p>
-      </div>
-    </footer>
   </body>
 </html>
