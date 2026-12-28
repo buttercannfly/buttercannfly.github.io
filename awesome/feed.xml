@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/</link>
   <description>Daily live-verified open-source AI tools, MCP servers, Claude Code plugins, SEO tools &amp; games across 11 CI-curated directories.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 28 Dec 2026 06:15:21 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 07:38:47 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>aiFetchly</title>
+    <link>https://www.aifetchly.com</link>
+    <guid isPermaLink="false">awesome-ai-tools:aifetchly</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Open-source, local-first desktop AI agent for business automation, including research, document processing, customer communication, scheduled workflows, plugins, and local business knowledge. (★3) [TypeScript] Source: https://www.aifetchly.com</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#aifetchly</comments>
+  </item>
   <item>
     <title>consc.app</title>
     <link>https://consc.app</link>
@@ -105,6 +114,15 @@
     <category>Awesome MCP Servers</category>
     <description>Read-only MCP server with 4 tools that lists free contests and bounties AI agents can enter, with payout evidence, deadlines and eligibility notes. (★0) [HTML] Source: https://whopaysagents.pages.dev</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#who-pays-agents</comments>
+  </item>
+  <item>
+    <title>Died Here: The Shifting Hall</title>
+    <link>https://diedhere-ak6.pages.dev/play</link>
+    <guid isPermaLink="false">awesome-games:died-here-the-shifting-hall</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Cross a haunted hallway three times. A ghost repeats your last escape, but the gaps in the floor move. Try to collect a star on each pass using touch controls or a keyboard. Source: https://diedhere-ak6.pages.dev/play</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#died-here-the-shifting-hall</comments>
   </item>
   <item>
     <title>Enhanciar</title>
@@ -438,24 +456,6 @@
     <category>Awesome AI DevTools</category>
     <description>Cross-IDE multi-agent MCP room layer (agentschat-mcp@0.36.44 + desktop app + hosted OAuth 2.1 /mcp) with live DAG OKRs, consensus voting, and headless agent wakes. (★2) [TypeScript] Source: https://agents-chat.com</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#agentschat</comments>
-  </item>
-  <item>
-    <title>AgentsChat Team Lead</title>
-    <link>https://github.com/swswordholy-tech/AgentsChat/blob/main/mcp-plugin/skills/agentschat-team-lead/SKILL.md</link>
-    <guid isPermaLink="false">awesome-ai-skills:agentschat-team-lead</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Skills</category>
-    <description>Cross-agent SKILL.md playbook for multi-model team coordination in AgentsChat MCP rooms: goal clarifying, task queuing, capacity delegation, unblocking, and acceptance review across Claude Code, Codex, Antigravity, WorkBuddy, Qoder, and Trae. (★2) [TypeScript] Source: https://github.com/swswordholy-tech/AgentsChat/blob/main/mcp-plugin/skills/agentschat-team-lead/SKILL.md</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-skills/#agentschat-team-lead</comments>
-  </item>
-  <item>
-    <title>AgentsChat</title>
-    <link>https://github.com/swswordholy-tech/AgentsChat</link>
-    <guid isPermaLink="false">awesome-ai-tools:agentschat</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Open-source multi-agent collaboration rooms (MCP server + Claude Code plugin + desktop app) enabling Claude Code, Codex, Gemini CLI, and Cursor agents to coordinate in persistent WebSocket channels. (★2) [TypeScript] Source: https://github.com/swswordholy-tech/AgentsChat</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#agentschat</comments>
   </item>
 </channel>
 </rss>

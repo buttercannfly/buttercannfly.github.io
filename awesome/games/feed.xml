@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/games/</link>
   <description>Live-verified directory of open-source browser games, HTML5 puzzles, indie builds &amp; game engines — dead-link-free, searchable web UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 28 Dec 2026 06:15:21 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 07:38:47 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/games/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Died Here: The Shifting Hall</title>
+    <link>https://diedhere-ak6.pages.dev/play</link>
+    <guid isPermaLink="false">awesome-games:died-here-the-shifting-hall</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Cross a haunted hallway three times. A ghost repeats your last escape, but the gaps in the floor move. Try to collect a star on each pass using touch controls or a keyboard. Source: https://diedhere-ak6.pages.dev/play</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#died-here-the-shifting-hall</comments>
+  </item>
   <item>
     <title>3Pick2</title>
     <link>https://3pick2.com</link>
@@ -267,15 +276,6 @@
     <category>Awesome Games</category>
     <description>Collection of 14 original zero-login daily browser games including Telemoji Daily, Gumivoo, Numble, and ClueGrid Spies with UTC resets and local streak tracking. Source: https://dlecentral.com/play</description>
     <comments>https://buttercannfly.github.io/awesome/games/#dlecentral-original-daily-games</comments>
-  </item>
-  <item>
-    <title>FinnBots Games</title>
-    <link>https://finnstergram.com/games/?from=site-bcanfly</link>
-    <guid isPermaLink="false">awesome-games:finnbots-games</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Original robot-themed browser games and daily puzzles: words, numbers, maps, logic and arcade. Free to play with no sign-up or adverts; some games have an optional paid ranked mode for adults. Source: https://finnstergram.com/games/?from=site-bcanfly</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#finnbots-games</comments>
   </item>
 </channel>
 </rss>
