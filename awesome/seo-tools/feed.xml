@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/seo-tools/</link>
   <description>Live-verified directory of open-source SEO, GEO/AI-search (llms.txt), analytics &amp; technical audit tools — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 28 Dec 2026 16:41:49 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 01:49:13 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/seo-tools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Grades.com AI Reputation</title>
+    <link>https://www.grades.com/product/ai-reputation</link>
+    <guid isPermaLink="false">awesome-seo-tools:grades-com-ai-reputation</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SEO Tools</category>
+    <description>Shows what ChatGPT, Gemini, Perplexity and Claude tell customers about a business, an AI sentiment score you can track over time, and which review sites those answers cite. Part of Grades.com; paid plans with a 14-day trial. Source: https://www.grades.com/product/ai-reputation</description>
+    <comments>https://buttercannfly.github.io/awesome/seo-tools/#grades-com-ai-reputation</comments>
+  </item>
   <item>
     <title>GSC PAP</title>
     <link>https://gscpap.com/</link>
@@ -267,15 +276,6 @@
     <category>Awesome SEO Tools</category>
     <description>Open-source, self-hosted AI agent that runs a YouTube channel end to end: researches topics, writes scripts, generates narration, visuals and video, optimizes SEO, and publishes after your approval, then learns from... (★5.9k) [JavaScript] Source: https://github.com/darkzOGx/youtube-automation-agent</description>
     <comments>https://buttercannfly.github.io/awesome/seo-tools/#youtube-automation-agent</comments>
-  </item>
-  <item>
-    <title>aimeos</title>
-    <link>https://github.com/aimeos/aimeos</link>
-    <guid isPermaLink="false">awesome-seo-tools:aimeos</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SEO Tools</category>
-    <description>Integrated online shop based on Laravel and the Aimeos e-commerce framework for ultra-fast online shops, scalable marketplaces, complex B2B applications and #gigacommerce (★5.5k) [JavaScript] Source: https://github.com/aimeos/aimeos</description>
-    <comments>https://buttercannfly.github.io/awesome/seo-tools/#aimeos</comments>
   </item>
 </channel>
 </rss>

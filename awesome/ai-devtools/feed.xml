@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/ai-devtools/</link>
   <description>Live-verified directory of CLI coding agents, local LLM runtimes, SDKs &amp; RAG devtools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 28 Dec 2026 16:41:49 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 01:49:13 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-devtools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Kylrix</title>
+    <link>https://kylrix.tech</link>
+    <guid isPermaLink="false">awesome-ai-devtools:kylrix</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Open-source local-first workspace and MCP server for persistent agent memory, shared context, and a client-side encrypted secrets vault. (★20) [TypeScript] Source: https://kylrix.tech</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#kylrix</comments>
+  </item>
   <item>
     <title>Keenable CLI</title>
     <link>https://github.com/keenableai/keenable-cli</link>
@@ -40,7 +49,7 @@
     <guid isPermaLink="false">awesome-ai-devtools:iptorch</guid>
     <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome AI DevTools</category>
-    <description>Hosted Streamable HTTP MCP server (https://iptorch.com/mcp/open, no API key) for semantic prior-art retrieval, full-text patent reading, and family lookup across 7.2M+ US (1976+) and EP (Dec 1978+) mechanical patents. Source: https://iptorch.com/free-patent-search-connector</description>
+    <description>Hosted Streamable HTTP MCP server (https://iptorch.com/mcp/open, no API key) for semantic prior-art retrieval, full-text patent reading, and family lookup across 6.2M+ US (1976+) and EP (Dec 1978+) mechanical patents. Source: https://iptorch.com/free-patent-search-connector</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#iptorch</comments>
   </item>
   <item>
@@ -267,15 +276,6 @@
     <category>Awesome AI DevTools</category>
     <description>Open-source AI coding agent for terminal, IDE, desktop, browser &amp; chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) &amp; SDK. (★31.6k) [TypeScript] Source: https://github.com/QwenLM/qwen-code</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#qwen-code</comments>
-  </item>
-  <item>
-    <title>kilocode</title>
-    <link>https://github.com/Kilo-Org/kilocode</link>
-    <guid isPermaLink="false">awesome-ai-devtools:kilocode</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent. (★28.4k) [TypeScript] Source: https://github.com/Kilo-Org/kilocode</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#kilocode</comments>
   </item>
 </channel>
 </rss>

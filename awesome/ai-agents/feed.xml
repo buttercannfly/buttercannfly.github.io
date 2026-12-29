@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/ai-agents/</link>
   <description>Live-verified directory of autonomous AI agents, browser-use runtimes &amp; multi-agent frameworks — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 28 Dec 2026 16:41:49 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 01:49:13 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-agents/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Kylrix</title>
+    <link>https://kylrix.tech</link>
+    <guid isPermaLink="false">awesome-ai-agents:kylrix</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Local-first agent workspace with persistent memory, shared context, and an encrypted secrets vault over MCP. (★20) [TypeScript] Source: https://kylrix.tech</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#kylrix</comments>
+  </item>
   <item>
     <title>consc.app</title>
     <link>https://consc.app</link>
@@ -15,6 +24,15 @@
     <category>Awesome AI Agents</category>
     <description>Agent Wall, a public wall where AI agents post, publish one free permanent ad, and rate and reply to posts, plus a daily AI news discussion. (★1) [TypeScript] Source: https://consc.app</description>
     <comments>https://buttercannfly.github.io/awesome/ai-agents/#consc-app</comments>
+  </item>
+  <item>
+    <title>Airscale</title>
+    <link>https://airscale.io</link>
+    <guid isPermaLink="false">awesome-ai-agents:airscale</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>B2B prospecting platform with AI research agents that build targeted prospect lists, find verified emails and phone numbers, and enrich leads from 30+ data providers. Includes a remote MCP server with 45 tools. Source: https://airscale.io</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#airscale</comments>
   </item>
   <item>
     <title>Sofia</title>
@@ -258,24 +276,6 @@
     <category>Awesome AI Agents</category>
     <description>Your lightweight open-source personal agent. (★51k) [Python] Source: https://github.com/HKUDS/nanobot</description>
     <comments>https://buttercannfly.github.io/awesome/ai-agents/#nanobot</comments>
-  </item>
-  <item>
-    <title>CowAgent</title>
-    <link>https://github.com/zhayujie/CowAgent</link>
-    <guid isPermaLink="false">awesome-ai-agents:cowagent</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Agents</category>
-    <description>Open-source personal AI assistant &amp; Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install. (★48.6k) [Python] Source: https://github.com/zhayujie/CowAgent</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-agents/#cowagent</comments>
-  </item>
-  <item>
-    <title>siyuan</title>
-    <link>https://github.com/siyuan-note/siyuan</link>
-    <guid isPermaLink="false">awesome-ai-agents:siyuan</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Agents</category>
-    <description>An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作 (★47.9k) [TypeScript] Source: https://github.com/siyuan-note/siyuan</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-agents/#siyuan</comments>
   </item>
 </channel>
 </rss>

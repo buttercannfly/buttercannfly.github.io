@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/mcp-servers/</link>
   <description>Live-verified, dead-link-free directory of MCP servers, remote endpoints &amp; clients — weekly star velocity, copy-paste configs, searchable web UI, RSS &amp; free Remote MCP.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 28 Dec 2026 16:41:49 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 01:49:13 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/mcp-servers/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>AIPex MCP</title>
@@ -17,6 +17,33 @@
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#aipex-mcp-bridge</comments>
   </item>
   <item>
+    <title>CiteRepair</title>
+    <link>https://citerepair.com/</link>
+    <guid isPermaLink="false">awesome-mcp-servers:citerepair</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Free AI search visibility checker that shows whether ChatGPT Search, Gemini and Google AI Overviews name or cite your site, with full answer inspection and publish-ready fix files. Source: https://citerepair.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#citerepair</comments>
+  </item>
+  <item>
+    <title>NENE Video MCP</title>
+    <link>https://nene.video/can-claude-make-videos</link>
+    <guid isPermaLink="false">awesome-mcp-servers:nene-video-mcp</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Zero-auth, read-only hosted Streamable HTTP MCP server (5 tools) to plan 60fps AI motion graphics storyboards, generate self-contained HTML/CSS/JS animation snippets, render free preview keyframes (3/hr per IP), list templates, and parse VIDEO.md shotlists. Source: https://nene.video/can-claude-make-videos</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#nene-video-mcp</comments>
+  </item>
+  <item>
+    <title>PresellKit</title>
+    <link>https://presellkit.com/</link>
+    <guid isPermaLink="false">awesome-mcp-servers:presellkit</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>AI advertorial and listicle pre-sell page builder for DTC ecommerce teams, with an on-screen editor, global price edits, a free ROAS calculator, and standalone HTML/CSS ZIP export. Source: https://presellkit.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#presellkit</comments>
+  </item>
+  <item>
     <title>Tapipop Arcade MCP</title>
     <link>https://tapipop.com/mcp</link>
     <guid isPermaLink="false">awesome-mcp-servers:tapipop-mcp</guid>
@@ -24,6 +51,15 @@
     <category>Awesome MCP Servers</category>
     <description>Stateless Streamable HTTP MCP server for validating, sandboxing, and publishing single-file HTML5 micro-games directly from Claude Code, Cursor, or Codex to Tapipop Arcade. Source: https://tapipop.com/mcp</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#tapipop-mcp</comments>
+  </item>
+  <item>
+    <title>Kylrix</title>
+    <link>https://kylrix.tech/remote-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:kylrix</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Local-first workspace memory and encrypted secrets vault for AI agents over MCP. (★20) [TypeScript] Source: https://kylrix.tech/remote-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#kylrix</comments>
   </item>
   <item>
     <title>FABA MCP</title>
@@ -134,6 +170,24 @@
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#eventtia-mcp</comments>
   </item>
   <item>
+    <title>Grades.com Reviews MCP</title>
+    <link>https://github.com/smart-sites/grades-reviews-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:grades-com-reviews-mcp</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted remote MCP server for Grades.com review management: read and search a business&#39;s reviews, draft replies you confirm, send review requests and check AI Reputation. OAuth sign-in; paid plans with a 14-day trial. (★0) Source: https://github.com/smart-sites/grades-reviews-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#grades-com-reviews-mcp</comments>
+  </item>
+  <item>
+    <title>OpenAPI Security MCP</title>
+    <link>https://github.com/R7lab/openapi-security-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:openapi-security-mcp</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Zero-dependency MIT-licensed MCP server for OpenAPI OWASP API Top-10 audits, HTTP security header checks, SARIF export, and endpoint latency profiling over stdio, HTTP, or GHCR OCI. (★0) [Python] Source: https://github.com/R7lab/openapi-security-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#openapi-security-mcp</comments>
+  </item>
+  <item>
     <title>soloknuckle-mcp</title>
     <link>https://github.com/z99wE/soloknuckle</link>
     <guid isPermaLink="false">awesome-mcp-servers:soloknuckle-mcp</guid>
@@ -222,60 +276,6 @@
     <category>Awesome MCP Servers</category>
     <description>Key-free remote Streamable HTTP MCP server with 18 live read-only public web data tools (App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, HN, Bluesky). (★0) [JavaScript] Source: https://fieldgrid-mcp.pages.dev</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#fieldgrid</comments>
-  </item>
-  <item>
-    <title>Fine Goods Gift Catalog</title>
-    <link>https://github.com/enigma-1111/gift-catalog</link>
-    <guid isPermaLink="false">awesome-mcp-servers:fine-goods-gift-catalog</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Read-only MCP server for personalized gift guides and picks by recipient, occasion, product type and budget. (★0) [JavaScript] Source: https://github.com/enigma-1111/gift-catalog</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#fine-goods-gift-catalog</comments>
-  </item>
-  <item>
-    <title>12happy website check</title>
-    <link>https://www.12hpy.com/mcp?utm_source=buttercannfly&amp;utm_medium=listing&amp;utm_campaign=hosted-mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:12happy-website-check</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Checks whether a website is up or down from Amsterdam, New York and Tel Aviv. Returns the status code, response time and days left on the certificate. One read-only tool, check_website. No account or key. Endpoint: https://mcp.12hpy.com/v1 Source: https://www.12hpy.com/mcp?utm_source=buttercannfly&amp;utm_medium=listing&amp;utm_campaign=hosted-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#12happy-website-check</comments>
-  </item>
-  <item>
-    <title>AgencyX</title>
-    <link>https://agencyx.dev/developers</link>
-    <guid isPermaLink="false">awesome-mcp-servers:agencyx</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted Streamable HTTP MCP server (https://cms.agencyx.dev/api/mcp, OAuth 2.1 or token) for the AgencyX website builder. Agents create, edit and publish pages, blog posts, forms and SEO settings. Free plan: 1 editor, 10 pages. Source: https://agencyx.dev/developers</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#agencyx</comments>
-  </item>
-  <item>
-    <title>IPtorch Patent Search</title>
-    <link>https://iptorch.com/free-patent-search-connector</link>
-    <guid isPermaLink="false">awesome-mcp-servers:iptorch</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Free public remote Streamable HTTP MCP server (https://iptorch.com/mcp/open, no API key) for prior-art search, full-text inspection, and patent family lookup across 7.2M+ US (1976+) and EP (Dec 1978+) mechanical patents. Source: https://iptorch.com/free-patent-search-connector</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#iptorch</comments>
-  </item>
-  <item>
-    <title>Marly Studio</title>
-    <link>https://marly.studio/</link>
-    <guid isPermaLink="false">awesome-mcp-servers:marly-studio</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server for turning long videos into short vertical clips: upload or import a video, check job status and fetch captioned MP4s. Requires a Marly account and a scoped bearer token. Source: https://marly.studio/</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#marly-studio</comments>
-  </item>
-  <item>
-    <title>Overchat</title>
-    <link>https://overchat.ai/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:overchat</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server for generating and editing images and videos with 60 AI models over Streamable HTTP, with OAuth 2.1 or an API key. Source: https://overchat.ai/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#overchat</comments>
   </item>
 </channel>
 </rss>
