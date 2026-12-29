@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/saas-directories/</link>
   <description>Live-verified directory of open-source SaaS alternatives, launch platforms &amp; indie maker tools — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 29 Dec 2026 14:56:51 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 23:31:08 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/saas-directories/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Altworthy</title>
+    <link>https://altworthy.com</link>
+    <guid isPermaLink="false">awesome-saas-directories:altworthy</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>A directory for people moving away from Big Tech. Compare alternatives by owner, price and license with dated sources. Makers can submit working, independently owned software for free review. Source: https://altworthy.com</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#altworthy</comments>
+  </item>
   <item>
     <title>Is It Worth Buying</title>
     <link>https://isitworthbuying.org/</link>
@@ -267,15 +276,6 @@
     <category>Awesome SaaS Directories</category>
     <description>[CVPR 2024 Oral] InternVL Family: A Pioneering Open-Source Alternative to GPT-4o. 接近GPT-4o表现的开源多模态对话模型 (★10.2k) [Python] Source: https://github.com/OpenGVLab/InternVL</description>
     <comments>https://buttercannfly.github.io/awesome/saas-directories/#internvl</comments>
-  </item>
-  <item>
-    <title>opensky</title>
-    <link>https://github.com/saadkamal/opensky</link>
-    <guid isPermaLink="false">awesome-saas-directories:opensky</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SaaS Directories</category>
-    <description>The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. (★9.4k) [JavaScript] Source: https://github.com/saadkamal/opensky</description>
-    <comments>https://buttercannfly.github.io/awesome/saas-directories/#opensky</comments>
   </item>
 </channel>
 </rss>

@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/ai-devtools/</link>
   <description>Live-verified directory of CLI coding agents, local LLM runtimes, SDKs &amp; RAG devtools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 29 Dec 2026 14:56:51 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 23:31:08 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-devtools/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>BulkPublish AI Toolkit</title>
@@ -15,6 +15,33 @@
     <category>Awesome AI DevTools</category>
     <description>Plugin, agent skills and hosted MCP server that let coding assistants schedule and publish social media posts to 15 networks, manage media and read analytics. (★1) Source: https://www.bulkpublish.com</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#bulkpublish-ai-toolkit</comments>
+  </item>
+  <item>
+    <title>eazyread</title>
+    <link>https://github.com/Chiadok/eazyread</link>
+    <guid isPermaLink="false">awesome-ai-devtools:eazyread</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>CLI that adds a block to AGENTS.md so coding agents hand back readable Markdown, and opens .md files in EazyReader. Set up with npx eazyread init. (★0) [JavaScript] Source: https://github.com/Chiadok/eazyread</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#eazyread</comments>
+  </item>
+  <item>
+    <title>Gradually AI Benchmarks</title>
+    <link>https://mcp.gradually.ai/</link>
+    <guid isPermaLink="false">awesome-ai-devtools:gradually-ai-benchmarks</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Read-only MCP server for comparing language models by coding and overall Gradually Meta-Scores and checking GraduallyBench results for image generation, decisions and speech. Free, with no account or API key. Server source is private. Source: https://mcp.gradually.ai/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#gradually-ai-benchmarks</comments>
+  </item>
+  <item>
+    <title>whichprogram MCP</title>
+    <link>https://www.whichprogram.com/mcp/help</link>
+    <guid isPermaLink="false">awesome-ai-devtools:whichprogram-mcp</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Connect a coding agent to a hosted MCP server to find affiliate programs by country and compare commissions, cookie windows and payout terms. The three tools are read-only and need no API key. Source: https://www.whichprogram.com/mcp/help</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#whichprogram-mcp</comments>
   </item>
   <item>
     <title>Kylrix</title>
@@ -249,33 +276,6 @@
     <category>Awesome AI DevTools</category>
     <description>Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP &amp; plugins, OS sandboxing, and session receipts. (★41.3k) [Rust] Source: https://github.com/codewhale-hq/Codewhale</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#codewhale</comments>
-  </item>
-  <item>
-    <title>medusa</title>
-    <link>https://github.com/medusajs/medusa</link>
-    <guid isPermaLink="false">awesome-ai-devtools:medusa</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>The world&#39;s most flexible commerce platform for agents and developers (★37.9k) [TypeScript] Source: https://github.com/medusajs/medusa</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#medusa</comments>
-  </item>
-  <item>
-    <title>Code Review Graph</title>
-    <link>https://github.com/tirth8205/code-review-graph</link>
-    <guid isPermaLink="false">awesome-ai-devtools:code-review-graph</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows. (★33.3k) [Python] Source: https://github.com/tirth8205/code-review-graph</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#code-review-graph</comments>
-  </item>
-  <item>
-    <title>serena</title>
-    <link>https://github.com/oraios/serena</link>
-    <guid isPermaLink="false">awesome-ai-devtools:serena</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent (★32.6k) [Python] Source: https://github.com/oraios/serena</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#serena</comments>
   </item>
 </channel>
 </rss>

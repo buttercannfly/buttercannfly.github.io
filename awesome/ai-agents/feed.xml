@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/ai-agents/</link>
   <description>Live-verified directory of autonomous AI agents, browser-use runtimes &amp; multi-agent frameworks — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 29 Dec 2026 14:56:51 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 23:31:08 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-agents/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>FieldGrid</title>
+    <link>https://fieldgrid-mcp.pages.dev</link>
+    <guid isPermaLink="false">awesome-ai-agents:fieldgrid</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Key-free remote MCP server and Agent Skills pack providing 18 live read-only market, app review, e-commerce, and startup hiring data tools for autonomous research agents. (★0) [JavaScript] Source: https://fieldgrid-mcp.pages.dev</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#fieldgrid</comments>
+  </item>
   <item>
     <title>NeoMundi Agentic Metrology</title>
     <link>https://github.com/neomundi-io/n8n-nodes-neomundi</link>
@@ -15,6 +24,15 @@
     <category>Awesome AI Agents</category>
     <description>Compare recorded n8n mission steps and inspect their model observations across repeated runs. (★0) [TypeScript] Source: https://github.com/neomundi-io/n8n-nodes-neomundi</description>
     <comments>https://buttercannfly.github.io/awesome/ai-agents/#neomundi-agentic-metrology</comments>
+  </item>
+  <item>
+    <title>Gradually AI Benchmarks</title>
+    <link>https://mcp.gradually.ai/</link>
+    <guid isPermaLink="false">awesome-ai-agents:gradually-ai-benchmarks</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Compare up to five language models before choosing one for an agent. This read-only MCP server returns Gradually Meta-Scores by task and overall, with no API key required. Source: https://mcp.gradually.ai/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#gradually-ai-benchmarks</comments>
   </item>
   <item>
     <title>Kylrix</title>
@@ -258,24 +276,6 @@
     <category>Awesome AI Agents</category>
     <description>LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs. (★78.9k) [Python] Source: https://github.com/ZhuLinsen/daily_stock_analysis</description>
     <comments>https://buttercannfly.github.io/awesome/ai-agents/#daily-stock-analysis</comments>
-  </item>
-  <item>
-    <title>Front End Checklist</title>
-    <link>https://github.com/thedaviddias/Front-End-Checklist</link>
-    <guid isPermaLink="false">awesome-ai-agents:front-end-checklist</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Agents</category>
-    <description>The essential checklist for modern web development, for humans and AI agents (★75.1k) [MDX] Source: https://github.com/thedaviddias/Front-End-Checklist</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-agents/#front-end-checklist</comments>
-  </item>
-  <item>
-    <title>Ai Agent Book</title>
-    <link>https://github.com/bojieli/ai-agent-book</link>
-    <guid isPermaLink="false">awesome-ai-agents:ai-agent-book</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Agents</category>
-    <description>《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码 (★62.4k) [Python] Source: https://github.com/bojieli/ai-agent-book</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-agents/#ai-agent-book</comments>
   </item>
 </channel>
 </rss>

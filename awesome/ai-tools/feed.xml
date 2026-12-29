@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/ai-tools/</link>
   <description>Live-verified directory of open-source AI apps, automation platforms &amp; indie AI tools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 29 Dec 2026 14:56:51 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 23:31:08 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-tools/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>DSH Explore</title>
@@ -24,6 +24,15 @@
     <category>Awesome AI Tools</category>
     <description>Browser-based free AI video clipper turning long YouTube, Twitch, and podcast videos into captioned 9:16 vertical clips with 7 full-frame layouts (Title bar, Blur fill, Facecam + full game). (★0) [Shell] Source: https://freeaiclipper.com/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#clipreap</comments>
+  </item>
+  <item>
+    <title>FieldGrid</title>
+    <link>https://fieldgrid-mcp.pages.dev</link>
+    <guid isPermaLink="false">awesome-ai-tools:fieldgrid</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Key-free remote MCP server and REST API with 18 live read-only web data tools for App Store, Google Play, Shopify, ATS job boards, Chrome Web Store, Y Combinator, Hacker News, and Bluesky. (★0) [JavaScript] Source: https://fieldgrid-mcp.pages.dev</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#fieldgrid</comments>
   </item>
   <item>
     <title>Product Launch Video</title>
@@ -51,6 +60,24 @@
     <category>Awesome AI Tools</category>
     <description>Browse a map of AI agent tools by task, filter for an SDK or API, and open a profile to check setup steps and sources. Source: https://agentparts.dev/data/landscape/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#agent-parts</comments>
+  </item>
+  <item>
+    <title>Dicta</title>
+    <link>https://actnow.dev/dicta</link>
+    <guid isPermaLink="false">awesome-ai-tools:dicta</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Mac app that records meetings without a bot and turns them into transcripts with speaker labels and summaries, using models on the Mac. Apple silicon, macOS 15 or later. Closed source; paid once after a 15-day trial. Source: https://actnow.dev/dicta</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#dicta</comments>
+  </item>
+  <item>
+    <title>Gradually AI Benchmarks</title>
+    <link>https://mcp.gradually.ai/</link>
+    <guid isPermaLink="false">awesome-ai-tools:gradually-ai-benchmarks</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Compare up to five language models by task or overall Gradually Meta-Score and look up image generation benchmarks in your assistant. The hosted MCP server is free and read-only. Its source code is private. Source: https://mcp.gradually.ai/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#gradually-ai-benchmarks</comments>
   </item>
   <item>
     <title>Kylrix</title>
@@ -249,33 +276,6 @@
     <category>Awesome AI Tools</category>
     <description>Customer support teams can build a website chatbot that answers visitor questions from help articles, documents and FAQs. Source: https://agentkit.ai</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#agentkit</comments>
-  </item>
-  <item>
-    <title>HearYou Voice</title>
-    <link>https://gethearyou.com</link>
-    <guid isPermaLink="false">awesome-ai-tools:hearyou-voice</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Offline voice dictation app for Windows 10/11 that types spoken English or Hebrew at the cursor in any app. Source: https://gethearyou.com</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#hearyou-voice</comments>
-  </item>
-  <item>
-    <title>I Code Easy (ICE)</title>
-    <link>https://icodeeasy.ai/</link>
-    <guid isPermaLink="false">awesome-ai-tools:i-code-easy-ice</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>I Code Easy is an independent, prepaid API gateway for multiple AI models. Developers pay by usage and can review costs in CNY for each request. Source: https://icodeeasy.ai/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#i-code-easy-ice</comments>
-  </item>
-  <item>
-    <title>ImgAI</title>
-    <link>https://imgai.ai/</link>
-    <guid isPermaLink="false">awesome-ai-tools:imgai</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>A browser workspace for creating product photos from reference images, animating stills with camera directions and turning scripts into two-voice dialogue. Source: https://imgai.ai/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#imgai</comments>
   </item>
 </channel>
 </rss>
