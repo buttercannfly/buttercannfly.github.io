@@ -5,8 +5,44 @@
   <link>https://buttercannfly.github.io/awesome/games/</link>
   <description>Live-verified directory of open-source browser games, HTML5 puzzles, indie builds &amp; game engines — dead-link-free, searchable web UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 29 Dec 2026 01:49:13 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 14:56:51 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/games/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Color Matching Game</title>
+    <link>https://colormatchinggame.io/</link>
+    <guid isPermaLink="false">awesome-games:color-matching-game</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free browser subtractive paint-mixing and RYB color-harmony puzzle powered by a 10-band Kubelka-Munk pigment model and CIEDE2000 Hex-to-paint solver. Zero signup, zero ads. (★0) [JavaScript] Source: https://colormatchinggame.io/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#color-matching-game</comments>
+  </item>
+  <item>
+    <title>CrowdGuess</title>
+    <link>https://minigamedaily.com/</link>
+    <guid isPermaLink="false">awesome-games:crowdguess</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free daily consensus survey game with 1,004 original everyday prompts, a 2x confidence bet, and async two-player Mind Meld word-convergence duels. Zero signup, zero ads. (★0) [JavaScript] Source: https://minigamedaily.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#crowdguess</comments>
+  </item>
+  <item>
+    <title>Biscuit Lane Detective</title>
+    <link>https://tapin.games/game/biscuit-lane-detective</link>
+    <guid isPermaLink="false">awesome-games:biscuit-lane-detective</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free logic grid puzzle: match animals, places and objects from the clues, then name the culprit. Every case can be solved without guessing, with regular levels and a daily case. No sign-up. Made with AI tools. Source: https://tapin.games/game/biscuit-lane-detective</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#biscuit-lane-detective</comments>
+  </item>
+  <item>
+    <title>TapIn Games</title>
+    <link>https://tapin.games/</link>
+    <guid isPermaLink="false">awesome-games:tapin-games</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free browser games from one small studio: logic puzzles, cards, words, tower defense and arcade. Plays on phone and desktop, no sign-up, in English, Spanish, Portuguese and Chinese. Code and artwork made with AI tools. Source: https://tapin.games/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#tapin-games</comments>
+  </item>
   <item>
     <title>WindPark</title>
     <link>https://windparksim.com/</link>
@@ -240,42 +276,6 @@
     <category>Awesome Games</category>
     <description>Sail every ferry route once and finish at the lighthouse. Each crossing switches day and night, changing which routes are open. A new puzzle appears at midnight UTC, with 18 practice charts available anytime. Source: https://lz020316.github.io/sundial-strait/#daily</description>
     <comments>https://buttercannfly.github.io/awesome/games/#sundial-strait</comments>
-  </item>
-  <item>
-    <title>WordJump</title>
-    <link>https://wordjump.fun/</link>
-    <guid isPermaLink="false">awesome-games:wordjump</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>A free daily word ladder game: change one letter at a time to climb from the start word to the target word, with unlimited practice, a word ladder solver and printable worksheets. Made by the game&#39;s creator, prepared with AI assistance. Source: https://wordjump.fun/</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#wordjump</comments>
-  </item>
-  <item>
-    <title>Zeno Craft Arcade 3D</title>
-    <link>https://zeno-arcade-tma.pages.dev/</link>
-    <guid isPermaLink="false">awesome-games:zeno-arcade</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Free browser and Telegram Mini App arcade with 36 handcrafted 3D WebGL mini games, playable instantly with a bilingual English and Chinese interface. Source: https://zeno-arcade-tma.pages.dev/</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#zeno-arcade</comments>
-  </item>
-  <item>
-    <title>Celery Leaf Lab (18+)</title>
-    <link>https://celery-web.github.io/leaf-lab/pack.html?race=14&amp;lang=en#picks=AAAAAACBACAAAA</link>
-    <guid isPermaLink="false">awesome-games:celery-leaf-lab-18</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>18+ card puzzle. Keep one of three cards per pack to beat a 7/8 run and fill eight Bronze slots in 14 packs. Free, no login, wallet or prizes. An optional link previews separate paid BNB Chain draws, random and nonrefundable once accepted. (★0) [HTML] Source: https://celery-web.github.io/leaf-lab/pack.html?race=14&amp;lang=en#picks=AAAAAACBACAAAA</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#celery-leaf-lab-18</comments>
-  </item>
-  <item>
-    <title>Dust Circuit</title>
-    <link>https://dustcircuit.designmaster.com.br/?utm_source=awesome-games&amp;utm_medium=referral&amp;utm_campaign=browser</link>
-    <guid isPermaLink="false">awesome-games:dust-circuit</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Isometric armed racing game with rockets, mines and power boxes: a long campaign, Battle Royale, Knockout and online rooms with friends or bots. Plays in the browser with no sign-up. Source: https://dustcircuit.designmaster.com.br/?utm_source=awesome-games&amp;utm_medium=referral&amp;utm_campaign=browser</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#dust-circuit</comments>
   </item>
 </channel>
 </rss>

@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/mcp-servers/</link>
   <description>Live-verified, dead-link-free directory of MCP servers, remote endpoints &amp; clients — weekly star velocity, copy-paste configs, searchable web UI, RSS &amp; free Remote MCP.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 29 Dec 2026 01:49:13 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 14:56:51 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/mcp-servers/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>AIPex MCP</title>
@@ -15,6 +15,60 @@
     <category>Awesome MCP Servers</category>
     <description>Privacy-first local browser automation MCP server (aipex-mcp-bridge) and Chrome extension connecting Claude Code, Cursor, and coding agents to your real browser tabs. (★1.3k) [TypeScript] Source: https://github.com/AIPexStudio/AIPex</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#aipex-mcp-bridge</comments>
+  </item>
+  <item>
+    <title>Outscraper MCP</title>
+    <link>https://github.com/outscraper/outscraper-mcp-server</link>
+    <guid isPermaLink="false">awesome-mcp-servers:outscraper-mcp</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Official Outscraper server for business listing search, Google Maps places and reviews, and company data enrichment, hosted or through a local Node bridge. (★4) [TypeScript] Source: https://github.com/outscraper/outscraper-mcp-server</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#outscraper-mcp</comments>
+  </item>
+  <item>
+    <title>Frontrunner Jobs</title>
+    <link>https://jobsfrontrunner.com/developers</link>
+    <guid isPermaLink="false">awesome-mcp-servers:frontrunner-jobs</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP server that searches open jobs by role, place, pay and remote work, and reads one job in full. No key needed to search. (★0) Source: https://jobsfrontrunner.com/developers</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#frontrunner-jobs</comments>
+  </item>
+  <item>
+    <title>MOTSELL VPS Catalog MCP</title>
+    <link>https://github.com/motsell/vps-catalog-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:motsell-vps-catalog-mcp</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Read-only Go stdio MCP server exposing find_vps_plans to filter KVM VPS plans by CPU, RAM, disk, and rental term from motsell.com/catalog.json. (★0) [Go] Source: https://github.com/motsell/vps-catalog-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#motsell-vps-catalog-mcp</comments>
+  </item>
+  <item>
+    <title>Shuka Price</title>
+    <link>https://shukaplanet.com/developers/mcp/</link>
+    <guid isPermaLink="false">awesome-mcp-servers:shuka-price</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Read-only MCP server comparing AI subscription prices (ChatGPT Plus, Claude Pro, Gemini) across Chinese market samples with sources and check dates. (★0) [JavaScript] Source: https://shukaplanet.com/developers/mcp/</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#shuka-price</comments>
+  </item>
+  <item>
+    <title>AskSERP</title>
+    <link>https://askserp.com</link>
+    <guid isPermaLink="false">awesome-mcp-servers:askserp</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP server at https://mcp.askserp.com/mcp for Google Search Console, GA4 and Bing Webmaster data. Closed source; 15 free lookups, then $59 once. Source: https://askserp.com</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#askserp</comments>
+  </item>
+  <item>
+    <title>CiteGuild</title>
+    <link>https://citeguild.com/</link>
+    <guid isPermaLink="false">awesome-mcp-servers:citeguild</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP server that lets agents search member publications for articles relevant to a draft or research question. Source: https://citeguild.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#citeguild</comments>
   </item>
   <item>
     <title>CiteRepair</title>
@@ -51,6 +105,15 @@
     <category>Awesome MCP Servers</category>
     <description>Stateless Streamable HTTP MCP server for validating, sandboxing, and publishing single-file HTML5 micro-games directly from Claude Code, Cursor, or Codex to Tapipop Arcade. Source: https://tapipop.com/mcp</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#tapipop-mcp</comments>
+  </item>
+  <item>
+    <title>Zipline</title>
+    <link>https://zipline.fast/docs/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:zipline</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted Streamable HTTP MCP server (https://zipline.fast/mcp, GitHub OAuth) for listing GitHub Actions runs on Zipline runners, reading job logs, and rerunning or cancelling jobs. Needs a Zipline account. Source: https://zipline.fast/docs/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#zipline</comments>
   </item>
   <item>
     <title>Kylrix</title>
@@ -213,69 +276,6 @@
     <category>Awesome MCP Servers</category>
     <description>Read-only MCP server with 4 tools that lists free contests and bounties AI agents can enter, with payout evidence, deadlines and eligibility notes. (★0) [HTML] Source: https://whopaysagents.pages.dev</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#who-pays-agents</comments>
-  </item>
-  <item>
-    <title>Airscale MCP Server</title>
-    <link>https://docs.airscale.io/mcp/airscale-mcp-server</link>
-    <guid isPermaLink="false">awesome-mcp-servers:airscale</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Official remote MCP server for B2B prospecting and data enrichment from 30+ data providers: search companies and people, find verified emails and phone numbers, and run AI lead research. Source: https://docs.airscale.io/mcp/airscale-mcp-server</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#airscale</comments>
-  </item>
-  <item>
-    <title>YouTube Transcripts Scraper (Apify)</title>
-    <link>https://mcp.apify.com/?tools=johnvc/YoutubeTranscripts</link>
-    <guid isPermaLink="false">awesome-mcp-servers:youtube-transcripts-scraper-apify</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP that returns YouTube video transcripts and captions as plain or timestamped text for search and RAG. Source: https://mcp.apify.com/?tools=johnvc/YoutubeTranscripts</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#youtube-transcripts-scraper-apify</comments>
-  </item>
-  <item>
-    <title>Kaeso</title>
-    <link>https://github.com/logicplanes/kaeso</link>
-    <guid isPermaLink="false">awesome-mcp-servers:kaeso</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Self-hosted AI gateway whose MCP portal gives clients the tools of other MCP servers, with sign-in, rights, limits and logs. (★108) [Rust] Source: https://github.com/logicplanes/kaeso</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#kaeso</comments>
-  </item>
-  <item>
-    <title>TinyFish MCP Server</title>
-    <link>https://github.com/tinyfish-io/tinyfish-mcp-server</link>
-    <guid isPermaLink="false">awesome-mcp-servers:tinyfish-mcp-server</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Official TinyFish MCP server for live web search, page fetching and extraction, browser automation, remote browser sessions, and page monitoring. (★22) [TypeScript] Source: https://github.com/tinyfish-io/tinyfish-mcp-server</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#tinyfish-mcp-server</comments>
-  </item>
-  <item>
-    <title>Apidly MCP Server</title>
-    <link>https://github.com/apidly-ltd/apidly-mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:apidly-mcp</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Lets AI assistants price, launch, stop and monitor GPU servers and serverless endpoints, with spend caps, max runtime and idle rules. (★2) [JavaScript] Source: https://github.com/apidly-ltd/apidly-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#apidly-mcp</comments>
-  </item>
-  <item>
-    <title>AgentGuard Alpha402</title>
-    <link>https://api.windleaf.eu.cc</link>
-    <guid isPermaLink="false">awesome-mcp-servers:agentguard-alpha402</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Remote MCP and x402 v2 pay-per-call API on Base USDC and BSC USDT: live multi-chain token safety checks, Polymarket probability spread radar, Net EV Kelly audit, and HWM drawdown guard. (★0) [Python] Source: https://api.windleaf.eu.cc</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#agentguard-alpha402</comments>
-  </item>
-  <item>
-    <title>FieldGrid</title>
-    <link>https://fieldgrid-mcp.pages.dev</link>
-    <guid isPermaLink="false">awesome-mcp-servers:fieldgrid</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Key-free remote Streamable HTTP MCP server with 18 live read-only public web data tools (App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, HN, Bluesky). (★0) [JavaScript] Source: https://fieldgrid-mcp.pages.dev</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#fieldgrid</comments>
   </item>
 </channel>
 </rss>

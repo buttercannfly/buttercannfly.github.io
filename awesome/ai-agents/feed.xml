@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/ai-agents/</link>
   <description>Live-verified directory of autonomous AI agents, browser-use runtimes &amp; multi-agent frameworks — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 29 Dec 2026 01:49:13 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 14:56:51 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-agents/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>NeoMundi Agentic Metrology</title>
+    <link>https://github.com/neomundi-io/n8n-nodes-neomundi</link>
+    <guid isPermaLink="false">awesome-ai-agents:neomundi-agentic-metrology</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Compare recorded n8n mission steps and inspect their model observations across repeated runs. (★0) [TypeScript] Source: https://github.com/neomundi-io/n8n-nodes-neomundi</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#neomundi-agentic-metrology</comments>
+  </item>
   <item>
     <title>Kylrix</title>
     <link>https://kylrix.tech</link>
@@ -267,15 +276,6 @@
     <category>Awesome AI Agents</category>
     <description>《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码 (★62.4k) [Python] Source: https://github.com/bojieli/ai-agent-book</description>
     <comments>https://buttercannfly.github.io/awesome/ai-agents/#ai-agent-book</comments>
-  </item>
-  <item>
-    <title>nanobot</title>
-    <link>https://github.com/HKUDS/nanobot</link>
-    <guid isPermaLink="false">awesome-ai-agents:nanobot</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Agents</category>
-    <description>Your lightweight open-source personal agent. (★51k) [Python] Source: https://github.com/HKUDS/nanobot</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-agents/#nanobot</comments>
   </item>
 </channel>
 </rss>

@@ -5,8 +5,35 @@
   <link>https://buttercannfly.github.io/awesome/ai-skills/</link>
   <description>Live-verified directory of cross-platform SKILL.md agent skills for Claude Code, Codex, Cursor &amp; Copilot — weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 29 Dec 2026 01:49:13 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 14:56:51 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-skills/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>BulkPublish AI Toolkit</title>
+    <link>https://github.com/bulkpublish/bulkpublish-ai-toolkit</link>
+    <guid isPermaLink="false">awesome-ai-skills:bulkpublish-ai-toolkit</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Agent skills for BulkPublish (https://www.bulkpublish.com) that plan, schedule, publish and review social media posts across 15 networks through its hosted MCP server. Needs a BulkPublish account. (★1) Source: https://github.com/bulkpublish/bulkpublish-ai-toolkit</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#bulkpublish-ai-toolkit</comments>
+  </item>
+  <item>
+    <title>openbot-scripts</title>
+    <link>https://github.com/imerioSp/openbot-scripts</link>
+    <guid isPermaLink="false">awesome-ai-skills:openbot-scripts</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Open-source collection of 37 Python/PowerShell CLI scripts and 151 multilingual agent skills (SKILL.md, EN/IT/ES/FR/DE/PT) that offload deterministic work from agent prompts. Official APIs only, JSON output, Apache-2.0. (★1) [Python] Source: https://github.com/imerioSp/openbot-scripts</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#openbot-scripts</comments>
+  </item>
+  <item>
+    <title>Product Launch Video</title>
+    <link>https://github.com/BNB-LG/product-launch-video</link>
+    <guid isPermaLink="false">awesome-ai-skills:product-launch-video</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Turn product screenshots and recordings into a storyboard, timed shot list and MP4 locally with Python and FFmpeg. Version 1.0.1 disables new paid jobs and retains estimates and recovery for accepted tasks. (★0) [Python] Source: https://github.com/BNB-LG/product-launch-video</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#product-launch-video</comments>
+  </item>
   <item>
     <title>FieldGrid Web Data Agent Skills</title>
     <link>https://github.com/fieldgridapi/fieldgrid-mcp</link>
@@ -24,15 +51,6 @@
     <category>Awesome AI Skills</category>
     <description>Agent skill for review management with the Grades.com Reviews MCP: find reviews that need a reply, draft replies you confirm, send review requests and check AI Reputation. Ships as a Claude Code plugin and Gemini CLI extension. (★0) Source: https://github.com/smart-sites/grades-reviews-mcp</description>
     <comments>https://buttercannfly.github.io/awesome/ai-skills/#grades-com-review-management-skill</comments>
-  </item>
-  <item>
-    <title>Product Launch Video</title>
-    <link>https://github.com/BNB-LG/product-launch-video</link>
-    <guid isPermaLink="false">awesome-ai-skills:product-launch-video</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Skills</category>
-    <description>A local SKILL.md workflow for turning product screenshots and recordings into a storyboard, timed shot list and 12–60 second MP4 with Python and FFmpeg. Optional LeapLark footage generation is metered. (★0) [Python] Source: https://github.com/BNB-LG/product-launch-video</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-skills/#product-launch-video</comments>
   </item>
   <item>
     <title>Remembrancer for Pi</title>
@@ -258,24 +276,6 @@
     <category>Awesome AI Skills</category>
     <description>Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. (★112k) [JavaScript] Source: https://github.com/tt-a1i/archify</description>
     <comments>https://buttercannfly.github.io/awesome/ai-skills/#archify</comments>
-  </item>
-  <item>
-    <title>hyperframes</title>
-    <link>https://github.com/heygen-com/hyperframes</link>
-    <guid isPermaLink="false">awesome-ai-skills:hyperframes</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Skills</category>
-    <description>Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. (★110k) [TypeScript] Source: https://github.com/heygen-com/hyperframes</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-skills/#hyperframes</comments>
-  </item>
-  <item>
-    <title>Security Audit Skill</title>
-    <link>https://github.com/cloudflare/security-audit-skill</link>
-    <guid isPermaLink="false">awesome-ai-skills:security-audit-skill</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Skills</category>
-    <description>A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings (★90.7k) [JavaScript] Source: https://github.com/cloudflare/security-audit-skill</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-skills/#security-audit-skill</comments>
   </item>
 </channel>
 </rss>

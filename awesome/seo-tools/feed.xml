@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/seo-tools/</link>
   <description>Live-verified directory of open-source SEO, GEO/AI-search (llms.txt), analytics &amp; technical audit tools — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 29 Dec 2026 01:49:13 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 14:56:51 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/seo-tools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>AgencyX Website SEO Checker</title>
+    <link>https://agencyx.dev/tools/website-seo-checker</link>
+    <guid isPermaLink="false">awesome-seo-tools:agencyx-website-seo-checker</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SEO Tools</category>
+    <description>Free web tool that scores one page out of 100 across 31 on-page and technical SEO checks, including titles, headings, structured data, robots.txt and page weight. Lists fixes in plain English and gives a shareable report. No signup. Source: https://agencyx.dev/tools/website-seo-checker</description>
+    <comments>https://buttercannfly.github.io/awesome/seo-tools/#agencyx-website-seo-checker</comments>
+  </item>
   <item>
     <title>Grades.com AI Reputation</title>
     <link>https://www.grades.com/product/ai-reputation</link>
@@ -267,15 +276,6 @@
     <category>Awesome SEO Tools</category>
     <description>Automate running Lighthouse for every commit, viewing the changes, and preventing regressions (★7.2k) [JavaScript] Source: https://github.com/GoogleChrome/lighthouse-ci</description>
     <comments>https://buttercannfly.github.io/awesome/seo-tools/#lighthouse-ci</comments>
-  </item>
-  <item>
-    <title>Youtube Automation Agent</title>
-    <link>https://github.com/darkzOGx/youtube-automation-agent</link>
-    <guid isPermaLink="false">awesome-seo-tools:youtube-automation-agent</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SEO Tools</category>
-    <description>Open-source, self-hosted AI agent that runs a YouTube channel end to end: researches topics, writes scripts, generates narration, visuals and video, optimizes SEO, and publishes after your approval, then learns from... (★5.9k) [JavaScript] Source: https://github.com/darkzOGx/youtube-automation-agent</description>
-    <comments>https://buttercannfly.github.io/awesome/seo-tools/#youtube-automation-agent</comments>
   </item>
 </channel>
 </rss>

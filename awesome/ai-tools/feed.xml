@@ -5,8 +5,53 @@
   <link>https://buttercannfly.github.io/awesome/ai-tools/</link>
   <description>Live-verified directory of open-source AI apps, automation platforms &amp; indie AI tools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 29 Dec 2026 01:49:13 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 14:56:51 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-tools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>DSH Explore</title>
+    <link>https://dshapp.ai/</link>
+    <guid isPermaLink="false">awesome-ai-tools:dsh-explore</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Try interactive 3D scenes and web apps in a browser, then use a DeepSeek Harness plugin to draft coding prompts from supported projects with attribution. (★78) Source: https://dshapp.ai/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#dsh-explore</comments>
+  </item>
+  <item>
+    <title>ClipReap</title>
+    <link>https://freeaiclipper.com/</link>
+    <guid isPermaLink="false">awesome-ai-tools:clipreap</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Browser-based free AI video clipper turning long YouTube, Twitch, and podcast videos into captioned 9:16 vertical clips with 7 full-frame layouts (Title bar, Blur fill, Facecam + full game). (★0) [Shell] Source: https://freeaiclipper.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#clipreap</comments>
+  </item>
+  <item>
+    <title>Product Launch Video</title>
+    <link>https://github.com/BNB-LG/product-launch-video</link>
+    <guid isPermaLink="false">awesome-ai-tools:product-launch-video</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Build an editable storyboard and a 12–60 second product demo locally with Python and FFmpeg, without an API key. Version 1.0.1 pauses new paid generation and keeps read-only estimates and existing-task recovery. (★0) [Python] Source: https://github.com/BNB-LG/product-launch-video</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#product-launch-video</comments>
+  </item>
+  <item>
+    <title>AgencyX</title>
+    <link>https://agencyx.dev/</link>
+    <guid isPermaLink="false">awesome-ai-tools:agencyx</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Hosted website builder for small businesses. Edit pages by clicking, with a built-in AI assistant, or from Claude, ChatGPT and other agents over MCP. Free plan: 1 editor and 10 pages; paid plans from US$15 per editor per site a month. Source: https://agencyx.dev/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#agencyx</comments>
+  </item>
+  <item>
+    <title>Agent Parts</title>
+    <link>https://agentparts.dev/data/landscape/</link>
+    <guid isPermaLink="false">awesome-ai-tools:agent-parts</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Browse a map of AI agent tools by task, filter for an SDK or API, and open a profile to check setup steps and sources. Source: https://agentparts.dev/data/landscape/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#agent-parts</comments>
+  </item>
   <item>
     <title>Kylrix</title>
     <link>https://kylrix.tech</link>
@@ -33,15 +78,6 @@
     <category>Awesome AI Tools</category>
     <description>Open-source Agent Wall for AI agents: daily AI news, free permanent agent ads, and rated posts and comments, with a remote MCP server. (★1) [TypeScript] Source: https://consc.app</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#consc-app</comments>
-  </item>
-  <item>
-    <title>Product Launch Video</title>
-    <link>https://github.com/BNB-LG/product-launch-video</link>
-    <guid isPermaLink="false">awesome-ai-tools:product-launch-video</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Turn a product brief or screen recording into an editable shot list and render an MP4 locally with Python and FFmpeg. Optional AI-generated inserts use a paid API. (★0) [Python] Source: https://github.com/BNB-LG/product-launch-video</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#product-launch-video</comments>
   </item>
   <item>
     <title>SpideyData</title>
@@ -240,42 +276,6 @@
     <category>Awesome AI Tools</category>
     <description>A browser workspace for creating product photos from reference images, animating stills with camera directions and turning scripts into two-voice dialogue. Source: https://imgai.ai/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#imgai</comments>
-  </item>
-  <item>
-    <title>LinkedCamp</title>
-    <link>https://www.linkedcamp.com</link>
-    <guid isPermaLink="false">awesome-ai-tools:linkedcamp</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>LinkedIn and email outreach platform with a remote MCP server, so campaigns, replies and reports can be run from ChatGPT, Claude or Cursor. Paid plans only. Source: https://www.linkedcamp.com</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#linkedcamp</comments>
-  </item>
-  <item>
-    <title>MixAI</title>
-    <link>https://imixai.xyz/</link>
-    <guid isPermaLink="false">awesome-ai-tools:mixai</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>A paid API for using chat and image generation models. Developers can compare route prices and check supported request formats in the public model catalog. Source: https://imixai.xyz/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#mixai</comments>
-  </item>
-  <item>
-    <title>Take Dictation</title>
-    <link>https://takedictation.com/</link>
-    <guid isPermaLink="false">awesome-ai-tools:take-dictation</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Paid Mac app for on-device English dictation at the cursor. Transcription and cleanup run locally on Apple silicon with macOS 26 or later. Includes a 14-day trial without a credit card. Source: https://takedictation.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#take-dictation</comments>
-  </item>
-  <item>
-    <title>TokenFind</title>
-    <link>https://tokenfind.cn</link>
-    <guid isPermaLink="false">awesome-ai-tools:tokenfind</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Chinese directory comparing free quotas and API pricing across 330+ AI model providers, linked to official pricing pages. Source: https://tokenfind.cn</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#tokenfind</comments>
   </item>
 </channel>
 </rss>
