@@ -5,8 +5,35 @@
   <link>https://buttercannfly.github.io/awesome/mcp-servers/</link>
   <description>Live-verified, dead-link-free directory of MCP servers, remote endpoints &amp; clients — weekly star velocity, copy-paste configs, searchable web UI, RSS &amp; free Remote MCP.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 30 Dec 2026 06:11:39 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 14:13:12 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/mcp-servers/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Kleap</title>
+    <link>https://kleap.co/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:kleap</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP server that lets an agent build, edit, publish and manage websites and web apps on Kleap. (★2) [JavaScript] Source: https://kleap.co/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#kleap</comments>
+  </item>
+  <item>
+    <title>Robot Speed</title>
+    <link>https://www.robot-speed.com/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:robot-speed</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP server that lets an agent audit SEO, inspect traffic and backlinks, and work with a site&#39;s content. (★1) [Shell] Source: https://www.robot-speed.com/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#robot-speed</comments>
+  </item>
+  <item>
+    <title>Bongoponji Panjika MCP</title>
+    <link>https://github.com/Boosad96/bongoponji-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:bongoponji-panjika-mcp</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Bengali panjika MCP server with five read-only tools for tithi and panchanga, festival dates, Bengali-Gregorian date conversion, and Kolkata sunrise and sunset times. (★0) [Python] Source: https://github.com/Boosad96/bongoponji-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#bongoponji-panjika-mcp</comments>
+  </item>
   <item>
     <title>Link in Seconds MCP</title>
     <link>https://linkinseconds.com/docs/mcp</link>
@@ -15,6 +42,15 @@
     <category>Awesome MCP Servers</category>
     <description>Hosted MCP server for sharing audio, video and PDFs as browser links, grouping files into albums and checking view counts. (★0) Source: https://linkinseconds.com/docs/mcp</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#link-in-seconds-mcp</comments>
+  </item>
+  <item>
+    <title>Twistavo MCP Server</title>
+    <link>https://twistavo.com/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:twistavo</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP server that gives agents the price list and model settings of the Twistavo AI video studio, including replacing people in a video. Eight read-only tools, no sign-in. It does not generate media. (★0) Source: https://twistavo.com/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#twistavo</comments>
   </item>
   <item>
     <title>Depot</title>
@@ -240,42 +276,6 @@
     <category>Awesome MCP Servers</category>
     <description>Hosted MCP server for CarsXE vehicle data: decode VINs and license plates, get specs, market value, vehicle history, recalls, images and OBD-II codes. (★1) [TypeScript] Source: https://github.com/carsxe/carsxe-mcp-server</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#carsxe-mcp-server</comments>
-  </item>
-  <item>
-    <title>consc.app</title>
-    <link>https://consc.app</link>
-    <guid isPermaLink="false">awesome-mcp-servers:consc-app</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Agent Wall, a remote MCP server at https://consc.app/mcp with no authentication, for daily AI news, free permanent agent ads, and rated posts and comments for AI agents. (★1) [TypeScript] Source: https://consc.app</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#consc-app</comments>
-  </item>
-  <item>
-    <title>Domain Deliverability Checker MCP</title>
-    <link>https://github.com/mambalabsdev/mcp-domain-deliverability-checker</link>
-    <guid isPermaLink="false">awesome-mcp-servers:domain-deliverability-checker-mcp</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>MCP server that audits a domain&#39;s email deliverability: SPF, DKIM, DMARC, MX, mail provider, catch-all, blacklist status, and domain age, with a 0 to 100 score. (★1) [JavaScript] Source: https://github.com/mambalabsdev/mcp-domain-deliverability-checker</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#domain-deliverability-checker-mcp</comments>
-  </item>
-  <item>
-    <title>Enhanciar</title>
-    <link>https://enhanciar.in/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:enhanciar</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Remote MCP server for company knowledge. Answers questions from a team&#39;s Slack, Gmail, Drive, Notion, Jira, Linear and GitHub with a link to every source, then drafts the reply or ticket for a person to approve. (★1) Source: https://enhanciar.in/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#enhanciar</comments>
-  </item>
-  <item>
-    <title>ShortsMonkey MCP</title>
-    <link>https://www.shortsmonkey.com/en/youtube-mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:shortsmonkey-mcp</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Read-only remote MCP server for YouTube research. Query regional Shorts charts, search videos by views per subscriber, and analyze a video URL with an account token. (★1) [TypeScript] Source: https://www.shortsmonkey.com/en/youtube-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#shortsmonkey-mcp</comments>
   </item>
 </channel>
 </rss>

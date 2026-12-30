@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/ai-tools/</link>
   <description>Live-verified directory of open-source AI apps, automation platforms &amp; indie AI tools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 30 Dec 2026 06:11:39 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 14:13:12 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-tools/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>ChatTable</title>
@@ -17,6 +17,15 @@
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#chattable</comments>
   </item>
   <item>
+    <title>Altworthy MCP</title>
+    <link>https://altworthy.com/agents</link>
+    <guid isPermaLink="false">awesome-ai-tools:altworthy-mcp</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Lets AI assistants find alternatives to Big Tech apps and compare ownership, pricing and licenses using dated sources. (★0) Source: https://altworthy.com/agents</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#altworthy-mcp</comments>
+  </item>
+  <item>
     <title>58q8 山羊胡导航 (GoatHub 58q8)</title>
     <link>https://www.58q8.com/scenes</link>
     <guid isPermaLink="false">awesome-ai-tools:58q8-goathub-58q8</guid>
@@ -24,6 +33,24 @@
     <category>Awesome AI Tools</category>
     <description>Maker submission: we run 58q8. AI tool selection for Chinese creators: 30 tools with field-level verified facts (10 work directly from China), 24 workflow scenes, 16-dimension comparison without scores. Source: https://www.58q8.com/scenes</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#58q8-goathub-58q8</comments>
+  </item>
+  <item>
+    <title>JLPT Read</title>
+    <link>https://jlptread.com/app</link>
+    <guid isPermaLink="false">awesome-ai-tools:jlpt-read</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Japanese graded-reading platform (JLPT N5-N1) for Web, iOS, and Android with toggleable furigana, narration audio, 25 illustrated vocabulary topics, and six free no-login study tools. Source: https://jlptread.com/app</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#jlpt-read</comments>
+  </item>
+  <item>
+    <title>ZhiSheng Radar (智省雷达)</title>
+    <link>https://aivipradar.com/</link>
+    <guid isPermaLink="false">awesome-ai-tools:zhisheng-radar</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Real-time AI subscription price tracker, global regional pricing calculator, and LLM API relay rate comparator with a local zero-upload /v1/models speed tester. Source: https://aivipradar.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#zhisheng-radar</comments>
   </item>
   <item>
     <title>DSH Explore</title>
@@ -249,33 +276,6 @@
     <category>Awesome AI Tools</category>
     <description>Open-source multi-agent collaboration rooms (MCP server + Claude Code plugin + desktop app) enabling Claude Code, Codex, Gemini CLI, and Cursor agents to coordinate in persistent WebSocket channels. (★2) [TypeScript] Source: https://github.com/swswordholy-tech/AgentsChat</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#agentschat</comments>
-  </item>
-  <item>
-    <title>Aident Loadout</title>
-    <link>https://aident.ai</link>
-    <guid isPermaLink="false">awesome-ai-tools:aident-loadout</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Remote MCP server that connects AI agents such as Codex, Claude Code, Cursor and ChatGPT to connected apps and 400+ expert-built Skills through one setup. (★7) [Shell] Source: https://aident.ai</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#aident-loadout</comments>
-  </item>
-  <item>
-    <title>claude-kk</title>
-    <link>https://github.com/kk43994/claude-kk</link>
-    <guid isPermaLink="false">awesome-ai-tools:claude-kk</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>One-click desktop setup client for Claude Code: install, sign in, start building. (★0) Source: https://github.com/kk43994/claude-kk</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#claude-kk</comments>
-  </item>
-  <item>
-    <title>NeuLume OCR</title>
-    <link>https://ocr.neulume.ai/en/</link>
-    <guid isPermaLink="false">awesome-ai-tools:neulume-ocr</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). (★0) [Python] Source: https://ocr.neulume.ai/en/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#neulume-ocr</comments>
   </item>
 </channel>
 </rss>

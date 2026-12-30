@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/</link>
   <description>Daily live-verified open-source AI tools, MCP servers, Claude Code plugins, SEO tools &amp; games across 11 CI-curated directories.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 30 Dec 2026 06:11:39 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 14:13:12 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Kleap</title>
+    <link>https://kleap.co/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:kleap</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP server that lets an agent build, edit, publish and manage websites and web apps on Kleap. (★2) [JavaScript] Source: https://kleap.co/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#kleap</comments>
+  </item>
   <item>
     <title>ChatTable</title>
     <link>https://garyxie-ing.github.io/chattable/</link>
@@ -26,6 +35,33 @@
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#chattable</comments>
   </item>
   <item>
+    <title>Robot Speed</title>
+    <link>https://www.robot-speed.com/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:robot-speed</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP server that lets an agent audit SEO, inspect traffic and backlinks, and work with a site&#39;s content. (★1) [Shell] Source: https://www.robot-speed.com/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#robot-speed</comments>
+  </item>
+  <item>
+    <title>Altworthy MCP</title>
+    <link>https://altworthy.com/agents</link>
+    <guid isPermaLink="false">awesome-ai-tools:altworthy-mcp</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Lets AI assistants find alternatives to Big Tech apps and compare ownership, pricing and licenses using dated sources. (★0) Source: https://altworthy.com/agents</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#altworthy-mcp</comments>
+  </item>
+  <item>
+    <title>Bongoponji Panjika MCP</title>
+    <link>https://github.com/Boosad96/bongoponji-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:bongoponji-panjika-mcp</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Bengali panjika MCP server with five read-only tools for tithi and panchanga, festival dates, Bengali-Gregorian date conversion, and Kolkata sunrise and sunset times. (★0) [Python] Source: https://github.com/Boosad96/bongoponji-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#bongoponji-panjika-mcp</comments>
+  </item>
+  <item>
     <title>Link in Seconds MCP</title>
     <link>https://linkinseconds.com/docs/mcp</link>
     <guid isPermaLink="false">awesome-mcp-servers:link-in-seconds-mcp</guid>
@@ -33,6 +69,15 @@
     <category>Awesome MCP Servers</category>
     <description>Hosted MCP server for sharing audio, video and PDFs as browser links, grouping files into albums and checking view counts. (★0) Source: https://linkinseconds.com/docs/mcp</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#link-in-seconds-mcp</comments>
+  </item>
+  <item>
+    <title>Twistavo MCP Server</title>
+    <link>https://twistavo.com/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:twistavo</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP server that gives agents the price list and model settings of the Twistavo AI video studio, including replacing people in a video. Eight read-only tools, no sign-in. It does not generate media. (★0) Source: https://twistavo.com/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#twistavo</comments>
   </item>
   <item>
     <title>58q8 山羊胡导航 (GoatHub 58q8)</title>
@@ -62,6 +107,24 @@
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#depot-sandboxes</comments>
   </item>
   <item>
+    <title>Eat the Earth Guide</title>
+    <link>https://www.eattheearthguide.fyi/</link>
+    <guid isPermaLink="false">awesome-vibe-coding:eat-the-earth-guide</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Vibe Coding</category>
+    <description>Codex-assisted independent English/Chinese companion for Eat the Earth by @jakey on Patch, with a free 15-utensil game-calorie upgrade calculator and a browser-local 20-flavor checklist. Source: https://www.eattheearthguide.fyi/</description>
+    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#eat-the-earth-guide</comments>
+  </item>
+  <item>
+    <title>JLPT Read</title>
+    <link>https://jlptread.com/app</link>
+    <guid isPermaLink="false">awesome-ai-tools:jlpt-read</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Japanese graded-reading platform (JLPT N5-N1) for Web, iOS, and Android with toggleable furigana, narration audio, 25 illustrated vocabulary topics, and six free no-login study tools. Source: https://jlptread.com/app</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#jlpt-read</comments>
+  </item>
+  <item>
     <title>Lantern Dynasty</title>
     <link>https://lanterndynasty.com/play/?utm_source=awesome_games&amp;utm_medium=directory&amp;utm_campaign=browser_launch</link>
     <guid isPermaLink="false">awesome-games:lantern-dynasty</guid>
@@ -78,6 +141,24 @@
     <category>Awesome Claude Code</category>
     <description>Walkthrough for turning project notes into a shareable HTML page in Claude Code. Covers connecting over HTTP, checking the available tools and keeping credentials out of shared project files. Source: https://linkinseconds.com/docs/mcp/claude-code</description>
     <comments>https://buttercannfly.github.io/awesome/claude-code/#link-in-seconds-guide-for-claude-code</comments>
+  </item>
+  <item>
+    <title>ZhiSheng Radar (智省雷达)</title>
+    <link>https://aivipradar.com/</link>
+    <guid isPermaLink="false">awesome-ai-tools:zhisheng-radar</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Real-time AI subscription price tracker, global regional pricing calculator, and LLM API relay rate comparator with a local zero-upload /v1/models speed tester. Source: https://aivipradar.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#zhisheng-radar</comments>
+  </item>
+  <item>
+    <title>Zipline</title>
+    <link>https://zipline.fast/docs/mcp</link>
+    <guid isPermaLink="false">awesome-claude-code:zipline</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Remote MCP server that lets Claude Code list GitHub Actions runs on Zipline runners, read job logs, rerun jobs or cancel runs and check run costs. Streamable HTTP at https://zipline.fast/mcp, sign-in through GitHub. Source: https://zipline.fast/docs/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#zipline</comments>
   </item>
   <item>
     <title>DSH Explore</title>
@@ -375,87 +456,6 @@
     <category>Awesome AI Tools</category>
     <description>Mac app that records meetings without a bot and turns them into transcripts with speaker labels and summaries, using models on the Mac. Apple silicon, macOS 15 or later. Closed source; paid once after a 15-day trial. Source: https://actnow.dev/dicta</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#dicta</comments>
-  </item>
-  <item>
-    <title>Gradually AI Benchmarks</title>
-    <link>https://mcp.gradually.ai/</link>
-    <guid isPermaLink="false">awesome-claude-code:gradually-ai-benchmarks</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Claude Code</category>
-    <description>Ask Claude Code which language models lead the Gradually Meta-Score for coding, then compare their overall scores. The hosted MCP server is read-only and needs no account or API key. Source: https://mcp.gradually.ai/</description>
-    <comments>https://buttercannfly.github.io/awesome/claude-code/#gradually-ai-benchmarks</comments>
-  </item>
-  <item>
-    <title>Gradually AI Benchmarks</title>
-    <link>https://mcp.gradually.ai/</link>
-    <guid isPermaLink="false">awesome-ai-agents:gradually-ai-benchmarks</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Agents</category>
-    <description>Compare up to five language models before choosing one for an agent. This read-only MCP server returns Gradually Meta-Scores by task and overall, with no API key required. Source: https://mcp.gradually.ai/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-agents/#gradually-ai-benchmarks</comments>
-  </item>
-  <item>
-    <title>Gradually AI Benchmarks</title>
-    <link>https://mcp.gradually.ai/</link>
-    <guid isPermaLink="false">awesome-ai-tools:gradually-ai-benchmarks</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Compare up to five language models by task or overall Gradually Meta-Score and look up image generation benchmarks in your assistant. The hosted MCP server is free and read-only. Its source code is private. Source: https://mcp.gradually.ai/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#gradually-ai-benchmarks</comments>
-  </item>
-  <item>
-    <title>Gradually AI Benchmarks</title>
-    <link>https://mcp.gradually.ai/</link>
-    <guid isPermaLink="false">awesome-ai-devtools:gradually-ai-benchmarks</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Read-only MCP server for comparing language models by coding and overall Gradually Meta-Scores and checking GraduallyBench results for image generation, decisions and speech. Free, with no account or API key. Server source is private. Source: https://mcp.gradually.ai/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#gradually-ai-benchmarks</comments>
-  </item>
-  <item>
-    <title>MoorHost</title>
-    <link>https://moorhost.com/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:moorhost</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Remote MCP server of the MoorHost hosting platform: deploy apps, set variables, read logs, run SQL on PostgreSQL and manage domains. OAuth sign-in. Source: https://moorhost.com/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#moorhost</comments>
-  </item>
-  <item>
-    <title>NENE Video MCP</title>
-    <link>https://nene.video/can-claude-make-videos</link>
-    <guid isPermaLink="false">awesome-mcp-servers:nene-video-mcp</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Zero-auth, read-only hosted Streamable HTTP MCP server (5 tools) to plan 60fps AI motion graphics storyboards, generate self-contained HTML/CSS/JS animation snippets, render free preview keyframes (3/hr per IP), list templates, and parse VIDEO.md shotlists. Source: https://nene.video/can-claude-make-videos</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#nene-video-mcp</comments>
-  </item>
-  <item>
-    <title>PresellKit</title>
-    <link>https://presellkit.com/</link>
-    <guid isPermaLink="false">awesome-mcp-servers:presellkit</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>AI advertorial and listicle pre-sell page builder for DTC ecommerce teams, with an on-screen editor, global price edits, a free ROAS calculator, and standalone HTML/CSS ZIP export. Source: https://presellkit.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#presellkit</comments>
-  </item>
-  <item>
-    <title>TapIn Games</title>
-    <link>https://tapin.games/</link>
-    <guid isPermaLink="false">awesome-games:tapin-games</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Free browser games from one small studio: logic puzzles, cards, words, tower defense and arcade. Plays on phone and desktop, no sign-up, in English, Spanish, Portuguese and Chinese. Code and artwork made with AI tools. Source: https://tapin.games/</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#tapin-games</comments>
-  </item>
-  <item>
-    <title>whichprogram MCP</title>
-    <link>https://www.whichprogram.com/mcp/help</link>
-    <guid isPermaLink="false">awesome-ai-devtools:whichprogram-mcp</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Connect a coding agent to a hosted MCP server to find affiliate programs by country and compare commissions, cookie windows and payout terms. The three tools are read-only and need no API key. Source: https://www.whichprogram.com/mcp/help</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#whichprogram-mcp</comments>
   </item>
 </channel>
 </rss>

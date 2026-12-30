@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/vibe-coding/</link>
   <description>Live-verified directory of AI coding agents, app builders, IDE workflows &amp; vibe-coding templates — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 30 Dec 2026 06:11:39 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 14:13:12 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/vibe-coding/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Eat the Earth Guide</title>
+    <link>https://www.eattheearthguide.fyi/</link>
+    <guid isPermaLink="false">awesome-vibe-coding:eat-the-earth-guide</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Vibe Coding</category>
+    <description>Codex-assisted independent English/Chinese companion for Eat the Earth by @jakey on Patch, with a free 15-utensil game-calorie upgrade calculator and a browser-local 20-flavor checklist. Source: https://www.eattheearthguide.fyi/</description>
+    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#eat-the-earth-guide</comments>
+  </item>
   <item>
     <title>DSH Explore</title>
     <link>https://dshapp.ai/</link>
@@ -267,15 +276,6 @@
     <category>Awesome Vibe Coding</category>
     <description>程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Prompt 提示词大全、AI 知识百科（Agent Skills / RAG / MCP / A2A）、AI 编程教程（Harness Engineering）、AI 工具用法（Cursor / Claude... (★23.3k) [JavaScript] Source: https://github.com/liyupi/ai-guide</description>
     <comments>https://buttercannfly.github.io/awesome/vibe-coding/#ai-guide</comments>
-  </item>
-  <item>
-    <title>Easy Vibe</title>
-    <link>https://github.com/datawhalechina/easy-vibe</link>
-    <guid isPermaLink="false">awesome-vibe-coding:easy-vibe</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Vibe Coding</category>
-    <description>Vibe Coding 101｜Your First Course For AI Product Builders. (★20.8k) [JavaScript] Source: https://github.com/datawhalechina/easy-vibe</description>
-    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#easy-vibe</comments>
   </item>
 </channel>
 </rss>
