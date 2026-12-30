@@ -5,8 +5,26 @@
   <link>https://buttercannfly.github.io/awesome/ai-tools/</link>
   <description>Live-verified directory of open-source AI apps, automation platforms &amp; indie AI tools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 29 Dec 2026 23:31:08 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 06:11:39 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-tools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>ChatTable</title>
+    <link>https://garyxie-ing.github.io/chattable/</link>
+    <guid isPermaLink="false">awesome-ai-tools:chattable</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Open-source multi-AI roundtable chat: seat GPT, DeepSeek, Claude and other OpenAI-compatible or Ollama models at one table, customize 21 bilingual roles, and export the discussion. Bilingual zh/en UI, demo mode with no API key. (★1) [TypeScript] Source: https://garyxie-ing.github.io/chattable/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#chattable</comments>
+  </item>
+  <item>
+    <title>58q8 山羊胡导航 (GoatHub 58q8)</title>
+    <link>https://www.58q8.com/scenes</link>
+    <guid isPermaLink="false">awesome-ai-tools:58q8-goathub-58q8</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Maker submission: we run 58q8. AI tool selection for Chinese creators: 30 tools with field-level verified facts (10 work directly from China), 24 workflow scenes, 16-dimension comparison without scores. Source: https://www.58q8.com/scenes</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#58q8-goathub-58q8</comments>
+  </item>
   <item>
     <title>DSH Explore</title>
     <link>https://dshapp.ai/</link>
@@ -258,24 +276,6 @@
     <category>Awesome AI Tools</category>
     <description>Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). (★0) [Python] Source: https://ocr.neulume.ai/en/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#neulume-ocr</comments>
-  </item>
-  <item>
-    <title>Shuka Planet</title>
-    <link>https://shukaplanet.com/</link>
-    <guid isPermaLink="false">awesome-ai-tools:shuka-planet</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Free AI subscription price comparison for ChatGPT Plus, Claude, Gemini and others, with delivery-type and warranty breakdowns, sample sizes and update timestamps. Operator-submitted; own-store quotes are labeled on-site. (★0) [HTML] Source: https://shukaplanet.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#shuka-planet</comments>
-  </item>
-  <item>
-    <title>Agentkit</title>
-    <link>https://agentkit.ai</link>
-    <guid isPermaLink="false">awesome-ai-tools:agentkit</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Customer support teams can build a website chatbot that answers visitor questions from help articles, documents and FAQs. Source: https://agentkit.ai</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#agentkit</comments>
   </item>
 </channel>
 </rss>

@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/ai-agents/</link>
   <description>Live-verified directory of autonomous AI agents, browser-use runtimes &amp; multi-agent frameworks — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 29 Dec 2026 23:31:08 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 06:11:39 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-agents/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>ChatTable</title>
+    <link>https://garyxie-ing.github.io/chattable/</link>
+    <guid isPermaLink="false">awesome-ai-agents:chattable</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Open-source multi-agent roundtable UI: orchestrate GPT, DeepSeek, Claude and other OpenAI-compatible or Ollama models in one group chat with 21 customizable bilingual roles, speaking order and discussion export. (★1) [TypeScript] Source: https://garyxie-ing.github.io/chattable/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#chattable</comments>
+  </item>
   <item>
     <title>FieldGrid</title>
     <link>https://fieldgrid-mcp.pages.dev</link>
@@ -267,15 +276,6 @@
     <category>Awesome AI Agents</category>
     <description>Bash is all you need - A nano claude code–like 「agent harness」, built from 0 to 1 (★82.1k) [Python] Source: https://github.com/shareAI-lab/learn-claude-code</description>
     <comments>https://buttercannfly.github.io/awesome/ai-agents/#learn-claude-code</comments>
-  </item>
-  <item>
-    <title>Daily Stock Analysis</title>
-    <link>https://github.com/ZhuLinsen/daily_stock_analysis</link>
-    <guid isPermaLink="false">awesome-ai-agents:daily-stock-analysis</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Agents</category>
-    <description>LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs. (★78.9k) [Python] Source: https://github.com/ZhuLinsen/daily_stock_analysis</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-agents/#daily-stock-analysis</comments>
   </item>
 </channel>
 </rss>

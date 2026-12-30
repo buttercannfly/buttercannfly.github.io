@@ -5,8 +5,80 @@
   <link>https://buttercannfly.github.io/awesome/</link>
   <description>Daily live-verified open-source AI tools, MCP servers, Claude Code plugins, SEO tools &amp; games across 11 CI-curated directories.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 29 Dec 2026 23:31:08 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 06:11:39 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>ChatTable</title>
+    <link>https://garyxie-ing.github.io/chattable/</link>
+    <guid isPermaLink="false">awesome-ai-agents:chattable</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Open-source multi-agent roundtable UI: orchestrate GPT, DeepSeek, Claude and other OpenAI-compatible or Ollama models in one group chat with 21 customizable bilingual roles, speaking order and discussion export. (★1) [TypeScript] Source: https://garyxie-ing.github.io/chattable/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#chattable</comments>
+  </item>
+  <item>
+    <title>ChatTable</title>
+    <link>https://garyxie-ing.github.io/chattable/</link>
+    <guid isPermaLink="false">awesome-ai-tools:chattable</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Open-source multi-AI roundtable chat: seat GPT, DeepSeek, Claude and other OpenAI-compatible or Ollama models at one table, customize 21 bilingual roles, and export the discussion. Bilingual zh/en UI, demo mode with no API key. (★1) [TypeScript] Source: https://garyxie-ing.github.io/chattable/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#chattable</comments>
+  </item>
+  <item>
+    <title>Link in Seconds MCP</title>
+    <link>https://linkinseconds.com/docs/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:link-in-seconds-mcp</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP server for sharing audio, video and PDFs as browser links, grouping files into albums and checking view counts. (★0) Source: https://linkinseconds.com/docs/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#link-in-seconds-mcp</comments>
+  </item>
+  <item>
+    <title>58q8 山羊胡导航 (GoatHub 58q8)</title>
+    <link>https://www.58q8.com/scenes</link>
+    <guid isPermaLink="false">awesome-ai-tools:58q8-goathub-58q8</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Maker submission: we run 58q8. AI tool selection for Chinese creators: 30 tools with field-level verified facts (10 work directly from China), 24 workflow scenes, 16-dimension comparison without scores. Source: https://www.58q8.com/scenes</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#58q8-goathub-58q8</comments>
+  </item>
+  <item>
+    <title>Depot</title>
+    <link>https://depot.dev/docs/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:depot-mcp</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Remote MCP server for Depot: investigate failed builds, inspect CI runs, compare usage and search the docs. OAuth sign-in, needs a Depot account. Source: https://depot.dev/docs/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#depot-mcp</comments>
+  </item>
+  <item>
+    <title>Depot Sandboxes</title>
+    <link>https://depot.dev/docs/sandboxes/overview</link>
+    <guid isPermaLink="false">awesome-ai-devtools:depot-sandboxes</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Isolated Linux microVMs for coding agents, on x86 or Arm, with Docker inside. Controlled from a Node.js SDK. Hosted service, needs a Depot account. Source: https://depot.dev/docs/sandboxes/overview</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#depot-sandboxes</comments>
+  </item>
+  <item>
+    <title>Lantern Dynasty</title>
+    <link>https://lanterndynasty.com/play/?utm_source=awesome_games&amp;utm_medium=directory&amp;utm_campaign=browser_launch</link>
+    <guid isPermaLink="false">awesome-games:lantern-dynasty</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Online action RPG for desktop browsers. Choose from seven schools and hunt monsters in parties of up to five. Ages 16+. A free account is required and optional purchases include randomized items. Source: https://lanterndynasty.com/play/?utm_source=awesome_games&amp;utm_medium=directory&amp;utm_campaign=browser_launch</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#lantern-dynasty</comments>
+  </item>
+  <item>
+    <title>Link in Seconds guide for Claude Code</title>
+    <link>https://linkinseconds.com/docs/mcp/claude-code</link>
+    <guid isPermaLink="false">awesome-claude-code:link-in-seconds-guide-for-claude-code</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Walkthrough for turning project notes into a shareable HTML page in Claude Code. Covers connecting over HTTP, checking the available tools and keeping credentials out of shared project files. Source: https://linkinseconds.com/docs/mcp/claude-code</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#link-in-seconds-guide-for-claude-code</comments>
+  </item>
   <item>
     <title>DSH Explore</title>
     <link>https://dshapp.ai/</link>
@@ -384,78 +456,6 @@
     <category>Awesome AI DevTools</category>
     <description>Connect a coding agent to a hosted MCP server to find affiliate programs by country and compare commissions, cookie windows and payout terms. The three tools are read-only and need no API key. Source: https://www.whichprogram.com/mcp/help</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#whichprogram-mcp</comments>
-  </item>
-  <item>
-    <title>Zipline</title>
-    <link>https://zipline.fast/docs/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:zipline</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted Streamable HTTP MCP server (https://zipline.fast/mcp, GitHub OAuth) for listing GitHub Actions runs on Zipline runners, reading job logs, and rerunning or cancelling jobs. Needs a Zipline account. Source: https://zipline.fast/docs/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#zipline</comments>
-  </item>
-  <item>
-    <title>Kylrix</title>
-    <link>https://kylrix.tech/remote-mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:kylrix</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Local-first workspace memory and encrypted secrets vault for AI agents over MCP. (★20) [TypeScript] Source: https://kylrix.tech/remote-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#kylrix</comments>
-  </item>
-  <item>
-    <title>Kylrix</title>
-    <link>https://kylrix.tech</link>
-    <guid isPermaLink="false">awesome-ai-agents:kylrix</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Agents</category>
-    <description>Local-first agent workspace with persistent memory, shared context, and an encrypted secrets vault over MCP. (★20) [TypeScript] Source: https://kylrix.tech</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-agents/#kylrix</comments>
-  </item>
-  <item>
-    <title>Kylrix</title>
-    <link>https://kylrix.tech</link>
-    <guid isPermaLink="false">awesome-ai-tools:kylrix</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Open-source local-first workspace for AI agents combining persistent memory, ideas, goals, and a client-side encrypted secrets vault over MCP. (★20) [TypeScript] Source: https://kylrix.tech</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#kylrix</comments>
-  </item>
-  <item>
-    <title>Kylrix</title>
-    <link>https://kylrix.tech</link>
-    <guid isPermaLink="false">awesome-ai-devtools:kylrix</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Open-source local-first workspace and MCP server for persistent agent memory, shared context, and a client-side encrypted secrets vault. (★20) [TypeScript] Source: https://kylrix.tech</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#kylrix</comments>
-  </item>
-  <item>
-    <title>Keenable CLI</title>
-    <link>https://github.com/keenableai/keenable-cli</link>
-    <guid isPermaLink="false">awesome-ai-devtools:keenable-cli</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Command-line client for Keenable web search: search the web, fetch pages as markdown, manage API keys and configure the Keenable MCP server in coding agents. (★14) [Rust] Source: https://github.com/keenableai/keenable-cli</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#keenable-cli</comments>
-  </item>
-  <item>
-    <title>Keenable MCP</title>
-    <link>https://github.com/keenableai/keenable-mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:keenable-mcp</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server for web search and page fetch, returning ranked results and pages as clean markdown. Connect with a Keenable API key (X-API-Key), or use the @keenable/mcp stdio bridge. (★12) [JavaScript] Source: https://github.com/keenableai/keenable-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#keenable-mcp</comments>
-  </item>
-  <item>
-    <title>aiFetchly</title>
-    <link>https://www.aifetchly.com</link>
-    <guid isPermaLink="false">awesome-ai-tools:aifetchly</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Open-source, local-first desktop AI agent for business automation, including research, document processing, customer communication, scheduled workflows, plugins, and local business knowledge. (★3) [TypeScript] Source: https://www.aifetchly.com</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#aifetchly</comments>
   </item>
 </channel>
 </rss>

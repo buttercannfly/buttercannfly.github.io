@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/ai-devtools/</link>
   <description>Live-verified directory of CLI coding agents, local LLM runtimes, SDKs &amp; RAG devtools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 29 Dec 2026 23:31:08 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 06:11:39 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-devtools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Depot Sandboxes</title>
+    <link>https://depot.dev/docs/sandboxes/overview</link>
+    <guid isPermaLink="false">awesome-ai-devtools:depot-sandboxes</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Isolated Linux microVMs for coding agents, on x86 or Arm, with Docker inside. Controlled from a Node.js SDK. Hosted service, needs a Depot account. Source: https://depot.dev/docs/sandboxes/overview</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#depot-sandboxes</comments>
+  </item>
   <item>
     <title>BulkPublish AI Toolkit</title>
     <link>https://www.bulkpublish.com</link>
@@ -267,15 +276,6 @@
     <category>Awesome AI DevTools</category>
     <description>Terminal-based AI pair programming tool that edits code in local git repositories with automatic commits. (★50.6k) [Python] Source: https://github.com/Aider-AI/aider</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#aider</comments>
-  </item>
-  <item>
-    <title>Codewhale</title>
-    <link>https://github.com/codewhale-hq/Codewhale</link>
-    <guid isPermaLink="false">awesome-ai-devtools:codewhale</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP &amp; plugins, OS sandboxing, and session receipts. (★41.3k) [Rust] Source: https://github.com/codewhale-hq/Codewhale</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#codewhale</comments>
   </item>
 </channel>
 </rss>

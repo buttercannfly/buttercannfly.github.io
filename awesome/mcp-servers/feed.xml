@@ -5,8 +5,26 @@
   <link>https://buttercannfly.github.io/awesome/mcp-servers/</link>
   <description>Live-verified, dead-link-free directory of MCP servers, remote endpoints &amp; clients — weekly star velocity, copy-paste configs, searchable web UI, RSS &amp; free Remote MCP.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 29 Dec 2026 23:31:08 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 06:11:39 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/mcp-servers/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Link in Seconds MCP</title>
+    <link>https://linkinseconds.com/docs/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:link-in-seconds-mcp</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP server for sharing audio, video and PDFs as browser links, grouping files into albums and checking view counts. (★0) Source: https://linkinseconds.com/docs/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#link-in-seconds-mcp</comments>
+  </item>
+  <item>
+    <title>Depot</title>
+    <link>https://depot.dev/docs/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:depot-mcp</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Remote MCP server for Depot: investigate failed builds, inspect CI runs, compare usage and search the docs. OAuth sign-in, needs a Depot account. Source: https://depot.dev/docs/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#depot-mcp</comments>
+  </item>
   <item>
     <title>HostedAgent x402 Gateway</title>
     <link>https://github.com/vcorp-labs/vcorp-x402-gateway</link>
@@ -258,24 +276,6 @@
     <category>Awesome MCP Servers</category>
     <description>Read-only remote MCP server for YouTube research. Query regional Shorts charts, search videos by views per subscriber, and analyze a video URL with an account token. (★1) [TypeScript] Source: https://www.shortsmonkey.com/en/youtube-mcp</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#shortsmonkey-mcp</comments>
-  </item>
-  <item>
-    <title>Agentkit MCP Server</title>
-    <link>https://github.com/agikits/agentkit-cli</link>
-    <guid isPermaLink="false">awesome-mcp-servers:agentkit-mcp-server</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Manage website chatbots, knowledge sources and agent settings from an MCP client using the Agentkit stdio server. (★0) [TypeScript] Source: https://github.com/agikits/agentkit-cli</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#agentkit-mcp-server</comments>
-  </item>
-  <item>
-    <title>APIMaster MCP</title>
-    <link>https://github.com/apimaster-ai/apimaster-mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:apimaster-mcp</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>List available models, generate images and video clips, and retrieve past jobs by task ID using a hosted OAuth endpoint or local stdio connector. (★0) [JavaScript] Source: https://github.com/apimaster-ai/apimaster-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#apimaster-mcp</comments>
   </item>
 </channel>
 </rss>
