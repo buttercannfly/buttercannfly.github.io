@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/vibe-coding/</link>
   <description>Live-verified directory of AI coding agents, app builders, IDE workflows &amp; vibe-coding templates — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 30 Dec 2026 14:13:12 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 23:34:49 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/vibe-coding/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Altworthy</title>
+    <link>https://altworthy.com/</link>
+    <guid isPermaLink="false">awesome-vibe-coding:altworthy</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Vibe Coding</category>
+    <description>Find replacements for Big Tech apps and compare up to four by ownership, price and license. Each fact links to a dated source. The team used Codex to build the MCP integration. Source: https://altworthy.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#altworthy</comments>
+  </item>
   <item>
     <title>Eat the Earth Guide</title>
     <link>https://www.eattheearthguide.fyi/</link>
@@ -267,15 +276,6 @@
     <category>Awesome Vibe Coding</category>
     <description>Multi-mode AI coding assistant extension for VS Code supporting custom agent personas, diffs, and browser actions. (★24.2k) [TypeScript] Source: https://github.com/RooCodeInc/Roo-Code</description>
     <comments>https://buttercannfly.github.io/awesome/vibe-coding/#roo-code</comments>
-  </item>
-  <item>
-    <title>Ai Guide</title>
-    <link>https://github.com/liyupi/ai-guide</link>
-    <guid isPermaLink="false">awesome-vibe-coding:ai-guide</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Vibe Coding</category>
-    <description>程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Prompt 提示词大全、AI 知识百科（Agent Skills / RAG / MCP / A2A）、AI 编程教程（Harness Engineering）、AI 工具用法（Cursor / Claude... (★23.3k) [JavaScript] Source: https://github.com/liyupi/ai-guide</description>
-    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#ai-guide</comments>
   </item>
 </channel>
 </rss>

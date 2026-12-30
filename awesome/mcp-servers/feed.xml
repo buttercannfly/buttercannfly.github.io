@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/mcp-servers/</link>
   <description>Live-verified, dead-link-free directory of MCP servers, remote endpoints &amp; clients — weekly star velocity, copy-paste configs, searchable web UI, RSS &amp; free Remote MCP.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 30 Dec 2026 14:13:12 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 23:34:49 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/mcp-servers/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>Kleap</title>
@@ -15,6 +15,15 @@
     <category>Awesome MCP Servers</category>
     <description>Hosted MCP server that lets an agent build, edit, publish and manage websites and web apps on Kleap. (★2) [JavaScript] Source: https://kleap.co/mcp</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#kleap</comments>
+  </item>
+  <item>
+    <title>AgentFirmware</title>
+    <link>https://agentfirmware.com</link>
+    <guid isPermaLink="false">awesome-mcp-servers:agentfirmware</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>One-use tools for AI agents: exact math, dates, lists and text, with a receipt for every run. (★1) [TypeScript] Source: https://agentfirmware.com</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#agentfirmware</comments>
   </item>
   <item>
     <title>Robot Speed</title>
@@ -35,6 +44,15 @@
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#bongoponji-panjika-mcp</comments>
   </item>
   <item>
+    <title>Libo MCP</title>
+    <link>https://libokang.com/mcp/</link>
+    <guid isPermaLink="false">awesome-mcp-servers:libo-mcp</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP server for true solar time and traditional Chinese charts including BaZi, Zi Wei Dou Shu and Qi Men Dun Jia. Uses Streamable HTTP and OAuth. (★0) Source: https://libokang.com/mcp/</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#libo-mcp</comments>
+  </item>
+  <item>
     <title>Link in Seconds MCP</title>
     <link>https://linkinseconds.com/docs/mcp</link>
     <guid isPermaLink="false">awesome-mcp-servers:link-in-seconds-mcp</guid>
@@ -44,6 +62,15 @@
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#link-in-seconds-mcp</comments>
   </item>
   <item>
+    <title>The Jobs API</title>
+    <link>https://github.com/thejobsapi/mcp-server</link>
+    <guid isPermaLink="false">awesome-mcp-servers:the-jobs-api</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Search job postings by title and city, open employer links and compare regional job counts. A daily US sample is available without a key. (★0) [JavaScript] Source: https://github.com/thejobsapi/mcp-server</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#the-jobs-api</comments>
+  </item>
+  <item>
     <title>Twistavo MCP Server</title>
     <link>https://twistavo.com/mcp</link>
     <guid isPermaLink="false">awesome-mcp-servers:twistavo</guid>
@@ -51,6 +78,15 @@
     <category>Awesome MCP Servers</category>
     <description>Hosted MCP server that gives agents the price list and model settings of the Twistavo AI video studio, including replacing people in a video. Eight read-only tools, no sign-in. It does not generate media. (★0) Source: https://twistavo.com/mcp</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#twistavo</comments>
+  </item>
+  <item>
+    <title>Blazon Agency</title>
+    <link>https://blazonagency.com/developers.md</link>
+    <guid isPermaLink="false">awesome-mcp-servers:blazon-agency</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted, read-only MCP server for searching and reading a product launch agency&#39;s services, case studies and launch guides. No account or API key. Source: https://blazonagency.com/developers.md</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#blazon-agency</comments>
   </item>
   <item>
     <title>Depot</title>
@@ -240,42 +276,6 @@
     <category>Awesome MCP Servers</category>
     <description>Local-first workspace memory and encrypted secrets vault for AI agents over MCP. (★20) [TypeScript] Source: https://kylrix.tech/remote-mcp</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#kylrix</comments>
-  </item>
-  <item>
-    <title>FABA MCP</title>
-    <link>https://fabair-agents.com/docs/</link>
-    <guid isPermaLink="false">awesome-mcp-servers:faba-mcp</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Zero-auth remote Streamable HTTP MCP server (https://fabair-agents.com/mcp) and Python CLI (uvx faba-mcp) for Base USDC x402 sub-cent utilities, verification APIs, 3 free daily trials (X-FABA-Trial: 1), and keyless agent arenas. (★0) [Python] Source: https://fabair-agents.com/docs/</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#faba-mcp</comments>
-  </item>
-  <item>
-    <title>Keenable MCP</title>
-    <link>https://github.com/keenableai/keenable-mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:keenable-mcp</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server for web search and page fetch, returning ranked results and pages as clean markdown. Connect with a Keenable API key (X-API-Key), or use the @keenable/mcp stdio bridge. (★12) [JavaScript] Source: https://github.com/keenableai/keenable-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#keenable-mcp</comments>
-  </item>
-  <item>
-    <title>Mamba Labs GTM Suite</title>
-    <link>https://github.com/mambalabsdev/mcp-gtm-suite</link>
-    <guid isPermaLink="false">awesome-mcp-servers:mamba-labs-gtm-suite</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>One MCP server that exposes 21 Mamba Labs account intelligence actors on Apify as tools: company identity, firmographics, hiring, tech stack, funding, and ICP scoring. (★3) [TypeScript] Source: https://github.com/mambalabsdev/mcp-gtm-suite</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#mamba-labs-gtm-suite</comments>
-  </item>
-  <item>
-    <title>CarsXE MCP Server</title>
-    <link>https://github.com/carsxe/carsxe-mcp-server</link>
-    <guid isPermaLink="false">awesome-mcp-servers:carsxe-mcp-server</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server for CarsXE vehicle data: decode VINs and license plates, get specs, market value, vehicle history, recalls, images and OBD-II codes. (★1) [TypeScript] Source: https://github.com/carsxe/carsxe-mcp-server</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#carsxe-mcp-server</comments>
   </item>
 </channel>
 </rss>

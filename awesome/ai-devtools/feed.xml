@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/ai-devtools/</link>
   <description>Live-verified directory of CLI coding agents, local LLM runtimes, SDKs &amp; RAG devtools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 30 Dec 2026 14:13:12 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 23:34:49 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-devtools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Altworthy MCP</title>
+    <link>https://github.com/robertkeus/altworthy-mcp</link>
+    <guid isPermaLink="false">awesome-ai-devtools:altworthy-mcp</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Gemini CLI extension and MCP setup for Codex and Claude Code. Compare alternatives to Big Tech services by ownership, price and license, with dated sources. The hosted service offers ten free lookup tools without an account. (★0) Source: https://github.com/robertkeus/altworthy-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#altworthy-mcp</comments>
+  </item>
   <item>
     <title>Depot Sandboxes</title>
     <link>https://depot.dev/docs/sandboxes/overview</link>
@@ -267,15 +276,6 @@
     <category>Awesome AI DevTools</category>
     <description>3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. (★55.6k) [Python] Source: https://github.com/sickn33/agentic-awesome-skills</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#agentic-awesome-skills</comments>
-  </item>
-  <item>
-    <title>Aider</title>
-    <link>https://github.com/Aider-AI/aider</link>
-    <guid isPermaLink="false">awesome-ai-devtools:aider</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Terminal-based AI pair programming tool that edits code in local git repositories with automatic commits. (★50.6k) [Python] Source: https://github.com/Aider-AI/aider</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#aider</comments>
   </item>
 </channel>
 </rss>

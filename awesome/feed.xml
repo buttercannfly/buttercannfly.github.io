@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/</link>
   <description>Daily live-verified open-source AI tools, MCP servers, Claude Code plugins, SEO tools &amp; games across 11 CI-curated directories.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 30 Dec 2026 14:13:12 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 23:34:49 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>aheno</title>
+    <link>https://github.com/farilyaz/ahenobarbus</link>
+    <guid isPermaLink="false">awesome-claude-code:aheno</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Load balancer for AI agents: heavy builds and tests from Claude Code, Codex and others take turns, and the newest jobs slow or pause when a Mac gets hot or runs out of memory. Includes a Claude Code plugin and skill. (★48) [Rust] Source: https://github.com/farilyaz/ahenobarbus</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#aheno</comments>
+  </item>
   <item>
     <title>Kleap</title>
     <link>https://kleap.co/mcp</link>
@@ -15,6 +24,15 @@
     <category>Awesome MCP Servers</category>
     <description>Hosted MCP server that lets an agent build, edit, publish and manage websites and web apps on Kleap. (★2) [JavaScript] Source: https://kleap.co/mcp</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#kleap</comments>
+  </item>
+  <item>
+    <title>AgentFirmware</title>
+    <link>https://agentfirmware.com</link>
+    <guid isPermaLink="false">awesome-mcp-servers:agentfirmware</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>One-use tools for AI agents: exact math, dates, lists and text, with a receipt for every run. (★1) [TypeScript] Source: https://agentfirmware.com</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#agentfirmware</comments>
   </item>
   <item>
     <title>ChatTable</title>
@@ -53,6 +71,15 @@
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#altworthy-mcp</comments>
   </item>
   <item>
+    <title>Altworthy MCP</title>
+    <link>https://github.com/robertkeus/altworthy-mcp</link>
+    <guid isPermaLink="false">awesome-ai-devtools:altworthy-mcp</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Gemini CLI extension and MCP setup for Codex and Claude Code. Compare alternatives to Big Tech services by ownership, price and license, with dated sources. The hosted service offers ten free lookup tools without an account. (★0) Source: https://github.com/robertkeus/altworthy-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#altworthy-mcp</comments>
+  </item>
+  <item>
     <title>Bongoponji Panjika MCP</title>
     <link>https://github.com/Boosad96/bongoponji-mcp</link>
     <guid isPermaLink="false">awesome-mcp-servers:bongoponji-panjika-mcp</guid>
@@ -62,6 +89,15 @@
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#bongoponji-panjika-mcp</comments>
   </item>
   <item>
+    <title>Libo MCP</title>
+    <link>https://libokang.com/mcp/</link>
+    <guid isPermaLink="false">awesome-mcp-servers:libo-mcp</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP server for true solar time and traditional Chinese charts including BaZi, Zi Wei Dou Shu and Qi Men Dun Jia. Uses Streamable HTTP and OAuth. (★0) Source: https://libokang.com/mcp/</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#libo-mcp</comments>
+  </item>
+  <item>
     <title>Link in Seconds MCP</title>
     <link>https://linkinseconds.com/docs/mcp</link>
     <guid isPermaLink="false">awesome-mcp-servers:link-in-seconds-mcp</guid>
@@ -69,6 +105,15 @@
     <category>Awesome MCP Servers</category>
     <description>Hosted MCP server for sharing audio, video and PDFs as browser links, grouping files into albums and checking view counts. (★0) Source: https://linkinseconds.com/docs/mcp</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#link-in-seconds-mcp</comments>
+  </item>
+  <item>
+    <title>The Jobs API</title>
+    <link>https://github.com/thejobsapi/mcp-server</link>
+    <guid isPermaLink="false">awesome-mcp-servers:the-jobs-api</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Search job postings by title and city, open employer links and compare regional job counts. A daily US sample is available without a key. (★0) [JavaScript] Source: https://github.com/thejobsapi/mcp-server</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#the-jobs-api</comments>
   </item>
   <item>
     <title>Twistavo MCP Server</title>
@@ -87,6 +132,42 @@
     <category>Awesome AI Tools</category>
     <description>Maker submission: we run 58q8. AI tool selection for Chinese creators: 30 tools with field-level verified facts (10 work directly from China), 24 workflow scenes, 16-dimension comparison without scores. Source: https://www.58q8.com/scenes</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#58q8-goathub-58q8</comments>
+  </item>
+  <item>
+    <title>Altworthy</title>
+    <link>https://altworthy.com/</link>
+    <guid isPermaLink="false">awesome-vibe-coding:altworthy</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Vibe Coding</category>
+    <description>Find replacements for Big Tech apps and compare up to four by ownership, price and license. Each fact links to a dated source. The team used Codex to build the MCP integration. Source: https://altworthy.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#altworthy</comments>
+  </item>
+  <item>
+    <title>Altworthy MCP</title>
+    <link>https://altworthy.com/agents</link>
+    <guid isPermaLink="false">awesome-claude-code:altworthy-mcp</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Connect Claude Code to Altworthy to compare alternatives to Google Analytics or Gmail. Check ownership, licensing and prices against dated sources. The ten lookup tools are free without an account or API key. Source: https://altworthy.com/agents</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#altworthy-mcp</comments>
+  </item>
+  <item>
+    <title>Blazon Agency</title>
+    <link>https://blazonagency.com/developers.md</link>
+    <guid isPermaLink="false">awesome-mcp-servers:blazon-agency</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted, read-only MCP server for searching and reading a product launch agency&#39;s services, case studies and launch guides. No account or API key. Source: https://blazonagency.com/developers.md</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#blazon-agency</comments>
+  </item>
+  <item>
+    <title>Deep-seated Signal</title>
+    <link>https://deep-seated-signal.online/?utm_source=awesome_games&amp;utm_medium=directory&amp;utm_campaign=coop_playtest</link>
+    <guid isPermaLink="false">awesome-games:deep-seated-signal</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free browser mining game for solo play or online co-op with up to eight players. Dig steps to return with ore, upgrade equipment, and compete on a depth leaderboard. Source: https://deep-seated-signal.online/?utm_source=awesome_games&amp;utm_medium=directory&amp;utm_campaign=coop_playtest</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#deep-seated-signal</comments>
   </item>
   <item>
     <title>Depot</title>
@@ -141,6 +222,33 @@
     <category>Awesome Claude Code</category>
     <description>Walkthrough for turning project notes into a shareable HTML page in Claude Code. Covers connecting over HTTP, checking the available tools and keeping credentials out of shared project files. Source: https://linkinseconds.com/docs/mcp/claude-code</description>
     <comments>https://buttercannfly.github.io/awesome/claude-code/#link-in-seconds-guide-for-claude-code</comments>
+  </item>
+  <item>
+    <title>Lion Life Simulator</title>
+    <link>https://zoomygames.com/games/lion-life-simulator</link>
+    <guid isPermaLink="false">awesome-games:lion-life-simulator</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free 3D open-world browser game: play a rich lion in a suit with a mansion, cars, a helicopter and a jet, and explore an island with races, coins and photo spots. No download or sign-up. Built with Claude Code and three.js. Source: https://zoomygames.com/games/lion-life-simulator</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#lion-life-simulator</comments>
+  </item>
+  <item>
+    <title>mainSpring</title>
+    <link>https://mainspring.live</link>
+    <guid isPermaLink="false">awesome-games:mainspring</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free-to-play collectible card game with ranked Arena drafts that are free to enter, ranked Best of 3 matches with your own decks, private rooms and offline practice. Built by one person with Claude Code, with AI-made card art. Source: https://mainspring.live</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#mainspring</comments>
+  </item>
+  <item>
+    <title>Walk and Guess</title>
+    <link>https://walkandguess.com/?utm_source=buttercannfly_games</link>
+    <guid isPermaLink="false">awesome-games:walk-and-guess</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free, ad-free, zero-login 3D city-walking geography game across hundreds of historic world cities in 180+ countries (with new ones added regularly), featuring real-time weather, cultural cards, and city-themed 3D outfit swaps. Source: https://walkandguess.com/?utm_source=buttercannfly_games</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#walk-and-guess</comments>
   </item>
   <item>
     <title>ZhiSheng Radar (智省雷达)</title>
@@ -348,114 +456,6 @@
     <category>Awesome AI Tools</category>
     <description>Build an editable storyboard and a 12–60 second product demo locally with Python and FFmpeg, without an API key. Version 1.0.1 pauses new paid generation and keeps read-only estimates and existing-task recovery. (★0) [Python] Source: https://github.com/BNB-LG/product-launch-video</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#product-launch-video</comments>
-  </item>
-  <item>
-    <title>Product Launch Video</title>
-    <link>https://github.com/BNB-LG/product-launch-video</link>
-    <guid isPermaLink="false">awesome-ai-skills:product-launch-video</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Skills</category>
-    <description>Turn product screenshots and recordings into a storyboard, timed shot list and MP4 locally with Python and FFmpeg. Version 1.0.1 disables new paid jobs and retains estimates and recovery for accepted tasks. (★0) [Python] Source: https://github.com/BNB-LG/product-launch-video</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-skills/#product-launch-video</comments>
-  </item>
-  <item>
-    <title>Shuka Price</title>
-    <link>https://shukaplanet.com/developers/mcp/</link>
-    <guid isPermaLink="false">awesome-mcp-servers:shuka-price</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Read-only MCP server comparing AI subscription prices (ChatGPT Plus, Claude Pro, Gemini) across Chinese market samples with sources and check dates. (★0) [JavaScript] Source: https://shukaplanet.com/developers/mcp/</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#shuka-price</comments>
-  </item>
-  <item>
-    <title>AgencyX</title>
-    <link>https://agencyx.dev/</link>
-    <guid isPermaLink="false">awesome-ai-tools:agencyx</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Hosted website builder for small businesses. Edit pages by clicking, with a built-in AI assistant, or from Claude, ChatGPT and other agents over MCP. Free plan: 1 editor and 10 pages; paid plans from US$15 per editor per site a month. Source: https://agencyx.dev/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#agencyx</comments>
-  </item>
-  <item>
-    <title>AgencyX Website SEO Checker</title>
-    <link>https://agencyx.dev/tools/website-seo-checker</link>
-    <guid isPermaLink="false">awesome-seo-tools:agencyx-website-seo-checker</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SEO Tools</category>
-    <description>Free web tool that scores one page out of 100 across 31 on-page and technical SEO checks, including titles, headings, structured data, robots.txt and page weight. Lists fixes in plain English and gives a shareable report. No signup. Source: https://agencyx.dev/tools/website-seo-checker</description>
-    <comments>https://buttercannfly.github.io/awesome/seo-tools/#agencyx-website-seo-checker</comments>
-  </item>
-  <item>
-    <title>Agent Parts</title>
-    <link>https://agentparts.dev/data/landscape/</link>
-    <guid isPermaLink="false">awesome-ai-tools:agent-parts</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Browse a map of AI agent tools by task, filter for an SDK or API, and open a profile to check setup steps and sources. Source: https://agentparts.dev/data/landscape/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#agent-parts</comments>
-  </item>
-  <item>
-    <title>Altworthy</title>
-    <link>https://altworthy.com</link>
-    <guid isPermaLink="false">awesome-saas-directories:altworthy</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SaaS Directories</category>
-    <description>A directory for people moving away from Big Tech. Compare alternatives by owner, price and license with dated sources. Makers can submit working, independently owned software for free review. Source: https://altworthy.com</description>
-    <comments>https://buttercannfly.github.io/awesome/saas-directories/#altworthy</comments>
-  </item>
-  <item>
-    <title>AskSERP</title>
-    <link>https://askserp.com</link>
-    <guid isPermaLink="false">awesome-mcp-servers:askserp</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server at https://mcp.askserp.com/mcp for Google Search Console, GA4 and Bing Webmaster data. Closed source; 15 free lookups, then $59 once. Source: https://askserp.com</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#askserp</comments>
-  </item>
-  <item>
-    <title>Biscuit Lane Detective</title>
-    <link>https://tapin.games/game/biscuit-lane-detective</link>
-    <guid isPermaLink="false">awesome-games:biscuit-lane-detective</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Free logic grid puzzle: match animals, places and objects from the clues, then name the culprit. Every case can be solved without guessing, with regular levels and a daily case. No sign-up. Made with AI tools. Source: https://tapin.games/game/biscuit-lane-detective</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#biscuit-lane-detective</comments>
-  </item>
-  <item>
-    <title>CiteGuild</title>
-    <link>https://citeguild.com/</link>
-    <guid isPermaLink="false">awesome-mcp-servers:citeguild</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server that lets agents search member publications for articles relevant to a draft or research question. Source: https://citeguild.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#citeguild</comments>
-  </item>
-  <item>
-    <title>CiteRepair</title>
-    <link>https://citerepair.com/</link>
-    <guid isPermaLink="false">awesome-mcp-servers:citerepair</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Free AI search visibility checker that shows whether ChatGPT Search, Gemini and Google AI Overviews name or cite your site, with full answer inspection and publish-ready fix files. Source: https://citerepair.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#citerepair</comments>
-  </item>
-  <item>
-    <title>Claude Certification Practice MCP</title>
-    <link>https://szymonpaluch.com/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:claude-certification-practice-mcp</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Ask for an unofficial Claude practice question by topic, exclude questions you have seen and look up related articles. Szymon Paluch hosts the server without an API key. Source: https://szymonpaluch.com/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#claude-certification-practice-mcp</comments>
-  </item>
-  <item>
-    <title>Dicta</title>
-    <link>https://actnow.dev/dicta</link>
-    <guid isPermaLink="false">awesome-ai-tools:dicta</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Mac app that records meetings without a bot and turns them into transcripts with speaker labels and summaries, using models on the Mac. Apple silicon, macOS 15 or later. Closed source; paid once after a 15-day trial. Source: https://actnow.dev/dicta</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#dicta</comments>
   </item>
 </channel>
 </rss>

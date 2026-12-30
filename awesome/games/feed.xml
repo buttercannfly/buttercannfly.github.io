@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/games/</link>
   <description>Live-verified directory of open-source browser games, HTML5 puzzles, indie builds &amp; game engines — dead-link-free, searchable web UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 30 Dec 2026 14:13:12 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 23:34:49 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/games/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Deep-seated Signal</title>
+    <link>https://deep-seated-signal.online/?utm_source=awesome_games&amp;utm_medium=directory&amp;utm_campaign=coop_playtest</link>
+    <guid isPermaLink="false">awesome-games:deep-seated-signal</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free browser mining game for solo play or online co-op with up to eight players. Dig steps to return with ore, upgrade equipment, and compete on a depth leaderboard. Source: https://deep-seated-signal.online/?utm_source=awesome_games&amp;utm_medium=directory&amp;utm_campaign=coop_playtest</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#deep-seated-signal</comments>
+  </item>
   <item>
     <title>Lantern Dynasty</title>
     <link>https://lanterndynasty.com/play/?utm_source=awesome_games&amp;utm_medium=directory&amp;utm_campaign=browser_launch</link>
@@ -15,6 +24,33 @@
     <category>Awesome Games</category>
     <description>Online action RPG for desktop browsers. Choose from seven schools and hunt monsters in parties of up to five. Ages 16+. A free account is required and optional purchases include randomized items. Source: https://lanterndynasty.com/play/?utm_source=awesome_games&amp;utm_medium=directory&amp;utm_campaign=browser_launch</description>
     <comments>https://buttercannfly.github.io/awesome/games/#lantern-dynasty</comments>
+  </item>
+  <item>
+    <title>Lion Life Simulator</title>
+    <link>https://zoomygames.com/games/lion-life-simulator</link>
+    <guid isPermaLink="false">awesome-games:lion-life-simulator</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free 3D open-world browser game: play a rich lion in a suit with a mansion, cars, a helicopter and a jet, and explore an island with races, coins and photo spots. No download or sign-up. Built with Claude Code and three.js. Source: https://zoomygames.com/games/lion-life-simulator</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#lion-life-simulator</comments>
+  </item>
+  <item>
+    <title>mainSpring</title>
+    <link>https://mainspring.live</link>
+    <guid isPermaLink="false">awesome-games:mainspring</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free-to-play collectible card game with ranked Arena drafts that are free to enter, ranked Best of 3 matches with your own decks, private rooms and offline practice. Built by one person with Claude Code, with AI-made card art. Source: https://mainspring.live</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#mainspring</comments>
+  </item>
+  <item>
+    <title>Walk and Guess</title>
+    <link>https://walkandguess.com/?utm_source=buttercannfly_games</link>
+    <guid isPermaLink="false">awesome-games:walk-and-guess</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free, ad-free, zero-login 3D city-walking geography game across hundreds of historic world cities in 180+ countries (with new ones added regularly), featuring real-time weather, cultural cards, and city-themed 3D outfit swaps. Source: https://walkandguess.com/?utm_source=buttercannfly_games</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#walk-and-guess</comments>
   </item>
   <item>
     <title>Color Matching Game</title>
@@ -240,42 +276,6 @@
     <category>Awesome Games</category>
     <description>Free daily browser word puzzle: sort nine words into three connected groups of three, with hints, explanations, unlimited practice and interactive tutorials. No download or account required. Source: https://trionine.day/</description>
     <comments>https://buttercannfly.github.io/awesome/games/#trionine</comments>
-  </item>
-  <item>
-    <title>VIRO: Be the Outbreak</title>
-    <link>https://littledungeons.github.io/viro/</link>
-    <guid isPermaLink="false">awesome-games:viro-be-the-outbreak</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>3D swarm game in Rust and WebGPU: start with six infected and steer the crowd through a toy clay city before the cure is ready. The first city is free in the browser with no sign-up; the full game with five cities is a paid download. Source: https://littledungeons.github.io/viro/</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#viro-be-the-outbreak</comments>
-  </item>
-  <item>
-    <title>Ikar</title>
-    <link>https://ikar.xtrslab.com/</link>
-    <guid isPermaLink="false">awesome-games:ikar</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Free browser flight simulator over the whole Earth with 103 aircraft and helicopters, live weather and live air traffic that the player can take over. No download or account. Source: https://ikar.xtrslab.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#ikar</comments>
-  </item>
-  <item>
-    <title>Little Game Hall</title>
-    <link>https://littlegamehall.com/</link>
-    <guid isPermaLink="false">awesome-games:little-game-hall</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Small browser games by indie makers: puzzle, arcade and board games. No download or sign-up, on phone or computer. Five languages, and every game page names its author. Source: https://littlegamehall.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#little-game-hall</comments>
-  </item>
-  <item>
-    <title>Smuk</title>
-    <link>https://smuk.xtrslab.com/?lang=en</link>
-    <guid isPermaLink="false">awesome-games:smuk</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Free browser ski game with 37 real ski areas in Slovenia and Austria, built on laser-scanned terrain with live weather and online play with friends. No download or account. Source: https://smuk.xtrslab.com/?lang=en</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#smuk</comments>
   </item>
 </channel>
 </rss>
