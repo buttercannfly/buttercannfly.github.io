@@ -5,8 +5,35 @@
   <link>https://buttercannfly.github.io/awesome/claude-code/</link>
   <description>Live-verified directory of Claude Code skills, subagents, hooks, plugins &amp; workflows — essential starter picks, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 30 Dec 2026 23:34:49 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 06:10:32 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/claude-code/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Claude Code Breaking Changes</title>
+    <link>https://github.com/whereisdw/claude-code-breaking-changes</link>
+    <guid isPermaLink="false">awesome-claude-code:claude-code-breaking-changes</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Open-source Claude Code plugin and SKILL.md that checks local settings, hooks, and MCP configs against recent official CLI breaking changes. (★0) Source: https://github.com/whereisdw/claude-code-breaking-changes</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#claude-code-breaking-changes</comments>
+  </item>
+  <item>
+    <title>claude-kk</title>
+    <link>https://github.com/kk43994/claude-kk</link>
+    <guid isPermaLink="false">awesome-claude-code:claude-kk</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Desktop setup client that configures a local Claude Code environment in one click; users sign in with their own Anthropic account and connect directly. (★0) Source: https://github.com/kk43994/claude-kk</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#claude-kk</comments>
+  </item>
+  <item>
+    <title>The Late Edition — Claude Code Changelog &amp; Breaking Changes</title>
+    <link>https://lidnight.app/en/intel/claude-code.html</link>
+    <guid isPermaLink="false">awesome-claude-code:the-late-edition-claude-code-changelog-breaking-changes</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Version-filtered primary-source reference highlighting Claude Code breaking changes, removals, and default shifts since your installed release. Source: https://lidnight.app/en/intel/claude-code.html</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#the-late-edition-claude-code-changelog-breaking-changes</comments>
+  </item>
   <item>
     <title>aheno</title>
     <link>https://github.com/farilyaz/ahenobarbus</link>
@@ -249,33 +276,6 @@
     <category>Awesome Claude Code</category>
     <description>Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. (★221k) [JavaScript] Source: https://github.com/DietrichGebert/ponytail</description>
     <comments>https://buttercannfly.github.io/awesome/claude-code/#ponytail</comments>
-  </item>
-  <item>
-    <title>Anthropic Skills</title>
-    <link>https://github.com/anthropics/skills</link>
-    <guid isPermaLink="false">awesome-claude-code:anthropics-skills</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Claude Code</category>
-    <description>Official repository of reusable Agent Skills (SKILL.md) demonstrating how to extend Claude with specialized capabilities. (★213k) [Python] Source: https://github.com/anthropics/skills</description>
-    <comments>https://buttercannfly.github.io/awesome/claude-code/#anthropics-skills</comments>
-  </item>
-  <item>
-    <title>orca</title>
-    <link>https://github.com/stablyai/orca</link>
-    <guid isPermaLink="false">awesome-claude-code:orca</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Claude Code</category>
-    <description>Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. (★201k) [TypeScript] Source: https://github.com/stablyai/orca</description>
-    <comments>https://buttercannfly.github.io/awesome/claude-code/#orca</comments>
-  </item>
-  <item>
-    <title>Ui Ux Pro Max Skill</title>
-    <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
-    <guid isPermaLink="false">awesome-claude-code:ui-ux-pro-max-skill</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Claude Code</category>
-    <description>An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. (★174k) [Python] Source: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</description>
-    <comments>https://buttercannfly.github.io/awesome/claude-code/#ui-ux-pro-max-skill</comments>
   </item>
 </channel>
 </rss>

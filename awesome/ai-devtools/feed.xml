@@ -5,8 +5,26 @@
   <link>https://buttercannfly.github.io/awesome/ai-devtools/</link>
   <description>Live-verified directory of CLI coding agents, local LLM runtimes, SDKs &amp; RAG devtools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 30 Dec 2026 23:34:49 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 06:10:32 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-devtools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Claude Code Breaking Changes</title>
+    <link>https://github.com/whereisdw/claude-code-breaking-changes</link>
+    <guid isPermaLink="false">awesome-ai-devtools:claude-code-breaking-changes</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Open-source Claude Code plugin and curated JSON feed tracking breaking changes, removed flags, and changed defaults across CLI releases. (★0) Source: https://github.com/whereisdw/claude-code-breaking-changes</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#claude-code-breaking-changes</comments>
+  </item>
+  <item>
+    <title>The Late Edition</title>
+    <link>https://lidnight.app/en/intel/</link>
+    <guid isPermaLink="false">awesome-ai-devtools:the-late-edition</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Daily primary-source changelog, version, and rate-limit tracker for AI coding CLIs and model APIs (Claude Code, Codex CLI, Gemini CLI, OpenCode, Copilot CLI) with RSS and llms.txt. Source: https://lidnight.app/en/intel/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#the-late-edition</comments>
+  </item>
   <item>
     <title>Altworthy MCP</title>
     <link>https://github.com/robertkeus/altworthy-mcp</link>
@@ -258,24 +276,6 @@
     <category>Awesome AI DevTools</category>
     <description>Open-source terminal AI agent bringing Google Gemini directly into developer shells with built-in tools and MCP support. (★110k) [TypeScript] Source: https://github.com/google-gemini/gemini-cli</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#gemini-cli</comments>
-  </item>
-  <item>
-    <title>rtk</title>
-    <link>https://github.com/rtk-ai/rtk</link>
-    <guid isPermaLink="false">awesome-ai-devtools:rtk</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies (★91.5k) [Rust] Source: https://github.com/rtk-ai/rtk</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#rtk</comments>
-  </item>
-  <item>
-    <title>Agentic Awesome Skills</title>
-    <link>https://github.com/sickn33/agentic-awesome-skills</link>
-    <guid isPermaLink="false">awesome-ai-devtools:agentic-awesome-skills</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. (★55.6k) [Python] Source: https://github.com/sickn33/agentic-awesome-skills</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#agentic-awesome-skills</comments>
   </item>
 </channel>
 </rss>

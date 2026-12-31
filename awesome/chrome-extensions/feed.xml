@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/chrome-extensions/</link>
   <description>Live-verified directory of open-source AI, developer, privacy &amp; productivity Chrome extensions — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 30 Dec 2026 23:34:49 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 06:10:32 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/chrome-extensions/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>FastFaceSwap: Live Face Swap</title>
+    <link>https://chromewebstore.google.com/detail/jkpbpbdlefbdmdlmoaecbdgjhogolmmo</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:fastfaceswap-live-face-swap</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>Chrome extension for real-time webcam face swap and anime restyle in video calls, with a virtual camera for Google Meet and other web apps; rendering runs on cloud GPUs. Source: https://chromewebstore.google.com/detail/jkpbpbdlefbdmdlmoaecbdgjhogolmmo</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#fastfaceswap-live-face-swap</comments>
+  </item>
   <item>
     <title>XPilot</title>
     <link>https://xpilot.one/en/</link>
@@ -267,15 +276,6 @@
     <category>Awesome Chrome Extensions</category>
     <description>简悦 ( SimpRead ) - 让你瞬间进入沉浸式阅读的扩展 (★8.8k) [JavaScript] Source: https://github.com/Kenshin/simpread</description>
     <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#simpread</comments>
-  </item>
-  <item>
-    <title>dejavu</title>
-    <link>https://github.com/appbaseio/dejavu</link>
-    <guid isPermaLink="false">awesome-chrome-extensions:dejavu</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Chrome Extensions</category>
-    <description>A Web UI for Elasticsearch and OpenSearch: Import, browse and edit data with rich filters and query views, create reference search UIs. (★8.5k) [JavaScript] Source: https://github.com/appbaseio/dejavu</description>
-    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#dejavu</comments>
   </item>
 </channel>
 </rss>

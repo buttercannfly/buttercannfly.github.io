@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/vibe-coding/</link>
   <description>Live-verified directory of AI coding agents, app builders, IDE workflows &amp; vibe-coding templates — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 30 Dec 2026 23:34:49 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 06:10:32 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/vibe-coding/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>The Late Edition — AI Coding CLI Limits &amp; Versions</title>
+    <link>https://lidnight.app/en/intel/ai-coding-cli-limits.html</link>
+    <guid isPermaLink="false">awesome-vibe-coding:the-late-edition-ai-coding-cli-limits-versions</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Vibe Coding</category>
+    <description>Primary-source reference tracking official versions, default models, rate limits, and breaking changes across Claude Code, Codex CLI, Gemini CLI, OpenCode, and GitHub Copilot CLI. Source: https://lidnight.app/en/intel/ai-coding-cli-limits.html</description>
+    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#the-late-edition-ai-coding-cli-limits-versions</comments>
+  </item>
   <item>
     <title>Altworthy</title>
     <link>https://altworthy.com/</link>
@@ -267,15 +276,6 @@
     <category>Awesome Vibe Coding</category>
     <description>数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents (★24.9k) [Python] Source: https://github.com/KKKKhazix/khazix-skills</description>
     <comments>https://buttercannfly.github.io/awesome/vibe-coding/#khazix-skills</comments>
-  </item>
-  <item>
-    <title>Roo Code</title>
-    <link>https://github.com/RooCodeInc/Roo-Code</link>
-    <guid isPermaLink="false">awesome-vibe-coding:roo-code</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Vibe Coding</category>
-    <description>Multi-mode AI coding assistant extension for VS Code supporting custom agent personas, diffs, and browser actions. (★24.2k) [TypeScript] Source: https://github.com/RooCodeInc/Roo-Code</description>
-    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#roo-code</comments>
   </item>
 </channel>
 </rss>

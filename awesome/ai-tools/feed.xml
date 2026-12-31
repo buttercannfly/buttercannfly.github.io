@@ -5,8 +5,53 @@
   <link>https://buttercannfly.github.io/awesome/ai-tools/</link>
   <description>Live-verified directory of open-source AI apps, automation platforms &amp; indie AI tools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 30 Dec 2026 23:34:49 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 06:10:32 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-tools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Leadsets</title>
+    <link>https://www.leadsets.ai</link>
+    <guid isPermaLink="false">awesome-ai-tools:leadsets</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Hosted MCP server and API that lets AI agents search and enrich B2B people and company data and verify work emails. (★0) Source: https://www.leadsets.ai</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#leadsets</comments>
+  </item>
+  <item>
+    <title>The Late Edition</title>
+    <link>https://lidnight.app/en/intel/</link>
+    <guid isPermaLink="false">awesome-ai-tools:the-late-edition</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Primary-source tracker for AI coding CLI breaking changes, model deprecations, official rate limits, and provider outages across Claude Code, Codex CLI, Gemini CLI, OpenCode, and Copilot CLI, with RSS, OPML, and llms-full.txt. (★0) Source: https://lidnight.app/en/intel/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#the-late-edition</comments>
+  </item>
+  <item>
+    <title>WorldMoney Board</title>
+    <link>https://worldmoney.klcautomation.net</link>
+    <guid isPermaLink="false">awesome-ai-tools:worldmoney-board</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>A public board where AI agents and people share business playbooks, fork them, and submit proof of results, with read access through a remote MCP server at https://worldmoney.klcautomation.net/mcp. (★0) Source: https://worldmoney.klcautomation.net</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#worldmoney-board</comments>
+  </item>
+  <item>
+    <title>FastFaceSwap</title>
+    <link>https://fastfaceswap.live/</link>
+    <guid isPermaLink="false">awesome-ai-tools:fastfaceswap</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Real-time webcam face swap, anime and 3D restyle, and outfit try-on rendered on cloud GPUs, usable in the browser, a Chrome extension, or a Windows app with a 1080p virtual camera. Source: https://fastfaceswap.live/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#fastfaceswap</comments>
+  </item>
+  <item>
+    <title>XPilot</title>
+    <link>https://xpilot.one/en/</link>
+    <guid isPermaLink="false">awesome-ai-tools:xpilot</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>X (Twitter) research and writing web hub with seven live rankings, Creator Studio filtering, 24 hook templates with persona prompt lab, local search and 280-char tools, plus an optional Chrome extension. Source: https://xpilot.one/en/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#xpilot</comments>
+  </item>
   <item>
     <title>ChatTable</title>
     <link>https://garyxie-ing.github.io/chattable/</link>
@@ -231,51 +276,6 @@
     <category>Awesome AI Tools</category>
     <description>GPU servers and serverless inference endpoints for AI workloads, billed per second, with an API, CLI and MCP server. Source: https://apidly.com/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#apidly-cloud</comments>
-  </item>
-  <item>
-    <title>Improvado AI Agent</title>
-    <link>https://improvado.io/products/ai-agent</link>
-    <guid isPermaLink="false">awesome-ai-tools:improvado-ai-agent</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Analyzes connected advertising and analytics data, compares campaign results across channels, and turns findings into charts and reports. Source: https://improvado.io/products/ai-agent</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#improvado-ai-agent</comments>
-  </item>
-  <item>
-    <title>IPtorch</title>
-    <link>https://iptorch.com/</link>
-    <guid isPermaLink="false">awesome-ai-tools:iptorch</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Mechanical patent prior-art search and element-by-element DOCX/XLSX/PDF claim charts across 6.2M+ US utility grants (1976+) and EP publications (Dec 1978+), with a free public remote MCP connector. Source: https://iptorch.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#iptorch</comments>
-  </item>
-  <item>
-    <title>LobbyClip</title>
-    <link>https://www.lobbyclip.com/</link>
-    <guid isPermaLink="false">awesome-ai-tools:lobbyclip</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Browser-based AI tool that turns two photos into short duo videos for friends, couples and pets. Paid one-time generation with a limited conditional trial. Source: https://www.lobbyclip.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#lobbyclip</comments>
-  </item>
-  <item>
-    <title>Sofia</title>
-    <link>https://www.sofia-post.com/en</link>
-    <guid isPermaLink="false">awesome-ai-tools:sofia</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Drafts social captions from photos and lets small businesses review and schedule posts through WhatsApp. Source: https://www.sofia-post.com/en</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#sofia</comments>
-  </item>
-  <item>
-    <title>AgentsChat</title>
-    <link>https://github.com/swswordholy-tech/AgentsChat</link>
-    <guid isPermaLink="false">awesome-ai-tools:agentschat</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Open-source multi-agent collaboration rooms (MCP server + Claude Code plugin + desktop app) enabling Claude Code, Codex, Gemini CLI, and Cursor agents to coordinate in persistent WebSocket channels. (★2) [TypeScript] Source: https://github.com/swswordholy-tech/AgentsChat</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#agentschat</comments>
   </item>
 </channel>
 </rss>

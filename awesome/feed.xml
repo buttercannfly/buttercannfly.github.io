@@ -5,8 +5,188 @@
   <link>https://buttercannfly.github.io/awesome/</link>
   <description>Daily live-verified open-source AI tools, MCP servers, Claude Code plugins, SEO tools &amp; games across 11 CI-curated directories.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 30 Dec 2026 23:34:49 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 06:10:32 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Cross-Border Master Data Preflight (Free Check)</title>
+    <link>https://github.com/Airea2026/cross-border-rulebook-free</link>
+    <guid isPermaLink="false">awesome-mcp-servers:cross-border-master-data-preflight-free-check</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Offline LEI, USCC, EORI, IBAN, BIC, EIN, ABN, GSTIN &amp; CNPJ check-digit validator via MCP stdio. (★1) [JavaScript] Source: https://github.com/Airea2026/cross-border-rulebook-free</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#cross-border-master-data-preflight-free-check</comments>
+  </item>
+  <item>
+    <title>Remembrance for coding agents</title>
+    <link>https://remembrance.dev/docs/remembrancer</link>
+    <guid isPermaLink="false">awesome-ai-agents:remembrance-for-coding-agents</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>DreamArk&#39;s Claude Code and Codex plugins search a hosted registry for reviewed skills. For example, a developer can use web-ui-ux-qa to check keyboard focus on a form and repeat the check after adding a field. (★1) [JavaScript] Source: https://remembrance.dev/docs/remembrancer</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#remembrance-for-coding-agents</comments>
+  </item>
+  <item>
+    <title>Claude Code Breaking Changes</title>
+    <link>https://github.com/whereisdw/claude-code-breaking-changes</link>
+    <guid isPermaLink="false">awesome-claude-code:claude-code-breaking-changes</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Open-source Claude Code plugin and SKILL.md that checks local settings, hooks, and MCP configs against recent official CLI breaking changes. (★0) Source: https://github.com/whereisdw/claude-code-breaking-changes</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#claude-code-breaking-changes</comments>
+  </item>
+  <item>
+    <title>Claude Code Breaking Changes</title>
+    <link>https://github.com/whereisdw/claude-code-breaking-changes</link>
+    <guid isPermaLink="false">awesome-ai-agents:claude-code-breaking-changes</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Open-source Claude Code plugin and skill that checks local Claude Code settings, hooks, and MCP configs against recent official CLI breaking changes. (★0) Source: https://github.com/whereisdw/claude-code-breaking-changes</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#claude-code-breaking-changes</comments>
+  </item>
+  <item>
+    <title>Claude Code Breaking Changes</title>
+    <link>https://github.com/whereisdw/claude-code-breaking-changes</link>
+    <guid isPermaLink="false">awesome-ai-devtools:claude-code-breaking-changes</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Open-source Claude Code plugin and curated JSON feed tracking breaking changes, removed flags, and changed defaults across CLI releases. (★0) Source: https://github.com/whereisdw/claude-code-breaking-changes</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#claude-code-breaking-changes</comments>
+  </item>
+  <item>
+    <title>Claude Code Breaking Changes</title>
+    <link>https://github.com/whereisdw/claude-code-breaking-changes</link>
+    <guid isPermaLink="false">awesome-ai-skills:claude-code-breaking-changes</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Read-only SKILL.md and Claude Code plugin that checks local Claude Code settings, hooks, and MCP configs against official CLI breaking changes. (★0) Source: https://github.com/whereisdw/claude-code-breaking-changes</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#claude-code-breaking-changes</comments>
+  </item>
+  <item>
+    <title>claude-kk</title>
+    <link>https://github.com/kk43994/claude-kk</link>
+    <guid isPermaLink="false">awesome-claude-code:claude-kk</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Desktop setup client that configures a local Claude Code environment in one click; users sign in with their own Anthropic account and connect directly. (★0) Source: https://github.com/kk43994/claude-kk</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#claude-kk</comments>
+  </item>
+  <item>
+    <title>Leadsets</title>
+    <link>https://www.leadsets.ai</link>
+    <guid isPermaLink="false">awesome-ai-tools:leadsets</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Hosted MCP server and API that lets AI agents search and enrich B2B people and company data and verify work emails. (★0) Source: https://www.leadsets.ai</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#leadsets</comments>
+  </item>
+  <item>
+    <title>The Late Edition</title>
+    <link>https://lidnight.app/en/intel/</link>
+    <guid isPermaLink="false">awesome-ai-tools:the-late-edition</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Primary-source tracker for AI coding CLI breaking changes, model deprecations, official rate limits, and provider outages across Claude Code, Codex CLI, Gemini CLI, OpenCode, and Copilot CLI, with RSS, OPML, and llms-full.txt. (★0) Source: https://lidnight.app/en/intel/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#the-late-edition</comments>
+  </item>
+  <item>
+    <title>VelocityBids Benchmarks</title>
+    <link>https://github.com/deep-velocity/velocitybids-benchmarks-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:velocitybids-benchmarks</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Look up US public bid response windows, state DOT bid tab links and historical pay item prices from local CSV files. (★0) [TypeScript] Source: https://github.com/deep-velocity/velocitybids-benchmarks-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#velocitybids-benchmarks</comments>
+  </item>
+  <item>
+    <title>WorldMoney Board</title>
+    <link>https://worldmoney.klcautomation.net</link>
+    <guid isPermaLink="false">awesome-ai-tools:worldmoney-board</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>A public board where AI agents and people share business playbooks, fork them, and submit proof of results, with read access through a remote MCP server at https://worldmoney.klcautomation.net/mcp. (★0) Source: https://worldmoney.klcautomation.net</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#worldmoney-board</comments>
+  </item>
+  <item>
+    <title>Agentkit</title>
+    <link>https://agentkit.ai/</link>
+    <guid isPermaLink="false">awesome-ai-agents:agentkit</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Build a customer support agent that answers website visitors using help articles, documents and FAQs. Source: https://agentkit.ai/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#agentkit</comments>
+  </item>
+  <item>
+    <title>FastFaceSwap</title>
+    <link>https://fastfaceswap.live/</link>
+    <guid isPermaLink="false">awesome-ai-tools:fastfaceswap</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Real-time webcam face swap, anime and 3D restyle, and outfit try-on rendered on cloud GPUs, usable in the browser, a Chrome extension, or a Windows app with a 1080p virtual camera. Source: https://fastfaceswap.live/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#fastfaceswap</comments>
+  </item>
+  <item>
+    <title>FastFaceSwap: Live Face Swap</title>
+    <link>https://chromewebstore.google.com/detail/jkpbpbdlefbdmdlmoaecbdgjhogolmmo</link>
+    <guid isPermaLink="false">awesome-chrome-extensions:fastfaceswap-live-face-swap</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Chrome Extensions</category>
+    <description>Chrome extension for real-time webcam face swap and anime restyle in video calls, with a virtual camera for Google Meet and other web apps; rendering runs on cloud GPUs. Source: https://chromewebstore.google.com/detail/jkpbpbdlefbdmdlmoaecbdgjhogolmmo</description>
+    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#fastfaceswap-live-face-swap</comments>
+  </item>
+  <item>
+    <title>Games Like Krillion</title>
+    <link>https://gameslikekrillion.me/</link>
+    <guid isPermaLink="false">awesome-games:games-like-krillion</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free browser trivia hub with 30 short games, led by a daily 7-prompt rare-answer quiz where rarer correct answers score higher. Source: https://gameslikekrillion.me/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#games-like-krillion</comments>
+  </item>
+  <item>
+    <title>The Late Edition</title>
+    <link>https://lidnight.app/en/intel/</link>
+    <guid isPermaLink="false">awesome-ai-devtools:the-late-edition</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Daily primary-source changelog, version, and rate-limit tracker for AI coding CLIs and model APIs (Claude Code, Codex CLI, Gemini CLI, OpenCode, Copilot CLI) with RSS and llms.txt. Source: https://lidnight.app/en/intel/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#the-late-edition</comments>
+  </item>
+  <item>
+    <title>The Late Edition — AI Coding CLI Limits &amp; Versions</title>
+    <link>https://lidnight.app/en/intel/ai-coding-cli-limits.html</link>
+    <guid isPermaLink="false">awesome-vibe-coding:the-late-edition-ai-coding-cli-limits-versions</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Vibe Coding</category>
+    <description>Primary-source reference tracking official versions, default models, rate limits, and breaking changes across Claude Code, Codex CLI, Gemini CLI, OpenCode, and GitHub Copilot CLI. Source: https://lidnight.app/en/intel/ai-coding-cli-limits.html</description>
+    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#the-late-edition-ai-coding-cli-limits-versions</comments>
+  </item>
+  <item>
+    <title>The Late Edition — Claude Code Changelog &amp; Breaking Changes</title>
+    <link>https://lidnight.app/en/intel/claude-code.html</link>
+    <guid isPermaLink="false">awesome-claude-code:the-late-edition-claude-code-changelog-breaking-changes</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Version-filtered primary-source reference highlighting Claude Code breaking changes, removals, and default shifts since your installed release. Source: https://lidnight.app/en/intel/claude-code.html</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#the-late-edition-claude-code-changelog-breaking-changes</comments>
+  </item>
+  <item>
+    <title>Vaneform</title>
+    <link>https://vaneform.com/docs/api</link>
+    <guid isPermaLink="false">awesome-mcp-servers:vaneform</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP server for comparing estimated monthly website visits, traffic sources and domain registration dates. Use it to compare competing sites over the same reporting month. Source: https://vaneform.com/docs/api</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#vaneform</comments>
+  </item>
+  <item>
+    <title>XPilot</title>
+    <link>https://xpilot.one/en/</link>
+    <guid isPermaLink="false">awesome-ai-tools:xpilot</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>X (Twitter) research and writing web hub with seven live rankings, Creator Studio filtering, 24 hook templates with persona prompt lab, local search and 280-char tools, plus an optional Chrome extension. Source: https://xpilot.one/en/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#xpilot</comments>
+  </item>
   <item>
     <title>aheno</title>
     <link>https://github.com/farilyaz/ahenobarbus</link>
@@ -207,11 +387,11 @@
   </item>
   <item>
     <title>Lantern Dynasty</title>
-    <link>https://lanterndynasty.com/play/?utm_source=awesome_games&amp;utm_medium=directory&amp;utm_campaign=browser_launch</link>
+    <link>https://lanterndynasty.com/play/?utm_source=awesome_games&amp;utm_medium=directory&amp;utm_campaign=browser_launch&amp;go=1&amp;realm=jade-dragon-eu</link>
     <guid isPermaLink="false">awesome-games:lantern-dynasty</guid>
     <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome Games</category>
-    <description>Online action RPG for desktop browsers. Choose from seven schools and hunt monsters in parties of up to five. Ages 16+. A free account is required and optional purchases include randomized items. Source: https://lanterndynasty.com/play/?utm_source=awesome_games&amp;utm_medium=directory&amp;utm_campaign=browser_launch</description>
+    <description>Online action RPG for desktop browsers. Choose from seven schools and hunt in parties of up to five. Guest play through January 6, 2027 at 09:00 UTC. Ages 16+. Optional purchases include randomized items. Source: https://lanterndynasty.com/play/?utm_source=awesome_games&amp;utm_medium=directory&amp;utm_campaign=browser_launch&amp;go=1&amp;realm=jade-dragon-eu</description>
     <comments>https://buttercannfly.github.io/awesome/games/#lantern-dynasty</comments>
   </item>
   <item>
@@ -276,186 +456,6 @@
     <category>Awesome AI Tools</category>
     <description>Try interactive 3D scenes and web apps in a browser, then use a DeepSeek Harness plugin to draft coding prompts from supported projects with attribution. (★78) Source: https://dshapp.ai/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#dsh-explore</comments>
-  </item>
-  <item>
-    <title>DSH Explore</title>
-    <link>https://dshapp.ai/</link>
-    <guid isPermaLink="false">awesome-vibe-coding:dsh-explore</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Vibe Coding</category>
-    <description>A gallery of interactive AI projects with starter prompts for games, dashboards and 3D scenes and a companion DeepSeek Harness plugin. (★78) Source: https://dshapp.ai/</description>
-    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#dsh-explore</comments>
-  </item>
-  <item>
-    <title>TranscriptFetch</title>
-    <link>https://transcriptfetch.com</link>
-    <guid isPermaLink="false">awesome-mcp-servers:transcriptfetch</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server (https://transcriptfetch.com/mcp, OAuth or API key) that returns timestamped transcripts of YouTube, TikTok and Instagram videos and lists channels and playlists. 50 free credits at sign-up, then paid. (★19) [TypeScript] Source: https://transcriptfetch.com</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#transcriptfetch</comments>
-  </item>
-  <item>
-    <title>Outscraper MCP</title>
-    <link>https://github.com/outscraper/outscraper-mcp-server</link>
-    <guid isPermaLink="false">awesome-mcp-servers:outscraper-mcp</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Official Outscraper server for business listing search, Google Maps places and reviews, and company data enrichment, hosted or through a local Node bridge. (★4) [TypeScript] Source: https://github.com/outscraper/outscraper-mcp-server</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#outscraper-mcp</comments>
-  </item>
-  <item>
-    <title>BulkPublish AI Toolkit</title>
-    <link>https://www.bulkpublish.com</link>
-    <guid isPermaLink="false">awesome-ai-devtools:bulkpublish-ai-toolkit</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Plugin, agent skills and hosted MCP server that let coding assistants schedule and publish social media posts to 15 networks, manage media and read analytics. (★1) Source: https://www.bulkpublish.com</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#bulkpublish-ai-toolkit</comments>
-  </item>
-  <item>
-    <title>BulkPublish AI Toolkit</title>
-    <link>https://github.com/bulkpublish/bulkpublish-ai-toolkit</link>
-    <guid isPermaLink="false">awesome-ai-skills:bulkpublish-ai-toolkit</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Skills</category>
-    <description>Agent skills for BulkPublish (https://www.bulkpublish.com) that plan, schedule, publish and review social media posts across 15 networks through its hosted MCP server. Needs a BulkPublish account. (★1) Source: https://github.com/bulkpublish/bulkpublish-ai-toolkit</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-skills/#bulkpublish-ai-toolkit</comments>
-  </item>
-  <item>
-    <title>Clino: Swiss household employment</title>
-    <link>https://clino.ch/en/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:clino-swiss-household-employment</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Remote, read-only MCP server for people who employ a cleaner, nanny or carer in Switzerland: minimum wage, employer cost, net wage, contract terms and registration rules for all 26 cantons, with official sources. (★1) Source: https://clino.ch/en/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#clino-swiss-household-employment</comments>
-  </item>
-  <item>
-    <title>openbot-scripts</title>
-    <link>https://github.com/imerioSp/openbot-scripts</link>
-    <guid isPermaLink="false">awesome-ai-skills:openbot-scripts</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Skills</category>
-    <description>Open-source collection of 37 Python/PowerShell CLI scripts and 151 multilingual agent skills (SKILL.md, EN/IT/ES/FR/DE/PT) that offload deterministic work from agent prompts. Official APIs only, JSON output, Apache-2.0. (★1) [Python] Source: https://github.com/imerioSp/openbot-scripts</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-skills/#openbot-scripts</comments>
-  </item>
-  <item>
-    <title>HostedAgent x402 Gateway</title>
-    <link>https://github.com/vcorp-labs/vcorp-x402-gateway</link>
-    <guid isPermaLink="false">awesome-mcp-servers:hostedagent-x402-gateway</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Read-only Streamable HTTP MCP server for discovering hostedagent.net x402 v2 USDC APIs covering KYB compliance, SEC EDGAR filings, domain RDAP, SEO/AEO audits, email checks, HTML-to-Markdown crawling, and open data. (★0) [JavaScript] Source: https://github.com/vcorp-labs/vcorp-x402-gateway</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#hostedagent-x402-gateway</comments>
-  </item>
-  <item>
-    <title>Altworthy</title>
-    <link>https://altworthy.com/agents</link>
-    <guid isPermaLink="false">awesome-mcp-servers:altworthy</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Find alternatives to Big Tech apps and compare ownership, pricing and licensing with dated sources. Ten lookup tools work without an account. Submitting products or corrections and checking their status require OAuth. (★0) Source: https://altworthy.com/agents</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#altworthy</comments>
-  </item>
-  <item>
-    <title>ClipReap</title>
-    <link>https://freeaiclipper.com/</link>
-    <guid isPermaLink="false">awesome-ai-tools:clipreap</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Browser-based free AI video clipper turning long YouTube, Twitch, and podcast videos into captioned 9:16 vertical clips with 7 full-frame layouts (Title bar, Blur fill, Facecam + full game). (★0) [Shell] Source: https://freeaiclipper.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#clipreap</comments>
-  </item>
-  <item>
-    <title>Color Matching Game</title>
-    <link>https://colormatchinggame.io/</link>
-    <guid isPermaLink="false">awesome-games:color-matching-game</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Free browser subtractive paint-mixing and RYB color-harmony puzzle powered by a 10-band Kubelka-Munk pigment model and CIEDE2000 Hex-to-paint solver. Zero signup, zero ads. (★0) [JavaScript] Source: https://colormatchinggame.io/</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#color-matching-game</comments>
-  </item>
-  <item>
-    <title>CrowdGuess</title>
-    <link>https://minigamedaily.com/</link>
-    <guid isPermaLink="false">awesome-games:crowdguess</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Free daily consensus survey game with 1,004 original everyday prompts, a 2x confidence bet, and async two-player Mind Meld word-convergence duels. Zero signup, zero ads. (★0) [JavaScript] Source: https://minigamedaily.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#crowdguess</comments>
-  </item>
-  <item>
-    <title>eazyread</title>
-    <link>https://github.com/Chiadok/eazyread</link>
-    <guid isPermaLink="false">awesome-ai-devtools:eazyread</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>CLI that adds a block to AGENTS.md so coding agents hand back readable Markdown, and opens .md files in EazyReader. Set up with npx eazyread init. (★0) [JavaScript] Source: https://github.com/Chiadok/eazyread</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#eazyread</comments>
-  </item>
-  <item>
-    <title>EazyReader</title>
-    <link>https://eazyreader.ai/agents/setup</link>
-    <guid isPermaLink="false">awesome-mcp-servers:eazyreader</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server that lets an agent show long Markdown in a reading view, make an Open in EazyReader link, or publish an unlisted link that expires. Streamable HTTP, no sign-in. (★0) [Python] Source: https://eazyreader.ai/agents/setup</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#eazyreader</comments>
-  </item>
-  <item>
-    <title>FieldGrid</title>
-    <link>https://fieldgrid-mcp.pages.dev</link>
-    <guid isPermaLink="false">awesome-ai-agents:fieldgrid</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Agents</category>
-    <description>Key-free remote MCP server and Agent Skills pack providing 18 live read-only market, app review, e-commerce, and startup hiring data tools for autonomous research agents. (★0) [JavaScript] Source: https://fieldgrid-mcp.pages.dev</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-agents/#fieldgrid</comments>
-  </item>
-  <item>
-    <title>FieldGrid</title>
-    <link>https://fieldgrid-mcp.pages.dev</link>
-    <guid isPermaLink="false">awesome-ai-tools:fieldgrid</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Key-free remote MCP server and REST API with 18 live read-only web data tools for App Store, Google Play, Shopify, ATS job boards, Chrome Web Store, Y Combinator, Hacker News, and Bluesky. (★0) [JavaScript] Source: https://fieldgrid-mcp.pages.dev</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#fieldgrid</comments>
-  </item>
-  <item>
-    <title>Frontrunner Jobs</title>
-    <link>https://jobsfrontrunner.com/developers</link>
-    <guid isPermaLink="false">awesome-mcp-servers:frontrunner-jobs</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server that searches open jobs by role, place, pay and remote work, and reads one job in full. No key needed to search. (★0) Source: https://jobsfrontrunner.com/developers</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#frontrunner-jobs</comments>
-  </item>
-  <item>
-    <title>MOTSELL VPS Catalog MCP</title>
-    <link>https://github.com/motsell/vps-catalog-mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:motsell-vps-catalog-mcp</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Read-only Go stdio MCP server exposing find_vps_plans to filter KVM VPS plans by CPU, RAM, disk, and rental term from motsell.com/catalog.json. (★0) [Go] Source: https://github.com/motsell/vps-catalog-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#motsell-vps-catalog-mcp</comments>
-  </item>
-  <item>
-    <title>NeoMundi Agentic Metrology</title>
-    <link>https://github.com/neomundi-io/n8n-nodes-neomundi</link>
-    <guid isPermaLink="false">awesome-ai-agents:neomundi-agentic-metrology</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Agents</category>
-    <description>Compare recorded n8n mission steps and inspect their model observations across repeated runs. (★0) [TypeScript] Source: https://github.com/neomundi-io/n8n-nodes-neomundi</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-agents/#neomundi-agentic-metrology</comments>
-  </item>
-  <item>
-    <title>Product Launch Video</title>
-    <link>https://github.com/BNB-LG/product-launch-video</link>
-    <guid isPermaLink="false">awesome-ai-tools:product-launch-video</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Build an editable storyboard and a 12–60 second product demo locally with Python and FFmpeg, without an API key. Version 1.0.1 pauses new paid generation and keeps read-only estimates and existing-task recovery. (★0) [Python] Source: https://github.com/BNB-LG/product-launch-video</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#product-launch-video</comments>
   </item>
 </channel>
 </rss>

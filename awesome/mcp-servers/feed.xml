@@ -5,8 +5,35 @@
   <link>https://buttercannfly.github.io/awesome/mcp-servers/</link>
   <description>Live-verified, dead-link-free directory of MCP servers, remote endpoints &amp; clients — weekly star velocity, copy-paste configs, searchable web UI, RSS &amp; free Remote MCP.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 30 Dec 2026 23:34:49 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 06:10:32 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/mcp-servers/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Cross-Border Master Data Preflight (Free Check)</title>
+    <link>https://github.com/Airea2026/cross-border-rulebook-free</link>
+    <guid isPermaLink="false">awesome-mcp-servers:cross-border-master-data-preflight-free-check</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Offline LEI, USCC, EORI, IBAN, BIC, EIN, ABN, GSTIN &amp; CNPJ check-digit validator via MCP stdio. (★1) [JavaScript] Source: https://github.com/Airea2026/cross-border-rulebook-free</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#cross-border-master-data-preflight-free-check</comments>
+  </item>
+  <item>
+    <title>VelocityBids Benchmarks</title>
+    <link>https://github.com/deep-velocity/velocitybids-benchmarks-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:velocitybids-benchmarks</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Look up US public bid response windows, state DOT bid tab links and historical pay item prices from local CSV files. (★0) [TypeScript] Source: https://github.com/deep-velocity/velocitybids-benchmarks-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#velocitybids-benchmarks</comments>
+  </item>
+  <item>
+    <title>Vaneform</title>
+    <link>https://vaneform.com/docs/api</link>
+    <guid isPermaLink="false">awesome-mcp-servers:vaneform</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP server for comparing estimated monthly website visits, traffic sources and domain registration dates. Use it to compare competing sites over the same reporting month. Source: https://vaneform.com/docs/api</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#vaneform</comments>
+  </item>
   <item>
     <title>Kleap</title>
     <link>https://kleap.co/mcp</link>
@@ -249,33 +276,6 @@
     <category>Awesome MCP Servers</category>
     <description>AI advertorial and listicle pre-sell page builder for DTC ecommerce teams, with an on-screen editor, global price edits, a free ROAS calculator, and standalone HTML/CSS ZIP export. Source: https://presellkit.com/</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#presellkit</comments>
-  </item>
-  <item>
-    <title>Tapipop Arcade MCP</title>
-    <link>https://tapipop.com/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:tapipop-mcp</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Stateless Streamable HTTP MCP server for validating, sandboxing, and publishing single-file HTML5 micro-games directly from Claude Code, Cursor, or Codex to Tapipop Arcade. Source: https://tapipop.com/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#tapipop-mcp</comments>
-  </item>
-  <item>
-    <title>Zipline</title>
-    <link>https://zipline.fast/docs/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:zipline</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted Streamable HTTP MCP server (https://zipline.fast/mcp, GitHub OAuth) for listing GitHub Actions runs on Zipline runners, reading job logs, and rerunning or cancelling jobs. Needs a Zipline account. Source: https://zipline.fast/docs/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#zipline</comments>
-  </item>
-  <item>
-    <title>Kylrix</title>
-    <link>https://kylrix.tech/remote-mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:kylrix</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Local-first workspace memory and encrypted secrets vault for AI agents over MCP. (★20) [TypeScript] Source: https://kylrix.tech/remote-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#kylrix</comments>
   </item>
 </channel>
 </rss>

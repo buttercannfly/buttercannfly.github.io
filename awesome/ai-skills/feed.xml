@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/ai-skills/</link>
   <description>Live-verified directory of cross-platform SKILL.md agent skills for Claude Code, Codex, Cursor &amp; Copilot — weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 30 Dec 2026 23:34:49 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 06:10:32 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-skills/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Claude Code Breaking Changes</title>
+    <link>https://github.com/whereisdw/claude-code-breaking-changes</link>
+    <guid isPermaLink="false">awesome-ai-skills:claude-code-breaking-changes</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Read-only SKILL.md and Claude Code plugin that checks local Claude Code settings, hooks, and MCP configs against official CLI breaking changes. (★0) Source: https://github.com/whereisdw/claude-code-breaking-changes</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#claude-code-breaking-changes</comments>
+  </item>
   <item>
     <title>BulkPublish AI Toolkit</title>
     <link>https://github.com/bulkpublish/bulkpublish-ai-toolkit</link>
@@ -267,15 +276,6 @@
     <category>Awesome AI Skills</category>
     <description>The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work,... (★113k) [TypeScript] Source: https://github.com/nexu-io/open-design</description>
     <comments>https://buttercannfly.github.io/awesome/ai-skills/#open-design</comments>
-  </item>
-  <item>
-    <title>archify</title>
-    <link>https://github.com/tt-a1i/archify</link>
-    <guid isPermaLink="false">awesome-ai-skills:archify</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Skills</category>
-    <description>Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. (★112k) [JavaScript] Source: https://github.com/tt-a1i/archify</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-skills/#archify</comments>
   </item>
 </channel>
 </rss>

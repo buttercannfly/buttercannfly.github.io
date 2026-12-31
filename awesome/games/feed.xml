@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/games/</link>
   <description>Live-verified directory of open-source browser games, HTML5 puzzles, indie builds &amp; game engines — dead-link-free, searchable web UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 30 Dec 2026 23:34:49 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 06:10:32 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/games/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Games Like Krillion</title>
+    <link>https://gameslikekrillion.me/</link>
+    <guid isPermaLink="false">awesome-games:games-like-krillion</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free browser trivia hub with 30 short games, led by a daily 7-prompt rare-answer quiz where rarer correct answers score higher. Source: https://gameslikekrillion.me/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#games-like-krillion</comments>
+  </item>
   <item>
     <title>Deep-seated Signal</title>
     <link>https://deep-seated-signal.online/?utm_source=awesome_games&amp;utm_medium=directory&amp;utm_campaign=coop_playtest</link>
@@ -18,11 +27,11 @@
   </item>
   <item>
     <title>Lantern Dynasty</title>
-    <link>https://lanterndynasty.com/play/?utm_source=awesome_games&amp;utm_medium=directory&amp;utm_campaign=browser_launch</link>
+    <link>https://lanterndynasty.com/play/?utm_source=awesome_games&amp;utm_medium=directory&amp;utm_campaign=browser_launch&amp;go=1&amp;realm=jade-dragon-eu</link>
     <guid isPermaLink="false">awesome-games:lantern-dynasty</guid>
     <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
     <category>Awesome Games</category>
-    <description>Online action RPG for desktop browsers. Choose from seven schools and hunt monsters in parties of up to five. Ages 16+. A free account is required and optional purchases include randomized items. Source: https://lanterndynasty.com/play/?utm_source=awesome_games&amp;utm_medium=directory&amp;utm_campaign=browser_launch</description>
+    <description>Online action RPG for desktop browsers. Choose from seven schools and hunt in parties of up to five. Guest play through January 6, 2027 at 09:00 UTC. Ages 16+. Optional purchases include randomized items. Source: https://lanterndynasty.com/play/?utm_source=awesome_games&amp;utm_medium=directory&amp;utm_campaign=browser_launch&amp;go=1&amp;realm=jade-dragon-eu</description>
     <comments>https://buttercannfly.github.io/awesome/games/#lantern-dynasty</comments>
   </item>
   <item>
@@ -267,15 +276,6 @@
     <category>Awesome Games</category>
     <description>Free single-file HTML5 brick-breaker roguelike (~141 KiB, zero install, zero login, zero cookies). Aim a 2-bounce bank shot, unleash 40+ sub-stepped ricochets, defeat 5 Runic Guardian bosses, and draft 18 forge relics. Source: https://rune.deepfundai.com/</description>
     <comments>https://buttercannfly.github.io/awesome/games/#rune-ricochet</comments>
-  </item>
-  <item>
-    <title>TrioNine</title>
-    <link>https://trionine.day/</link>
-    <guid isPermaLink="false">awesome-games:trionine</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Free daily browser word puzzle: sort nine words into three connected groups of three, with hints, explanations, unlimited practice and interactive tutorials. No download or account required. Source: https://trionine.day/</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#trionine</comments>
   </item>
 </channel>
 </rss>
