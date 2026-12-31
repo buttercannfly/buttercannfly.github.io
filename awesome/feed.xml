@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/</link>
   <description>Daily live-verified open-source AI tools, MCP servers, Claude Code plugins, SEO tools &amp; games across 11 CI-curated directories.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 31 Dec 2026 14:25:48 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 23:30:35 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>RepoQuest</title>
@@ -53,6 +53,15 @@
     <comments>https://buttercannfly.github.io/awesome/ai-skills/#ward-audit</comments>
   </item>
   <item>
+    <title>CiteGuild</title>
+    <link>https://citeguild.com/</link>
+    <guid isPermaLink="false">awesome-seo-tools:citeguild</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SEO Tools</category>
+    <description>Finds relevant articles across sitemap-indexed sites for writing agents via MCP or REST API, and suggests links within and across sites for published articles. Editors choose what to publish. Hosted access has a waitlist; self-hostable. (★1) [Python] Source: https://citeguild.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/seo-tools/#citeguild</comments>
+  </item>
+  <item>
     <title>Cross-Border Master Data Preflight (Free Check)</title>
     <link>https://github.com/Airea2026/cross-border-rulebook-free</link>
     <guid isPermaLink="false">awesome-mcp-servers:cross-border-master-data-preflight-free-check</guid>
@@ -60,6 +69,15 @@
     <category>Awesome MCP Servers</category>
     <description>Offline LEI, USCC, EORI, IBAN, BIC, EIN, ABN, GSTIN &amp; CNPJ check-digit validator via MCP stdio. (★1) [JavaScript] Source: https://github.com/Airea2026/cross-border-rulebook-free</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#cross-border-master-data-preflight-free-check</comments>
+  </item>
+  <item>
+    <title>Remembrance for Codex</title>
+    <link>https://remembrance.dev/docs/remembrancer#opt-plugin-codex</link>
+    <guid isPermaLink="false">awesome-ai-devtools:remembrance-for-codex</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>DreamArk’s Codex CLI plugin finds reviewed skills in shared memory, like web-ui-ux-qa for Tab order. By default it sends prompt text for likely tasks to the hosted registry. To stop this: npx --yes @remembrance-ai/mcp-server configure --codex-auto-query off (★1) [JavaScript] Source: https://remembrance.dev/docs/remembrancer#opt-plugin-codex</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#remembrance-for-codex</comments>
   </item>
   <item>
     <title>Remembrance for coding agents</title>
@@ -78,6 +96,15 @@
     <category>Awesome AI Skills</category>
     <description>Portable Agent Skill and read-only GitHub launch preflight for Python 3.9+, covering README clarity, first-run evidence, CI, tests, licensing, and trust signals without executing target code. (★0) [JavaScript] Source: https://github.com/forrestsweet/shipskeptic</description>
     <comments>https://buttercannfly.github.io/awesome/ai-skills/#shipskeptic</comments>
+  </item>
+  <item>
+    <title>Checking agent booking confirmations</title>
+    <link>https://github.com/neomundi-io/neomundi-use-cases/tree/main/evidence/n8n-neomundi-reservations</link>
+    <guid isPermaLink="false">awesome-vibe-coding:checking-agent-booking-confirmations</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Vibe Coding</category>
+    <description>Compares booking confirmations from an n8n workflow with the underlying reservation records and provides the fixtures for replay. (★0) [JavaScript] Source: https://github.com/neomundi-io/neomundi-use-cases/tree/main/evidence/n8n-neomundi-reservations</description>
+    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#checking-agent-booking-confirmations</comments>
   </item>
   <item>
     <title>Claude Code Breaking Changes</title>
@@ -134,6 +161,33 @@
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#leadsets</comments>
   </item>
   <item>
+    <title>Measure an AI execution</title>
+    <link>https://github.com/neomundi-io/neomundi-measurement-mcp/tree/main/skills/measure-execution</link>
+    <guid isPermaLink="false">awesome-claude-code:measure-an-ai-execution</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Helps an agent request a behavioral measurement and distinguish an unavailable signal from a measured value. (★0) [JavaScript] Source: https://github.com/neomundi-io/neomundi-measurement-mcp/tree/main/skills/measure-execution</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#measure-an-ai-execution</comments>
+  </item>
+  <item>
+    <title>Measure an AI execution</title>
+    <link>https://github.com/neomundi-io/neomundi-measurement-mcp/tree/main/skills/measure-execution</link>
+    <guid isPermaLink="false">awesome-ai-skills:measure-an-ai-execution</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Helps an agent request a behavioral measurement and distinguish an unavailable signal from a measured value. (★0) [JavaScript] Source: https://github.com/neomundi-io/neomundi-measurement-mcp/tree/main/skills/measure-execution</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#measure-an-ai-execution</comments>
+  </item>
+  <item>
+    <title>NeoMundi Python SDK</title>
+    <link>https://github.com/neomundi-io/neomundi-python-sdk</link>
+    <guid isPermaLink="false">awesome-ai-devtools:neomundi-python-sdk</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Instruments Python AI applications and retrieves runtime measurements through the NeoMundi API. (★0) [Python] Source: https://github.com/neomundi-io/neomundi-python-sdk</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#neomundi-python-sdk</comments>
+  </item>
+  <item>
     <title>The Late Edition</title>
     <link>https://lidnight.app/en/intel/</link>
     <guid isPermaLink="false">awesome-ai-tools:the-late-edition</guid>
@@ -168,6 +222,24 @@
     <category>Awesome AI Agents</category>
     <description>Build a customer support agent that answers website visitors using help articles, documents and FAQs. Source: https://agentkit.ai/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-agents/#agentkit</comments>
+  </item>
+  <item>
+    <title>ChronoVM</title>
+    <link>https://chronovm.com</link>
+    <guid isPermaLink="false">awesome-ai-devtools:chronovm</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Bare-metal AMD Zen 5 Linux 6.12 KVM microVM sandboxes for parallel AI agent swarms with live memory+disk Merkle forks, 3-way workspace merge, live 32-vCPU scaling, $0/hr idle freeze, Python/TS SDKs, and hosted MCP. Source: https://chronovm.com</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#chronovm</comments>
+  </item>
+  <item>
+    <title>ChronoVM MCP</title>
+    <link>https://chronovm.com/docs/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:chronovm-mcp</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted Streamable HTTP MCP server (https://chronovm.com/mcp) and npm stdio bridge (chronovm-mcp) for booting, forking, scaling, and merging bare-metal Linux 6.12 KVM microVM sandboxes for AI agents. Source: https://chronovm.com/docs/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#chronovm-mcp</comments>
   </item>
   <item>
     <title>Dice Party Royale</title>
@@ -278,6 +350,15 @@
     <comments>https://buttercannfly.github.io/awesome/claude-code/#the-late-edition-claude-code-changelog-breaking-changes</comments>
   </item>
   <item>
+    <title>UpvotePulse</title>
+    <link>https://upvotepulse.com/mcp/</link>
+    <guid isPermaLink="false">awesome-mcp-servers:upvotepulse</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Read-only MCP server for public Reddit data. Search for recent mentions, inspect subreddit posts and read the comments on a specific discussion. Requires an UpvotePulse API key. Source: https://upvotepulse.com/mcp/</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#upvotepulse</comments>
+  </item>
+  <item>
     <title>Vaneform</title>
     <link>https://vaneform.com/docs/api</link>
     <guid isPermaLink="false">awesome-mcp-servers:vaneform</guid>
@@ -375,87 +456,6 @@
     <category>Awesome AI DevTools</category>
     <description>Gemini CLI extension and MCP setup for Codex and Claude Code. Compare alternatives to Big Tech services by ownership, price and license, with dated sources. The hosted service offers ten free lookup tools without an account. (★0) Source: https://github.com/robertkeus/altworthy-mcp</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#altworthy-mcp</comments>
-  </item>
-  <item>
-    <title>Bongoponji Panjika MCP</title>
-    <link>https://github.com/Boosad96/bongoponji-mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:bongoponji-panjika-mcp</guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Bengali panjika MCP server with five read-only tools for tithi and panchanga, festival dates, Bengali-Gregorian date conversion, and Kolkata sunrise and sunset times. (★0) [Python] Source: https://github.com/Boosad96/bongoponji-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#bongoponji-panjika-mcp</comments>
-  </item>
-  <item>
-    <title>Libo MCP</title>
-    <link>https://libokang.com/mcp/</link>
-    <guid isPermaLink="false">awesome-mcp-servers:libo-mcp</guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server for true solar time and traditional Chinese charts including BaZi, Zi Wei Dou Shu and Qi Men Dun Jia. Uses Streamable HTTP and OAuth. (★0) Source: https://libokang.com/mcp/</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#libo-mcp</comments>
-  </item>
-  <item>
-    <title>Link in Seconds MCP</title>
-    <link>https://linkinseconds.com/docs/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:link-in-seconds-mcp</guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server for sharing audio, video and PDFs as browser links, grouping files into albums and checking view counts. (★0) Source: https://linkinseconds.com/docs/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#link-in-seconds-mcp</comments>
-  </item>
-  <item>
-    <title>The Jobs API</title>
-    <link>https://github.com/thejobsapi/mcp-server</link>
-    <guid isPermaLink="false">awesome-mcp-servers:the-jobs-api</guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Search job postings by title and city, open employer links and compare regional job counts. A daily US sample is available without a key. (★0) [JavaScript] Source: https://github.com/thejobsapi/mcp-server</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#the-jobs-api</comments>
-  </item>
-  <item>
-    <title>Twistavo MCP Server</title>
-    <link>https://twistavo.com/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:twistavo</guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server that gives agents the price list and model settings of the Twistavo AI video studio, including replacing people in a video. Eight read-only tools, no sign-in. It does not generate media. (★0) Source: https://twistavo.com/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#twistavo</comments>
-  </item>
-  <item>
-    <title>58q8 山羊胡导航 (GoatHub 58q8)</title>
-    <link>https://www.58q8.com/scenes</link>
-    <guid isPermaLink="false">awesome-ai-tools:58q8-goathub-58q8</guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Maker submission: we run 58q8. AI tool selection for Chinese creators: 30 tools with field-level verified facts (10 work directly from China), 24 workflow scenes, 16-dimension comparison without scores. Source: https://www.58q8.com/scenes</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#58q8-goathub-58q8</comments>
-  </item>
-  <item>
-    <title>Altworthy</title>
-    <link>https://altworthy.com/</link>
-    <guid isPermaLink="false">awesome-vibe-coding:altworthy</guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Vibe Coding</category>
-    <description>Find replacements for Big Tech apps and compare up to four by ownership, price and license. Each fact links to a dated source. The team used Codex to build the MCP integration. Source: https://altworthy.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#altworthy</comments>
-  </item>
-  <item>
-    <title>Altworthy MCP</title>
-    <link>https://altworthy.com/agents</link>
-    <guid isPermaLink="false">awesome-claude-code:altworthy-mcp</guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Claude Code</category>
-    <description>Connect Claude Code to Altworthy to compare alternatives to Google Analytics or Gmail. Check ownership, licensing and prices against dated sources. The ten lookup tools are free without an account or API key. Source: https://altworthy.com/agents</description>
-    <comments>https://buttercannfly.github.io/awesome/claude-code/#altworthy-mcp</comments>
-  </item>
-  <item>
-    <title>Blazon Agency</title>
-    <link>https://blazonagency.com/developers.md</link>
-    <guid isPermaLink="false">awesome-mcp-servers:blazon-agency</guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted, read-only MCP server for searching and reading a product launch agency&#39;s services, case studies and launch guides. No account or API key. Source: https://blazonagency.com/developers.md</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#blazon-agency</comments>
   </item>
 </channel>
 </rss>

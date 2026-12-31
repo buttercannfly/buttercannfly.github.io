@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/seo-tools/</link>
   <description>Live-verified directory of open-source SEO, GEO/AI-search (llms.txt), analytics &amp; technical audit tools — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 31 Dec 2026 14:25:48 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 23:30:35 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/seo-tools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>CiteGuild</title>
+    <link>https://citeguild.com/</link>
+    <guid isPermaLink="false">awesome-seo-tools:citeguild</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome SEO Tools</category>
+    <description>Finds relevant articles across sitemap-indexed sites for writing agents via MCP or REST API, and suggests links within and across sites for published articles. Editors choose what to publish. Hosted access has a waitlist; self-hostable. (★1) [Python] Source: https://citeguild.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/seo-tools/#citeguild</comments>
+  </item>
   <item>
     <title>AgencyX Website SEO Checker</title>
     <link>https://agencyx.dev/tools/website-seo-checker</link>
@@ -267,15 +276,6 @@
     <category>Awesome SEO Tools</category>
     <description>The most intuitive Static Site CMS designed for SEO-optimized and privacy-focused websites. (★7.5k) [HTML] Source: https://github.com/GetPublii/Publii</description>
     <comments>https://buttercannfly.github.io/awesome/seo-tools/#publii</comments>
-  </item>
-  <item>
-    <title>Lighthouse Ci</title>
-    <link>https://github.com/GoogleChrome/lighthouse-ci</link>
-    <guid isPermaLink="false">awesome-seo-tools:lighthouse-ci</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SEO Tools</category>
-    <description>Automate running Lighthouse for every commit, viewing the changes, and preventing regressions (★7.2k) [JavaScript] Source: https://github.com/GoogleChrome/lighthouse-ci</description>
-    <comments>https://buttercannfly.github.io/awesome/seo-tools/#lighthouse-ci</comments>
   </item>
 </channel>
 </rss>

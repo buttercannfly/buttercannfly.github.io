@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/mcp-servers/</link>
   <description>Live-verified, dead-link-free directory of MCP servers, remote endpoints &amp; clients — weekly star velocity, copy-paste configs, searchable web UI, RSS &amp; free Remote MCP.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 31 Dec 2026 14:25:48 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 23:30:35 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/mcp-servers/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>Cross-Border Master Data Preflight (Free Check)</title>
@@ -26,6 +26,15 @@
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#velocitybids-benchmarks</comments>
   </item>
   <item>
+    <title>ChronoVM MCP</title>
+    <link>https://chronovm.com/docs/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:chronovm-mcp</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted Streamable HTTP MCP server (https://chronovm.com/mcp) and npm stdio bridge (chronovm-mcp) for booting, forking, scaling, and merging bare-metal Linux 6.12 KVM microVM sandboxes for AI agents. Source: https://chronovm.com/docs/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#chronovm-mcp</comments>
+  </item>
+  <item>
     <title>Shelf Travel</title>
     <link>https://tripshelf.pages.dev/connect/?lang=en</link>
     <guid isPermaLink="false">awesome-mcp-servers:shelf-travel</guid>
@@ -33,6 +42,15 @@
     <category>Awesome MCP Servers</category>
     <description>Free read-only trip planning MCP server, no sign-in. Day-by-day courses for South Korea and 21 countries, booking links, duty-free rules. Endpoint: https://tripshelf.pages.dev/mcp/all Source: https://tripshelf.pages.dev/connect/?lang=en</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#shelf-travel</comments>
+  </item>
+  <item>
+    <title>UpvotePulse</title>
+    <link>https://upvotepulse.com/mcp/</link>
+    <guid isPermaLink="false">awesome-mcp-servers:upvotepulse</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Read-only MCP server for public Reddit data. Search for recent mentions, inspect subreddit posts and read the comments on a specific discussion. Requires an UpvotePulse API key. Source: https://upvotepulse.com/mcp/</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#upvotepulse</comments>
   </item>
   <item>
     <title>Vaneform</title>
@@ -258,24 +276,6 @@
     <category>Awesome MCP Servers</category>
     <description>Ask for an unofficial Claude practice question by topic, exclude questions you have seen and look up related articles. Szymon Paluch hosts the server without an API key. Source: https://szymonpaluch.com/mcp</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#claude-certification-practice-mcp</comments>
-  </item>
-  <item>
-    <title>MoorHost</title>
-    <link>https://moorhost.com/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:moorhost</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Remote MCP server of the MoorHost hosting platform: deploy apps, set variables, read logs, run SQL on PostgreSQL and manage domains. OAuth sign-in. Source: https://moorhost.com/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#moorhost</comments>
-  </item>
-  <item>
-    <title>NENE Video MCP</title>
-    <link>https://nene.video/can-claude-make-videos</link>
-    <guid isPermaLink="false">awesome-mcp-servers:nene-video-mcp</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Zero-auth, read-only hosted Streamable HTTP MCP server (5 tools) to plan 60fps AI motion graphics storyboards, generate self-contained HTML/CSS/JS animation snippets, render free preview keyframes (3/hr per IP), list templates, and parse VIDEO.md shotlists. Source: https://nene.video/can-claude-make-videos</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#nene-video-mcp</comments>
   </item>
 </channel>
 </rss>

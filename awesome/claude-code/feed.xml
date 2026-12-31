@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/claude-code/</link>
   <description>Live-verified directory of Claude Code skills, subagents, hooks, plugins &amp; workflows — essential starter picks, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 31 Dec 2026 14:25:48 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 23:30:35 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/claude-code/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>ward</title>
@@ -33,6 +33,15 @@
     <category>Awesome Claude Code</category>
     <description>Desktop setup client that configures a local Claude Code environment in one click; users sign in with their own Anthropic account and connect directly. (★0) Source: https://github.com/kk43994/claude-kk</description>
     <comments>https://buttercannfly.github.io/awesome/claude-code/#claude-kk</comments>
+  </item>
+  <item>
+    <title>Measure an AI execution</title>
+    <link>https://github.com/neomundi-io/neomundi-measurement-mcp/tree/main/skills/measure-execution</link>
+    <guid isPermaLink="false">awesome-claude-code:measure-an-ai-execution</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Helps an agent request a behavioral measurement and distinguish an unavailable signal from a measured value. (★0) [JavaScript] Source: https://github.com/neomundi-io/neomundi-measurement-mcp/tree/main/skills/measure-execution</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#measure-an-ai-execution</comments>
   </item>
   <item>
     <title>Improvado MCP</title>
@@ -267,15 +276,6 @@
     <category>Awesome Claude Code</category>
     <description>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools (★506k) [TypeScript] Source: https://github.com/morluto/rea</description>
     <comments>https://buttercannfly.github.io/awesome/claude-code/#rea</comments>
-  </item>
-  <item>
-    <title>ECC</title>
-    <link>https://github.com/affaan-m/ECC</link>
-    <guid isPermaLink="false">awesome-claude-code:ecc</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Claude Code</category>
-    <description>The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. (★331k) [JavaScript] Source: https://github.com/affaan-m/ECC</description>
-    <comments>https://buttercannfly.github.io/awesome/claude-code/#ecc</comments>
   </item>
 </channel>
 </rss>

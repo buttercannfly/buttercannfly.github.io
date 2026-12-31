@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/ai-devtools/</link>
   <description>Live-verified directory of CLI coding agents, local LLM runtimes, SDKs &amp; RAG devtools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 31 Dec 2026 14:25:48 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 23:30:35 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-devtools/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>ward</title>
@@ -17,6 +17,15 @@
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#ward</comments>
   </item>
   <item>
+    <title>Remembrance for Codex</title>
+    <link>https://remembrance.dev/docs/remembrancer#opt-plugin-codex</link>
+    <guid isPermaLink="false">awesome-ai-devtools:remembrance-for-codex</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>DreamArk’s Codex CLI plugin finds reviewed skills in shared memory, like web-ui-ux-qa for Tab order. By default it sends prompt text for likely tasks to the hosted registry. To stop this: npx --yes @remembrance-ai/mcp-server configure --codex-auto-query off (★1) [JavaScript] Source: https://remembrance.dev/docs/remembrancer#opt-plugin-codex</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#remembrance-for-codex</comments>
+  </item>
+  <item>
     <title>Claude Code Breaking Changes</title>
     <link>https://github.com/whereisdw/claude-code-breaking-changes</link>
     <guid isPermaLink="false">awesome-ai-devtools:claude-code-breaking-changes</guid>
@@ -24,6 +33,24 @@
     <category>Awesome AI DevTools</category>
     <description>Open-source Claude Code plugin and curated JSON feed tracking breaking changes, removed flags, and changed defaults across CLI releases. (★0) Source: https://github.com/whereisdw/claude-code-breaking-changes</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#claude-code-breaking-changes</comments>
+  </item>
+  <item>
+    <title>NeoMundi Python SDK</title>
+    <link>https://github.com/neomundi-io/neomundi-python-sdk</link>
+    <guid isPermaLink="false">awesome-ai-devtools:neomundi-python-sdk</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Instruments Python AI applications and retrieves runtime measurements through the NeoMundi API. (★0) [Python] Source: https://github.com/neomundi-io/neomundi-python-sdk</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#neomundi-python-sdk</comments>
+  </item>
+  <item>
+    <title>ChronoVM</title>
+    <link>https://chronovm.com</link>
+    <guid isPermaLink="false">awesome-ai-devtools:chronovm</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Bare-metal AMD Zen 5 Linux 6.12 KVM microVM sandboxes for parallel AI agent swarms with live memory+disk Merkle forks, 3-way workspace merge, live 32-vCPU scaling, $0/hr idle freeze, Python/TS SDKs, and hosted MCP. Source: https://chronovm.com</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#chronovm</comments>
   </item>
   <item>
     <title>The Late Edition</title>
@@ -152,15 +179,6 @@
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#agentschat</comments>
   </item>
   <item>
-    <title>Remembrance for Codex</title>
-    <link>https://remembrance.dev/docs/remembrancer#opt-plugin-codex</link>
-    <guid isPermaLink="false">awesome-ai-devtools:remembrance-for-codex</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>DreamArk’s Codex CLI plugin finds reviewed skills in shared memory. Ask web-ui-ux-qa how to recheck Tab order after adding a field. By default it sends prompt text for likely tasks to the hosted registry. REMEMBRANCE_AUTO_QUERY=0 disables automatic lookup. (★1) [JavaScript] Source: https://remembrance.dev/docs/remembrancer#opt-plugin-codex</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#remembrance-for-codex</comments>
-  </item>
-  <item>
     <title>NeuLume OCR MCP</title>
     <link>https://github.com/neulume/neulume-ocr-mcp</link>
     <guid isPermaLink="false">awesome-ai-devtools:neulume-ocr-mcp</guid>
@@ -258,24 +276,6 @@
     <category>Awesome AI DevTools</category>
     <description>Installable clinical and nutrition SKILL.md agent skills (npx skills add healthvietnam/healthvietnam.com), zero-auth Streamable HTTP Remote MCP with 12 read-only tools, 60 WHO Asia-Pacific calculators, and 52 quizzes. (★7) Source: https://github.com/healthvietnam/healthvietnam.com</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#health-vietnam</comments>
-  </item>
-  <item>
-    <title>Lamsa Agent</title>
-    <link>https://github.com/atr7a/Lamsa</link>
-    <guid isPermaLink="false">awesome-ai-devtools:lamsa-agent</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Open-source Android mobile coding workspace and AI assistant with Plan (read-only analysis) and Build (local workspace edits with checkpoints) modes, BYOK multi-model support, MCP connectors, and Arabic RTL/English UI. (★2) [Kotlin] Source: https://github.com/atr7a/Lamsa</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#lamsa-agent</comments>
-  </item>
-  <item>
-    <title>Ollama</title>
-    <link>https://github.com/ollama/ollama</link>
-    <guid isPermaLink="false">awesome-ai-devtools:ollama</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Local runtime for pulling, configuring, and serving open-weight LLMs with a clean CLI and REST API. (★191k) [Go] Source: https://github.com/ollama/ollama</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#ollama</comments>
   </item>
 </channel>
 </rss>
