@@ -5,8 +5,26 @@
   <link>https://buttercannfly.github.io/awesome/games/</link>
   <description>Live-verified directory of open-source browser games, HTML5 puzzles, indie builds &amp; game engines — dead-link-free, searchable web UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 31 Dec 2026 06:10:32 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 14:25:48 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/games/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>RepoQuest</title>
+    <link>https://metraflaxtech-png.github.io/repoquest/</link>
+    <guid isPermaLink="false">awesome-games:repoquest</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Browser game that turns a public GitHub repository into a walkable pixel-art map of its main files, with districts and links between files. (★4) [HTML] Source: https://metraflaxtech-png.github.io/repoquest/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#repoquest</comments>
+  </item>
+  <item>
+    <title>Dice Party Royale</title>
+    <link>https://diceparty.eu/play/?utm_campaign=gh_awesomegames</link>
+    <guid isPermaLink="false">awesome-games:dice-party-royale</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free online dice board game for 2 to 4 players in the browser: private rooms by link, play as a guest, 34 languages, optional shop. Built with Claude Code. Source: https://diceparty.eu/play/?utm_campaign=gh_awesomegames</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#dice-party-royale</comments>
+  </item>
   <item>
     <title>Games Like Krillion</title>
     <link>https://gameslikekrillion.me/</link>
@@ -15,6 +33,24 @@
     <category>Awesome Games</category>
     <description>Free browser trivia hub with 30 short games, led by a daily 7-prompt rare-answer quiz where rarer correct answers score higher. Source: https://gameslikekrillion.me/</description>
     <comments>https://buttercannfly.github.io/awesome/games/#games-like-krillion</comments>
+  </item>
+  <item>
+    <title>Meme Rodeo</title>
+    <link>https://dextrading.com/academy/meme-rodeo</link>
+    <guid isPermaLink="false">awesome-games:meme-rodeo</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free browser game: ride a 3D animal along a meme coin&#39;s real price chart, trade it with practice money or copy the real trader riding next to you. Five new 90-second rides a day, no sign-up. Built with Claude Code and three.js. Source: https://dextrading.com/academy/meme-rodeo</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#meme-rodeo</comments>
+  </item>
+  <item>
+    <title>Splitpush.io</title>
+    <link>https://splitpush.io/</link>
+    <guid isPermaLink="false">awesome-games:splitpush-io</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free 2v2 browser MOBA with two lanes. Invite a teammate by link or join solo. Earn gold to evolve your character, take down four towers and destroy the enemy core. Bots fill open spots. Source: https://splitpush.io/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#splitpush-io</comments>
   </item>
   <item>
     <title>Deep-seated Signal</title>
@@ -240,42 +276,6 @@
     <category>Awesome Games</category>
     <description>Daily browser guessing game: a monster is built shape by shape and you name it before it is finished. Same seven puzzles for everyone each day, 9 languages, no sign-up. Source: https://dldlstjq1212-spec.itch.io/name-that-nightmare</description>
     <comments>https://buttercannfly.github.io/awesome/games/#name-that-nightmare</comments>
-  </item>
-  <item>
-    <title>Sleep Till 7</title>
-    <link>https://dldlstjq1212-spec.itch.io/sleep-till-7</link>
-    <guid isPermaLink="false">awesome-games:sleep-till-7</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Browser survival game: dodge everyday nightmares from 11 PM to 7 AM, with a new boss every hour. Plays with one finger on phones, no install. Source: https://dldlstjq1212-spec.itch.io/sleep-till-7</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#sleep-till-7</comments>
-  </item>
-  <item>
-    <title>Chainlet</title>
-    <link>https://chainlet.online</link>
-    <guid isPermaLink="false">awesome-games:chainlet</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Free daily browser word-chain game: answer five category prompts where each answer starts with the last letter of the previous one, and rarer answers score higher. No login required; optional one-time Unlimited mode. Source: https://chainlet.online</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#chainlet</comments>
-  </item>
-  <item>
-    <title>Kintsugi Sand</title>
-    <link>https://sand.deepfundai.com/</link>
-    <guid isPermaLink="false">awesome-games:kintsugi-sand</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Free browser HTML5 falling-sand block puzzle on a 96x144 grid (~131 KiB single file, zero install, zero login, zero cookies). Drop blocks into mineral sand grains and bridge wall-to-wall for Golden Seam clears. Endless and Daily Sand UTC modes. Source: https://sand.deepfundai.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#kintsugi-sand</comments>
-  </item>
-  <item>
-    <title>Rune Ricochet</title>
-    <link>https://rune.deepfundai.com/</link>
-    <guid isPermaLink="false">awesome-games:rune-ricochet</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Free single-file HTML5 brick-breaker roguelike (~141 KiB, zero install, zero login, zero cookies). Aim a 2-bounce bank shot, unleash 40+ sub-stepped ricochets, defeat 5 Runic Guardian bosses, and draft 18 forge relics. Source: https://rune.deepfundai.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#rune-ricochet</comments>
   </item>
 </channel>
 </rss>

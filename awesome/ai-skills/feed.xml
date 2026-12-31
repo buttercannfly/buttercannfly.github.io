@@ -5,8 +5,26 @@
   <link>https://buttercannfly.github.io/awesome/ai-skills/</link>
   <description>Live-verified directory of cross-platform SKILL.md agent skills for Claude Code, Codex, Cursor &amp; Copilot — weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 31 Dec 2026 06:10:32 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 14:25:48 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-skills/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>ShipSkeptic</title>
+    <link>https://github.com/forrestsweet/shipskeptic</link>
+    <guid isPermaLink="false">awesome-ai-skills:shipskeptic</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Portable Agent Skill and read-only GitHub launch preflight for Python 3.9+, covering README clarity, first-run evidence, CI, tests, licensing, and trust signals without executing target code. (★0) [JavaScript] Source: https://github.com/forrestsweet/shipskeptic</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#shipskeptic</comments>
+  </item>
+  <item>
+    <title>ward-audit</title>
+    <link>https://github.com/whereisdw/ward</link>
+    <guid isPermaLink="false">awesome-ai-skills:ward-audit</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Cross-platform SKILL.md and read-only Rust CLI that audits local Claude Code and Codex session logs for secret file reads, leaked keys, destructive commands, and network hosts with zero telemetry. (★2) [Rust] Source: https://github.com/whereisdw/ward</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#ward-audit</comments>
+  </item>
   <item>
     <title>Claude Code Breaking Changes</title>
     <link>https://github.com/whereisdw/claude-code-breaking-changes</link>
@@ -258,24 +276,6 @@
     <category>Awesome AI Skills</category>
     <description>Production-grade engineering skills for AI coding agents. (★126k) [JavaScript] Source: https://github.com/addyosmani/agent-skills</description>
     <comments>https://buttercannfly.github.io/awesome/ai-skills/#agent-skills</comments>
-  </item>
-  <item>
-    <title>paperclip</title>
-    <link>https://github.com/paperclipai/paperclip</link>
-    <guid isPermaLink="false">awesome-ai-skills:paperclip</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Skills</category>
-    <description>The open-source app everyone uses to manage agents at work (★123k) [TypeScript] Source: https://github.com/paperclipai/paperclip</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-skills/#paperclip</comments>
-  </item>
-  <item>
-    <title>Open Design</title>
-    <link>https://github.com/nexu-io/open-design</link>
-    <guid isPermaLink="false">awesome-ai-skills:open-design</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Skills</category>
-    <description>The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work,... (★113k) [TypeScript] Source: https://github.com/nexu-io/open-design</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-skills/#open-design</comments>
   </item>
 </channel>
 </rss>

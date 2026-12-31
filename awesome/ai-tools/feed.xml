@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/ai-tools/</link>
   <description>Live-verified directory of open-source AI apps, automation platforms &amp; indie AI tools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 31 Dec 2026 06:10:32 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 14:25:48 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-tools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>ward</title>
+    <link>https://whereisdw.github.io/ward/</link>
+    <guid isPermaLink="false">awesome-ai-tools:ward</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Read-only Rust CLI that audits local Claude Code and OpenAI Codex JSONL session logs on macOS for secret file reads, macOS Keychain access, external uploads, and destructive commands with zero network calls and masked output. (★2) [Python] Source: https://whereisdw.github.io/ward/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#ward</comments>
+  </item>
   <item>
     <title>Leadsets</title>
     <link>https://www.leadsets.ai</link>
@@ -42,6 +51,15 @@
     <category>Awesome AI Tools</category>
     <description>Real-time webcam face swap, anime and 3D restyle, and outfit try-on rendered on cloud GPUs, usable in the browser, a Chrome extension, or a Windows app with a 1080p virtual camera. Source: https://fastfaceswap.live/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#fastfaceswap</comments>
+  </item>
+  <item>
+    <title>Staila AI Visibility Checker</title>
+    <link>https://staila.app/ai-visibility-checker?utm_source=github-buttercannfly-ai&amp;utm_medium=github&amp;utm_campaign=staila</link>
+    <guid isPermaLink="false">awesome-ai-tools:staila-ai-visibility-checker</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Marketing check that collects 15 answers from ChatGPT, Gemini and Claude to buyer questions and counts how many name a brand, with the competitors named instead. No charge, work email required. Source: https://staila.app/ai-visibility-checker?utm_source=github-buttercannfly-ai&amp;utm_medium=github&amp;utm_campaign=staila</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#staila-ai-visibility-checker</comments>
   </item>
   <item>
     <title>XPilot</title>
@@ -258,24 +276,6 @@
     <category>Awesome AI Tools</category>
     <description>Interactive 1-on-1 AI tutor for junior-high geometry, with synchronized voice explanation, whiteboard steps, and dynamic diagrams. Source: https://ai-teacher.me/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#gauss-class</comments>
-  </item>
-  <item>
-    <title>AI Agent Approval Policy Builder</title>
-    <link>https://agentsfinance.io/free-tools/ai-agent-approval-policy/</link>
-    <guid isPermaLink="false">awesome-ai-tools:ai-agent-approval-policy-builder</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Free browser tool for finance teams that builds an AI agent permission matrix and approval policy: what the agent may do alone, what needs human approval, amount limits and segregation of duties, plus instructions for Claude, ChatGPT or Copilot. No sign-up. Source: https://agentsfinance.io/free-tools/ai-agent-approval-policy/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#ai-agent-approval-policy-builder</comments>
-  </item>
-  <item>
-    <title>Apidly Cloud</title>
-    <link>https://apidly.com/</link>
-    <guid isPermaLink="false">awesome-ai-tools:apidly-cloud</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>GPU servers and serverless inference endpoints for AI workloads, billed per second, with an API, CLI and MCP server. Source: https://apidly.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#apidly-cloud</comments>
   </item>
 </channel>
 </rss>

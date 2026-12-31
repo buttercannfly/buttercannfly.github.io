@@ -5,8 +5,53 @@
   <link>https://buttercannfly.github.io/awesome/</link>
   <description>Daily live-verified open-source AI tools, MCP servers, Claude Code plugins, SEO tools &amp; games across 11 CI-curated directories.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 31 Dec 2026 06:10:32 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 14:25:48 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>RepoQuest</title>
+    <link>https://metraflaxtech-png.github.io/repoquest/</link>
+    <guid isPermaLink="false">awesome-games:repoquest</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Browser game that turns a public GitHub repository into a walkable pixel-art map of its main files, with districts and links between files. (★4) [HTML] Source: https://metraflaxtech-png.github.io/repoquest/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#repoquest</comments>
+  </item>
+  <item>
+    <title>ward</title>
+    <link>https://github.com/whereisdw/ward</link>
+    <guid isPermaLink="false">awesome-claude-code:ward</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Read-only Rust CLI and Claude Code plugin that audits local Claude Code and Codex session logs for secret file reads, leaked keys, destructive commands, and network hosts with zero telemetry. (★2) [Rust] Source: https://github.com/whereisdw/ward</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#ward</comments>
+  </item>
+  <item>
+    <title>ward</title>
+    <link>https://whereisdw.github.io/ward/</link>
+    <guid isPermaLink="false">awesome-ai-tools:ward</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Read-only Rust CLI that audits local Claude Code and OpenAI Codex JSONL session logs on macOS for secret file reads, macOS Keychain access, external uploads, and destructive commands with zero network calls and masked output. (★2) [Python] Source: https://whereisdw.github.io/ward/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#ward</comments>
+  </item>
+  <item>
+    <title>ward</title>
+    <link>https://github.com/whereisdw/ward</link>
+    <guid isPermaLink="false">awesome-ai-devtools:ward</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Read-only Rust CLI for auditing local Claude Code and OpenAI Codex session logs for secret file reads, masked key leaks, destructive commands, and external network hosts with zero telemetry. (★2) [Rust] Source: https://github.com/whereisdw/ward</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#ward</comments>
+  </item>
+  <item>
+    <title>ward-audit</title>
+    <link>https://github.com/whereisdw/ward</link>
+    <guid isPermaLink="false">awesome-ai-skills:ward-audit</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Cross-platform SKILL.md and read-only Rust CLI that audits local Claude Code and Codex session logs for secret file reads, leaked keys, destructive commands, and network hosts with zero telemetry. (★2) [Rust] Source: https://github.com/whereisdw/ward</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#ward-audit</comments>
+  </item>
   <item>
     <title>Cross-Border Master Data Preflight (Free Check)</title>
     <link>https://github.com/Airea2026/cross-border-rulebook-free</link>
@@ -24,6 +69,15 @@
     <category>Awesome AI Agents</category>
     <description>DreamArk&#39;s Claude Code and Codex plugins search a hosted registry for reviewed skills. For example, a developer can use web-ui-ux-qa to check keyboard focus on a form and repeat the check after adding a field. (★1) [JavaScript] Source: https://remembrance.dev/docs/remembrancer</description>
     <comments>https://buttercannfly.github.io/awesome/ai-agents/#remembrance-for-coding-agents</comments>
+  </item>
+  <item>
+    <title>ShipSkeptic</title>
+    <link>https://github.com/forrestsweet/shipskeptic</link>
+    <guid isPermaLink="false">awesome-ai-skills:shipskeptic</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Portable Agent Skill and read-only GitHub launch preflight for Python 3.9+, covering README clarity, first-run evidence, CI, tests, licensing, and trust signals without executing target code. (★0) [JavaScript] Source: https://github.com/forrestsweet/shipskeptic</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#shipskeptic</comments>
   </item>
   <item>
     <title>Claude Code Breaking Changes</title>
@@ -116,6 +170,15 @@
     <comments>https://buttercannfly.github.io/awesome/ai-agents/#agentkit</comments>
   </item>
   <item>
+    <title>Dice Party Royale</title>
+    <link>https://diceparty.eu/play/?utm_campaign=gh_awesomegames</link>
+    <guid isPermaLink="false">awesome-games:dice-party-royale</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free online dice board game for 2 to 4 players in the browser: private rooms by link, play as a guest, 34 languages, optional shop. Built with Claude Code. Source: https://diceparty.eu/play/?utm_campaign=gh_awesomegames</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#dice-party-royale</comments>
+  </item>
+  <item>
     <title>FastFaceSwap</title>
     <link>https://fastfaceswap.live/</link>
     <guid isPermaLink="false">awesome-ai-tools:fastfaceswap</guid>
@@ -141,6 +204,51 @@
     <category>Awesome Games</category>
     <description>Free browser trivia hub with 30 short games, led by a daily 7-prompt rare-answer quiz where rarer correct answers score higher. Source: https://gameslikekrillion.me/</description>
     <comments>https://buttercannfly.github.io/awesome/games/#games-like-krillion</comments>
+  </item>
+  <item>
+    <title>Improvado MCP</title>
+    <link>https://improvado.io/docs-section-topic/improvado-mcp</link>
+    <guid isPermaLink="false">awesome-claude-code:improvado-mcp</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Hosted MCP server that lets Claude Code compare spend and campaign results across advertising, web analytics and CRM data connected to an Improvado account. Streamable HTTP with OAuth. Source: https://improvado.io/docs-section-topic/improvado-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#improvado-mcp</comments>
+  </item>
+  <item>
+    <title>Meme Rodeo</title>
+    <link>https://dextrading.com/academy/meme-rodeo</link>
+    <guid isPermaLink="false">awesome-games:meme-rodeo</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free browser game: ride a 3D animal along a meme coin&#39;s real price chart, trade it with practice money or copy the real trader riding next to you. Five new 90-second rides a day, no sign-up. Built with Claude Code and three.js. Source: https://dextrading.com/academy/meme-rodeo</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#meme-rodeo</comments>
+  </item>
+  <item>
+    <title>Shelf Travel</title>
+    <link>https://tripshelf.pages.dev/connect/?lang=en</link>
+    <guid isPermaLink="false">awesome-mcp-servers:shelf-travel</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Free read-only trip planning MCP server, no sign-in. Day-by-day courses for South Korea and 21 countries, booking links, duty-free rules. Endpoint: https://tripshelf.pages.dev/mcp/all Source: https://tripshelf.pages.dev/connect/?lang=en</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#shelf-travel</comments>
+  </item>
+  <item>
+    <title>Splitpush.io</title>
+    <link>https://splitpush.io/</link>
+    <guid isPermaLink="false">awesome-games:splitpush-io</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free 2v2 browser MOBA with two lanes. Invite a teammate by link or join solo. Earn gold to evolve your character, take down four towers and destroy the enemy core. Bots fill open spots. Source: https://splitpush.io/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#splitpush-io</comments>
+  </item>
+  <item>
+    <title>Staila AI Visibility Checker</title>
+    <link>https://staila.app/ai-visibility-checker?utm_source=github-buttercannfly-ai&amp;utm_medium=github&amp;utm_campaign=staila</link>
+    <guid isPermaLink="false">awesome-ai-tools:staila-ai-visibility-checker</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Marketing check that collects 15 answers from ChatGPT, Gemini and Claude to buyer questions and counts how many name a brand, with the competitors named instead. No charge, work email required. Source: https://staila.app/ai-visibility-checker?utm_source=github-buttercannfly-ai&amp;utm_medium=github&amp;utm_campaign=staila</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#staila-ai-visibility-checker</comments>
   </item>
   <item>
     <title>The Late Edition</title>
@@ -186,6 +294,15 @@
     <category>Awesome AI Tools</category>
     <description>X (Twitter) research and writing web hub with seven live rankings, Creator Studio filtering, 24 hook templates with persona prompt lab, local search and 280-char tools, plus an optional Chrome extension. Source: https://xpilot.one/en/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#xpilot</comments>
+  </item>
+  <item>
+    <title>Zipline</title>
+    <link>https://zipline.fast/docs/mcp</link>
+    <guid isPermaLink="false">awesome-ai-devtools:zipline</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Remote MCP server (https://zipline.fast/mcp, GitHub OAuth) that gives coding agents the runs, job logs and costs of GitHub Actions jobs on Zipline&#39;s hosted Linux runners, with rerun and cancel. Source: https://zipline.fast/docs/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#zipline</comments>
   </item>
   <item>
     <title>aheno</title>
@@ -339,123 +456,6 @@
     <category>Awesome MCP Servers</category>
     <description>Hosted, read-only MCP server for searching and reading a product launch agency&#39;s services, case studies and launch guides. No account or API key. Source: https://blazonagency.com/developers.md</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#blazon-agency</comments>
-  </item>
-  <item>
-    <title>Deep-seated Signal</title>
-    <link>https://deep-seated-signal.online/?utm_source=awesome_games&amp;utm_medium=directory&amp;utm_campaign=coop_playtest</link>
-    <guid isPermaLink="false">awesome-games:deep-seated-signal</guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Free browser mining game for solo play or online co-op with up to eight players. Dig steps to return with ore, upgrade equipment, and compete on a depth leaderboard. Source: https://deep-seated-signal.online/?utm_source=awesome_games&amp;utm_medium=directory&amp;utm_campaign=coop_playtest</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#deep-seated-signal</comments>
-  </item>
-  <item>
-    <title>Depot</title>
-    <link>https://depot.dev/docs/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:depot-mcp</guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Remote MCP server for Depot: investigate failed builds, inspect CI runs, compare usage and search the docs. OAuth sign-in, needs a Depot account. Source: https://depot.dev/docs/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#depot-mcp</comments>
-  </item>
-  <item>
-    <title>Depot Sandboxes</title>
-    <link>https://depot.dev/docs/sandboxes/overview</link>
-    <guid isPermaLink="false">awesome-ai-devtools:depot-sandboxes</guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Isolated Linux microVMs for coding agents, on x86 or Arm, with Docker inside. Controlled from a Node.js SDK. Hosted service, needs a Depot account. Source: https://depot.dev/docs/sandboxes/overview</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#depot-sandboxes</comments>
-  </item>
-  <item>
-    <title>Eat the Earth Guide</title>
-    <link>https://www.eattheearthguide.fyi/</link>
-    <guid isPermaLink="false">awesome-vibe-coding:eat-the-earth-guide</guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Vibe Coding</category>
-    <description>Codex-assisted independent English/Chinese companion for Eat the Earth by @jakey on Patch, with a free 15-utensil game-calorie upgrade calculator and a browser-local 20-flavor checklist. Source: https://www.eattheearthguide.fyi/</description>
-    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#eat-the-earth-guide</comments>
-  </item>
-  <item>
-    <title>JLPT Read</title>
-    <link>https://jlptread.com/app</link>
-    <guid isPermaLink="false">awesome-ai-tools:jlpt-read</guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Japanese graded-reading platform (JLPT N5-N1) for Web, iOS, and Android with toggleable furigana, narration audio, 25 illustrated vocabulary topics, and six free no-login study tools. Source: https://jlptread.com/app</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#jlpt-read</comments>
-  </item>
-  <item>
-    <title>Lantern Dynasty</title>
-    <link>https://lanterndynasty.com/play/?utm_source=awesome_games&amp;utm_medium=directory&amp;utm_campaign=browser_launch&amp;go=1&amp;realm=jade-dragon-eu</link>
-    <guid isPermaLink="false">awesome-games:lantern-dynasty</guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Online action RPG for desktop browsers. Choose from seven schools and hunt in parties of up to five. Guest play through January 6, 2027 at 09:00 UTC. Ages 16+. Optional purchases include randomized items. Source: https://lanterndynasty.com/play/?utm_source=awesome_games&amp;utm_medium=directory&amp;utm_campaign=browser_launch&amp;go=1&amp;realm=jade-dragon-eu</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#lantern-dynasty</comments>
-  </item>
-  <item>
-    <title>Link in Seconds guide for Claude Code</title>
-    <link>https://linkinseconds.com/docs/mcp/claude-code</link>
-    <guid isPermaLink="false">awesome-claude-code:link-in-seconds-guide-for-claude-code</guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Claude Code</category>
-    <description>Walkthrough for turning project notes into a shareable HTML page in Claude Code. Covers connecting over HTTP, checking the available tools and keeping credentials out of shared project files. Source: https://linkinseconds.com/docs/mcp/claude-code</description>
-    <comments>https://buttercannfly.github.io/awesome/claude-code/#link-in-seconds-guide-for-claude-code</comments>
-  </item>
-  <item>
-    <title>Lion Life Simulator</title>
-    <link>https://zoomygames.com/games/lion-life-simulator</link>
-    <guid isPermaLink="false">awesome-games:lion-life-simulator</guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Free 3D open-world browser game: play a rich lion in a suit with a mansion, cars, a helicopter and a jet, and explore an island with races, coins and photo spots. No download or sign-up. Built with Claude Code and three.js. Source: https://zoomygames.com/games/lion-life-simulator</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#lion-life-simulator</comments>
-  </item>
-  <item>
-    <title>mainSpring</title>
-    <link>https://mainspring.live</link>
-    <guid isPermaLink="false">awesome-games:mainspring</guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Free-to-play collectible card game with ranked Arena drafts that are free to enter, ranked Best of 3 matches with your own decks, private rooms and offline practice. Built by one person with Claude Code, with AI-made card art. Source: https://mainspring.live</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#mainspring</comments>
-  </item>
-  <item>
-    <title>Walk and Guess</title>
-    <link>https://walkandguess.com/?utm_source=buttercannfly_games</link>
-    <guid isPermaLink="false">awesome-games:walk-and-guess</guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Free, ad-free, zero-login 3D city-walking geography game across hundreds of historic world cities in 180+ countries (with new ones added regularly), featuring real-time weather, cultural cards, and city-themed 3D outfit swaps. Source: https://walkandguess.com/?utm_source=buttercannfly_games</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#walk-and-guess</comments>
-  </item>
-  <item>
-    <title>ZhiSheng Radar (智省雷达)</title>
-    <link>https://aivipradar.com/</link>
-    <guid isPermaLink="false">awesome-ai-tools:zhisheng-radar</guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Real-time AI subscription price tracker, global regional pricing calculator, and LLM API relay rate comparator with a local zero-upload /v1/models speed tester. Source: https://aivipradar.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#zhisheng-radar</comments>
-  </item>
-  <item>
-    <title>Zipline</title>
-    <link>https://zipline.fast/docs/mcp</link>
-    <guid isPermaLink="false">awesome-claude-code:zipline</guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Claude Code</category>
-    <description>Remote MCP server that lets Claude Code list GitHub Actions runs on Zipline runners, read job logs, rerun jobs or cancel runs and check run costs. Streamable HTTP at https://zipline.fast/mcp, sign-in through GitHub. Source: https://zipline.fast/docs/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/claude-code/#zipline</comments>
-  </item>
-  <item>
-    <title>DSH Explore</title>
-    <link>https://dshapp.ai/</link>
-    <guid isPermaLink="false">awesome-ai-tools:dsh-explore</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Try interactive 3D scenes and web apps in a browser, then use a DeepSeek Harness plugin to draft coding prompts from supported projects with attribution. (★78) Source: https://dshapp.ai/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#dsh-explore</comments>
   </item>
 </channel>
 </rss>

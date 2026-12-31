@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/claude-code/</link>
   <description>Live-verified directory of Claude Code skills, subagents, hooks, plugins &amp; workflows — essential starter picks, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 31 Dec 2026 06:10:32 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 14:25:48 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/claude-code/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>ward</title>
+    <link>https://github.com/whereisdw/ward</link>
+    <guid isPermaLink="false">awesome-claude-code:ward</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Read-only Rust CLI and Claude Code plugin that audits local Claude Code and Codex session logs for secret file reads, leaked keys, destructive commands, and network hosts with zero telemetry. (★2) [Rust] Source: https://github.com/whereisdw/ward</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#ward</comments>
+  </item>
   <item>
     <title>Claude Code Breaking Changes</title>
     <link>https://github.com/whereisdw/claude-code-breaking-changes</link>
@@ -24,6 +33,15 @@
     <category>Awesome Claude Code</category>
     <description>Desktop setup client that configures a local Claude Code environment in one click; users sign in with their own Anthropic account and connect directly. (★0) Source: https://github.com/kk43994/claude-kk</description>
     <comments>https://buttercannfly.github.io/awesome/claude-code/#claude-kk</comments>
+  </item>
+  <item>
+    <title>Improvado MCP</title>
+    <link>https://improvado.io/docs-section-topic/improvado-mcp</link>
+    <guid isPermaLink="false">awesome-claude-code:improvado-mcp</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Hosted MCP server that lets Claude Code compare spend and campaign results across advertising, web analytics and CRM data connected to an Improvado account. Streamable HTTP with OAuth. Source: https://improvado.io/docs-section-topic/improvado-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#improvado-mcp</comments>
   </item>
   <item>
     <title>The Late Edition — Claude Code Changelog &amp; Breaking Changes</title>
@@ -258,24 +276,6 @@
     <category>Awesome Claude Code</category>
     <description>The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. (★331k) [JavaScript] Source: https://github.com/affaan-m/ECC</description>
     <comments>https://buttercannfly.github.io/awesome/claude-code/#ecc</comments>
-  </item>
-  <item>
-    <title>Hermes Agent</title>
-    <link>https://github.com/NousResearch/hermes-agent</link>
-    <guid isPermaLink="false">awesome-claude-code:hermes-agent</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Claude Code</category>
-    <description>The agent that grows with you (★277k) [Python] Source: https://github.com/NousResearch/hermes-agent</description>
-    <comments>https://buttercannfly.github.io/awesome/claude-code/#hermes-agent</comments>
-  </item>
-  <item>
-    <title>ponytail</title>
-    <link>https://github.com/DietrichGebert/ponytail</link>
-    <guid isPermaLink="false">awesome-claude-code:ponytail</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Claude Code</category>
-    <description>Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. (★221k) [JavaScript] Source: https://github.com/DietrichGebert/ponytail</description>
-    <comments>https://buttercannfly.github.io/awesome/claude-code/#ponytail</comments>
   </item>
 </channel>
 </rss>

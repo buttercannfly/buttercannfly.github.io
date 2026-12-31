@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/mcp-servers/</link>
   <description>Live-verified, dead-link-free directory of MCP servers, remote endpoints &amp; clients — weekly star velocity, copy-paste configs, searchable web UI, RSS &amp; free Remote MCP.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 31 Dec 2026 06:10:32 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 14:25:48 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/mcp-servers/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>Cross-Border Master Data Preflight (Free Check)</title>
@@ -24,6 +24,15 @@
     <category>Awesome MCP Servers</category>
     <description>Look up US public bid response windows, state DOT bid tab links and historical pay item prices from local CSV files. (★0) [TypeScript] Source: https://github.com/deep-velocity/velocitybids-benchmarks-mcp</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#velocitybids-benchmarks</comments>
+  </item>
+  <item>
+    <title>Shelf Travel</title>
+    <link>https://tripshelf.pages.dev/connect/?lang=en</link>
+    <guid isPermaLink="false">awesome-mcp-servers:shelf-travel</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Free read-only trip planning MCP server, no sign-in. Day-by-day courses for South Korea and 21 countries, booking links, duty-free rules. Endpoint: https://tripshelf.pages.dev/mcp/all Source: https://tripshelf.pages.dev/connect/?lang=en</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#shelf-travel</comments>
   </item>
   <item>
     <title>Vaneform</title>
@@ -267,15 +276,6 @@
     <category>Awesome MCP Servers</category>
     <description>Zero-auth, read-only hosted Streamable HTTP MCP server (5 tools) to plan 60fps AI motion graphics storyboards, generate self-contained HTML/CSS/JS animation snippets, render free preview keyframes (3/hr per IP), list templates, and parse VIDEO.md shotlists. Source: https://nene.video/can-claude-make-videos</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#nene-video-mcp</comments>
-  </item>
-  <item>
-    <title>PresellKit</title>
-    <link>https://presellkit.com/</link>
-    <guid isPermaLink="false">awesome-mcp-servers:presellkit</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>AI advertorial and listicle pre-sell page builder for DTC ecommerce teams, with an on-screen editor, global price edits, a free ROAS calculator, and standalone HTML/CSS ZIP export. Source: https://presellkit.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#presellkit</comments>
   </item>
 </channel>
 </rss>

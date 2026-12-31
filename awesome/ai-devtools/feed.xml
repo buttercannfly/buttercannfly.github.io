@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/ai-devtools/</link>
   <description>Live-verified directory of CLI coding agents, local LLM runtimes, SDKs &amp; RAG devtools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 31 Dec 2026 06:10:32 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 14:25:48 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-devtools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>ward</title>
+    <link>https://github.com/whereisdw/ward</link>
+    <guid isPermaLink="false">awesome-ai-devtools:ward</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Read-only Rust CLI for auditing local Claude Code and OpenAI Codex session logs for secret file reads, masked key leaks, destructive commands, and external network hosts with zero telemetry. (★2) [Rust] Source: https://github.com/whereisdw/ward</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#ward</comments>
+  </item>
   <item>
     <title>Claude Code Breaking Changes</title>
     <link>https://github.com/whereisdw/claude-code-breaking-changes</link>
@@ -24,6 +33,15 @@
     <category>Awesome AI DevTools</category>
     <description>Daily primary-source changelog, version, and rate-limit tracker for AI coding CLIs and model APIs (Claude Code, Codex CLI, Gemini CLI, OpenCode, Copilot CLI) with RSS and llms.txt. Source: https://lidnight.app/en/intel/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#the-late-edition</comments>
+  </item>
+  <item>
+    <title>Zipline</title>
+    <link>https://zipline.fast/docs/mcp</link>
+    <guid isPermaLink="false">awesome-ai-devtools:zipline</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>Remote MCP server (https://zipline.fast/mcp, GitHub OAuth) that gives coding agents the runs, job logs and costs of GitHub Actions jobs on Zipline&#39;s hosted Linux runners, with rerun and cancel. Source: https://zipline.fast/docs/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#zipline</comments>
   </item>
   <item>
     <title>Altworthy MCP</title>
@@ -258,24 +276,6 @@
     <category>Awesome AI DevTools</category>
     <description>Local runtime for pulling, configuring, and serving open-weight LLMs with a clean CLI and REST API. (★191k) [Go] Source: https://github.com/ollama/ollama</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#ollama</comments>
-  </item>
-  <item>
-    <title>OpenAI Codex CLI</title>
-    <link>https://github.com/openai/codex</link>
-    <guid isPermaLink="false">awesome-ai-devtools:openai-codex</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Lightweight coding agent from OpenAI that runs directly in your terminal to read, edit, and execute code. (★139k) [Rust] Source: https://github.com/openai/codex</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#openai-codex</comments>
-  </item>
-  <item>
-    <title>Gemini CLI</title>
-    <link>https://github.com/google-gemini/gemini-cli</link>
-    <guid isPermaLink="false">awesome-ai-devtools:gemini-cli</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Open-source terminal AI agent bringing Google Gemini directly into developer shells with built-in tools and MCP support. (★110k) [TypeScript] Source: https://github.com/google-gemini/gemini-cli</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#gemini-cli</comments>
   </item>
 </channel>
 </rss>
