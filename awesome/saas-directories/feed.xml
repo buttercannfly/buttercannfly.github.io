@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/saas-directories/</link>
   <description>Live-verified directory of open-source SaaS alternatives, launch platforms &amp; indie maker tools — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 31 Dec 2026 23:30:35 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 06:45:08 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/saas-directories/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>SolHub</title>
+    <link>https://solhub.work/</link>
+    <guid isPermaLink="false">awesome-saas-directories:solhub</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>Indie product discovery platform and free online toolbox. Human-verified, no paid rankings; first 3 products free, accessible links auto-list, editorial check marks verified. Five languages, WeChat mini program, MCP. Disclosure: I&#39;m on the SolHub team. Source: https://solhub.work/</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#solhub</comments>
+  </item>
   <item>
     <title>Altworthy</title>
     <link>https://altworthy.com</link>
@@ -267,15 +276,6 @@
     <category>Awesome SaaS Directories</category>
     <description>FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource. (★10.6k) [Swift] Source: https://github.com/ronitsingh10/FineTune</description>
     <comments>https://buttercannfly.github.io/awesome/saas-directories/#finetune</comments>
-  </item>
-  <item>
-    <title>InternVL</title>
-    <link>https://github.com/OpenGVLab/InternVL</link>
-    <guid isPermaLink="false">awesome-saas-directories:internvl</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SaaS Directories</category>
-    <description>[CVPR 2024 Oral] InternVL Family: A Pioneering Open-Source Alternative to GPT-4o. 接近GPT-4o表现的开源多模态对话模型 (★10.2k) [Python] Source: https://github.com/OpenGVLab/InternVL</description>
-    <comments>https://buttercannfly.github.io/awesome/saas-directories/#internvl</comments>
   </item>
 </channel>
 </rss>

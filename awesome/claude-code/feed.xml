@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/claude-code/</link>
   <description>Live-verified directory of Claude Code skills, subagents, hooks, plugins &amp; workflows — essential starter picks, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 31 Dec 2026 23:30:35 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 06:45:08 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/claude-code/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Robosled</title>
+    <link>https://github.com/robosled/robosled</link>
+    <guid isPermaLink="false">awesome-claude-code:robosled</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Memory-aware queue for the heavy commands of parallel coding agents: each test run or build waits until the RAM it needed before is free. Claude Code, Codex and others; macOS, Linux, WSL2. (★4) [Rust] Source: https://github.com/robosled/robosled</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#robosled</comments>
+  </item>
   <item>
     <title>ward</title>
     <link>https://github.com/whereisdw/ward</link>
@@ -267,15 +276,6 @@
     <category>Awesome Claude Code</category>
     <description>ReMynd is a macOS desktop app that gives your computer local photographic memory for you and your AI agents. It captures focused windows and runs local audio transcription on your Mac, stored on your computer by default. Source: https://remyndai.com</description>
     <comments>https://buttercannfly.github.io/awesome/claude-code/#remynd</comments>
-  </item>
-  <item>
-    <title>rea</title>
-    <link>https://github.com/morluto/rea</link>
-    <guid isPermaLink="false">awesome-claude-code:rea</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Claude Code</category>
-    <description>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools (★506k) [TypeScript] Source: https://github.com/morluto/rea</description>
-    <comments>https://buttercannfly.github.io/awesome/claude-code/#rea</comments>
   </item>
 </channel>
 </rss>

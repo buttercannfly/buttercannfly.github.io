@@ -5,8 +5,26 @@
   <link>https://buttercannfly.github.io/awesome/mcp-servers/</link>
   <description>Live-verified, dead-link-free directory of MCP servers, remote endpoints &amp; clients — weekly star velocity, copy-paste configs, searchable web UI, RSS &amp; free Remote MCP.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 31 Dec 2026 23:30:35 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 06:45:08 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/mcp-servers/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>GC Airport Transfers</title>
+    <link>https://gc-airporttransfers.com.au/ai-agent-gateway/</link>
+    <guid isPermaLink="false">awesome-mcp-servers:gc-airport-transfers</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Private airport and cruise transfers for Gold Coast, Brisbane and Byron Bay (Queensland). Quotes and booking requests via remote MCP. (★0) Source: https://gc-airporttransfers.com.au/ai-agent-gateway/</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#gc-airport-transfers</comments>
+  </item>
+  <item>
+    <title>Voicedot</title>
+    <link>https://voicedot.ai/en/docs/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:voicedot</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>A hosted MCP server for coding agents to read text and transcribed voice feedback pinned to website elements, check team replies and prepare a review round. Connect to https://mcp.voicedot.ai/mcp over Streamable HTTP with OAuth. Source: https://voicedot.ai/en/docs/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#voicedot</comments>
+  </item>
   <item>
     <title>Cross-Border Master Data Preflight (Free Check)</title>
     <link>https://github.com/Airea2026/cross-border-rulebook-free</link>
@@ -258,24 +276,6 @@
     <category>Awesome MCP Servers</category>
     <description>Hosted MCP server that lets agents search member publications for articles relevant to a draft or research question. Source: https://citeguild.com/</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#citeguild</comments>
-  </item>
-  <item>
-    <title>CiteRepair</title>
-    <link>https://citerepair.com/</link>
-    <guid isPermaLink="false">awesome-mcp-servers:citerepair</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Free AI search visibility checker that shows whether ChatGPT Search, Gemini and Google AI Overviews name or cite your site, with full answer inspection and publish-ready fix files. Source: https://citerepair.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#citerepair</comments>
-  </item>
-  <item>
-    <title>Claude Certification Practice MCP</title>
-    <link>https://szymonpaluch.com/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:claude-certification-practice-mcp</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Ask for an unofficial Claude practice question by topic, exclude questions you have seen and look up related articles. Szymon Paluch hosts the server without an API key. Source: https://szymonpaluch.com/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#claude-certification-practice-mcp</comments>
   </item>
 </channel>
 </rss>

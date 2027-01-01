@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/ai-skills/</link>
   <description>Live-verified directory of cross-platform SKILL.md agent skills for Claude Code, Codex, Cursor &amp; Copilot — weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 31 Dec 2026 23:30:35 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 06:45:08 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-skills/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>ShipSkeptic</title>
@@ -24,6 +24,15 @@
     <category>Awesome AI Skills</category>
     <description>Cross-platform SKILL.md and read-only Rust CLI that audits local Claude Code and Codex session logs for secret file reads, leaked keys, destructive commands, and network hosts with zero telemetry. (★2) [Rust] Source: https://github.com/whereisdw/ward</description>
     <comments>https://buttercannfly.github.io/awesome/ai-skills/#ward-audit</comments>
+  </item>
+  <item>
+    <title>chronovm-swarm</title>
+    <link>https://github.com/apenugon/chronovm</link>
+    <guid isPermaLink="false">awesome-ai-skills:chronovm-swarm</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Cross-platform SKILL.md agent skill (npx skills add apenugon/chronovm) for booting, forking, live-scaling, and 3-way merging bare-metal Linux 6.12 KVM microVM sandboxes via MCP, Python, or TypeScript. (★0) [Python] Source: https://github.com/apenugon/chronovm</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#chronovm-swarm</comments>
   </item>
   <item>
     <title>Claude Code Breaking Changes</title>
@@ -267,15 +276,6 @@
     <category>Awesome AI Skills</category>
     <description>Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages (★131k) [JavaScript] Source: https://github.com/Leonxlnx/taste-skill</description>
     <comments>https://buttercannfly.github.io/awesome/ai-skills/#taste-skill</comments>
-  </item>
-  <item>
-    <title>impeccable</title>
-    <link>https://github.com/pbakaus/impeccable</link>
-    <guid isPermaLink="false">awesome-ai-skills:impeccable</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Skills</category>
-    <description>The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. (★128k) [Rust] Source: https://github.com/pbakaus/impeccable</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-skills/#impeccable</comments>
   </item>
 </channel>
 </rss>

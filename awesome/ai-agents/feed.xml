@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/ai-agents/</link>
   <description>Live-verified directory of autonomous AI agents, browser-use runtimes &amp; multi-agent frameworks — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 31 Dec 2026 23:30:35 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 06:45:08 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-agents/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>Remembrance for coding agents</title>
@@ -15,6 +15,15 @@
     <category>Awesome AI Agents</category>
     <description>DreamArk&#39;s Claude Code and Codex plugins search a hosted registry for reviewed skills. For example, a developer can use web-ui-ux-qa to check keyboard focus on a form and repeat the check after adding a field. (★1) [JavaScript] Source: https://remembrance.dev/docs/remembrancer</description>
     <comments>https://buttercannfly.github.io/awesome/ai-agents/#remembrance-for-coding-agents</comments>
+  </item>
+  <item>
+    <title>ChronoVM</title>
+    <link>https://github.com/apenugon/chronovm</link>
+    <guid isPermaLink="false">awesome-ai-agents:chronovm</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Bare-metal AMD Zen 5 Linux 6.12 KVM microVM sandbox cloud for parallel AI agent swarms with live RAM+disk Merkle forks, 50 ms 3-way merge, live 32-vCPU scaling, $0/hr idle freeze, Python/TS SDKs, and hosted MCP. (★0) [Python] Source: https://github.com/apenugon/chronovm</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#chronovm</comments>
   </item>
   <item>
     <title>Claude Code Breaking Changes</title>
@@ -267,15 +276,6 @@
     <category>Awesome AI Agents</category>
     <description>Open-source platform for AI software development agents capable of writing code, running commands, and browsing the web. (★96.6k) [TypeScript] Source: https://github.com/OpenHands/OpenHands</description>
     <comments>https://buttercannfly.github.io/awesome/ai-agents/#openhands</comments>
-  </item>
-  <item>
-    <title>Career Ops</title>
-    <link>https://github.com/career-ops-hq/career-ops</link>
-    <guid isPermaLink="false">awesome-ai-agents:career-ops</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Agents</category>
-    <description>Open-source AI job search agent and job finder with a shared map of who&#39;s hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and... (★91.2k) [JavaScript] Source: https://github.com/career-ops-hq/career-ops</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-agents/#career-ops</comments>
   </item>
 </channel>
 </rss>

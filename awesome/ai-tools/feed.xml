@@ -5,8 +5,44 @@
   <link>https://buttercannfly.github.io/awesome/ai-tools/</link>
   <description>Live-verified directory of open-source AI apps, automation platforms &amp; indie AI tools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 31 Dec 2026 23:30:35 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 06:45:08 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-tools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>LazyMind</title>
+    <link>https://github.com/LazyAGI/LazyMind</link>
+    <guid isPermaLink="false">awesome-ai-tools:lazymind</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>AI workspace for turning source documents and reusable skills into editable reports and presentations through workflows with visible steps. (★1.2k) [Go] Source: https://github.com/LazyAGI/LazyMind</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#lazymind</comments>
+  </item>
+  <item>
+    <title>ChatPine</title>
+    <link>https://chatpine.com/skills</link>
+    <guid isPermaLink="false">awesome-ai-tools:chatpine</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Tests support answers against approved help material and helps teams install a live chat widget on a website. (★0) [JavaScript] Source: https://chatpine.com/skills</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#chatpine</comments>
+  </item>
+  <item>
+    <title>FormPine</title>
+    <link>https://formpine.com/skills</link>
+    <guid isPermaLink="false">awesome-ai-tools:formpine</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>An agent workflow for drafting waitlists, publishing approved forms and embedding them on a product site. (★0) [JavaScript] Source: https://formpine.com/skills</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#formpine</comments>
+  </item>
+  <item>
+    <title>Peeve</title>
+    <link>https://peeve.ai</link>
+    <guid isPermaLink="false">awesome-ai-tools:peeve</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>AI customer support agent that replaces your help desk, or syncs with Zendesk. Remote Streamable HTTP MCP server with 81 tools and a REST API. Source: https://peeve.ai</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#peeve</comments>
+  </item>
   <item>
     <title>ward</title>
     <link>https://whereisdw.github.io/ward/</link>
@@ -240,42 +276,6 @@
     <category>Awesome AI Tools</category>
     <description>Answers questions from a team&#39;s Slack, Gmail, Drive, Notion, Jira, Linear and GitHub with a link to every source, then drafts the reply or ticket for a person to approve. Source: https://enhanciar.in</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#enhanciar</comments>
-  </item>
-  <item>
-    <title>Google Jobs Scraper (Apify)</title>
-    <link>https://apify.com/johnvc/google-jobs-scraper</link>
-    <guid isPermaLink="false">awesome-ai-tools:google-jobs-scraper-apify</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Returns Google Jobs listings as structured data with title, company, location, salary and apply links. Source: https://apify.com/johnvc/google-jobs-scraper</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#google-jobs-scraper-apify</comments>
-  </item>
-  <item>
-    <title>Keenable</title>
-    <link>https://keenable.ai</link>
-    <guid isPermaLink="false">awesome-ai-tools:keenable</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Web search and page fetch API for AI agents, with official Python and TypeScript SDKs, a CLI and a hosted MCP server. Source: https://keenable.ai</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#keenable</comments>
-  </item>
-  <item>
-    <title>Notchi</title>
-    <link>https://notch.website</link>
-    <guid isPermaLink="false">awesome-ai-tools:notchi</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Local-first personal AI for Mac that lives in the notch/menu bar, with managed models and BYOK; macOS 14+. Download and claim by Dec 31, 2026 to keep it free forever; $19 one-time after. Source: https://notch.website</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#notchi</comments>
-  </item>
-  <item>
-    <title>高斯课堂（ai-teacher.me）</title>
-    <link>https://ai-teacher.me/</link>
-    <guid isPermaLink="false">awesome-ai-tools:gauss-class</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Interactive 1-on-1 AI tutor for junior-high geometry, with synchronized voice explanation, whiteboard steps, and dynamic diagrams. Source: https://ai-teacher.me/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#gauss-class</comments>
   </item>
 </channel>
 </rss>

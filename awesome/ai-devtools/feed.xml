@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/ai-devtools/</link>
   <description>Live-verified directory of CLI coding agents, local LLM runtimes, SDKs &amp; RAG devtools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 31 Dec 2026 23:30:35 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 06:45:08 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-devtools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>claude-kk</title>
+    <link>https://github.com/kk43994/claude-kk</link>
+    <guid isPermaLink="false">awesome-ai-devtools:claude-kk</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>MIT-licensed desktop setup client that installs and configures the Claude Code environment in one click; sign in with your own Anthropic account. (★0) Source: https://github.com/kk43994/claude-kk</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#claude-kk</comments>
+  </item>
   <item>
     <title>ward</title>
     <link>https://github.com/whereisdw/ward</link>
@@ -267,15 +276,6 @@
     <category>Awesome AI DevTools</category>
     <description>Hosted OpenAI- and Anthropic-compatible endpoint for Claude, GPT, Gemini and open models, used as one MCP-friendly gateway for Claude Code, Codex, Cursor and Cline, with prices quotable before a request. Source: https://martllm.com/docs/mcp</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#martllm</comments>
-  </item>
-  <item>
-    <title>Health Vietnam</title>
-    <link>https://github.com/healthvietnam/healthvietnam.com</link>
-    <guid isPermaLink="false">awesome-ai-devtools:health-vietnam</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Installable clinical and nutrition SKILL.md agent skills (npx skills add healthvietnam/healthvietnam.com), zero-auth Streamable HTTP Remote MCP with 12 read-only tools, 60 WHO Asia-Pacific calculators, and 52 quizzes. (★7) Source: https://github.com/healthvietnam/healthvietnam.com</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#health-vietnam</comments>
   </item>
 </channel>
 </rss>

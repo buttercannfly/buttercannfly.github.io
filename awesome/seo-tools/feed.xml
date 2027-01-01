@@ -5,8 +5,26 @@
   <link>https://buttercannfly.github.io/awesome/seo-tools/</link>
   <description>Live-verified directory of open-source SEO, GEO/AI-search (llms.txt), analytics &amp; technical audit tools — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 31 Dec 2026 23:30:35 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 06:45:08 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/seo-tools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>ai-crawler-check</title>
+    <link>https://github.com/everlasting-data-labs/ai-crawler-check</link>
+    <guid isPermaLink="false">awesome-seo-tools:everlasting-ai-crawler-check</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome SEO Tools</category>
+    <description>Zero-dependency MIT Python CLI to audit robots.txt AI crawlers, validate /llms.txt (llmstxt.org), and measure HTML-to-Markdown token bloat in CI with SARIF 2.1.0. (★0) [Python] Source: https://github.com/everlasting-data-labs/ai-crawler-check</description>
+    <comments>https://buttercannfly.github.io/awesome/seo-tools/#everlasting-ai-crawler-check</comments>
+  </item>
+  <item>
+    <title>Everlasting AI Crawler &amp; llms.txt Readiness Inspector</title>
+    <link>https://tools.cuhuuhoang.com/ai-crawler-readiness</link>
+    <guid isPermaLink="false">awesome-seo-tools:everlasting-ai-crawler-readiness</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome SEO Tools</category>
+    <description>Live edge auditor for robots.txt AI-crawler access (GPTBot, ClaudeBot, PerplexityBot), llmstxt.org validation, and HTML-to-Markdown token bloat. Source: https://tools.cuhuuhoang.com/ai-crawler-readiness</description>
+    <comments>https://buttercannfly.github.io/awesome/seo-tools/#everlasting-ai-crawler-readiness</comments>
+  </item>
   <item>
     <title>CiteGuild</title>
     <link>https://citeguild.com/</link>
@@ -258,24 +276,6 @@
     <category>Awesome SEO Tools</category>
     <description>A specialized Claude Code workspace for creating long-form, SEO-optimized blog content for any business. This system helps you research, write, analyze, and optimize content that ranks well and serves your target... (★7.7k) [Python] Source: https://github.com/TheCraigHewitt/seomachine</description>
     <comments>https://buttercannfly.github.io/awesome/seo-tools/#seomachine</comments>
-  </item>
-  <item>
-    <title>Next Enterprise</title>
-    <link>https://github.com/Blazity/next-enterprise</link>
-    <guid isPermaLink="false">awesome-seo-tools:next-enterprise</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SEO Tools</category>
-    <description>An enterprise-grade Next.js boilerplate for high-performance, maintainable apps. Packed with features like Tailwind CSS, TypeScript, ESLint, Prettier, testing tools, and more to accelerate your development. (★7.5k) [JavaScript] Source: https://github.com/Blazity/next-enterprise</description>
-    <comments>https://buttercannfly.github.io/awesome/seo-tools/#next-enterprise</comments>
-  </item>
-  <item>
-    <title>Publii</title>
-    <link>https://github.com/GetPublii/Publii</link>
-    <guid isPermaLink="false">awesome-seo-tools:publii</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SEO Tools</category>
-    <description>The most intuitive Static Site CMS designed for SEO-optimized and privacy-focused websites. (★7.5k) [HTML] Source: https://github.com/GetPublii/Publii</description>
-    <comments>https://buttercannfly.github.io/awesome/seo-tools/#publii</comments>
   </item>
 </channel>
 </rss>

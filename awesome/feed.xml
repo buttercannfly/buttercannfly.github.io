@@ -5,8 +5,116 @@
   <link>https://buttercannfly.github.io/awesome/</link>
   <description>Daily live-verified open-source AI tools, MCP servers, Claude Code plugins, SEO tools &amp; games across 11 CI-curated directories.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 31 Dec 2026 23:30:35 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 06:45:08 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>LazyMind</title>
+    <link>https://github.com/LazyAGI/LazyMind</link>
+    <guid isPermaLink="false">awesome-ai-tools:lazymind</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>AI workspace for turning source documents and reusable skills into editable reports and presentations through workflows with visible steps. (★1.2k) [Go] Source: https://github.com/LazyAGI/LazyMind</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#lazymind</comments>
+  </item>
+  <item>
+    <title>Robosled</title>
+    <link>https://github.com/robosled/robosled</link>
+    <guid isPermaLink="false">awesome-claude-code:robosled</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Memory-aware queue for the heavy commands of parallel coding agents: each test run or build waits until the RAM it needed before is free. Claude Code, Codex and others; macOS, Linux, WSL2. (★4) [Rust] Source: https://github.com/robosled/robosled</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#robosled</comments>
+  </item>
+  <item>
+    <title>ai-crawler-check</title>
+    <link>https://github.com/everlasting-data-labs/ai-crawler-check</link>
+    <guid isPermaLink="false">awesome-seo-tools:everlasting-ai-crawler-check</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome SEO Tools</category>
+    <description>Zero-dependency MIT Python CLI to audit robots.txt AI crawlers, validate /llms.txt (llmstxt.org), and measure HTML-to-Markdown token bloat in CI with SARIF 2.1.0. (★0) [Python] Source: https://github.com/everlasting-data-labs/ai-crawler-check</description>
+    <comments>https://buttercannfly.github.io/awesome/seo-tools/#everlasting-ai-crawler-check</comments>
+  </item>
+  <item>
+    <title>ChatPine</title>
+    <link>https://chatpine.com/skills</link>
+    <guid isPermaLink="false">awesome-ai-tools:chatpine</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Tests support answers against approved help material and helps teams install a live chat widget on a website. (★0) [JavaScript] Source: https://chatpine.com/skills</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#chatpine</comments>
+  </item>
+  <item>
+    <title>claude-kk</title>
+    <link>https://github.com/kk43994/claude-kk</link>
+    <guid isPermaLink="false">awesome-ai-devtools:claude-kk</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI DevTools</category>
+    <description>MIT-licensed desktop setup client that installs and configures the Claude Code environment in one click; sign in with your own Anthropic account. (★0) Source: https://github.com/kk43994/claude-kk</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#claude-kk</comments>
+  </item>
+  <item>
+    <title>claude-kk</title>
+    <link>https://github.com/kk43994/claude-kk</link>
+    <guid isPermaLink="false">awesome-vibe-coding:claude-kk</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome Vibe Coding</category>
+    <description>MIT-licensed desktop setup client that installs and configures the Claude Code environment in one click; sign in with your own Anthropic account. (★0) Source: https://github.com/kk43994/claude-kk</description>
+    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#claude-kk</comments>
+  </item>
+  <item>
+    <title>FormPine</title>
+    <link>https://formpine.com/skills</link>
+    <guid isPermaLink="false">awesome-ai-tools:formpine</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>An agent workflow for drafting waitlists, publishing approved forms and embedding them on a product site. (★0) [JavaScript] Source: https://formpine.com/skills</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#formpine</comments>
+  </item>
+  <item>
+    <title>GC Airport Transfers</title>
+    <link>https://gc-airporttransfers.com.au/ai-agent-gateway/</link>
+    <guid isPermaLink="false">awesome-mcp-servers:gc-airport-transfers</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Private airport and cruise transfers for Gold Coast, Brisbane and Byron Bay (Queensland). Quotes and booking requests via remote MCP. (★0) Source: https://gc-airporttransfers.com.au/ai-agent-gateway/</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#gc-airport-transfers</comments>
+  </item>
+  <item>
+    <title>Everlasting AI Crawler &amp; llms.txt Readiness Inspector</title>
+    <link>https://tools.cuhuuhoang.com/ai-crawler-readiness</link>
+    <guid isPermaLink="false">awesome-seo-tools:everlasting-ai-crawler-readiness</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome SEO Tools</category>
+    <description>Live edge auditor for robots.txt AI-crawler access (GPTBot, ClaudeBot, PerplexityBot), llmstxt.org validation, and HTML-to-Markdown token bloat. Source: https://tools.cuhuuhoang.com/ai-crawler-readiness</description>
+    <comments>https://buttercannfly.github.io/awesome/seo-tools/#everlasting-ai-crawler-readiness</comments>
+  </item>
+  <item>
+    <title>Peeve</title>
+    <link>https://peeve.ai</link>
+    <guid isPermaLink="false">awesome-ai-tools:peeve</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>AI customer support agent that replaces your help desk, or syncs with Zendesk. Remote Streamable HTTP MCP server with 81 tools and a REST API. Source: https://peeve.ai</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#peeve</comments>
+  </item>
+  <item>
+    <title>SolHub</title>
+    <link>https://solhub.work/</link>
+    <guid isPermaLink="false">awesome-saas-directories:solhub</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome SaaS Directories</category>
+    <description>Indie product discovery platform and free online toolbox. Human-verified, no paid rankings; first 3 products free, accessible links auto-list, editorial check marks verified. Five languages, WeChat mini program, MCP. Disclosure: I&#39;m on the SolHub team. Source: https://solhub.work/</description>
+    <comments>https://buttercannfly.github.io/awesome/saas-directories/#solhub</comments>
+  </item>
+  <item>
+    <title>Voicedot</title>
+    <link>https://voicedot.ai/en/docs/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:voicedot</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>A hosted MCP server for coding agents to read text and transcribed voice feedback pinned to website elements, check team replies and prepare a review round. Connect to https://mcp.voicedot.ai/mcp over Streamable HTTP with OAuth. Source: https://voicedot.ai/en/docs/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#voicedot</comments>
+  </item>
   <item>
     <title>RepoQuest</title>
     <link>https://metraflaxtech-png.github.io/repoquest/</link>
@@ -105,6 +213,24 @@
     <category>Awesome Vibe Coding</category>
     <description>Compares booking confirmations from an n8n workflow with the underlying reservation records and provides the fixtures for replay. (★0) [JavaScript] Source: https://github.com/neomundi-io/neomundi-use-cases/tree/main/evidence/n8n-neomundi-reservations</description>
     <comments>https://buttercannfly.github.io/awesome/vibe-coding/#checking-agent-booking-confirmations</comments>
+  </item>
+  <item>
+    <title>ChronoVM</title>
+    <link>https://github.com/apenugon/chronovm</link>
+    <guid isPermaLink="false">awesome-ai-agents:chronovm</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Agents</category>
+    <description>Bare-metal AMD Zen 5 Linux 6.12 KVM microVM sandbox cloud for parallel AI agent swarms with live RAM+disk Merkle forks, 50 ms 3-way merge, live 32-vCPU scaling, $0/hr idle freeze, Python/TS SDKs, and hosted MCP. (★0) [Python] Source: https://github.com/apenugon/chronovm</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-agents/#chronovm</comments>
+  </item>
+  <item>
+    <title>chronovm-swarm</title>
+    <link>https://github.com/apenugon/chronovm</link>
+    <guid isPermaLink="false">awesome-ai-skills:chronovm-swarm</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Awesome AI Skills</category>
+    <description>Cross-platform SKILL.md agent skill (npx skills add apenugon/chronovm) for booting, forking, live-scaling, and 3-way merging bare-metal Linux 6.12 KVM microVM sandboxes via MCP, Python, or TypeScript. (★0) [Python] Source: https://github.com/apenugon/chronovm</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-skills/#chronovm-swarm</comments>
   </item>
   <item>
     <title>Claude Code Breaking Changes</title>
@@ -330,132 +456,6 @@
     <category>Awesome AI DevTools</category>
     <description>Daily primary-source changelog, version, and rate-limit tracker for AI coding CLIs and model APIs (Claude Code, Codex CLI, Gemini CLI, OpenCode, Copilot CLI) with RSS and llms.txt. Source: https://lidnight.app/en/intel/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-devtools/#the-late-edition</comments>
-  </item>
-  <item>
-    <title>The Late Edition — AI Coding CLI Limits &amp; Versions</title>
-    <link>https://lidnight.app/en/intel/ai-coding-cli-limits.html</link>
-    <guid isPermaLink="false">awesome-vibe-coding:the-late-edition-ai-coding-cli-limits-versions</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Vibe Coding</category>
-    <description>Primary-source reference tracking official versions, default models, rate limits, and breaking changes across Claude Code, Codex CLI, Gemini CLI, OpenCode, and GitHub Copilot CLI. Source: https://lidnight.app/en/intel/ai-coding-cli-limits.html</description>
-    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#the-late-edition-ai-coding-cli-limits-versions</comments>
-  </item>
-  <item>
-    <title>The Late Edition — Claude Code Changelog &amp; Breaking Changes</title>
-    <link>https://lidnight.app/en/intel/claude-code.html</link>
-    <guid isPermaLink="false">awesome-claude-code:the-late-edition-claude-code-changelog-breaking-changes</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Claude Code</category>
-    <description>Version-filtered primary-source reference highlighting Claude Code breaking changes, removals, and default shifts since your installed release. Source: https://lidnight.app/en/intel/claude-code.html</description>
-    <comments>https://buttercannfly.github.io/awesome/claude-code/#the-late-edition-claude-code-changelog-breaking-changes</comments>
-  </item>
-  <item>
-    <title>UpvotePulse</title>
-    <link>https://upvotepulse.com/mcp/</link>
-    <guid isPermaLink="false">awesome-mcp-servers:upvotepulse</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Read-only MCP server for public Reddit data. Search for recent mentions, inspect subreddit posts and read the comments on a specific discussion. Requires an UpvotePulse API key. Source: https://upvotepulse.com/mcp/</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#upvotepulse</comments>
-  </item>
-  <item>
-    <title>Vaneform</title>
-    <link>https://vaneform.com/docs/api</link>
-    <guid isPermaLink="false">awesome-mcp-servers:vaneform</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server for comparing estimated monthly website visits, traffic sources and domain registration dates. Use it to compare competing sites over the same reporting month. Source: https://vaneform.com/docs/api</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#vaneform</comments>
-  </item>
-  <item>
-    <title>XPilot</title>
-    <link>https://xpilot.one/en/</link>
-    <guid isPermaLink="false">awesome-ai-tools:xpilot</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>X (Twitter) research and writing web hub with seven live rankings, Creator Studio filtering, 24 hook templates with persona prompt lab, local search and 280-char tools, plus an optional Chrome extension. Source: https://xpilot.one/en/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#xpilot</comments>
-  </item>
-  <item>
-    <title>Zipline</title>
-    <link>https://zipline.fast/docs/mcp</link>
-    <guid isPermaLink="false">awesome-ai-devtools:zipline</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Remote MCP server (https://zipline.fast/mcp, GitHub OAuth) that gives coding agents the runs, job logs and costs of GitHub Actions jobs on Zipline&#39;s hosted Linux runners, with rerun and cancel. Source: https://zipline.fast/docs/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#zipline</comments>
-  </item>
-  <item>
-    <title>aheno</title>
-    <link>https://github.com/farilyaz/ahenobarbus</link>
-    <guid isPermaLink="false">awesome-claude-code:aheno</guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Claude Code</category>
-    <description>Load balancer for AI agents: heavy builds and tests from Claude Code, Codex and others take turns, and the newest jobs slow or pause when a Mac gets hot or runs out of memory. Includes a Claude Code plugin and skill. (★48) [Rust] Source: https://github.com/farilyaz/ahenobarbus</description>
-    <comments>https://buttercannfly.github.io/awesome/claude-code/#aheno</comments>
-  </item>
-  <item>
-    <title>Kleap</title>
-    <link>https://kleap.co/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:kleap</guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server that lets an agent build, edit, publish and manage websites and web apps on Kleap. (★2) [JavaScript] Source: https://kleap.co/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#kleap</comments>
-  </item>
-  <item>
-    <title>AgentFirmware</title>
-    <link>https://agentfirmware.com</link>
-    <guid isPermaLink="false">awesome-mcp-servers:agentfirmware</guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>One-use tools for AI agents: exact math, dates, lists and text, with a receipt for every run. (★1) [TypeScript] Source: https://agentfirmware.com</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#agentfirmware</comments>
-  </item>
-  <item>
-    <title>ChatTable</title>
-    <link>https://garyxie-ing.github.io/chattable/</link>
-    <guid isPermaLink="false">awesome-ai-agents:chattable</guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Agents</category>
-    <description>Open-source multi-agent roundtable UI: orchestrate GPT, DeepSeek, Claude and other OpenAI-compatible or Ollama models in one group chat with 21 customizable bilingual roles, speaking order and discussion export. (★1) [TypeScript] Source: https://garyxie-ing.github.io/chattable/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-agents/#chattable</comments>
-  </item>
-  <item>
-    <title>ChatTable</title>
-    <link>https://garyxie-ing.github.io/chattable/</link>
-    <guid isPermaLink="false">awesome-ai-tools:chattable</guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Open-source multi-AI roundtable chat: seat GPT, DeepSeek, Claude and other OpenAI-compatible or Ollama models at one table, customize 21 bilingual roles, and export the discussion. Bilingual zh/en UI, demo mode with no API key. (★1) [TypeScript] Source: https://garyxie-ing.github.io/chattable/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#chattable</comments>
-  </item>
-  <item>
-    <title>Robot Speed</title>
-    <link>https://www.robot-speed.com/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:robot-speed</guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server that lets an agent audit SEO, inspect traffic and backlinks, and work with a site&#39;s content. (★1) [Shell] Source: https://www.robot-speed.com/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#robot-speed</comments>
-  </item>
-  <item>
-    <title>Altworthy MCP</title>
-    <link>https://altworthy.com/agents</link>
-    <guid isPermaLink="false">awesome-ai-tools:altworthy-mcp</guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Lets AI assistants find alternatives to Big Tech apps and compare ownership, pricing and licenses using dated sources. (★0) Source: https://altworthy.com/agents</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#altworthy-mcp</comments>
-  </item>
-  <item>
-    <title>Altworthy MCP</title>
-    <link>https://github.com/robertkeus/altworthy-mcp</link>
-    <guid isPermaLink="false">awesome-ai-devtools:altworthy-mcp</guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Gemini CLI extension and MCP setup for Codex and Claude Code. Compare alternatives to Big Tech services by ownership, price and license, with dated sources. The hosted service offers ten free lookup tools without an account. (★0) Source: https://github.com/robertkeus/altworthy-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#altworthy-mcp</comments>
   </item>
 </channel>
 </rss>
