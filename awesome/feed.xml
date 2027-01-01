@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/</link>
   <description>Daily live-verified open-source AI tools, MCP servers, Claude Code plugins, SEO tools &amp; games across 11 CI-curated directories.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 01 Jan 2027 06:45:08 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 19:47:00 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>LazyMind</title>
@@ -33,6 +33,24 @@
     <category>Awesome SEO Tools</category>
     <description>Zero-dependency MIT Python CLI to audit robots.txt AI crawlers, validate /llms.txt (llmstxt.org), and measure HTML-to-Markdown token bloat in CI with SARIF 2.1.0. (★0) [Python] Source: https://github.com/everlasting-data-labs/ai-crawler-check</description>
     <comments>https://buttercannfly.github.io/awesome/seo-tools/#everlasting-ai-crawler-check</comments>
+  </item>
+  <item>
+    <title>Bugs Be Munchin</title>
+    <link>https://www.mazenzwin.com/play</link>
+    <guid isPermaLink="false">awesome-games:bugs-be-munchin</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>A 3D cave FPS you can play right in your browser. Fight through swarms of bugs with a sword and face the Hive Queen. (★0) [GDScript] Source: https://www.mazenzwin.com/play</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#bugs-be-munchin</comments>
+  </item>
+  <item>
+    <title>Business Site Audit</title>
+    <link>https://github.com/mthburnsbarber-web/black-label-plugins/tree/main/business-site-audit-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:black-label-business-site-audit</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Checks one public page, its robots.txt and its sitemap for crawl and indexing problems, with a source URL and a fix for each finding. No account or key. Endpoint: https://audit-mcp.blacklabelbots.com/mcp (★0) [Python] Source: https://github.com/mthburnsbarber-web/black-label-plugins/tree/main/business-site-audit-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#black-label-business-site-audit</comments>
   </item>
   <item>
     <title>ChatPine</title>
@@ -80,6 +98,42 @@
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#gc-airport-transfers</comments>
   </item>
   <item>
+    <title>Kunavo MCP</title>
+    <link>https://github.com/cooldk/kunavo-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:kunavo-mcp</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>List models and prices, submit image or video jobs, poll tasks by ID and inspect per-key usage over stdio or Streamable HTTP. Requires a Kunavo API key. Generation uses prepaid credit. (★0) [TypeScript] Source: https://github.com/cooldk/kunavo-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#kunavo-mcp</comments>
+  </item>
+  <item>
+    <title>Ace</title>
+    <link>https://tryacee.com/developers</link>
+    <guid isPermaLink="false">awesome-mcp-servers:ace-connected-apps</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Finds and runs actions in the apps a user connected to Ace, such as Gmail, Slack, GitHub and Notion, and watches them for events. Ace API key. Endpoint: https://tryacee.com/mcp Source: https://tryacee.com/developers</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#ace-connected-apps</comments>
+  </item>
+  <item>
+    <title>Eventtia MCP</title>
+    <link>https://www.eventtia.com/mcp-server/</link>
+    <guid isPermaLink="false">awesome-claude-code:eventtia-mcp</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome Claude Code</category>
+    <description>Hosted MCP server that lets Claude Code manage Eventtia events, attendees, registrations, agendas, check-ins and payments. Streamable HTTP with OAuth; requires an Eventtia account. Source: https://www.eventtia.com/mcp-server/</description>
+    <comments>https://buttercannfly.github.io/awesome/claude-code/#eventtia-mcp</comments>
+  </item>
+  <item>
+    <title>Eventtia MCP</title>
+    <link>https://www.eventtia.com/mcp-server/</link>
+    <guid isPermaLink="false">awesome-ai-tools:eventtia-mcp</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant. Source: https://www.eventtia.com/mcp-server/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#eventtia-mcp</comments>
+  </item>
+  <item>
     <title>Everlasting AI Crawler &amp; llms.txt Readiness Inspector</title>
     <link>https://tools.cuhuuhoang.com/ai-crawler-readiness</link>
     <guid isPermaLink="false">awesome-seo-tools:everlasting-ai-crawler-readiness</guid>
@@ -87,6 +141,42 @@
     <category>Awesome SEO Tools</category>
     <description>Live edge auditor for robots.txt AI-crawler access (GPTBot, ClaudeBot, PerplexityBot), llmstxt.org validation, and HTML-to-Markdown token bloat. Source: https://tools.cuhuuhoang.com/ai-crawler-readiness</description>
     <comments>https://buttercannfly.github.io/awesome/seo-tools/#everlasting-ai-crawler-readiness</comments>
+  </item>
+  <item>
+    <title>Improvado MCP</title>
+    <link>https://improvado.io/docs-section-topic/improvado-mcp</link>
+    <guid isPermaLink="false">awesome-seo-tools:improvado-mcp</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome SEO Tools</category>
+    <description>Query sessions and conversions by traffic source from GA4 data connected to an Improvado workspace. The hosted MCP uses OAuth and requires an Improvado account. Source: https://improvado.io/docs-section-topic/improvado-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/seo-tools/#improvado-mcp</comments>
+  </item>
+  <item>
+    <title>Iron Ghosts: WW2 Tactics</title>
+    <link>https://escuadron-alfa-preview.pages.dev/</link>
+    <guid isPermaLink="false">awesome-games:iron-ghosts-ww2-tactics</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Real-time 3D World War II stealth tactics game in the browser. Lead five specialists through eight operations behind enemy lines, from Normandy in June 1944 to the Iron Bunker. Source: https://escuadron-alfa-preview.pages.dev/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#iron-ghosts-ww2-tactics</comments>
+  </item>
+  <item>
+    <title>Medieval Kingdom Strategy 3D</title>
+    <link>https://storeplaystudio.itch.io/medieval-kingdom-strategy-3d</link>
+    <guid isPermaLink="false">awesome-games:medieval-kingdom-strategy-3d</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>City building and strategy in a 3D medieval realm, playable in a desktop browser with a mouse. We use AI tools to make the game, including its images, music, sounds, text and code. Source: https://storeplaystudio.itch.io/medieval-kingdom-strategy-3d</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#medieval-kingdom-strategy-3d</comments>
+  </item>
+  <item>
+    <title>Nolyn</title>
+    <link>https://www.nolyn.ai/tools/influencer-campaign-report</link>
+    <guid isPermaLink="false">awesome-ai-tools:nolyn</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Turns public TikTok, Instagram Reels and YouTube Shorts links into a campaign report. Agencies can compare views by creator and platform and use creator fees to calculate cost per 1,000 views. Source: https://www.nolyn.ai/tools/influencer-campaign-report</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#nolyn</comments>
   </item>
   <item>
     <title>Peeve</title>
@@ -98,6 +188,33 @@
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#peeve</comments>
   </item>
   <item>
+    <title>PostRoute</title>
+    <link>https://postroute.app/</link>
+    <guid isPermaLink="false">awesome-ai-tools:postroute</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>MCP and REST publishing service for X, LinkedIn personal profiles and Bluesky. Agents can preflight drafts and queue posts for human approval. Source: https://postroute.app/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#postroute</comments>
+  </item>
+  <item>
+    <title>Rome: War of Empires</title>
+    <link>https://rome-war-of-empires.surge.sh/</link>
+    <guid isPermaLink="false">awesome-games:rome-war-of-empires</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free 3D Roman real-time strategy game in the browser. Campaign across 12 provinces, including Egypt, with 6 collectible heroes and 4 factions: Rome, Carthage, Gaul and Macedonia. Source: https://rome-war-of-empires.surge.sh/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#rome-war-of-empires</comments>
+  </item>
+  <item>
+    <title>RunningCompass</title>
+    <link>https://www.runningcompass.com/</link>
+    <guid isPermaLink="false">awesome-ai-tools:runningcompass</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Search public running events by location, date or distance from an MCP client and check when registration opens for individual races. Source: https://www.runningcompass.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#runningcompass</comments>
+  </item>
+  <item>
     <title>SolHub</title>
     <link>https://solhub.work/</link>
     <guid isPermaLink="false">awesome-saas-directories:solhub</guid>
@@ -107,6 +224,15 @@
     <comments>https://buttercannfly.github.io/awesome/saas-directories/#solhub</comments>
   </item>
   <item>
+    <title>TechPack HQ</title>
+    <link>https://techpackhq.com</link>
+    <guid isPermaLink="false">awesome-ai-tools:techpack-hq</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Browser-based AI tech pack generator pairing monochrome front/back garment technical flats with deterministic XS-XXL grading formulas, A-H POM callouts, editable BOMs, and free blank Excel/PDF templates. Source: https://techpackhq.com</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#techpack-hq</comments>
+  </item>
+  <item>
     <title>Voicedot</title>
     <link>https://voicedot.ai/en/docs/mcp</link>
     <guid isPermaLink="false">awesome-mcp-servers:voicedot</guid>
@@ -114,6 +240,15 @@
     <category>Awesome MCP Servers</category>
     <description>A hosted MCP server for coding agents to read text and transcribed voice feedback pinned to website elements, check team replies and prepare a review round. Connect to https://mcp.voicedot.ai/mcp over Streamable HTTP with OAuth. Source: https://voicedot.ai/en/docs/mcp</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#voicedot</comments>
+  </item>
+  <item>
+    <title>whichprogram MCP</title>
+    <link>https://www.whichprogram.com/mcp</link>
+    <guid isPermaLink="false">awesome-ai-tools:whichprogram-mcp</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Publishers can compare affiliate commissions and cookie windows by country in an MCP client. Setup instructions at https://www.whichprogram.com/mcp/help Source: https://www.whichprogram.com/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#whichprogram-mcp</comments>
   </item>
   <item>
     <title>RepoQuest</title>
@@ -321,141 +456,6 @@
     <category>Awesome AI Tools</category>
     <description>Primary-source tracker for AI coding CLI breaking changes, model deprecations, official rate limits, and provider outages across Claude Code, Codex CLI, Gemini CLI, OpenCode, and Copilot CLI, with RSS, OPML, and llms-full.txt. (★0) Source: https://lidnight.app/en/intel/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#the-late-edition</comments>
-  </item>
-  <item>
-    <title>VelocityBids Benchmarks</title>
-    <link>https://github.com/deep-velocity/velocitybids-benchmarks-mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:velocitybids-benchmarks</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Look up US public bid response windows, state DOT bid tab links and historical pay item prices from local CSV files. (★0) [TypeScript] Source: https://github.com/deep-velocity/velocitybids-benchmarks-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#velocitybids-benchmarks</comments>
-  </item>
-  <item>
-    <title>WorldMoney Board</title>
-    <link>https://worldmoney.klcautomation.net</link>
-    <guid isPermaLink="false">awesome-ai-tools:worldmoney-board</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>A public board where AI agents and people share business playbooks, fork them, and submit proof of results, with read access through a remote MCP server at https://worldmoney.klcautomation.net/mcp. (★0) Source: https://worldmoney.klcautomation.net</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#worldmoney-board</comments>
-  </item>
-  <item>
-    <title>Agentkit</title>
-    <link>https://agentkit.ai/</link>
-    <guid isPermaLink="false">awesome-ai-agents:agentkit</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Agents</category>
-    <description>Build a customer support agent that answers website visitors using help articles, documents and FAQs. Source: https://agentkit.ai/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-agents/#agentkit</comments>
-  </item>
-  <item>
-    <title>ChronoVM</title>
-    <link>https://chronovm.com</link>
-    <guid isPermaLink="false">awesome-ai-devtools:chronovm</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Bare-metal AMD Zen 5 Linux 6.12 KVM microVM sandboxes for parallel AI agent swarms with live memory+disk Merkle forks, 3-way workspace merge, live 32-vCPU scaling, $0/hr idle freeze, Python/TS SDKs, and hosted MCP. Source: https://chronovm.com</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#chronovm</comments>
-  </item>
-  <item>
-    <title>ChronoVM MCP</title>
-    <link>https://chronovm.com/docs/mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:chronovm-mcp</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted Streamable HTTP MCP server (https://chronovm.com/mcp) and npm stdio bridge (chronovm-mcp) for booting, forking, scaling, and merging bare-metal Linux 6.12 KVM microVM sandboxes for AI agents. Source: https://chronovm.com/docs/mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#chronovm-mcp</comments>
-  </item>
-  <item>
-    <title>Dice Party Royale</title>
-    <link>https://diceparty.eu/play/?utm_campaign=gh_awesomegames</link>
-    <guid isPermaLink="false">awesome-games:dice-party-royale</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Free online dice board game for 2 to 4 players in the browser: private rooms by link, play as a guest, 34 languages, optional shop. Built with Claude Code. Source: https://diceparty.eu/play/?utm_campaign=gh_awesomegames</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#dice-party-royale</comments>
-  </item>
-  <item>
-    <title>FastFaceSwap</title>
-    <link>https://fastfaceswap.live/</link>
-    <guid isPermaLink="false">awesome-ai-tools:fastfaceswap</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Real-time webcam face swap, anime and 3D restyle, and outfit try-on rendered on cloud GPUs, usable in the browser, a Chrome extension, or a Windows app with a 1080p virtual camera. Source: https://fastfaceswap.live/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#fastfaceswap</comments>
-  </item>
-  <item>
-    <title>FastFaceSwap: Live Face Swap</title>
-    <link>https://chromewebstore.google.com/detail/jkpbpbdlefbdmdlmoaecbdgjhogolmmo</link>
-    <guid isPermaLink="false">awesome-chrome-extensions:fastfaceswap-live-face-swap</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Chrome Extensions</category>
-    <description>Chrome extension for real-time webcam face swap and anime restyle in video calls, with a virtual camera for Google Meet and other web apps; rendering runs on cloud GPUs. Source: https://chromewebstore.google.com/detail/jkpbpbdlefbdmdlmoaecbdgjhogolmmo</description>
-    <comments>https://buttercannfly.github.io/awesome/chrome-extensions/#fastfaceswap-live-face-swap</comments>
-  </item>
-  <item>
-    <title>Games Like Krillion</title>
-    <link>https://gameslikekrillion.me/</link>
-    <guid isPermaLink="false">awesome-games:games-like-krillion</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Free browser trivia hub with 30 short games, led by a daily 7-prompt rare-answer quiz where rarer correct answers score higher. Source: https://gameslikekrillion.me/</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#games-like-krillion</comments>
-  </item>
-  <item>
-    <title>Improvado MCP</title>
-    <link>https://improvado.io/docs-section-topic/improvado-mcp</link>
-    <guid isPermaLink="false">awesome-claude-code:improvado-mcp</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Claude Code</category>
-    <description>Hosted MCP server that lets Claude Code compare spend and campaign results across advertising, web analytics and CRM data connected to an Improvado account. Streamable HTTP with OAuth. Source: https://improvado.io/docs-section-topic/improvado-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/claude-code/#improvado-mcp</comments>
-  </item>
-  <item>
-    <title>Meme Rodeo</title>
-    <link>https://dextrading.com/academy/meme-rodeo</link>
-    <guid isPermaLink="false">awesome-games:meme-rodeo</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Free browser game: ride a 3D animal along a meme coin&#39;s real price chart, trade it with practice money or copy the real trader riding next to you. Five new 90-second rides a day, no sign-up. Built with Claude Code and three.js. Source: https://dextrading.com/academy/meme-rodeo</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#meme-rodeo</comments>
-  </item>
-  <item>
-    <title>Shelf Travel</title>
-    <link>https://tripshelf.pages.dev/connect/?lang=en</link>
-    <guid isPermaLink="false">awesome-mcp-servers:shelf-travel</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Free read-only trip planning MCP server, no sign-in. Day-by-day courses for South Korea and 21 countries, booking links, duty-free rules. Endpoint: https://tripshelf.pages.dev/mcp/all Source: https://tripshelf.pages.dev/connect/?lang=en</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#shelf-travel</comments>
-  </item>
-  <item>
-    <title>Splitpush.io</title>
-    <link>https://splitpush.io/</link>
-    <guid isPermaLink="false">awesome-games:splitpush-io</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Free 2v2 browser MOBA with two lanes. Invite a teammate by link or join solo. Earn gold to evolve your character, take down four towers and destroy the enemy core. Bots fill open spots. Source: https://splitpush.io/</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#splitpush-io</comments>
-  </item>
-  <item>
-    <title>Staila AI Visibility Checker</title>
-    <link>https://staila.app/ai-visibility-checker?utm_source=github-buttercannfly-ai&amp;utm_medium=github&amp;utm_campaign=staila</link>
-    <guid isPermaLink="false">awesome-ai-tools:staila-ai-visibility-checker</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Marketing check that collects 15 answers from ChatGPT, Gemini and Claude to buyer questions and counts how many name a brand, with the competitors named instead. No charge, work email required. Source: https://staila.app/ai-visibility-checker?utm_source=github-buttercannfly-ai&amp;utm_medium=github&amp;utm_campaign=staila</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#staila-ai-visibility-checker</comments>
-  </item>
-  <item>
-    <title>The Late Edition</title>
-    <link>https://lidnight.app/en/intel/</link>
-    <guid isPermaLink="false">awesome-ai-devtools:the-late-edition</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Daily primary-source changelog, version, and rate-limit tracker for AI coding CLIs and model APIs (Claude Code, Codex CLI, Gemini CLI, OpenCode, Copilot CLI) with RSS and llms.txt. Source: https://lidnight.app/en/intel/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#the-late-edition</comments>
   </item>
 </channel>
 </rss>

@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/seo-tools/</link>
   <description>Live-verified directory of open-source SEO, GEO/AI-search (llms.txt), analytics &amp; technical audit tools — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 01 Jan 2027 06:45:08 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 19:47:00 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/seo-tools/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>ai-crawler-check</title>
@@ -24,6 +24,15 @@
     <category>Awesome SEO Tools</category>
     <description>Live edge auditor for robots.txt AI-crawler access (GPTBot, ClaudeBot, PerplexityBot), llmstxt.org validation, and HTML-to-Markdown token bloat. Source: https://tools.cuhuuhoang.com/ai-crawler-readiness</description>
     <comments>https://buttercannfly.github.io/awesome/seo-tools/#everlasting-ai-crawler-readiness</comments>
+  </item>
+  <item>
+    <title>Improvado MCP</title>
+    <link>https://improvado.io/docs-section-topic/improvado-mcp</link>
+    <guid isPermaLink="false">awesome-seo-tools:improvado-mcp</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome SEO Tools</category>
+    <description>Query sessions and conversions by traffic source from GA4 data connected to an Improvado workspace. The hosted MCP uses OAuth and requires an Improvado account. Source: https://improvado.io/docs-section-topic/improvado-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/seo-tools/#improvado-mcp</comments>
   </item>
   <item>
     <title>CiteGuild</title>
@@ -267,15 +276,6 @@
     <category>Awesome SEO Tools</category>
     <description>Production-grade Turborepo template for Next.js apps. (★7.8k) [TypeScript] Source: https://github.com/vercel/next-forge</description>
     <comments>https://buttercannfly.github.io/awesome/seo-tools/#next-forge</comments>
-  </item>
-  <item>
-    <title>seomachine</title>
-    <link>https://github.com/TheCraigHewitt/seomachine</link>
-    <guid isPermaLink="false">awesome-seo-tools:seomachine</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SEO Tools</category>
-    <description>A specialized Claude Code workspace for creating long-form, SEO-optimized blog content for any business. This system helps you research, write, analyze, and optimize content that ranks well and serves your target... (★7.7k) [Python] Source: https://github.com/TheCraigHewitt/seomachine</description>
-    <comments>https://buttercannfly.github.io/awesome/seo-tools/#seomachine</comments>
   </item>
 </channel>
 </rss>

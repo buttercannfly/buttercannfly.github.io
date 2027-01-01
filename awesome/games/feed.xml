@@ -5,8 +5,44 @@
   <link>https://buttercannfly.github.io/awesome/games/</link>
   <description>Live-verified directory of open-source browser games, HTML5 puzzles, indie builds &amp; game engines — dead-link-free, searchable web UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 01 Jan 2027 06:45:08 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 19:47:00 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/games/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Bugs Be Munchin</title>
+    <link>https://www.mazenzwin.com/play</link>
+    <guid isPermaLink="false">awesome-games:bugs-be-munchin</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>A 3D cave FPS you can play right in your browser. Fight through swarms of bugs with a sword and face the Hive Queen. (★0) [GDScript] Source: https://www.mazenzwin.com/play</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#bugs-be-munchin</comments>
+  </item>
+  <item>
+    <title>Iron Ghosts: WW2 Tactics</title>
+    <link>https://escuadron-alfa-preview.pages.dev/</link>
+    <guid isPermaLink="false">awesome-games:iron-ghosts-ww2-tactics</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Real-time 3D World War II stealth tactics game in the browser. Lead five specialists through eight operations behind enemy lines, from Normandy in June 1944 to the Iron Bunker. Source: https://escuadron-alfa-preview.pages.dev/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#iron-ghosts-ww2-tactics</comments>
+  </item>
+  <item>
+    <title>Medieval Kingdom Strategy 3D</title>
+    <link>https://storeplaystudio.itch.io/medieval-kingdom-strategy-3d</link>
+    <guid isPermaLink="false">awesome-games:medieval-kingdom-strategy-3d</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>City building and strategy in a 3D medieval realm, playable in a desktop browser with a mouse. We use AI tools to make the game, including its images, music, sounds, text and code. Source: https://storeplaystudio.itch.io/medieval-kingdom-strategy-3d</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#medieval-kingdom-strategy-3d</comments>
+  </item>
+  <item>
+    <title>Rome: War of Empires</title>
+    <link>https://rome-war-of-empires.surge.sh/</link>
+    <guid isPermaLink="false">awesome-games:rome-war-of-empires</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free 3D Roman real-time strategy game in the browser. Campaign across 12 provinces, including Egypt, with 6 collectible heroes and 4 factions: Rome, Carthage, Gaul and Macedonia. Source: https://rome-war-of-empires.surge.sh/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#rome-war-of-empires</comments>
+  </item>
   <item>
     <title>RepoQuest</title>
     <link>https://metraflaxtech-png.github.io/repoquest/</link>
@@ -240,42 +276,6 @@
     <category>Awesome Games</category>
     <description>Browser Snake game where players choose an indie app and play rounds to support it on a leaderboard. Source: https://snakerank.app/</description>
     <comments>https://buttercannfly.github.io/awesome/games/#snakerank</comments>
-  </item>
-  <item>
-    <title>DraftBlind</title>
-    <link>https://draftblind.com/</link>
-    <guid isPermaLink="false">awesome-games:draftblind</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Free daily blind sports draft browser game (NBA 82-0, Soccer 38-0, NFL 17-0) with hidden eras and ratings (??), 5 slots + 1 bench, and an MIT vanilla JS 720-permutation optimal lineup solver. No login, no ads. (★0) [JavaScript] Source: https://draftblind.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#draftblind</comments>
-  </item>
-  <item>
-    <title>Bookillion</title>
-    <link>https://bookillion.app/</link>
-    <guid isPermaLink="false">awesome-games:bookillion</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>A daily book trivia game with seven timed prompts. Name a book or character in 25 seconds and earn more points for rarer answers. Includes unlimited practice. Source: https://bookillion.app/</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#bookillion</comments>
-  </item>
-  <item>
-    <title>Lucid Dream Hero</title>
-    <link>https://play.google.com/store/apps/details?id=com.isleestudio.luciddreamhero</link>
-    <guid isPermaLink="false">awesome-games:lucid-dream-hero</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Free offline action RPG for Android made in Unity by a solo developer with AI tools. Fight 50 bosses such as Monday Morning. Contains ads and in-app purchases. Source: https://play.google.com/store/apps/details?id=com.isleestudio.luciddreamhero</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#lucid-dream-hero</comments>
-  </item>
-  <item>
-    <title>Name That Nightmare</title>
-    <link>https://dldlstjq1212-spec.itch.io/name-that-nightmare</link>
-    <guid isPermaLink="false">awesome-games:name-that-nightmare</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Daily browser guessing game: a monster is built shape by shape and you name it before it is finished. Same seven puzzles for everyone each day, 9 languages, no sign-up. Source: https://dldlstjq1212-spec.itch.io/name-that-nightmare</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#name-that-nightmare</comments>
   </item>
 </channel>
 </rss>

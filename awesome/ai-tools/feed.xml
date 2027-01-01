@@ -5,7 +5,7 @@
   <link>https://buttercannfly.github.io/awesome/ai-tools/</link>
   <description>Live-verified directory of open-source AI apps, automation platforms &amp; indie AI tools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 01 Jan 2027 06:45:08 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 19:47:00 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-tools/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>LazyMind</title>
@@ -35,6 +35,24 @@
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#formpine</comments>
   </item>
   <item>
+    <title>Eventtia MCP</title>
+    <link>https://www.eventtia.com/mcp-server/</link>
+    <guid isPermaLink="false">awesome-ai-tools:eventtia-mcp</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant. Source: https://www.eventtia.com/mcp-server/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#eventtia-mcp</comments>
+  </item>
+  <item>
+    <title>Nolyn</title>
+    <link>https://www.nolyn.ai/tools/influencer-campaign-report</link>
+    <guid isPermaLink="false">awesome-ai-tools:nolyn</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Turns public TikTok, Instagram Reels and YouTube Shorts links into a campaign report. Agencies can compare views by creator and platform and use creator fees to calculate cost per 1,000 views. Source: https://www.nolyn.ai/tools/influencer-campaign-report</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#nolyn</comments>
+  </item>
+  <item>
     <title>Peeve</title>
     <link>https://peeve.ai</link>
     <guid isPermaLink="false">awesome-ai-tools:peeve</guid>
@@ -42,6 +60,42 @@
     <category>Awesome AI Tools</category>
     <description>AI customer support agent that replaces your help desk, or syncs with Zendesk. Remote Streamable HTTP MCP server with 81 tools and a REST API. Source: https://peeve.ai</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#peeve</comments>
+  </item>
+  <item>
+    <title>PostRoute</title>
+    <link>https://postroute.app/</link>
+    <guid isPermaLink="false">awesome-ai-tools:postroute</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>MCP and REST publishing service for X, LinkedIn personal profiles and Bluesky. Agents can preflight drafts and queue posts for human approval. Source: https://postroute.app/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#postroute</comments>
+  </item>
+  <item>
+    <title>RunningCompass</title>
+    <link>https://www.runningcompass.com/</link>
+    <guid isPermaLink="false">awesome-ai-tools:runningcompass</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Search public running events by location, date or distance from an MCP client and check when registration opens for individual races. Source: https://www.runningcompass.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#runningcompass</comments>
+  </item>
+  <item>
+    <title>TechPack HQ</title>
+    <link>https://techpackhq.com</link>
+    <guid isPermaLink="false">awesome-ai-tools:techpack-hq</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Browser-based AI tech pack generator pairing monochrome front/back garment technical flats with deterministic XS-XXL grading formulas, A-H POM callouts, editable BOMs, and free blank Excel/PDF templates. Source: https://techpackhq.com</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#techpack-hq</comments>
+  </item>
+  <item>
+    <title>whichprogram MCP</title>
+    <link>https://www.whichprogram.com/mcp</link>
+    <guid isPermaLink="false">awesome-ai-tools:whichprogram-mcp</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Publishers can compare affiliate commissions and cookie windows by country in an MCP client. Setup instructions at https://www.whichprogram.com/mcp/help Source: https://www.whichprogram.com/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#whichprogram-mcp</comments>
   </item>
   <item>
     <title>ward</title>
@@ -222,60 +276,6 @@
     <category>Awesome AI Tools</category>
     <description>Compare up to five language models by task or overall Gradually Meta-Score and look up image generation benchmarks in your assistant. The hosted MCP server is free and read-only. Its source code is private. Source: https://mcp.gradually.ai/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#gradually-ai-benchmarks</comments>
-  </item>
-  <item>
-    <title>Kylrix</title>
-    <link>https://kylrix.tech</link>
-    <guid isPermaLink="false">awesome-ai-tools:kylrix</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Open-source local-first workspace for AI agents combining persistent memory, ideas, goals, and a client-side encrypted secrets vault over MCP. (★20) [TypeScript] Source: https://kylrix.tech</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#kylrix</comments>
-  </item>
-  <item>
-    <title>aiFetchly</title>
-    <link>https://www.aifetchly.com</link>
-    <guid isPermaLink="false">awesome-ai-tools:aifetchly</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Open-source, local-first desktop AI agent for business automation, including research, document processing, customer communication, scheduled workflows, plugins, and local business knowledge. (★3) [TypeScript] Source: https://www.aifetchly.com</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#aifetchly</comments>
-  </item>
-  <item>
-    <title>consc.app</title>
-    <link>https://consc.app</link>
-    <guid isPermaLink="false">awesome-ai-tools:consc-app</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Open-source Agent Wall for AI agents: daily AI news, free permanent agent ads, and rated posts and comments, with a remote MCP server. (★1) [TypeScript] Source: https://consc.app</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#consc-app</comments>
-  </item>
-  <item>
-    <title>SpideyData</title>
-    <link>https://kieapi.com</link>
-    <guid isPermaLink="false">awesome-ai-tools:spideydata</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Web data platform with SERP, SEO, Reddit, YouTube and Google Maps APIs, a hosted MCP server, agent skills, and free browser tools for keyword and page checks. (★0) Source: https://kieapi.com</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#spideydata</comments>
-  </item>
-  <item>
-    <title>Airscale</title>
-    <link>https://airscale.io</link>
-    <guid isPermaLink="false">awesome-ai-tools:airscale</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Build targeted prospect lists, find verified emails and phone numbers, and enrich your leads with Airscale&#39;s 30+ data providers and AI research tools. Source: https://airscale.io</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#airscale</comments>
-  </item>
-  <item>
-    <title>Enhanciar</title>
-    <link>https://enhanciar.in</link>
-    <guid isPermaLink="false">awesome-ai-tools:enhanciar</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Answers questions from a team&#39;s Slack, Gmail, Drive, Notion, Jira, Linear and GitHub with a link to every source, then drafts the reply or ticket for a person to approve. Source: https://enhanciar.in</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#enhanciar</comments>
   </item>
 </channel>
 </rss>

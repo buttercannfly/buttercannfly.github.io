@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/mcp-servers/</link>
   <description>Live-verified, dead-link-free directory of MCP servers, remote endpoints &amp; clients — weekly star velocity, copy-paste configs, searchable web UI, RSS &amp; free Remote MCP.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 01 Jan 2027 06:45:08 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 19:47:00 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/mcp-servers/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Business Site Audit</title>
+    <link>https://github.com/mthburnsbarber-web/black-label-plugins/tree/main/business-site-audit-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:black-label-business-site-audit</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Checks one public page, its robots.txt and its sitemap for crawl and indexing problems, with a source URL and a fix for each finding. No account or key. Endpoint: https://audit-mcp.blacklabelbots.com/mcp (★0) [Python] Source: https://github.com/mthburnsbarber-web/black-label-plugins/tree/main/business-site-audit-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#black-label-business-site-audit</comments>
+  </item>
   <item>
     <title>GC Airport Transfers</title>
     <link>https://gc-airporttransfers.com.au/ai-agent-gateway/</link>
@@ -15,6 +24,24 @@
     <category>Awesome MCP Servers</category>
     <description>Private airport and cruise transfers for Gold Coast, Brisbane and Byron Bay (Queensland). Quotes and booking requests via remote MCP. (★0) Source: https://gc-airporttransfers.com.au/ai-agent-gateway/</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#gc-airport-transfers</comments>
+  </item>
+  <item>
+    <title>Kunavo MCP</title>
+    <link>https://github.com/cooldk/kunavo-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:kunavo-mcp</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>List models and prices, submit image or video jobs, poll tasks by ID and inspect per-key usage over stdio or Streamable HTTP. Requires a Kunavo API key. Generation uses prepaid credit. (★0) [TypeScript] Source: https://github.com/cooldk/kunavo-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#kunavo-mcp</comments>
+  </item>
+  <item>
+    <title>Ace</title>
+    <link>https://tryacee.com/developers</link>
+    <guid isPermaLink="false">awesome-mcp-servers:ace-connected-apps</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Finds and runs actions in the apps a user connected to Ace, such as Gmail, Slack, GitHub and Notion, and watches them for events. Ace API key. Endpoint: https://tryacee.com/mcp Source: https://tryacee.com/developers</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#ace-connected-apps</comments>
   </item>
   <item>
     <title>Voicedot</title>
@@ -249,33 +276,6 @@
     <category>Awesome MCP Servers</category>
     <description>Read-only Go stdio MCP server exposing find_vps_plans to filter KVM VPS plans by CPU, RAM, disk, and rental term from motsell.com/catalog.json. (★0) [Go] Source: https://github.com/motsell/vps-catalog-mcp</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#motsell-vps-catalog-mcp</comments>
-  </item>
-  <item>
-    <title>Shuka Price</title>
-    <link>https://shukaplanet.com/developers/mcp/</link>
-    <guid isPermaLink="false">awesome-mcp-servers:shuka-price</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Read-only MCP server comparing AI subscription prices (ChatGPT Plus, Claude Pro, Gemini) across Chinese market samples with sources and check dates. (★0) [JavaScript] Source: https://shukaplanet.com/developers/mcp/</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#shuka-price</comments>
-  </item>
-  <item>
-    <title>AskSERP</title>
-    <link>https://askserp.com</link>
-    <guid isPermaLink="false">awesome-mcp-servers:askserp</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server at https://mcp.askserp.com/mcp for Google Search Console, GA4 and Bing Webmaster data. Closed source; 15 free lookups, then $59 once. Source: https://askserp.com</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#askserp</comments>
-  </item>
-  <item>
-    <title>CiteGuild</title>
-    <link>https://citeguild.com/</link>
-    <guid isPermaLink="false">awesome-mcp-servers:citeguild</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server that lets agents search member publications for articles relevant to a draft or research question. Source: https://citeguild.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#citeguild</comments>
   </item>
 </channel>
 </rss>
