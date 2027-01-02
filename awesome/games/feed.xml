@@ -5,8 +5,35 @@
   <link>https://buttercannfly.github.io/awesome/games/</link>
   <description>Live-verified directory of open-source browser games, HTML5 puzzles, indie builds &amp; game engines — dead-link-free, searchable web UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 02 Jan 2027 06:00:12 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 13:35:43 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/games/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Feverwave</title>
+    <link>https://oyna.lol/en/feverwave/</link>
+    <guid isPermaLink="false">awesome-games:feverwave</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>One-button wave game: hold to rise, release to fall, and graze the walls to build fever. 30 levels, an endless mode and a 45-second daily run on the same track for everyone. Free in the browser, no sign-up. Source: https://oyna.lol/en/feverwave/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#feverwave</comments>
+  </item>
+  <item>
+    <title>Golmat</title>
+    <link>https://golmat.lol/</link>
+    <guid isPermaLink="false">awesome-games:golmat</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Chess with standard rules and a football theme, made for children aged 5 to 12 who are learning. Six piece lessons, mate puzzles, a league and a cup. Free in the browser, no sign-up. English and Turkish. Source: https://golmat.lol/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#golmat</comments>
+  </item>
+  <item>
+    <title>MEGAGOL</title>
+    <link>https://megagol.net/en/</link>
+    <guid isPermaLink="false">awesome-games:megagol</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Top-down arcade football in the browser. Play the computer, two players on one keyboard, or online 1v1 (beta). Seasons, cups and a daily match with 238 clubs in 14 leagues. Free, no download. English and Turkish. Source: https://megagol.net/en/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#megagol</comments>
+  </item>
   <item>
     <title>Bugs Be Munchin</title>
     <link>https://www.mazenzwin.com/play</link>
@@ -249,33 +276,6 @@
     <category>Awesome Games</category>
     <description>A tabletop game about flicking bottle caps onto a coaster. Two players can share a device in Local Duel. Ranked Daily gives each player three shots at the same table, which resets at midnight UTC. Source: https://looparcade.app/play/coaster-clash/</description>
     <comments>https://buttercannfly.github.io/awesome/games/#coaster-clash</comments>
-  </item>
-  <item>
-    <title>Last One Lit</title>
-    <link>https://ultimoaceso.com.br/en</link>
-    <guid isPermaLink="false">awesome-games:last-one-lit</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Free browser game: 64 matches enter, and the worse half goes out after each quick test of timing, eye or memory until one stays lit. Daily room and pass-the-phone party mode. The other 63 are simulated. No sign-up. Source: https://ultimoaceso.com.br/en</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#last-one-lit</comments>
-  </item>
-  <item>
-    <title>ORBIDRAFT</title>
-    <link>https://treemiddle.github.io/orbidraft/?utm_source=awesome_games&amp;utm_medium=directory&amp;utm_campaign=launch</link>
-    <guid isPermaLink="false">awesome-games:orbidraft</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Free 2D physics drop-merge arcade puzzle with 16 stackable roguelike relics, Hold/Zap/Shake tactics, and a UTC Daily Seed. Instant desktop and mobile browser play with no login, ads, or install. Source: https://treemiddle.github.io/orbidraft/?utm_source=awesome_games&amp;utm_medium=directory&amp;utm_campaign=launch</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#orbidraft</comments>
-  </item>
-  <item>
-    <title>Second Crown</title>
-    <link>https://looparcade.app/play/second-crown/</link>
-    <guid isPermaLink="false">awesome-games:second-crown</guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Games</category>
-    <description>Real-time browser strategy game where players send fleets between planets against three rival empires. Hold five planets for ten seconds to win the opening mission. Includes 12 campaign chapters and quick matches. Source: https://looparcade.app/play/second-crown/</description>
-    <comments>https://buttercannfly.github.io/awesome/games/#second-crown</comments>
   </item>
 </channel>
 </rss>

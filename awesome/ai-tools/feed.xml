@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/ai-tools/</link>
   <description>Live-verified directory of open-source AI apps, automation platforms &amp; indie AI tools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 02 Jan 2027 06:00:12 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 13:35:43 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-tools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>CarsXE MCP Server</title>
+    <link>https://carsxe.com/?source=buttercannfly_ai_tools</link>
+    <guid isPermaLink="false">awesome-ai-tools:carsxe</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>MCP server that lets AI assistants look up vehicle specifications, decode VINs and license plates, and check vehicle history, recalls, lien and theft records, market values and vehicle images. (★1) [TypeScript] Source: https://carsxe.com/?source=buttercannfly_ai_tools</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#carsxe</comments>
+  </item>
   <item>
     <title>AdsCrawl</title>
     <link>https://www.adscrawl.net/</link>
@@ -267,15 +276,6 @@
     <category>Awesome AI Tools</category>
     <description>Try interactive 3D scenes and web apps in a browser, then use a DeepSeek Harness plugin to draft coding prompts from supported projects with attribution. (★78) Source: https://dshapp.ai/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#dsh-explore</comments>
-  </item>
-  <item>
-    <title>ClipReap</title>
-    <link>https://freeaiclipper.com/</link>
-    <guid isPermaLink="false">awesome-ai-tools:clipreap</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Browser-based free AI video clipper turning long YouTube, Twitch, and podcast videos into captioned 9:16 vertical clips with 7 full-frame layouts (Title bar, Blur fill, Facecam + full game). (★0) [Shell] Source: https://freeaiclipper.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#clipreap</comments>
   </item>
 </channel>
 </rss>

@@ -5,8 +5,26 @@
   <link>https://buttercannfly.github.io/awesome/</link>
   <description>Daily live-verified open-source AI tools, MCP servers, Claude Code plugins, SEO tools &amp; games across 11 CI-curated directories.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 02 Jan 2027 06:00:12 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 13:35:43 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>CarsXE MCP Server</title>
+    <link>https://carsxe.com/?source=buttercannfly_ai_tools</link>
+    <guid isPermaLink="false">awesome-ai-tools:carsxe</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>MCP server that lets AI assistants look up vehicle specifications, decode VINs and license plates, and check vehicle history, recalls, lien and theft records, market values and vehicle images. (★1) [TypeScript] Source: https://carsxe.com/?source=buttercannfly_ai_tools</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#carsxe</comments>
+  </item>
+  <item>
+    <title>IntentHound</title>
+    <link>https://getintenthound.com/mcp-guide</link>
+    <guid isPermaLink="false">awesome-mcp-servers:intenthound</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Server-side buying-intent lead monitoring across public and private Facebook groups, Reddit, and X, with 0-100 AI scoring, brand-voice reply drafts, and 27 Streamable HTTP MCP tools. (★1) [JavaScript] Source: https://getintenthound.com/mcp-guide</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#intenthound</comments>
+  </item>
   <item>
     <title>GenPlenty MCP</title>
     <link>https://genplenty.com/api/mcp</link>
@@ -15,6 +33,15 @@
     <category>Awesome MCP Servers</category>
     <description>Hosted OAuth MCP server for selecting image and video models, estimating credits before submission, tracking generation jobs and retrieving outputs. (★0) Source: https://genplenty.com/api/mcp</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#genplenty-mcp</comments>
+  </item>
+  <item>
+    <title>Public Data Desk MCP</title>
+    <link>https://github.com/Git2TheChoppa/public-data-desk-examples/tree/main/public-data-mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:public-data-desk-mcp</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Local MCP server that searches SAM.gov contract opportunities, Grants.gov grants, USAspending awards, and the CMS NPI Registry. Optional tools run Public Data Desk Apify actors with the user&#39;s own Apify account. (★0) [Python] Source: https://github.com/Git2TheChoppa/public-data-desk-examples/tree/main/public-data-mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#public-data-desk-mcp</comments>
   </item>
   <item>
     <title>Shiqu MCP</title>
@@ -26,6 +53,24 @@
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#shiqu-mcp</comments>
   </item>
   <item>
+    <title>VidTidy MCP</title>
+    <link>https://mcp.vidtidy.cn/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:vidtidy-mcp</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Remote MCP server with 10 tools for AI video cleanup of own or licensed footage: subtitle and watermark removal, restoration, subtitle replacement and AI-content checks. (★0) [JavaScript] Source: https://mcp.vidtidy.cn/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#vidtidy-mcp</comments>
+  </item>
+  <item>
+    <title>ZOOOP</title>
+    <link>https://zooop.ai/api-docs#mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:zooop</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted MCP server (Streamable HTTP, OAuth) that makes AI videos and images from trend templates or text prompts, and quotes the credit cost before each run. Needs a ZOOOP account. (★0) Source: https://zooop.ai/api-docs#mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#zooop</comments>
+  </item>
+  <item>
     <title>AdsCrawl</title>
     <link>https://www.adscrawl.net/</link>
     <guid isPermaLink="false">awesome-ai-tools:adscrawl</guid>
@@ -35,6 +80,15 @@
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#adscrawl</comments>
   </item>
   <item>
+    <title>Feverwave</title>
+    <link>https://oyna.lol/en/feverwave/</link>
+    <guid isPermaLink="false">awesome-games:feverwave</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>One-button wave game: hold to rise, release to fall, and graze the walls to build fever. 30 levels, an endless mode and a 45-second daily run on the same track for everyone. Free in the browser, no sign-up. Source: https://oyna.lol/en/feverwave/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#feverwave</comments>
+  </item>
+  <item>
     <title>GenPlenty</title>
     <link>https://genplenty.com/</link>
     <guid isPermaLink="false">awesome-ai-tools:genplenty</guid>
@@ -42,6 +96,15 @@
     <category>Awesome AI Tools</category>
     <description>Create video clips from text or still images across multiple models and see the estimated credit cost before generating. Source: https://genplenty.com/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#genplenty</comments>
+  </item>
+  <item>
+    <title>Golmat</title>
+    <link>https://golmat.lol/</link>
+    <guid isPermaLink="false">awesome-games:golmat</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Chess with standard rules and a football theme, made for children aged 5 to 12 who are learning. Six piece lessons, mate puzzles, a league and a cup. Free in the browser, no sign-up. English and Turkish. Source: https://golmat.lol/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#golmat</comments>
   </item>
   <item>
     <title>Infron</title>
@@ -60,6 +123,15 @@
     <category>Awesome AI Tools</category>
     <description>Magic Dock is a paid macOS Dock replacement by lo.cafe that includes a widget showing when Claude Code finishes. Source: https://magicdock.app/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#magic-dock</comments>
+  </item>
+  <item>
+    <title>MEGAGOL</title>
+    <link>https://megagol.net/en/</link>
+    <guid isPermaLink="false">awesome-games:megagol</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Top-down arcade football in the browser. Play the computer, two players on one keyboard, or online 1v1 (beta). Seasons, cups and a daily match with 238 clubs in 14 leagues. Free, no download. English and Turkish. Source: https://megagol.net/en/</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#megagol</comments>
   </item>
   <item>
     <title>NotchNook for Windows</title>
@@ -384,78 +456,6 @@
     <category>Awesome AI Skills</category>
     <description>Cross-platform SKILL.md and read-only Rust CLI that audits local Claude Code and Codex session logs for secret file reads, leaked keys, destructive commands, and network hosts with zero telemetry. (★2) [Rust] Source: https://github.com/whereisdw/ward</description>
     <comments>https://buttercannfly.github.io/awesome/ai-skills/#ward-audit</comments>
-  </item>
-  <item>
-    <title>CiteGuild</title>
-    <link>https://citeguild.com/</link>
-    <guid isPermaLink="false">awesome-seo-tools:citeguild</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SEO Tools</category>
-    <description>Finds relevant articles across sitemap-indexed sites for writing agents via MCP or REST API, and suggests links within and across sites for published articles. Editors choose what to publish. Hosted access has a waitlist; self-hostable. (★1) [Python] Source: https://citeguild.com/</description>
-    <comments>https://buttercannfly.github.io/awesome/seo-tools/#citeguild</comments>
-  </item>
-  <item>
-    <title>Cross-Border Master Data Preflight (Free Check)</title>
-    <link>https://github.com/Airea2026/cross-border-rulebook-free</link>
-    <guid isPermaLink="false">awesome-mcp-servers:cross-border-master-data-preflight-free-check</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Offline LEI, USCC, EORI, IBAN, BIC, EIN, ABN, GSTIN &amp; CNPJ check-digit validator via MCP stdio. (★1) [JavaScript] Source: https://github.com/Airea2026/cross-border-rulebook-free</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#cross-border-master-data-preflight-free-check</comments>
-  </item>
-  <item>
-    <title>Remembrance for Codex</title>
-    <link>https://remembrance.dev/docs/remembrancer#opt-plugin-codex</link>
-    <guid isPermaLink="false">awesome-ai-devtools:remembrance-for-codex</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>DreamArk’s Codex CLI plugin finds reviewed skills in shared memory, like web-ui-ux-qa for Tab order. By default it sends prompt text for likely tasks to the hosted registry. To stop this: npx --yes @remembrance-ai/mcp-server configure --codex-auto-query off (★1) [JavaScript] Source: https://remembrance.dev/docs/remembrancer#opt-plugin-codex</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#remembrance-for-codex</comments>
-  </item>
-  <item>
-    <title>Remembrance for coding agents</title>
-    <link>https://remembrance.dev/docs/remembrancer</link>
-    <guid isPermaLink="false">awesome-ai-agents:remembrance-for-coding-agents</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Agents</category>
-    <description>DreamArk&#39;s Claude Code and Codex plugins search a hosted registry for reviewed skills. For example, a developer can use web-ui-ux-qa to check keyboard focus on a form and repeat the check after adding a field. (★1) [JavaScript] Source: https://remembrance.dev/docs/remembrancer</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-agents/#remembrance-for-coding-agents</comments>
-  </item>
-  <item>
-    <title>ShipSkeptic</title>
-    <link>https://github.com/forrestsweet/shipskeptic</link>
-    <guid isPermaLink="false">awesome-ai-skills:shipskeptic</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Skills</category>
-    <description>Portable Agent Skill and read-only GitHub launch preflight for Python 3.9+, covering README clarity, first-run evidence, CI, tests, licensing, and trust signals without executing target code. (★0) [JavaScript] Source: https://github.com/forrestsweet/shipskeptic</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-skills/#shipskeptic</comments>
-  </item>
-  <item>
-    <title>Checking agent booking confirmations</title>
-    <link>https://github.com/neomundi-io/neomundi-use-cases/tree/main/evidence/n8n-neomundi-reservations</link>
-    <guid isPermaLink="false">awesome-vibe-coding:checking-agent-booking-confirmations</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Vibe Coding</category>
-    <description>Compares booking confirmations from an n8n workflow with the underlying reservation records and provides the fixtures for replay. (★0) [JavaScript] Source: https://github.com/neomundi-io/neomundi-use-cases/tree/main/evidence/n8n-neomundi-reservations</description>
-    <comments>https://buttercannfly.github.io/awesome/vibe-coding/#checking-agent-booking-confirmations</comments>
-  </item>
-  <item>
-    <title>ChronoVM</title>
-    <link>https://github.com/apenugon/chronovm</link>
-    <guid isPermaLink="false">awesome-ai-agents:chronovm</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Agents</category>
-    <description>Bare-metal AMD Zen 5 Linux 6.12 KVM microVM sandbox cloud for parallel AI agent swarms with live RAM+disk Merkle forks, 50 ms 3-way merge, live 32-vCPU scaling, $0/hr idle freeze, Python/TS SDKs, and hosted MCP. (★0) [Python] Source: https://github.com/apenugon/chronovm</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-agents/#chronovm</comments>
-  </item>
-  <item>
-    <title>chronovm-swarm</title>
-    <link>https://github.com/apenugon/chronovm</link>
-    <guid isPermaLink="false">awesome-ai-skills:chronovm-swarm</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Skills</category>
-    <description>Cross-platform SKILL.md agent skill (npx skills add apenugon/chronovm) for booting, forking, live-scaling, and 3-way merging bare-metal Linux 6.12 KVM microVM sandboxes via MCP, Python, or TypeScript. (★0) [Python] Source: https://github.com/apenugon/chronovm</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-skills/#chronovm-swarm</comments>
   </item>
 </channel>
 </rss>
