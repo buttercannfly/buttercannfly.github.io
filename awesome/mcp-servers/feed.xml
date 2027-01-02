@@ -5,8 +5,26 @@
   <link>https://buttercannfly.github.io/awesome/mcp-servers/</link>
   <description>Live-verified, dead-link-free directory of MCP servers, remote endpoints &amp; clients — weekly star velocity, copy-paste configs, searchable web UI, RSS &amp; free Remote MCP.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 01 Jan 2027 19:47:00 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 06:00:12 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/mcp-servers/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>GenPlenty MCP</title>
+    <link>https://genplenty.com/api/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:genplenty-mcp</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted OAuth MCP server for selecting image and video models, estimating credits before submission, tracking generation jobs and retrieving outputs. (★0) Source: https://genplenty.com/api/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#genplenty-mcp</comments>
+  </item>
+  <item>
+    <title>Shiqu MCP</title>
+    <link>https://www.shiqu.net/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:shiqu-mcp</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Discover new tech products and rankings via remote MCP. Read-only tools need no token; drafting and submitting products use OAuth. (★0) [JavaScript] Source: https://www.shiqu.net/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#shiqu-mcp</comments>
+  </item>
   <item>
     <title>Business Site Audit</title>
     <link>https://github.com/mthburnsbarber-web/black-label-plugins/tree/main/business-site-audit-mcp</link>
@@ -258,24 +276,6 @@
     <category>Awesome MCP Servers</category>
     <description>Hosted MCP server that lets an agent show long Markdown in a reading view, make an Open in EazyReader link, or publish an unlisted link that expires. Streamable HTTP, no sign-in. (★0) [Python] Source: https://eazyreader.ai/agents/setup</description>
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#eazyreader</comments>
-  </item>
-  <item>
-    <title>Frontrunner Jobs</title>
-    <link>https://jobsfrontrunner.com/developers</link>
-    <guid isPermaLink="false">awesome-mcp-servers:frontrunner-jobs</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Hosted MCP server that searches open jobs by role, place, pay and remote work, and reads one job in full. No key needed to search. (★0) Source: https://jobsfrontrunner.com/developers</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#frontrunner-jobs</comments>
-  </item>
-  <item>
-    <title>MOTSELL VPS Catalog MCP</title>
-    <link>https://github.com/motsell/vps-catalog-mcp</link>
-    <guid isPermaLink="false">awesome-mcp-servers:motsell-vps-catalog-mcp</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome MCP Servers</category>
-    <description>Read-only Go stdio MCP server exposing find_vps_plans to filter KVM VPS plans by CPU, RAM, disk, and rental term from motsell.com/catalog.json. (★0) [Go] Source: https://github.com/motsell/vps-catalog-mcp</description>
-    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#motsell-vps-catalog-mcp</comments>
   </item>
 </channel>
 </rss>

@@ -5,8 +5,17 @@
   <link>https://buttercannfly.github.io/awesome/seo-tools/</link>
   <description>Live-verified directory of open-source SEO, GEO/AI-search (llms.txt), analytics &amp; technical audit tools — dead-link-free, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 01 Jan 2027 19:47:00 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 06:00:12 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/seo-tools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Orkas (SeoGeoAgent)</title>
+    <link>https://github.com/Orkas-AI/Orkas</link>
+    <guid isPermaLink="false">awesome-seo-tools:orkas-seogeoagent</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome SEO Tools</category>
+    <description>Audit a website or repository for technical SEO and AI-search visibility with Orkas’s built-in SeoGeoAgent, then review prioritized fixes in the open-source desktop workspace. (★5.6k) [JavaScript] Source: https://github.com/Orkas-AI/Orkas</description>
+    <comments>https://buttercannfly.github.io/awesome/seo-tools/#orkas-seogeoagent</comments>
+  </item>
   <item>
     <title>ai-crawler-check</title>
     <link>https://github.com/everlasting-data-labs/ai-crawler-check</link>
@@ -267,15 +276,6 @@
     <category>Awesome SEO Tools</category>
     <description>Next SEO is a plug in that makes managing your SEO easier in Next.js projects. (★8.6k) [TypeScript] Source: https://github.com/garmeeh/next-seo</description>
     <comments>https://buttercannfly.github.io/awesome/seo-tools/#next-seo</comments>
-  </item>
-  <item>
-    <title>Next Forge</title>
-    <link>https://github.com/vercel/next-forge</link>
-    <guid isPermaLink="false">awesome-seo-tools:next-forge</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome SEO Tools</category>
-    <description>Production-grade Turborepo template for Next.js apps. (★7.8k) [TypeScript] Source: https://github.com/vercel/next-forge</description>
-    <comments>https://buttercannfly.github.io/awesome/seo-tools/#next-forge</comments>
   </item>
 </channel>
 </rss>

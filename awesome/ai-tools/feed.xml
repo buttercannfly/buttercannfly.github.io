@@ -5,8 +5,62 @@
   <link>https://buttercannfly.github.io/awesome/ai-tools/</link>
   <description>Live-verified directory of open-source AI apps, automation platforms &amp; indie AI tools — dead-link-free, weekly star velocity, searchable UI &amp; RSS.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 01 Jan 2027 19:47:00 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 06:00:12 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/ai-tools/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>AdsCrawl</title>
+    <link>https://www.adscrawl.net/</link>
+    <guid isPermaLink="false">awesome-ai-tools:adscrawl</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Hosted cloud browsers and web data extraction APIs for developers and AI agents, with Playwright, Puppeteer and CDP support. Source: https://www.adscrawl.net/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#adscrawl</comments>
+  </item>
+  <item>
+    <title>GenPlenty</title>
+    <link>https://genplenty.com/</link>
+    <guid isPermaLink="false">awesome-ai-tools:genplenty</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Create video clips from text or still images across multiple models and see the estimated credit cost before generating. Source: https://genplenty.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#genplenty</comments>
+  </item>
+  <item>
+    <title>Infron</title>
+    <link>https://infron.ai</link>
+    <guid isPermaLink="false">awesome-ai-tools:infron</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>An OpenAI-compatible inference API that lets developers set the provider order and control fallback for each request. Source: https://infron.ai</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#infron</comments>
+  </item>
+  <item>
+    <title>Magic Dock</title>
+    <link>https://magicdock.app/</link>
+    <guid isPermaLink="false">awesome-ai-tools:magic-dock</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Magic Dock is a paid macOS Dock replacement by lo.cafe that includes a widget showing when Claude Code finishes. Source: https://magicdock.app/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#magic-dock</comments>
+  </item>
+  <item>
+    <title>NotchNook for Windows</title>
+    <link>https://notchnook.win/</link>
+    <guid isPermaLink="false">awesome-ai-tools:notchnook-for-windows</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>NotchNook for Windows is a paid desktop app by lo.cafe that shows Claude Code and Codex notifications and approval requests at the top of the Windows screen. Source: https://notchnook.win/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#notchnook-for-windows</comments>
+  </item>
+  <item>
+    <title>NotchNook Pro</title>
+    <link>https://notchnook.pro/</link>
+    <guid isPermaLink="false">awesome-ai-tools:notchnook-pro</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>NotchNook Pro is a paid macOS utility by lo.cafe that shows Claude Code and Codex session activity and approval requests in the notch. Source: https://notchnook.pro/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#notchnook-pro</comments>
+  </item>
   <item>
     <title>LazyMind</title>
     <link>https://github.com/LazyAGI/LazyMind</link>
@@ -222,60 +276,6 @@
     <category>Awesome AI Tools</category>
     <description>Browser-based free AI video clipper turning long YouTube, Twitch, and podcast videos into captioned 9:16 vertical clips with 7 full-frame layouts (Title bar, Blur fill, Facecam + full game). (★0) [Shell] Source: https://freeaiclipper.com/</description>
     <comments>https://buttercannfly.github.io/awesome/ai-tools/#clipreap</comments>
-  </item>
-  <item>
-    <title>FieldGrid</title>
-    <link>https://fieldgrid-mcp.pages.dev</link>
-    <guid isPermaLink="false">awesome-ai-tools:fieldgrid</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Key-free remote MCP server and REST API with 18 live read-only web data tools for App Store, Google Play, Shopify, ATS job boards, Chrome Web Store, Y Combinator, Hacker News, and Bluesky. (★0) [JavaScript] Source: https://fieldgrid-mcp.pages.dev</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#fieldgrid</comments>
-  </item>
-  <item>
-    <title>Product Launch Video</title>
-    <link>https://github.com/BNB-LG/product-launch-video</link>
-    <guid isPermaLink="false">awesome-ai-tools:product-launch-video</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Build an editable storyboard and a 12–60 second product demo locally with Python and FFmpeg, without an API key. Version 1.0.1 pauses new paid generation and keeps read-only estimates and existing-task recovery. (★0) [Python] Source: https://github.com/BNB-LG/product-launch-video</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#product-launch-video</comments>
-  </item>
-  <item>
-    <title>AgencyX</title>
-    <link>https://agencyx.dev/</link>
-    <guid isPermaLink="false">awesome-ai-tools:agencyx</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Hosted website builder for small businesses. Edit pages by clicking, with a built-in AI assistant, or from Claude, ChatGPT and other agents over MCP. Free plan: 1 editor and 10 pages; paid plans from US$15 per editor per site a month. Source: https://agencyx.dev/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#agencyx</comments>
-  </item>
-  <item>
-    <title>Agent Parts</title>
-    <link>https://agentparts.dev/data/landscape/</link>
-    <guid isPermaLink="false">awesome-ai-tools:agent-parts</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Browse a map of AI agent tools by task, filter for an SDK or API, and open a profile to check setup steps and sources. Source: https://agentparts.dev/data/landscape/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#agent-parts</comments>
-  </item>
-  <item>
-    <title>Dicta</title>
-    <link>https://actnow.dev/dicta</link>
-    <guid isPermaLink="false">awesome-ai-tools:dicta</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Mac app that records meetings without a bot and turns them into transcripts with speaker labels and summaries, using models on the Mac. Apple silicon, macOS 15 or later. Closed source; paid once after a 15-day trial. Source: https://actnow.dev/dicta</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#dicta</comments>
-  </item>
-  <item>
-    <title>Gradually AI Benchmarks</title>
-    <link>https://mcp.gradually.ai/</link>
-    <guid isPermaLink="false">awesome-ai-tools:gradually-ai-benchmarks</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Compare up to five language models by task or overall Gradually Meta-Score and look up image generation benchmarks in your assistant. The hosted MCP server is free and read-only. Its source code is private. Source: https://mcp.gradually.ai/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#gradually-ai-benchmarks</comments>
   </item>
 </channel>
 </rss>

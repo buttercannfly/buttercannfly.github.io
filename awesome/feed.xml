@@ -5,8 +5,89 @@
   <link>https://buttercannfly.github.io/awesome/</link>
   <description>Daily live-verified open-source AI tools, MCP servers, Claude Code plugins, SEO tools &amp; games across 11 CI-curated directories.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 01 Jan 2027 19:47:00 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 06:00:12 GMT</lastBuildDate>
   <atom:link href="https://buttercannfly.github.io/awesome/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>GenPlenty MCP</title>
+    <link>https://genplenty.com/api/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:genplenty-mcp</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Hosted OAuth MCP server for selecting image and video models, estimating credits before submission, tracking generation jobs and retrieving outputs. (★0) Source: https://genplenty.com/api/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#genplenty-mcp</comments>
+  </item>
+  <item>
+    <title>Shiqu MCP</title>
+    <link>https://www.shiqu.net/mcp</link>
+    <guid isPermaLink="false">awesome-mcp-servers:shiqu-mcp</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome MCP Servers</category>
+    <description>Discover new tech products and rankings via remote MCP. Read-only tools need no token; drafting and submitting products use OAuth. (★0) [JavaScript] Source: https://www.shiqu.net/mcp</description>
+    <comments>https://buttercannfly.github.io/awesome/mcp-servers/#shiqu-mcp</comments>
+  </item>
+  <item>
+    <title>AdsCrawl</title>
+    <link>https://www.adscrawl.net/</link>
+    <guid isPermaLink="false">awesome-ai-tools:adscrawl</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Hosted cloud browsers and web data extraction APIs for developers and AI agents, with Playwright, Puppeteer and CDP support. Source: https://www.adscrawl.net/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#adscrawl</comments>
+  </item>
+  <item>
+    <title>GenPlenty</title>
+    <link>https://genplenty.com/</link>
+    <guid isPermaLink="false">awesome-ai-tools:genplenty</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Create video clips from text or still images across multiple models and see the estimated credit cost before generating. Source: https://genplenty.com/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#genplenty</comments>
+  </item>
+  <item>
+    <title>Infron</title>
+    <link>https://infron.ai</link>
+    <guid isPermaLink="false">awesome-ai-tools:infron</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>An OpenAI-compatible inference API that lets developers set the provider order and control fallback for each request. Source: https://infron.ai</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#infron</comments>
+  </item>
+  <item>
+    <title>Magic Dock</title>
+    <link>https://magicdock.app/</link>
+    <guid isPermaLink="false">awesome-ai-tools:magic-dock</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>Magic Dock is a paid macOS Dock replacement by lo.cafe that includes a widget showing when Claude Code finishes. Source: https://magicdock.app/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#magic-dock</comments>
+  </item>
+  <item>
+    <title>NotchNook for Windows</title>
+    <link>https://notchnook.win/</link>
+    <guid isPermaLink="false">awesome-ai-tools:notchnook-for-windows</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>NotchNook for Windows is a paid desktop app by lo.cafe that shows Claude Code and Codex notifications and approval requests at the top of the Windows screen. Source: https://notchnook.win/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#notchnook-for-windows</comments>
+  </item>
+  <item>
+    <title>NotchNook Pro</title>
+    <link>https://notchnook.pro/</link>
+    <guid isPermaLink="false">awesome-ai-tools:notchnook-pro</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome AI Tools</category>
+    <description>NotchNook Pro is a paid macOS utility by lo.cafe that shows Claude Code and Codex session activity and approval requests in the notch. Source: https://notchnook.pro/</description>
+    <comments>https://buttercannfly.github.io/awesome/ai-tools/#notchnook-pro</comments>
+  </item>
+  <item>
+    <title>Orkas (SeoGeoAgent)</title>
+    <link>https://github.com/Orkas-AI/Orkas</link>
+    <guid isPermaLink="false">awesome-seo-tools:orkas-seogeoagent</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome SEO Tools</category>
+    <description>Audit a website or repository for technical SEO and AI-search visibility with Orkas’s built-in SeoGeoAgent, then review prioritized fixes in the open-source desktop workspace. (★5.6k) [JavaScript] Source: https://github.com/Orkas-AI/Orkas</description>
+    <comments>https://buttercannfly.github.io/awesome/seo-tools/#orkas-seogeoagent</comments>
+  </item>
   <item>
     <title>LazyMind</title>
     <link>https://github.com/LazyAGI/LazyMind</link>
@@ -242,6 +323,15 @@
     <comments>https://buttercannfly.github.io/awesome/mcp-servers/#voicedot</comments>
   </item>
   <item>
+    <title>Wherele</title>
+    <link>https://wherele.com/?utm_source=buttercannfly_games</link>
+    <guid isPermaLink="false">awesome-games:wherele</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <category>Awesome Games</category>
+    <description>Free daily browser audio and language-guessing game with a 5-stop World Tour across 100+ world languages and regional accents, supporting 18 UI languages with zero sign-up. Source: https://wherele.com/?utm_source=buttercannfly_games</description>
+    <comments>https://buttercannfly.github.io/awesome/games/#wherele</comments>
+  </item>
+  <item>
     <title>whichprogram MCP</title>
     <link>https://www.whichprogram.com/mcp</link>
     <guid isPermaLink="false">awesome-ai-tools:whichprogram-mcp</guid>
@@ -366,96 +456,6 @@
     <category>Awesome AI Skills</category>
     <description>Cross-platform SKILL.md agent skill (npx skills add apenugon/chronovm) for booting, forking, live-scaling, and 3-way merging bare-metal Linux 6.12 KVM microVM sandboxes via MCP, Python, or TypeScript. (★0) [Python] Source: https://github.com/apenugon/chronovm</description>
     <comments>https://buttercannfly.github.io/awesome/ai-skills/#chronovm-swarm</comments>
-  </item>
-  <item>
-    <title>Claude Code Breaking Changes</title>
-    <link>https://github.com/whereisdw/claude-code-breaking-changes</link>
-    <guid isPermaLink="false">awesome-claude-code:claude-code-breaking-changes</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Claude Code</category>
-    <description>Open-source Claude Code plugin and SKILL.md that checks local settings, hooks, and MCP configs against recent official CLI breaking changes. (★0) Source: https://github.com/whereisdw/claude-code-breaking-changes</description>
-    <comments>https://buttercannfly.github.io/awesome/claude-code/#claude-code-breaking-changes</comments>
-  </item>
-  <item>
-    <title>Claude Code Breaking Changes</title>
-    <link>https://github.com/whereisdw/claude-code-breaking-changes</link>
-    <guid isPermaLink="false">awesome-ai-agents:claude-code-breaking-changes</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Agents</category>
-    <description>Open-source Claude Code plugin and skill that checks local Claude Code settings, hooks, and MCP configs against recent official CLI breaking changes. (★0) Source: https://github.com/whereisdw/claude-code-breaking-changes</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-agents/#claude-code-breaking-changes</comments>
-  </item>
-  <item>
-    <title>Claude Code Breaking Changes</title>
-    <link>https://github.com/whereisdw/claude-code-breaking-changes</link>
-    <guid isPermaLink="false">awesome-ai-devtools:claude-code-breaking-changes</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Open-source Claude Code plugin and curated JSON feed tracking breaking changes, removed flags, and changed defaults across CLI releases. (★0) Source: https://github.com/whereisdw/claude-code-breaking-changes</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#claude-code-breaking-changes</comments>
-  </item>
-  <item>
-    <title>Claude Code Breaking Changes</title>
-    <link>https://github.com/whereisdw/claude-code-breaking-changes</link>
-    <guid isPermaLink="false">awesome-ai-skills:claude-code-breaking-changes</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Skills</category>
-    <description>Read-only SKILL.md and Claude Code plugin that checks local Claude Code settings, hooks, and MCP configs against official CLI breaking changes. (★0) Source: https://github.com/whereisdw/claude-code-breaking-changes</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-skills/#claude-code-breaking-changes</comments>
-  </item>
-  <item>
-    <title>claude-kk</title>
-    <link>https://github.com/kk43994/claude-kk</link>
-    <guid isPermaLink="false">awesome-claude-code:claude-kk</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Claude Code</category>
-    <description>Desktop setup client that configures a local Claude Code environment in one click; users sign in with their own Anthropic account and connect directly. (★0) Source: https://github.com/kk43994/claude-kk</description>
-    <comments>https://buttercannfly.github.io/awesome/claude-code/#claude-kk</comments>
-  </item>
-  <item>
-    <title>Leadsets</title>
-    <link>https://www.leadsets.ai</link>
-    <guid isPermaLink="false">awesome-ai-tools:leadsets</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Hosted MCP server and API that lets AI agents search and enrich B2B people and company data and verify work emails. (★0) Source: https://www.leadsets.ai</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#leadsets</comments>
-  </item>
-  <item>
-    <title>Measure an AI execution</title>
-    <link>https://github.com/neomundi-io/neomundi-measurement-mcp/tree/main/skills/measure-execution</link>
-    <guid isPermaLink="false">awesome-claude-code:measure-an-ai-execution</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome Claude Code</category>
-    <description>Helps an agent request a behavioral measurement and distinguish an unavailable signal from a measured value. (★0) [JavaScript] Source: https://github.com/neomundi-io/neomundi-measurement-mcp/tree/main/skills/measure-execution</description>
-    <comments>https://buttercannfly.github.io/awesome/claude-code/#measure-an-ai-execution</comments>
-  </item>
-  <item>
-    <title>Measure an AI execution</title>
-    <link>https://github.com/neomundi-io/neomundi-measurement-mcp/tree/main/skills/measure-execution</link>
-    <guid isPermaLink="false">awesome-ai-skills:measure-an-ai-execution</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Skills</category>
-    <description>Helps an agent request a behavioral measurement and distinguish an unavailable signal from a measured value. (★0) [JavaScript] Source: https://github.com/neomundi-io/neomundi-measurement-mcp/tree/main/skills/measure-execution</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-skills/#measure-an-ai-execution</comments>
-  </item>
-  <item>
-    <title>NeoMundi Python SDK</title>
-    <link>https://github.com/neomundi-io/neomundi-python-sdk</link>
-    <guid isPermaLink="false">awesome-ai-devtools:neomundi-python-sdk</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI DevTools</category>
-    <description>Instruments Python AI applications and retrieves runtime measurements through the NeoMundi API. (★0) [Python] Source: https://github.com/neomundi-io/neomundi-python-sdk</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-devtools/#neomundi-python-sdk</comments>
-  </item>
-  <item>
-    <title>The Late Edition</title>
-    <link>https://lidnight.app/en/intel/</link>
-    <guid isPermaLink="false">awesome-ai-tools:the-late-edition</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Awesome AI Tools</category>
-    <description>Primary-source tracker for AI coding CLI breaking changes, model deprecations, official rate limits, and provider outages across Claude Code, Codex CLI, Gemini CLI, OpenCode, and Copilot CLI, with RSS, OPML, and llms-full.txt. (★0) Source: https://lidnight.app/en/intel/</description>
-    <comments>https://buttercannfly.github.io/awesome/ai-tools/#the-late-edition</comments>
   </item>
 </channel>
 </rss>
